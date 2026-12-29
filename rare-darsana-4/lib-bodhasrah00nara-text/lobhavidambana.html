@@ -1,0 +1,715 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-4/rare-darsana-4/lib-bodhasrah00nara-text/lobhavidambana.html">
+<link rel="prev" href="itthividambana.html">
+<link rel="next" href="karma-vidambana.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b35f9611d5"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. Lobhavidambana - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-lobhavidambana" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. Lobhavidambana
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Bodhasrah (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bodhasara.html" class="md-nav__link">
+<span class="md-ellipsis">
+Bodhasara
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mangalacharanam.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Mangalacharanam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gurustavam.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Gurustavam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gurushishyavivekah.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Gurushishyavivekah
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahmajijnasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Brahmajijnasa
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vairagya-shatakam.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Vairagya Shatakam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kayavidambana.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Kayavidambana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="itthividambana.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Itthividambana
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. Lobhavidambana
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lobhavidambana.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. Lobhavidambana
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-lobhavidambana" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 Lobhavidambana
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="karma-vidambana.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Karma Vidambana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dharma-jijnasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Dharma Jijnasa
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tapasya-tatparyam.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Tapasya Tatparyam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mauna-mimamsa.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Mauna Mimamsa
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adhikari-pariksha.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Adhikari Pariksha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="satsang-sadhana.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Satsang Sadhana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="samanvaya-saraswati.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Samanvaya Saraswati
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="avirodha-bodha.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Avirodha Bodha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="samkhya-yantra-shalaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Samkhya Yantra Shalaka
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga-diksha-chintamani.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Yoga Diksha Chintamani
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhakti-rasayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Bhakti Rasayana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="raja-yoga-bhumiika-bhedha-bhasakarah.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Raja Yoga Bhumiika Bhedha Bhasakarah
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="avastha-vyavastha.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Avastha Vyavastha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="munindra-dinacharya.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Munindra Dinacharya
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="niranjana-panchashatkam.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Niranjana Panchashatkam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yamuna-ashtakam.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Yamuna Ashtakam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nidra-panchakam.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Nidra Panchakam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="anubhava-navakam.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Anubhava Navakam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vidyat-prabhava-navakam.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Vidyat Prabhava Navakam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nirvana-dashakam.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Nirvana Dashakam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bodha-deepa-panchakam.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. Bodha Deepa Panchakam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="upadesha-shodashi.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. Upadesha Shodashi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahma-charcha-vimsati.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Brahma Charcha Vimsati
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="svichcha-chara-chatushtayi.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. Svichcha Chara Chatushtayi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ahankara-abadhaka-tatrayi.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. Ahankara Abadhaka Tatrayi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prashna-uttara-mukaphaladyam.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. Prashna Uttara Mukaphaladyam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sthanapana-lilashtakam.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. Sthanapana Lilashtakam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="acharya-chatushtayi.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. Acharya Chatushtayi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="turiya-tulasi-patra-puja.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. Turiya Tulasi Patra Puja
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hetu-mala-hiraavali.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. Hetu Mala Hiraavali
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-lobhavidambana" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 Lobhavidambana
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-lobhavidambana">Chapter 8: Lobhavidambana<a class="headerlink" href="#chapter-8-lobhavidambana" title="Permanent link">&para;</a></h1>
+<h2 id="81-lobhavidambana">8.1 Lobhavidambana<a class="headerlink" href="#81-lobhavidambana" title="Permanent link">&para;</a></h2>
+<p>अध क्रोधविडम्बना ।</p>
+<p>एवं कामटोषान्प्रदर्श्येदानीं क्रोधेऽतिदृष्टत्वस्य सर्वजन- मसिद्धत्वात्संक्षेपेण तद्दोषान्मदर्शयितुं कोधविडम्बनारूयं म- करणमेक श्लोकमारभते राक्षसादप्यतिकाँर्यं कौधवाति दर्शयति।</p>
+<p>रुधिरं पिवति स्वीयं दिवा तमसि नृत्यति ।</p>
+<p>भीषयत्यात्मनात्मानं कूरः कोधी न राक्षसः॥१॥</p>
+<p>रति श्रीबोधसारे कोधविडम्बनाख्यं प्रकरणम् ॥ ५॥</p>
+<p>रुधिरमिति । कोधी क्रोधवान्स्वीयं स्वकीयं रुधिरमस्कृपि- बति प्राश्नाति, स्वीयदेहेपि निर्दयस्य परदेहे क्रतो दयाशङ्केति भावः, 'खापत्यभक्षणं यत्र परापत्येषु कादये'ति न्यायाद्राक्षसस्त परकीयं रुधिरं पिवति न स्वीयमतो दयासत्तात्कदाचिदापि परदेहेऽपि सा स्यादिति राक्षसे कौर्यन्यूनलामिति भावः, कि- अ कोधी दिवा दिवस एव तमसि अन्धकारे नृत्यति नृत्यं क- रोति कोधिनः प्रकाशरूपेऽपि दिनेऽन्धकारमतीतेरतीवाविवेकिलं राक्षसे तु तमस्येव तमः प्रतीतेरविवेकस्य न्यूनत्वमिति भावः । किञ्च क्रोध्यात्मना स्वेनैवात्मानं स्वं भीषयति भयं मा- पयति राक्षसस्त अन्यं भीषयति अतः स्वस्मिन्सदयत्वस्य वि- द्यमानत्वात्कदाचिदन्येष्वपि तत्ततः स्याक्रोधवति तु तदभा- वात्र तदाशक्वेति भावः, अतः क्रोध्येव क्रूरो निष्दुरतरो न रा- क्षसो राक्षसस्तु कूरो न कूरतर इति भावः ॥ ? ॥</p>
+<p>इति श्रीनरहरिशिष्यदिवाकरविरचितायां बोधसारार्थ-</p>
+<p>वीप्तौ वैराग्यपीठिकार्थप्रकाशे कोधविडम्बनार्थप्र-</p>
+<p>काशः पञ्चमः ॥ ५ ॥</p>
+<p>अध लोभविडम्बना।</p>
+<p>एवं कोधदोषान्मदर्श्येदानीं लोभस्यैव सर्वमोक्षसाधन- परिपन्थित्वात्तस्य दोषान्विस्तरेण प्रदर्शयितुं लोभविडम्वना- रूयं प्रकरणमेकविंशतिश्लोकमारभते, तत्रादौँ पिशाचादिभ्योऽपि बुद्धेरतिभ्रामकत्वं लोभे दर्शयति।</p>
+<p>न पिशाचा न डाकिन्यो न भुजङ्गा न वश्चिकाः।</p>
+<p>संभ्रान्तयन्ति मनुजं यथा लोभो धियं रिपुः ॥१॥</p>
+<p>नेति । पिशाचाः प्रेता न डाकिन्यो न अजङ्गाः सर्पा न वश्विका न, एते सर्वेपि प्रत्येकं मिलिता वा मनुजं मनुष्यं सं- भ्रान्तयन्त्यपि तथा न संभ्रान्तयन्ति, तथा कथं, यथा येन प- कारेण लोभो लोभाख्यो दत्तिविशेषो धियं बुद्धिं संभ्रान्त- यति तथा, अतः स एव रिपुः शत्रुतर इति भावः । मनुष्यपदेन टश्चिकादीनां मनुष्यत्वचुद्धिमात्रभ्रामकत्वं न त्वन्यजन्मविषय- बुद्धिभ्रामकत्वमतस्तेषु कात्रुत्वं प्रसिद्धमेव न शत्रुतरत्वं, लोभस्य तु केवल्रबुद्धिमात्रभ्रामकत्वेन जन्मान्तरविषयबुद्धिभ्रामकत्व- सिद्धेः शत्रुतरत्वं गोश्वौ पशु इति न्यादिति भावः ॥ १ ॥</p>
+<p>एवं लोभस्य शत्रुत्वं पदर्श्येदानीं शत्रुजयेच्छायां शत्रुजयो- पायाश्वत्वारः सामदानभेददण्डाख्याः सन्ति, तेषु समझसे शत्रौ सामोपयुज्यते लोभे त्वसामझस्येन तस्यानुपयोगं निश्चित्य दानरूपोपायेन शत्रुं जिगीषुमालक्ष्य शिष्यं गुरुस्तदनुपयोगं दर्शयति ।</p>
+<p>मेरवो घृतबिन्दाभा दुराशादावपावके।</p>
+<p>कथं सहस्रलक्षाचैस्तर्हि तृप्यतु लोभवान् ॥ २ ॥</p>
+<p>मेरव इति । मेरवः कनकाचला अपरिमिता दुराशादाव- पावके विषयाज्ञैवारण्याग्निस्तस्मिन्घृतविन्द्राभा घृतविन्दुतुल्या भवन्तीत्यर्थः, तदा तर्हि लोभवान्स लोभो यस्मिन्विद्यने स पुरुषविशेषः सहस्रलक्षायैः सहस्रलक्षादिसङ्ख्यापरिमितैईव्यै- रिति बेषः, कथं तृप्यतु तृप्तो भवेत्र कथमपीत्यर्थः, अतो दा- नरूपोपायोऽपि निरुपयोगीति भावः ॥ २ ॥ एवं लोभरूपशत्रुजये सामदानयोरनपयोगित्वं प्रदर्श्याऽत्र भेदोपयोगं निश्चित्य तस्मिन्बलावलविचारस्य कर्त्तव्यतायां तद्वलं दर्शयति ।</p>
+<p>आनिद्रं प्रातरारभ्य जाम्रति स्वप्नपूर्ण्वपि ।</p>
+<p>अमन्नो लभते शान्ति स लोभस्य पराकमः ॥३॥ आनिद्रमिति । अयं जीवः मातरारभ्य मातर्जागरणादा- रभ्याऽऽनिद्रं निद्रापर्यन्तं जाग्रति जागरावस्थायां भ्रमन्- भ्रान्तः सन्स्वमपूर्ध्वापे स्वमनगरेष्वपि अपिशब्दान्मनोरथादौ भ्रान्तः सञ्छानित स्थैर्यसुखं नो लभते न प्रामोति तत्कारणं यत्स लोभस्य लोभरूपशत्रोः पराक्रमो बलं निश्वेतव्यम् ॥३॥ इदानीं मनुष्यत्वं दूरीकृत्य सर्पभूतादिस्वभावजननमापि लोभबलकतमेवेत्याह । निधानं यक्षसर्पाद्या यदाकामन्ति यत्नतः । न पिबन्ति न खादन्ति तेषां हि गुरवः शठाः॥४॥ निधानमिति । ये यक्षसर्पाद्या यक्षाः मेतादयः सर्पाद्याः सर्पवृश्चिकादयो निधानं द्रव्यपूर्णं पात्रं दानभोगाद्यनुपयोगेऽपि. आक्रामन्ति आक्रम्य तिष्ठन्ति यवतो यवेन न पिवन्ति न खा- दन्ति खानपानाद्यपायेन व्ययं न कुर्वन्तीत्यर्थः, तेषां मध्ये ज्ञठा दानाद्यपयोगरहितधनरक्षका गुरवः श्रेष्ठाः, यद्वा तेषां गुरव उपदेष्टारस्तेषां पिशाचादीनां तथा धनरक्षणमेतस्माच्छिक्षित- मिति तेषां न्यूनत्वमेतस्मादिति भावः, तेषां पिशाचादीनां ज्ञा- नाभावेऽनुपयोगितया द्रव्यरक्षणं न निन्द्यमिति ध्वनितं, मनु- ष्याणां तु तत्सत्वेऽपि पिशाचवत्तद्रक्षणं निन्द्यमेवेति पिशाचे- भ्योऽपि निकुष्टत्वसम्पादनमिति लोभपराक्रमः सूचितः ॥ ४ ॥</p>
+<p>इदानीं दानभोगहीनधनरक्षणं व्यर्थमेवेत्याह ।</p>
+<p>दानभोगविहीनं च यदेव धनिनो धनम् ।</p>
+<p>न तु तस्य मुखे धूलिर्दीयते भूमिगोपनैः ॥ ५ ॥</p>
+<p>दानेति । दानभोगविहीनं दानाभावात्परलोकहितं न भ- वति भोगाभावादैहिकसुखासाधकं च भवति अतो यदुभय- लोकासाधकं धनिनो धनवतो धनं द्रव्यमस्ति तुशब्देन तन्ना- स्त्येवेति सूचितं, नजु मरणसमये मुखे सुवणादि निक्षिप्यते मेत- कियाश्च कुर्वन्ति पुत्रादयस्तदुपयोगित्वाद्धनरक्षणमुचितमेवेत्याश- झ्याह नत्विति, तस्योक्तलक्षणस्य यक्षवित्तस्य मुखे तु आस्येऽपि भूमिगोपनैभूमिरक्षकैर्ट्यैरित्यर्थः, धूलिर्द्रव्यसमीपवर्त्तिरजोऽपि द्रव्यकणगमनग्रङ्गया न दीयते दुरे कियायां धनस्योपयोगा- शङ्केति भावः ॥ ५ ॥</p>
+<p>नतु'आपदर्थे धनं रक्षेदि'त्यादीनि नीतिवाक्यानि, 'सत्पात्रे स्थापितं द्रव्यं परलोकहितं भवेदि'ति, 'दढे पात्रे तु निक्षिप्तं धनं भट्टं भवेदि'त्यादिवाक्यानि पण्डितजनमुखेन श्रुत्वा परलोकाय<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">1</a></sup> स्वनाशायैव स्यात् । यद्वा धनं रक्षेचेद्रक्षणं न सम्भवति, कुतः ! अर्थे धन आपनाशः स्यादेव, यद्वा धन आपनाशोस्ति अत- स्तदायासं त्यक्ताऽऽत्मानमित्यपकृष्य तमेव रक्षेदित्यर्थः, स- त्पात्रे तु श्रोतियत्वादिगुणविशिष्ट इत्यर्थः, अस्तदेव दृढं भूमि- निक्षेपणं तु सर्वजगदुत्पत्तिकारणभूम्यां निक्षेणं ब्रह्मार्पणमि- त्यादिवाक्योक्तमेव विहितम्, इममर्थमज्ञात्वा केवलताम्रादिपात्रे इव्यनिक्षेपो मौर्ख्यविलसितमेवेत्याशयेनाह ।</p>
+<p>मूढस्ताम्रमये पात्रे संस्थापयति किं धनम् ।</p>
+<p>पात्रे स्थितं धनं भद्रं किन्तु पात्रं परीक्षय ॥ ६ ॥</p>
+<p>मूढ इति । मूढो मूर्खस्ताम्रमये ताम्रादिरचिते पात्रे भाण्डे धर्न द्रव्यं स्थापयाते स्थापनं करोति तर्तिक न किमपि तदित्यर्थः, पात्रे स्थितं धनं भद्रं सत्पात्रे विद्यमानं द्रव्यं भद्रं सुखाय भवति तत्सत्यमुक्तं किं तु पात्रं सत्पात्रं परीयक्ष परीक्ष्य ज्ञातव्य- मित्यर्थः ॥ ६ ॥</p>
+<p>इदानीं मानं शरीरसुखाशां च त्यक्त्वा याच्आयै भ्रमणं गृहं ग्रहं मति लोभपराक्रमकृतमेवोति दर्शयति ।</p>
+<p>काकविष्ठाधनस्यार्थे कायक्वेरोन भूयसा ।</p>
+<p>मदान्धा धनिनः सेव्या महतीयं विडम्बना॥ ७॥</p>
+<p>काकविष्ठेति । काकविष्ठाधनस्य वायसविष्ठातुल्यस्य ध- नस्याऽर्थे निमित्ते भूयसाऽधिकेन कायक्वेशेन शरीरजन्यक्वेशेन मदान्धा द्रव्यमदेनान्धा हिताहितज्ञानशुन्या धनिनो धनवन्तः सेव्याः सेवितव्या इयमुक्तलक्षणा कदर्थना सद्या साम- हत्यतीव विडम्बनाऽनार्यतैव सेत्यर्थः, इदमपि लोभपरा- कमकृतमेवेति भावः ॥ ७॥</p>
+<p>न लोभस्योपचाराय मणिमन्त्रौषधादयः ।</p>
+<p>मणिमन्त्रौषधश्ठाघी सोऽपि लोभपरायण: ॥ ८ ॥</p>
+<p>ननु लोभरोगनिवारण औषधाद्युपायोस्ति वा नवेति स- न्दिह्यमानं प्रष्टुमिच्छन्तं शिष्यमालक्ष्याह नेति, लोभस्य लोभना- स्रो रोगस्योपचाराय निवारणाय मणिमन्त्रौषधादयो मणिश्च मन्तश्रीषधश्चादीनि येषां ते न न सन्ति, ननु लोभनिवार- कं मण्यादिकं नास्तीति कुतोऽवगतमित्यत आह मणीति, यः कश्चिन्मणिमम्त्रौषधश्ठाधी मणिभिर्मन्त्रेरौषधैश्च छाघत आत्मानं कत्थते सोऽपि असौ च लोभपरायणो लोभपर एव इष्ट इति शेषः, अत एवावगतमिति भावः ॥ ८ ॥</p>
+<p>इदानीं मनुष्येषु मनुष्यस्वभावं तिरस्कृत्य श्वस्वभावस- म्पादनमपि लोभकृतमेवेत्याशयेनाह ।</p>
+<p>किञ्चिद्धनकणं ध्यात्वा मुखमाट्यस्य पर्यासि ।</p>
+<p>करोषि श्वेव चाटूनि लोभेनापकृतं स्मर ॥ ९ ॥</p>
+<p>किञ्चिदिति । यथा श्वा किञ्चित्स्वल्पं धनकणं स्वभक्ष्यक- णिकां ध्यात्वा ममैतावत्प्राप्तुयादिति निश्चित्याढ्यस्य ध- निनोऽन्नसमृद्धिमतो मुखमास्यं पश्यति अवलोकयति चाटूनि तद्रज्जनार्थमुदरदर्शनपुच्छचाऌनपादप्रक्षेपणादीनि करोति त- द्वत्किञ्चित्सर्वे द्रव्यं कोऽपि न ददाति तत्र ढब्बूकादिकणिकामा- त्रं ददाति न वा ददातीति जानन्नपि धनवतो मुखं मति पश्य- सि प्रतीक्षां कुर्वन्नेव तिष्ठसि ततश्व तदंजनार्थं चादूनि गायनहा- स्यविनोदशास्त्रचर्चाटत्यादिचेष्टाः करोपीत्ययं अस्वभाव- स्त्वयि उत्तमं मनुष्यस्वभावं दूरीकृत्य सम्पादित एछलोभे- नाऽपकृतं लोभनाम्ना शत्रुणाऽपकृतमपकारः कृत इति स्मर जानीहीत्यर्थः ॥ ९ ॥ इदानीं लोभनामनिरुत्तयाऽपि लोभप्रतापं सूचयति । लोहार्गलो भद्रहरो लोलताङ्को भयप्रदः । लुनात्युभौ च यल्लोकौ तेन लोभः प्रकीर्त्तितः॥ १ ०॥ लोहार्गल इति । लोहार्गल आयसी शृङ्खलेव यत्र यत्र विषये लोभवतो बुद्धिः संलग्ना ततो विषयात्सा निर्मन्तुम- स्वाधीनाऽतो लोभशृङ्खलया रुद्धाऽतो लोभस्य लोहागललमत एव लोभनाम्नि लोकारस्य सिद्धिरिति भावः, किं च भद्रहरो भद्रस्य सुखस्य हरो नाशको यस्य बुद्धौ लोभस्तस्य सुखं नैव स्यादित्सर्थः, अतो लोभनाम्नि भकारसिद्धिर्ज्ञेया, किश्च लोल- ताङ्को लोलता चाश्वल्यं तदेवाङ्कं चिह्नं यस्य स यत्र यत्र सचेतनेषु चाश्वल्यं लक्ष्यते तत तत्र लोभसलमनुमीयते ऽयं लोभवान् कि- यावलात्तद्वत् । ननु ज्ञानिष्वेतद्यभिचारः, न तत्रापि व्यवहा-</p>
+<p>तत्सत्वात्समाधिकाले तु व्यवहाराभावाल्लोभासत्व- रकाले मिष्टमेव, नजु ज्ञानिनि तत्सत्वे तत्त्वमेव व्याइन्येत 'रागो लि- क्रमवोधस्ये'ति श्रुते रागटत्तेविंशेषस्यैव लोभत्वादिति चेन्न वा- धितत्वेन तत्सत्वेष्यकिञ्चित्करत्वात् ‘सन्तु रागाद्यो बुधे’ इति शास्त्रान्तरेण तस्य तेष्वकिश्चित्करत्वोक्तेः, ‘जीवन्नाखुर्न मा- जीरं हन्ति हन्यात्कथं मृत' इति न्यायेनावाधकत्वसिद्धेश्व ज्ञा- निषु तदवाधकत्वात्र ज्ञानित्वच्याहातिरत इदमनुमानमव्यभि- चारि लोलताङ्क इति, अतोऽपि लोभनाम्नि लोकारसिदिईंगा। किं च भयपदो यत्र यत भयं तत्रापि लोभसत्वमनुमीयतेऽतो लोभनाम्नि भकारसिद्धिईया, किञ्च यद्यतो लोभ उभौ लोका एतछोकपरलोको दानभोगाप्रवर्त्तकतया छनाति खण्ड- यति नागयति, ननु छभधातुमकृतिकत्वे मसिद्धे लोभस्य कथं ऌत्र्यमकृतिकत्वमुच्यते येन च्छिदिक्रियावत्वं स्यादिति चेत्र छ- भधातोर्विमोहनार्थवत्वेन विमोहनस्य चोभयलोकघातकत्वम- सिद्धेलेभिशब्दस्यार्थतो ऌूत्रमकृतिकत्वात्तेन कारणेन लोभो लोभनाम्ना मकीर्तितः मसिद्धत्वेन मतिपादितः, एतेनाऽपि लो- भमतापो क्रेय इतिं भावः ॥ १० ॥</p>
+<p>एवं लोभरूपग्रत्रोर्बलं प्रतिपाद्यातिवलित्वे निर्णीते तज्ज्ये भेदोऽपेक्षितः । स च द्विविधः, शत्रुवऌन्यून्यत्वसाधकदानसामोपा- यैस्तन्मन्त्र्यादिवशीकाररूप एकः, अपरः समाश्रयः । सयाश्रयो ऽपि द्विविधः शश्तोरन्याधिकवलिसंश्रयः शत्रुसंश्रयश्च । तत्र दानसाम्नोरसामञ्जस्येन लोभरूपशत्रोस्तन्मन्त्र्यादिष्वपि त- थात्वादनुपयोगः, अतः मथ२मानुपयोग एव । बाद्रसमा- श्रयस्यापि तथैव दुःसाध्यत्वात्तमपि विहाय तदधिकवल्ठ- समाश्रयेण स जेतव्य इति तद्धिकवलिजिज्ञासायां तद्दोर्लभ्यं परमयत्नादरार्थं दर्भयति ।</p>
+<p>सकामाः कामिनीलुब्धा निष्कामा मोक्षलोभिनः ।</p>
+<p>भावलुब्धो हि भगवाझिर्लोभोऽत्यन्तदुर्लभः ॥११॥</p>
+<p>सकामा इति । सकामाः कामेन सह वर्त्तमाना ये जगति प्रसिद्धास्ते कामिनीछब्धाः कामिनीत्युपलक्षणं धनादिसर्व- विषयाणामतस्तेषां लोभग्रस्तत्वं प्रत्यक्षमेवेति तदाश्रयोऽकिं- चित्कर इति भावः, किञ्च निष्कामाः कामरहिता विरक्ता</p>
+<p>(२) प्रथमयोः सामदानयोः।</p>
+<p>(१) शत्रुतः । इत्यर्थः, ते मोझलोभिनो मोक्षे लोभो विद्यते येषां ते तथोक्ता अतस्तेषामपि समाश्रयो लोभशतुजयेऽप्रयोजक एवेति भावः । किआ हि प्रसिद्धो भगवान्षड्गुणैश्वर्योऽपीश्वरो भादछब्धो भावे प्रेम्णि छब्धो लोभी भवति अतस्तस्यापि लोभग्रस्तत्व- मेवेति तदाश्रयो लोभनाकेऽकिञ्चित्कर एव तस्यापि तन्मूलक- त्वादिति भावः, तर्हि निर्लोभो नास्त्येव किं तर्हि असाध्यलो- भजयविचारेणेत्याश्रङ्घाह निर्लोभो लोभरहितः केवलब्रह्मनिष्ठो जीवन्मुक्त इत्यर्थः, अत्यन्तदुर्लभोऽत्यायासैर्वहुसाधनेलिभ्यः माप्यः स इति तत्माप्तिसाधनेषु दृढो भूत्वा मद्वत्तिः का- र्येति सूचितम्, अतः केवलं तदाश्रयेणैव स जेतुं शक्यो नान्य- थेति भावः ॥ ११ ॥</p>
+<p>ननु ईश्वरेऽपि लोभसत्वं कथं निश्वेयमित्याश्रद्धा तत्सम्भा- वनाये तद्विभूत्यां राजनि तं दर्शयाति।</p>
+<p>दुग्धफेनोज्जवला शय्या बाला चरणसेविनी ।</p>
+<p>निद्रां न लभते भुपः परराष्ट्रजिगीषया ॥ १२ ॥</p>
+<p>दुग्धेति । दुग्धफेनोज्ज्वला दुग्धफेनवत्कोमलस्पर्शा नि- मेला च शय्या शयनसाधनं कशिपुयुक्तपर्येङ्को ऽस्तीति दोषः, वाला पूर्ववयस्का स्त्री चरणसेविनी पादसेवां कर्त्तु विद्यते इति शेषः, एतादृशनिद्रासाधनानुक्रूल्येपि भूपः स्वीयराज्वलाभवा- नपीत्यर्थः, परराष्ट्रजिगीषयान्यराजदेशग्रहणेच्छया निद्रां निद्रा- सुखं न लभते न मामोतीति लोभसत्वं तल मसिद्धमेवात ए- तादशसर्वविभूतिमतीश्वरेऽपि लोभोऽस्तीति भावः ॥ १२ ॥</p>
+<p>ननु निर्लोभस्यातीव दुर्लभत्वात्तदाश्रयं विना लोभजया- सम्भवादस्तु स को बाधस्तेनेत्याशङ्घ बुद्धेविंपरीतकारित्वेन लोभेऽनिष्ठत्वमेव दर्शयतीतः परं द्वाभ्यां, तलादौ हितेप्वहि-</p>
+<p>हितबुद्धिं जनयतीत्येवं बाधकत्वं तबुद्धिमहितेषु</p>
+<p>लोभे दर्शयति ।</p>
+<p>मार्गेषु मिलिताश्चौराः सख्यं तैः सह वर्धितम् ।</p>
+<p>ते गता धनमादाय पश्चाच्छोचति मन्दधीः ॥ १३॥</p>
+<p>मार्गेष्विति । मार्गेषु प्रसिद्धपथिषु भवमार्गेषु च चौराः प्र- सिद्धचौरा भार्यापुत्रादयश्व चौरसादृश्याचौरा मिलिताः स- ङ्गतास्तैः सह भार्यापुत्रादिभिश्रोंरेश्व साकं सख्यं हितबुद्धित्वं वर्धितं द्वद्भिं प्रापितं ततस्ते चौरा भार्यापुत्राद्योऽपि धनं भो- गसाधनभूतं द्रव्यमादाय गरहीत्वा गता याताः पश्चादनन्तरं म- न्दधीर्मन्दबुद्धिः शोचति शोकं करोति अयं बुद्धिविपर्यासो लोभकृत एवेति भावः ॥ १३ ॥</p>
+<p>इदानीं स्वामिचौरयोश्रौरत्वस्वामित्वसम्पादनरूपं विप- रीतकारित्वं लोभस्यैवेत्याशयेनाह ।</p>
+<p>स्वामी तु चौरवद्रव्यं गोपायति यतस्ततः ।</p>
+<p>भार्यापुत्रादयश्चौरा भुझते स्वामिनो यथा ॥ १४ ॥</p>
+<p>स्वामीति । स्वामी तु स्वाम्यपि स्वयं चौरवद्यथा चौरा इतस्ततो गोपायन्ति तथा द्रव्यं धनं व्ययभयाद्यतस्ततो गो- पायति आछाद्य रक्षति न ददाति न सुनक्ति चेत्यर्थः, भार्यापु- त्रादयः स्त्र्यपत्यादयश्रौरा धनहारित्वाचौरसादृश्याचौरा यथा यद्वत्स्वामिनः प्रकटं सुञ्जते तथा तद्व्यं सुझते भक्षणादिना हरन्ति एवं स्वामिनि चौरत्वं चौरेषु स्वामित्वं च विपरीततया लोभे- नैव सम्पादितमिति भावः ॥ १५ ॥</p>
+<p>तर्हि सर्वेभ्योऽपि धनं गोपनीयमेव नेत्याह । पुलमित्रकलत्रेभ्यो गोप्यते यद्धनं जनैः । तेन मन्येऽवनं पापं सुकुश्त्या गोप्यते नहि ॥१५॥ पुतमित्रेति । पुतमित्रकलत्रेभ्यः पुतान्मित्रात्कलत्राच जने- र्लोकेर्धनं द्रव्यं गोप्यते रक्ष्यते यद्यत इह लोकेपि सुखाभा- वादिति भावः, तेन कारणेनावनं रक्षणं धनस्येति शेषः, पापं पापमेव केवलं तद्, अतः सुकृती पुण्यकर्मा यः कश्चित्तेन न हि नैव गोप्यते रक्ष्यते ॥ १५ ॥ ननु विरक्तवेपा अपि मुखतश्च वैराग्योपदेष्टारो बहवो धन छब्धा दृश्यन्ते तत्राह । रागिणी गणिका वित्तं यदाञ्छति वरा हि सा। धिक्तं वैराग्यवक्तारं वाचालं वित्तलम्पटम् ॥ १ ६॥ रागिणीति । रागिणी रागवती प्रसिद्धैव गणिका वेइया यद्धनादि वाञ्छतीच्छति सा वरा श्रेष्ठा मसिद्धरागत्वा- द्रेराग्यवक्तारमन्येषां वैराग्योपदेष्टारं वित्तलम्पटमन्तर्धनलुब्ध- मत एव वाचालं निरर्थकवाक्यं तं धिग्धिकारोस्तु स चात्य- धम इति भावः ॥ १६ ॥ ननु बहवः शास्त्रवक्तारोपिं धनार्जनकिष्टास्तत्कुतो निन्द- ते भवद्भिस्तत्राह । धनिभ्यो धनमादाय श्ठाघते शास्त्रपाठकः ।</p>
+<p>बहुभ्यो मिथुनीभूय धनिभ्यो गणिका यथा ॥ १ ७॥ धनिभ्य इति । बहुभ्योऽनेकेभ्यो धनिभ्यो धनवद्मो मि- थुनीभूय रतिं कृत्वा धनं द्रव्यमादाय गृहीत्वा गणिका वेझ्या (१) पात्रे समर्पणेन। यथा यद्रच्छाघते कत्थते ऽहमेव धनवती स्वरूपवती चातुर्य- वती चेति आत्मानं मशंसतीत्यर्थः, तथा तद्वच्छास्तपाठकः शा- स्रवक्ता बहुभ्यो धनिभ्यो धनवद्यस्तत्तद्रअनं कृत्वा धनमा- दाय द्रव्यं सम्पाद्य श्लाघतेऽहमेव पण्डितः मयैतावद्वव्यं सम्पादितं कोन्यो मत्सदृशोस्तीति कत्थते कामिषु वेश्यातुल्य एव स इति भावः ॥ १७॥</p>
+<p>नज वेदान्तवक्तारोऽपि धनछन्धा दृश्यन्ते तत्राह ।</p>
+<p>न शोभते तथैवायं लोभी वेदान्तवाचकः ।</p>
+<p>चौर्येण निगडे दत्तो जटाभस्मधरो यथा ॥१८॥</p>
+<p>नेति । यथा यद्वज्जटाभस्मधरः शिरसि जटाजूटधारि अङ्गे च विभूतिधारि एवं वैराग्यवेषवानपि चौर्येण तस्करकर्मणा निगडेऽवरोधककाष्ठे दत्तोऽर्पितः स न क्रोभते तथैव तद्वदेवायं भवदुक्तो वेदान्तवाचको वेदान्तवक्ता लोभी लोभवान्न शोभते शोभां न प्रामोतीत्यर्थः, उभयो विंरोधादिति भावः ॥ १८ ॥</p>
+<p>ननु धनं विना गौरवं छोके न स्यादिति तद्र्थं तत्स- म्पाद्यं विदुषामित्याशङ्घाह ।</p>
+<p>यदि वित्तार्जनेनैव विद्वांसो यान्ति गौरवम्।</p>
+<p>कस्तर्हि वेश्याविदुषोर्विशेष इति वर्णय ॥ १९ ॥</p>
+<p>यदीति । विद्वांसः पण्डिता वित्तार्जनेनैव द्रव्यसम्पादने- नैव केवलं गौरवं प्रतिष्ठां यान्ति प्राप्तुवन्ति यदीति यर्हि सम्भाञ्यते त्वया तर्हि तथा सति वेक्याविदुषोरुभयोर्ज्ञाने स- माने सति को विशेषों भेद इति तद्वर्णय कथय त- स्माद्विदुषां विद्ययैव गौरवं तद्धनकुतामिति ज्ञानं अमएवेति भावः ॥ १९ ॥</p>
+<p>नन मुखेनानित्यतां प्रतिपादयन्तः पुनस्तानेव सेवमाना अपि बहवो दृइयन्ते तत्राह ।</p>
+<p>अनित्यमिति यो वक्ति सेवते नित्यमेव तत् ।</p>
+<p>बहिर्मुखस्य तस्यास्यं मा दर्शय महेश्वर ॥ २० ॥</p>
+<p>अनित्यमिति। हे महेश्वर हे परमेश्वर यः कोऽपि ज्ञानिमन्यो- ऽनित्यं नाज्ञवत्सर्वमिदमिति एवं वक्ति ब्रूते परन्तु तद्नि- त्यवस्त नित्यमेव सर्वकालमपि सेवते अनक्ति तस्य बहिर्मुखस्य विरक्तापसदस्यान्तविंषयिण आस्यं मुखं मा दर्श्वय न दर्शनं भवेद्यथा तथा करु तादृशस्य मुखदर्शनमपि न कर्त्तव्य- मिति भावः ॥ २० ॥</p>
+<p>एवं लोभवलं पदर्श्य तदधिकवलत्रह्मनिष्ठदौर्लभ्यपदर्शने- न तदाश्रये साधनात्यादरं विधाय तत्समाश्रयेण स जेतव्य इति ज्ञापयित्वेदानीं शत्रुसमाश्रयपक्षे दोषप्रदर्शनपूर्वकं तज्जये च फलं दर्शयति।</p>
+<p>कामकिंकरतां प्राप्य सकामाः सर्वकिंकराः।</p>
+<p>कामेनैव परित्यक्तो निष्कामः कस्य किंकरः॥२१॥</p>
+<p>इति श्रीनरहरिविरचिते बोधसारे वैराग्यपीठिकावन्धे</p>
+<p>लोभविडम्बना ॥ ६ ॥</p>
+<p>कामेति । कामकिंकरतां काम्यन्ते विषया अनेनेति कामो लोभस्तस्य किंकरतां सेवकत्वं प्राप्य लोभसमाश्रयं कृत्वेत्यर्थः, सकामाः सर्वविषयेच्छावन्तो जायन्त इति बेाषः, ततश्च सर्व- किङ्कराः सर्वसेवकत्वमङ्गीकार्यं महाननर्थोयं लोभसमाश्रय इति भावः; अतो निर्लोभसमाश्रयेण तज्जये तु कामेनैव परि- त्यक्तः कामो लोभस्तेन परित्यक्तो लोभनाशेन तद्धीनः प्र- रुपो निष्कामः स कस्य किङ्करो न कस्यापि किङ्कर इति स्वा- राज्यसिद्धिफलं दार्शितम् ॥ २१ ॥</p>
+<p>इति श्रीनरहरिशिष्यदिवाकरविरचितायां वाधसारार्थदीप्तौ</p>
+<p>वैराग्मपीठिकाबन्धार्थप्रकाशे लोभविडम्बनार्थप्रकाशः</p>
+<p>1 3 II : RP</p>
+<p>अथ कर्मविडम्बना।</p>
+<p>एवं लोभदोषान्प्रदर्श्य तन्मूलककाम्यकर्मदोषान्प्रदर्शयितुं कर्मविडम्बनाख्यं प्रकरणं चतुर्दशश्लोकमारभते, तत्रादौ कर्मणो- ऽपूर्णतया अमहेतुत्वादनादरणीयत्वमाह ।</p>
+<p>वंशपात्रमिवापुणं पुणं घटशतैरपि ।</p>
+<p>कियाजालं कथं साधो विरागाय न जायते ॥२२॥</p>
+<p>वंग्रेति । हे साधो क्रियासाधनपर घटशतैरापि घटपदेनात तत्परिमितं जलं ग्राह्यं लक्षणया 'भावानयने द्रव्यानयनमि'ति न्यायेन वा शतपदं चात्रासंख्यातपरमसंख्यघटजलैरित्यर्थः, पूर्णमपि अपूर्णं वंशपात्रमिव वंशशकलनिर्मितभाण्डमिव किया- जालं कर्मरूपं जालमिव स्ववन्धकारणं विरागाय विरागं जन- यितं कथं कुत इत्यर्थः; न जायते न भवति बन्धनहेतुत्वाच्छ्रम- हेतुत्वाच विरागयोग्ये कर्मणि रागोऽहोन्तःकरणमौढ्यमेत- दिति भावः ॥ १ ॥</p>
+<p>ननु कृते च कर्मणि पूर्णता स्यादित्याशङ्घाह ।</p>
+<p>ब्रह्मणे। दिनमारभ्य यावदद्य कृताः क्रियाः ।</p>
+<p><em>Scan pages 53–66 of the <a href="https://archive.org/details/bodhasrah00nara">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p56-1">
+<p>धनं दढे ताम्रादिनिर्मितपात्रे निक्षिप्य भूम्यां स्थापयन्ति तद्वि- हितमेवेति तत्कुतो निन्चत इत्याश्रङ्घ तद्राक्यतात्पर्यमज्ञात्वैव धनं द्रव्यं रक्षेद्यदि तर्हि तद्रक्षणं तद्धनं वाऽऽपद्र्थे स्यातू-&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="itthividambana.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. Itthividambana">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. Itthividambana
+</div>
+</div>
+</a>
+<a href="karma-vidambana.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. Karma Vidambana">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. Karma Vidambana
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

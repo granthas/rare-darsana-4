@@ -1,0 +1,616 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-4/rare-darsana-4/lib-dli-ernet-427648-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b35f9611d5"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>मूल-टिप्पएयुपयुक्तग्रन्थसङ्केतविवरणम् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#-_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+मूल-टिप्पएयुपयुक्तग्रन्थसङ्केतविवरणम्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Nyaya Kund Chandra (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+न्यायकुमुदचन्द्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+न्यायकुमुदचन्द्र-प्रथमभाग की विषयसूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+निवेदन
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+सम्पादकीयं किञ्चित
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना में उपयुक्त पुस्तक-पत्रों की सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+मूल-टिप्पएयुपयुक्तग्रन्थसङ्केतविवरणम्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+मूल-टिप्पएयुपयुक्तग्रन्थसङ्केतविवरणम्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#-_1" class="md-nav__link">
+<span class="md-ellipsis">
+मूल-टिप्पएयुपयुक्तग्रन्थसङ्केतविवरणम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+न्यायकुमुदचन्द्रस्य विषयानुकमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. स्वविवृतिकं लघीयस्त्रयम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. लघीयस्त्रयालंकारे न्यायकुमुदचन्द्रे
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#-_1" class="md-nav__link">
+<span class="md-ellipsis">
+मूल-टिप्पएयुपयुक्तग्रन्थसङ्केतविवरणम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="-">मूल-टिप्पएयुपयुक्तग्रन्थसङ्केतविवरणम्<a class="headerlink" href="#-" title="Permanent link">&para;</a></h1>
+<h2 id="-_1">मूल-टिप्पएयुपयुक्तग्रन्थसङ्केतविवरणम्<a class="headerlink" href="#-_1" title="Permanent link">&para;</a></h2>
+<p>मूल-टिप्पएयुपयुक्तग्रन्थसङ्केतविवरणम्</p>
+<p>अर्थसंग्रहः अर्थसं०</p>
+<p>( चौखम्बा सोरिज काशी ) अद्वयवज्रसं०तत्त्वरता० अद्वयवज्रसंग्रहतत्त्वरत्नावली</p>
+<p>( बड़ोदा गा॰ सीरिज़ )</p>
+<p>अनुयोगद्वारसूत्रम् अनुयोगद्वा०</p>
+<p>( आगमोदय समिति सूरत )</p>
+<p>अनेकान्तवादप्रवेशटिप्पणकम् अनेकान्तवादप्र० टि०</p>
+<p>( हेमचन्द्राचार्यसमा पाटन ) अनेका० प०</p>
+<p>अनेकान्तजयपताका</p>
+<p>(काशी यशोविजयप्रन्थमाला) अनेकान्तजय० ∫ अभि० कोश )अभिधर्मको० )</p>
+<p>अमिधर्मकोशः</p>
+<p>( काशी विद्यापीठ प्रन्थमाला )</p>
+<p>अभिधर्मकोशनालन्दाव्याख्या জমিধ৹ ব্যা০</p>
+<p>(काशी विद्यापीठ प्रन्थमाला) अभि० आल्रोक</p>
+<p>अभिसमयालङ्कारालोकः</p>
+<p>( बड़ोदा गा॰ सीरिज़) अमरको०</p>
+<p>( निर्णयसागर बंबई )</p>
+<p>अमरकोशः</p>
+<p>अल्ह्वारचिन्तामणिः</p>
+<p>( प्र॰ नेमीचन्द्र सखारामदीशी सोलापुर ) अलंचि०</p>
+<p>अवयविनिराकरणम् अवयविनिरा०</p>
+<p>( एशियाटिक सोसाइटी कलकता )</p>
+<p>अष्टशती अष्टसहस्री</p>
+<p>( निर्णयसागर प्रेस बंबई ) अष्टरा० अष्टसह०</p>
+<p>( निर्णयसागर प्रेस बंबई )</p>
+<p>अष्टसहस्री अष्टसह०</p>
+<p>आदर्शत्वेन कल्पिता ईडरभण्डारीया न्यायकुमुदचन्द्रस्य लिखिता प्रतिः ঙ্গা০</p>
+<p>आदर्शप्रतौ त्रुटिता विवृतिः জা০ বি০</p>
+<p>( प्रथमगुच्छक काशी )</p>
+<p>आत्मातुशासनम् आत्मानु॰ आप्तप॰</p>
+<p>( जैनसिद्धान्तप्रकाशिनी संस्था</p>
+<p>आप्तपरीच्चा आप्तपरी० )</p>
+<p>कलकत्ता )</p>
+<p>आन्नमीमांसा आप्तमी०</p>
+<p>(नयचकसंग्रहः माणिकचन्द्र प्रन्थमाला बंबई) आलापपद्धतिः</p>
+<p>आलापपद्धतिः आवश्यकनि०</p>
+<p>आवश्यकनियुंक्तिः</p>
+<p>( आगमोदयसमिति स्रत ) ঙ্গা০ নি০</p>
+<p>आवश्यकनियंक्तिहरिभद्रटीका</p>
+<p>( आगमोदयसमिति सूरत ) आव० नि० हरि०</p>
+<p>( बड़ोदा गा॰ सीरिज़)</p>
+<p>उपायहृद्यम् उपायहृद्य०</p>
+<p>( निर्णयसागर बंबई )</p>
+<p>कठोपनिषत् कठोप०</p>
+<p>( निर्णयसागर वंबई )</p>
+<p>कञुरोपनिषत् कशुर०</p>
+<p>पाणिनिसूत्रोपरि कात्यायनवार्त्तिकम्</p>
+<p>( निर्णयसागर वंबई ) कात्यायनवात्तिकम्</p>
+<p>( निर्णयसागर बंबई )</p>
+<p>कादुम्बरीकाव्यम् कादम्बरी</p>
+<p>( निर्णयसागर वंबई )</p>
+<p>काव्यानुशासनम् काध्यानुशा•</p>
+<p>( निर्णयसागर बंबई )</p>
+<p>कौशीतकिजासणम् কী০ ঙ্গা০</p>
+<p>लाजरस कं॰ काशी )</p>
+<p>संडलखंडखाधम् হাতনক্ষিত</p>
+<p>सङ्कतविवरणम् सांख्यकारिकागौडपादभाष्यम्</p>
+<p>( चौखम्बा सीरिज काशी ) गौडपादभा० च्रणभङ्गसिद्धिः</p>
+<p>( एशियाटिक सोसाइटी कलक्सा ) च्चण० सि०</p>
+<p>( विश्वभारती शान्तिनिकेतन ) चतुःशतकम् ৰন্তু:হা০ चन्द्रप्रभचरित्रम</p>
+<p>( निर्णयसागर बम्बई ) चन्द्रप्रभच० चरकसंहिता चरकसं० तत्त्वप्रदीपिका चित्सुखी चित्सुस्री बन्दोमअरी</p>
+<p>( जीवानन्द महाचार्य कलकत्ता ) छन्दोमं० म्रान्दोग्यो०</p>
+<p>( निर्णयसागर बम्बई ) छान्दोग्योपनिषत् छान्दोग्योप= जयपुरीयबावादुलीचन्द्रभण्डारीया न्यायकुमुदचन्द्रस्य लिखिता प्रतिः जयपुरीयबाबादुलीचन्द्रभण्डारीया विष्टतेः लिखिता प्रतिः ज० वि० जैनतर्कभा० जैनतर्कभाषा</p>
+<p>(जैनधर्मप्रसारक सभा भावनगर) जैनतर्भवार्त्तिकम् जैनतर्कवा०</p>
+<p>( लाजरस कं॰ काशी ) जैनतर्कवार्त्तिकवृत्तिः जैनतर्कवा० वृ० तर्कमा० तर्कभाषा केशवमिश्रकृता</p>
+<p>( निर्णयसागर बम्बई ) तर्कभाषा तर्कसंग्रहदीपिका तर्कसं० दी०</p>
+<p>(नन्दकिशोर एण्ड बर्द्स काशी) तकंशासम् तकंशा०</p>
+<p>( बड़ोदा गा॰ सीरिज़ ) तत्त्वचिन्तामणि-अवयवप्रन्थः</p>
+<p>(एशियाटिक सोसाइटी कलकला) तत्त्वचि० अव० तत्त्वयाथार्थ्यदीपनम्</p>
+<p>( बौखम्बा सीरिज काशी ) तत्त्वयाथा०</p>
+<p>(बबौदा गा॰ सीरिज्) तत्त्वसंग्रहः तत्त्वसं०</p>
+<p>( बबौदा गा॰ सीरिज़ ) तत्त्वसंग्रहपश्जिका तत्त्वसं० पं० तत्त्वा० सू० तत्त्वार्थसूत्रम्</p>
+<p>( जैनग्रन्थरलाकर बग्बई ) तत्त्वार्थस्० तत्त्वार्थराज० त० राजवा० तत्त्वाथराजवात्तिकम्</p>
+<p>(जैनसिद्धान्तप्रकाशिनौसंस्था कलकत्ता) বাজৰা০ तत्त्वार्थराजवा० ) तत्त्वार्थश्लो० तत्त्वार्थश्लोकवार्त्तिकम्</p>
+<p>( निर्णयसागर प्रेस बम्बई ) तत्त्वा०श्लो० तत्त्वार्थसारः तत्त्वार्थसार</p>
+<p>( प्रथमगुच्छक काशी ) तत्त्वार्थाधिगमसूत्रम्</p>
+<p>( आईत्प्रभाकरकार्यालय पूना) तत्त्वार्थाधि०सू० तत्त्वार्थभा० तत्त्वार्थाधिगमभाष्यम्</p>
+<p>( आईत्प्रभाकरकार्यालय पूना ) तत्त्वार्थाधिग०भा० ) तत्त्वार्थंभा० व्या० तत्त्वार्थभाष्यव्याख्या सिद्धसेनीया</p>
+<p>(आगमोदयसमिति सूरत ) तत्त्वो० तत्त्वोपप्रवसिंहः टिस्तितः</p>
+<p>( पं॰ सुखलालजी B.H.U. ) तत्त्वोप० तैत्ति० तैत्तिरीयोपनिषत्</p>
+<p>( निर्णयसागर बम्बई ) द्रव्यानुयोगतर्कणा द्रव्यानुयोगत०</p>
+<p>( रायचन्द्रशास्त्रमाला बम्बई ) धर्मसं० धर्मसंप्रहणी</p>
+<p>( आगमोदयसमिति सूरत ) नयचक्रवृत्तिः लिखिता</p>
+<p>( ३वे० जैनमन्दिर रामघाट काशी ) नयचक्रवृ० नयचक्रसंग्रहः</p>
+<p>(माणिकचन्द्र प्रन्थमाला बंबई) नयचक्रसं० नयोपदेशवृत्तिः नयोप० वृ०</p>
+<p>( आत्मानन्द सभा भावनगर ) न्यायविनिश्चयः न्यायविनिश्चयविवरणादु ( स्याद्वाद विद्यालय काशी ) न्यायवि० न्या० वि०</p>
+<p>उद्घृत: न्यायविनि० वि० न्यायविनिश्चयविवरणम् लिखितम्</p>
+<p>(स्याद्वाद विद्यालय काशी) न्यायवि० वि०</p>
+<p>( जैनसिद्धान्तप्रकाशिनी संस्था कलकत्ता) न्यायदीपिका न्यायदी०</p>
+<p>( इवेताम्बर कान्फ्रेन्स बंबई ) न्यायाव० न्यायावतारः न्यायावतारटीका न्यायाव० टी० न्यायावता० टी० टि० न्यायावतार्र्टाकाटिप्पणम् न्यायाव० दि० न्यायप्र०</p>
+<p>गा० सिरीज न्यायप्रवेशः</p>
+<p>बड़ौदा न्यायप्रवेशवृत्तिः न्यायप्र० वृ० न्यायप्र० वृत्तिपं० न्यायप्रवेशवृत्तिपश्चिका न्यायप्र० वृ० पं॰</p>
+<p>( चौखम्बा सीरिज काशी) न्यायबि० न्यायबिन्दुः न्यायबिन्दुटीका न्यायबि० टी० न्यायबिन्दुरीकाटिप्पणी न्यायबि० टी० टि०</p>
+<p>( बिब्लोथिका बुद्धिका रशिया) न्या० सू०</p>
+<p>( चौखम्बा सीरिज काशी ) न्यायसूत्रम् न्यायसू०</p>
+<p>( गुजराती प्रेस, बंबई ) न्यायभाष्यम् ন্যাযমাণ न्यायवा०</p>
+<p>( चोखम्बा सीरिज काशी ) न्यायवात्तिंकम् ন্যা০ ৰা০ न्यायवा० ता० टी० न्यायवार्तिकतात्पर्यटीका न्या० वा० ता० टी० ता० दी० न्यायसू० वृ० न्यायसूत्रवृत्तिः न्या० सू० वृ</p>
+<p>( एशियाटिक सोसाइटी कलकत्ता) न्यायसार न्यायसारः न्यायसारटी० न्यायसारतान्पयदीपिकाटीका</p>
+<p>संहेतविवरणम्</p>
+<p>(विजयनगरम् सीरिज् काशी) न्यायमं० न्यायमखरी</p>
+<p>( प्रिन्स ऑफ वेल्स सीरिज काशी ) न्यायकलि० न्यायकलिका</p>
+<p>( चौखम्बा सीरिज काशी ) न्यायकुसुमाअलिः न्यायकु० न्यायकुसुमा अलिप्रकाशः न्यायकु० प्रका० न्यायली०</p>
+<p>(निर्णयसागर बंबई) न्यायलीलावती न्यायलीखा०</p>
+<p>( चौखम्बा सौरिज काशी ) ন্যাযন্তী০ সকা০ न्यायलीलावतीप्रकाशः ন্যাযন্তী০ কণ্ঠা০ न्यायलीलावतीकण्ठाभरणम्</p>
+<p>( निर्णयसागर बंबई ) न्यायमुक्ता० दि्न० न्यायमुक्तावली दिनकरी न्यायसिद्धान्तमञ्जरी</p>
+<p>(न्यायकोश पृ० ५५४) न्यायसि० मं०</p>
+<p>( नन्दकिशोर एण्ड ब्रद्स काशी) तर्कसंप्रहन्यायबोधिनी न्यायबो०</p>
+<p>( भाण्डारकर सोरिज पूना ) न्यायकोशः न्यायको० परीच्चासु०</p>
+<p>( जेनप्रन्थरलाकर बंबई ) परीज्ञामुखसूत्रम् परीक्षामुखसू० पश्चाध्यायी</p>
+<p>(प्र॰कस्रप्पा भरमप्पा निटवे कोल्हापुर) पश्चाध्यायी रायमल्लकृता पश्चास्तिकायः पञ्चास्तिका०</p>
+<p>( रायचन्द्र शास्त्रमाला बंबई ) দঙ্খাণ ৱাঁণ पश्चास्तिकाय तात्पर्यवृत्तिः पश्चास्ति० तत्त्व० पर्श्वास्तिकाय तत्त्वप्रदीपिकावृत्तिः</p>
+<p>( चोखम्बा सौरिज काशी ) पात० महामा० पातअलमहाभाष्यम् प्रकरणपे० प्रकरणपञ्जिका प्रक० पं०</p>
+<p>( आगमोदयसमिति स्रत ) त्रशापना प्रज्ञापनासूत्रम् प्रमाणसंग्रहः डिखितः</p>
+<p>( मुनि पुण्यविजयजी पाटन ) प्रमाणसं० प्रमाणपरी० त्रमाणपरीक्षा</p>
+<p>( जैनसिद्धान्तप्रकाशिनीसंस्था कलकत्ता )- त्रमाणप०</p>
+<p>(कलकता) प्रमाणलज्जणदीव प्रमाणलक्षणटीका प्रमाणतत्त्वा०</p>
+<p>( यशोविजयग्रन्थमाला काशी ) प्रमाश्तः प्रमाणनयतत्त्वालोकाल्ङ्वारः সমাতন০</p>
+<p>( आईत्प्रभाकर कार्यालय पूना ) त्रमाणमीमांसा प्रमाणमी० प्रमाणस०</p>
+<p>( मैस्र युनि॰ सीरिज ) प्रमाणसमुगयः त्रमा० स० प्रमाणसमु० टी० प्रमाणससुगयटीका प्रमाणवार्त्तिकम् पं० राहुलसांकृत्यायनेन संप्रेषितं प्रफपुस्तकम् प्रमाणवा० प्रमाणवार्त्तिकाल्झारः</p>
+<p>( महाबोधि सोसाइटी सारनाथ ) সমাগৰা০ অন্তঁ০ प्रमेयरत्नमा०</p>
+<p>( विद्याविलास प्रेस काशी ) प्रमेयरलमाला प्रमेयरत्न० प्रमेयरलमालाटिप्पणम् प्रमेयर० टि०</p>
+<p>सद्भतविवरणम् प्रमेयकमलमार्त्तण्डः সমযক৹</p>
+<p>( निर्णयसागर बंबई ) प्रमेयक० टि॰ प्रमेयकमलमात्त्रण्डटिप्पणी प्रव॰ सार प्रवेचनसार:</p>
+<p>( रायचन्द्रशालमाला बंबई ) গহান্বপা০ মা০</p>
+<p>(विजयनगरम् सीरिज काशी) प्रशस्तपादुभाष्यम् সহা০ মা০ प्रश्ब्योमवती</p>
+<p>( चौखम्बा सोरिज काशी ) प्रशस्तपादभाष्यव्योमवतीटीका प्रशः च्यो० সহান্ত্রণ ক০ प्रशः कन्दुली प्रशस्तपादभाष्यकन्द्लीटीका</p>
+<p>(विजयनगरम् सीरिज काशी) प्रश्रा॰भा॰कन्दु¤ भ्रशस्त० किरणा० प्रशस्तपादभाष्यकिरणावलीटीका</p>
+<p>( बीखम्बा सीरिज काशी ) बनारसस्थस्याद्वादविद्यालयसत्का न्यायकुमुद्चन्द्रस्य लिखिता प्रतिः बोधिनी० न्यायकुसुमाञ्जलिबोधिनी</p>
+<p>(प्रिन्स ऑफ वेल्स सीरिज कार्शा) ৰাধিৰ্যা০ बोधिचर्यावतारः</p>
+<p>( एशियाटिक सोसाइटी कलकत्ता ) बोधिचर्या० पं० बोधिचर्यावतारपश्चिका ब्रहः दीः बृहतीटीका</p>
+<p>( चोसम्बा सीरिंज काशी ) वृहत्स्वये बहत्स्वयम्भूस्तोत्रम्</p>
+<p>( प्रयमगुच्छक काशो ) बुहत्स्व० बृहः सर्वज्ञ सिः ब्हत्सवंज्ञसिद्धिः</p>
+<p>( लवीयस्रयादिसंग्रहः माणिकचन्द्रप्रन्थमाला नंबई ) सवंज्ञसि० वृहद्र्वेज्यसं० ब्हद्द्रव्यसंग्रहः</p>
+<p>( रायचन्द्रशाखमाला बंबई )</p>
+<p>( निर्णयसागर बंबई ) नृहदा० बृहदारण्यकोपनिषत् बृहदा० वार्त्ति० बृहदारण्यकोपनिषद्गाष्यवात्तिंकम्</p>
+<p>( आनन्दाश्रम पूना ) बृहदा० वा० त्रह्योपनिषत्</p>
+<p>( निर्णयसागर बंबई ) সমৃত ब्रह्मबिन्दूपनि० ब्रह्मबिन्दूपनिषत् नहास्० त्रहासूत्रम्</p>
+<p>( बौखम्बा सीरिज़ काशी ) त्रहासू० भारकरमा० त्रहासूत्रभास्करभाष्यम्</p>
+<p>- निणयसागर बंबई ) ঙ্গদ্ধানু হাতি মাঁ০ त्रहासूत्रशाङ्ररभाष्यम् ब्रह्मसू॰झा॰भा॰आनंद॰ ब्रह्मसूत्रज्ञांकरभाष्य-आनन्दगिरिटीका त्रहासू०शा०भा०रत्रप्रमा त्रहासूत्रशाङ्करभाष्यरत्रप्रभाटीका भगवद्गीतोपनिषत् मगबद्गी०</p>
+<p>( आनन्दाश्रम पूना ) भगवद्गीतोपनिषत् शाङ्करभाष्यम् भगवद्गी० गा० मा०</p>
+<p>( वेङ्गटेश्वर प्रेस बंबई ) सावप्रकाशः भाषप्रका० भण्डारकरप्राच्यविद्यासंशोधनमन्द्रिपूनासत्का न्यायकुमुदचन्द्रस्य भांव</p>
+<p>ताडपत्रे कार्णाटाखरे लिखिता प्रतिः</p>
+<p>संदेतविवरसम मध्यान्तविभागसूत्रटीका</p>
+<p>( बिश्वभारती--शान्तिनिकेतन ) मध्यान्तवि० सू० टी०</p>
+<p>( बौखम्बा सीरिज़ ) महाभाष्यप्र दीपव्याख्या महाभा० प्रदीप महायानसूत्रालङ्कारः</p>
+<p>( पेरिस सं॰ सिल्बनलेबी ) महायानसूत्रालं० माण्ड्रक्य० गौडपा० शाङ्करभा० माण्ड्रक्योपनिषद्रौणपादकारिकाशाङ्करभाष्यम्</p>
+<p>(आनन्दाश्रम पूना) माध्यमिकवृ०</p>
+<p>(बिब्लोधिका बुद्धिका रशिया) माध्यमिकवृत्तिः मीमां० द० मीमांसासूत्रम्</p>
+<p>(निर्णयसागर बंबई) मी० श्लो० मीमांसाश्लो० मीमांसाश्लोकवात्तिंकम्</p>
+<p>( चौखम्बा सारिज काशी ) मीमां० श्लो० मी० श्लो० न्यायर० मीमांसाश्लोकवात्तिकन्यायरत्नाकरव्याख्या ( मी० रखो० टी०</p>
+<p>( निर्णयसागर बंबई ) मुक्तावली विश्वनाथीया मुक्तावली मुक्तावलीदिनकरीरामरुद्रीटीका मुक्ता० दिन० रामरुद्री</p>
+<p>( निर्णयसागर वंबई ) मुण्डकोपनिषत् मुण्डकोपनि० मैत्र्युपनिषत् मैत्र्युप० युक्तिप्रबोधः युक्तिप्रबो०</p>
+<p>( भावनगर ) युक्तथनुशासनम्</p>
+<p>( माणिकचन्द्र प्रन्थमाला बंबई ) युक्तचनु० युक्तथनुशासनटीका युक्त चनुशा० टी०</p>
+<p>( चौखम्बा सोरिज काशी ) योगसूत्रम् योगसू० योगसू० व्यासभा० यांगसूत्रव्यासभाष्यम् व्यासभा० योगद० व्यासभा० योगदर्शनतत्त्ववैशारदी योगद० तत्त्ववै० योगकारिका योगकारिका योगका० योगवार्त्तिकम् योगवा० योगशास्त्रम् हेमचन्द्राचार्यकृतम्</p>
+<p>(एशियाटिक सोसाइटी कलकत्ता) योगशा०</p>
+<p>( यशोबिजयप्रन्थमाला काशी ) रत्नाकरावतारिका रत्नाकरावता०</p>
+<p>(माणिकचन्द्र प्रन्थमाला बंबई) लघी० ल्धीयस्त्रयम् लघोयस्त्रयवृत्तिः श्वभयनन्दीया लघो० वृ०</p>
+<p>(लन्दन) र्लकावतारसूत्रम् लंकावतारसू०</p>
+<p>( निर्णयसागर बंबई ) छौकिकन्यायाज्जलिः प्रथमभागः लौकिकन्याया अलिः</p>
+<p>( चौखम्बा सीरिज काशी ) वाक्यप० ं वाक्यपदीयम्</p>
+<p>संदेतविवरणम् वाक्यपदीयटीका हेलाराजीया वाक्यप० टी०</p>
+<p>( चौखम्बा सीरिज काशी ) वादन्यायः वादन्याय</p>
+<p>( महाबाधि सोसाइटी सारनाथ ) विधिविवेकः বিধিবি০</p>
+<p>( लाजरस कंपनी काशी ) विधिविवेकन्यायकणिकाटीका विधिवि० न्यायकणि० विवरणप्र० विवरणप्रमेयसङ्ग्रहः</p>
+<p>(विजयनगरम् सीरिज काशी) विवरणप्र० सं० विंश० विज्ञप्तिमा० विंशतिका विज्ञप्तिमात्रतासिद्धिः</p>
+<p>( पेरिस सं० सिल्वनलेवी ) विशेषाव० भा० विशेषावश्यकभाष्यम्</p>
+<p>( यशोविजय प्रन्थमाला काशी ) ৰিহাষা০ সা০ विशेषाव० बृहद्युः विशेषावश्यकभाष्यबृहद्वृत्तिः वदान्तपरि०</p>
+<p>( निर्णयसागर बंबई ) वेदान्तपरिभाषा वैशे० सू० बैशेषिकसूत्रम् वैशे० द० वैशे० उप० वैशेषिकसूत्रोपस्कारः वै० सू० वि० वैशेषिकसूत्रविवृतिः</p>
+<p>( आगमोदयसमिति सूरत ) ত্যা০ সহা০ व्याख्याप्रज्ञप्तिः</p>
+<p>( चौखम्बा सिरीज़ काशी ) व्योम० प्रशस्तपादभाष्यव्योमवतीटीका शां०भा०भामती</p>
+<p>( निर्णयसागर बंबई ) शांकरभाष्यभामतीटीका भामती</p>
+<p>( आनन्दाश्रम पूना ) शाबरमा० शावरभाष्यम् शाबरभा० बृह०</p>
+<p>( बौखम्बा सीरिज़ काशी ) शाबरभाष्यबृहतीटीका बृहती</p>
+<p>( खानन्दाश्रम पूना ) शाबरमा० प्रभारी० शाबरमाष्यप्रभाटीका शास्त्रवात्तीसमुचयः</p>
+<p>( आगमोदयसमिति स्रत ) হাজিলা০ शास्त्रवात्तांसमुबयटीका यशोविजयकृता ( यशोविजयप्रन्थमाला काशी ) হাজিৰা০ ঠা০</p>
+<p>( विद्याविलासप्रेस काशी ) হাম্বের্রি০ शास्त्रदीपिका शास्त्रदीपिकायुक्तिस्नेहप्रपूरिणीसिद्धान्त- ( निर्णयसागर बंबई ) शास्त्रदी० युक्तिस्नेह- प्र० सि०</p>
+<p>चन्द्रिका</p>
+<p>( विञ्लोथिका बुद्धिका रशिया ) शिक्षासमु० शित्तासमुचयः श्वेताश्वतरोपनिषत्</p>
+<p>( निर्णयसागर बंबई ) श्वेताश्व० श्रवणबेलगोलीयजैनमठसत्का न्यायकुमुदचन्द्रस्य ताङ्पत्रे कार्णाटा- ঙ্গ০</p>
+<p>च्चरे लिखिता प्रतिः</p>
+<p>(गुजरातपुरातत्त्वमंदिर अमदाबाद) सन्मतितकेटीका सन्मति० टी०</p>
+<p>संदेतविवरणम् सर्वद० सं० सर्वदर्शनसंग्रहः</p>
+<p>( माण्डारकरसीरिज पूना ) सम्बन्धवार्त्तिकम्</p>
+<p>( आनन्दाश्रम पूना ) सम्बन्धवा०</p>
+<p>( सिद्धान्तसारादिसंग्रहः माणिकचन्द्र प्रन्थमाला बंबई ) समब० स्तो० समबशरणस्तोत्रम् सर्वार्थसि० सर्वार्थसिद्धिः</p>
+<p>(कलाप्पा भरमाप्पा निटवे कोल्हापुर) सप्तभंगित० सप्तभंगितरंगिणी</p>
+<p>( रायचन्द्र शास्त्रमाला वंबई ) संस्कृतसिद्धभक्तिः पूज्यपादीया सं० सिद्धभ०</p>
+<p>(प्र॰ पं॰ जुगुलकिशोर मुख्तार सरसावा) सांख्यकारिका</p>
+<p>( चौखम्मा सीरिज छाशी ) सांख्यका० सां० माठरवृ० सांख्यका०माठरवृ० सांख्यकारिका माठर वृत्तिः माठरवृ० सांख्यकी० सांख्यतत्त्वकौमुदी</p>
+<p>( चौखम्बा सीरिज काशी ) सांख्यसं० सांख्यसंग्रहः सांख्यदुर्शनम् सांख्यद् सांख्यसूत्रम् सांख्यसू० सांख्यप्रवचनभाष्यम् सां० प्र० भा० सि० चन्द्रोदय सिद्धान्तवन्द्रोदयः सिद्धिवि० टी० सिद्धिविनिश्चयटीका लिखिता</p>
+<p>(पं॰ सुखलालजी B.H.U.) सिद्धहेमशब्दानुशासनम् सिद्धहे०</p>
+<p>( प्र॰ मनसुखभाई अमदाबाद ) सुश्रुतसंहिता</p>
+<p>( निर्णयसागर बंबई ) सुश्रुत०</p>
+<p>( आगमोदयसमिति स्रत ) स्थानाङ्गसूत्र स्थानाङ्गसूत्रम् स्पन्दुकारिकाव्याख्या स्पन्दुका० व्या०</p>
+<p>(काश्मीर संस्कृत सीरिज़) म्फुटार्थ ऋभि० स्फुटार्थ-अभिधर्मको शब्याख्या</p>
+<p>( बिब्लोयिका बुद्धिका रशिया) स्याद्वादमअरी</p>
+<p>( बाईत्प्रमाकर कार्यालय पूना ) स्या० मं० स्या० रत्ना० स्याद्वादरत्नाकरः स्या० रत्नाकर स्वामिकार्त्ति० स्वाभिकार्त्तिकेयानुप्रेत्ता</p>
+<p>( जैन सिद्धान्तप्रकाशिनी संस्था कलकत्ता ) षट्प्रा० टी० षट्प्राभृतटीका</p>
+<p>(माणिकचन्द्र प्रन्थमाला बंबई) पड्द० स० टी० षड्ट्र्शनसमुवयटीका</p>
+<p>( बौसम्बा सीरिज काशी ) षड्द० टी• षड्दर्शनसमु० बृह० षड्वरानसमुखयबृहद्वृत्तिः गुणरत्नकृता (आत्मानन्द समा भावनगर) हेतुबिन्दु</p>
+<p>(पं• सुखलालजी B.H.U.) हेतुबिन्दुः छिखितः हेतुबिन्दुटी० हेतुबिन्दुटीका अचेटकृता लिखिता</p>
+<p><em>Scan pages 156–163 of the <a href="https://archive.org/details/dli.ernet.427648">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: प्रस्तावना में उपयुक्त पुस्तक-पत्रों की सूची">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+प्रस्तावना में उपयुक्त पुस्तक-पत्रों की सूची
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: न्यायकुमुदचन्द्रस्य विषयानुकमणिका">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+न्यायकुमुदचन्द्रस्य विषयानुकमणिका
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,851 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-4/rare-darsana-4/lib-dli-ernet-383246-text/chapter-20.html">
+<link rel="prev" href="chapter-19.html">
+<link rel="next" href="chapter-21.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b35f9611d5"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>19. १८. तत्त्वमतिश्रकरणम् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#191" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+19. १८. तत्त्वमतिश्रकरणम्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Upadesha Sahasrii (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editor-s-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITOR'S NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपदेशसहस्रीविषयानुकर्मणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. उपदेश सहस्री
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. १. उपोद्धातप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. २. आत्मज्ञानोत्पत्तिप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ३. ईश्वरात्मत्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ४. तत्त्वज्ञानस्वभावप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ५. बुद्धचपराधप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ध. विशेषापोहप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ७. बुद्धचारूढमकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ८. मतिविलापनप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ९. सूक्ष्मताव्यापिताप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. १०. द्वींशस्वरूपपरमार्थदर्शनप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. ११. ईक्षित्त्वप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. १२. प्रकाशप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. १३. अंचक्षुष्ट्रंप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. १४. स्वप्तस्मृतिप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. १९. नान्यदन्येत्प्रकरणम
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. १६. पार्थिवप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. १७. सम्यझतित्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+19. १८. तत्त्वमतिश्रकरणम्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-20.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+19. १८. तत्त्वमतिश्रकरणम्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#191" class="md-nav__link">
+<span class="md-ellipsis">
+19.1 १८. तत्त्वमतिश्रकरणम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. १९. भेषजप्रयोगप्रकरणम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#191" class="md-nav__link">
+<span class="md-ellipsis">
+19.1 १८. तत्त्वमतिश्रकरणम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-19">Chapter 19: १८. तत्त्वमतिश्रकरणम्<a class="headerlink" href="#chapter-19" title="Permanent link">&para;</a></h1>
+<h2 id="191">19.1 १८. तत्त्वमतिश्रकरणम्<a class="headerlink" href="#191" title="Permanent link">&para;</a></h2>
+<p>प्रमथ्य वज्रोपमयुक्तिसंभुतैः</p>
+<p>श्रुतेररातीन् इातज्ञो वचोसिभिः।</p>
+<p>ररक्ष वेदार्थनिधिं विद्यालघीः</p>
+<p>नमो यतीन्द्राय गुरोर्गरीयसे ॥ २ ॥ नित्यमुक्तस्लंदेवास्मीत्येवं चेन्न भवेन्मतिः । भावसाक्षिणं कूटस्थचिदेकतानमेवात्मानं नित्यापरोक्षं वेदान्ताः ब्रह्मे- ति प्रतिपादयन्तो न परोक्षं ब्रह्म समर्पयन्तीति सूचयन्प्रकरणप्र- तिपाद्यं दर्शयति-येनेति ॥ वृत्तयो धीपरिणामाः अलात- चक्रमिवाम्नचात्मना येन चैतन्यज्योतिःस्वरूपेण विलीयन्ते सुषुप्तौ अ- वस्थान्तरे उद्भवन्ति च चिदात्मव्याप्ता इत्यर्थः । धीप्रत्ययाः सा- भासबुद्धिवृत्तयस्तेषामात्मने तद्ध्यासाधिष्ठानायेत्वर्थः । नित्यश्रासा- ववगतिश्चेति विग्रहः ॥ १ ॥</p>
+<p>इदानीं स्वोक्तेंऽर्थे मुमुक्षूणां विश्वासार्थं स्वाचार्यगुणोपवर्णनपूर्वकं संत्रदायञ्चाद्धि कथयति-प्रमध्य वज्रोति ॥ संभृतैः अभेद्यतया घटितेः श्रुतेर्वचोसिभिः वेदान्तवाक्यरूपनिस्त्रिज्ञैः अरातीन् भेद- तत्त्वारण्यवासिनः अद्वैतरत्नापहारिणः रात्रून् प्रमथ्य समूलमुन्मूल्य यो विशालधीः अप्रतिहतदीर्घबुद्धिः वेदान्तार्थनिधि वेदान्तम- ञ्जूषागतं निधि निधीयतेऽस्मिन्निति सर्वमिति निधिरद्वयं ब्रह्मात्म- तत्त्वं तं ररक्ष तस्मै यतीन्द्राय गुरोर्गरीयसे परमगुरवे नम इति योजना॥२॥</p>
+<p>एवं नमस्कारव्याजेन प्रकरणार्थं स्वसंप्रदायशुद्धि चोक्ता- तत्वमस्यादिवाक्यादेवापरोक्षज्ञानमात्मनोति प्रकरणासिद्धान्तं तावदाह- किमर्थं श्रावयत्येवं मातृवच्छूतिराहता ॥ ३ ॥ सिद्वादेवाहमित्यस्मात् युष्मद्वमों निषिध्यते । रज्ज्वामिवाहिधीर्युत्तया ,तत्त्वमित्यादिशासनैः॥४॥ शास्त्रप्रामाण्यतो ज्ञेया धर्मादेरस्तिता यथा। विषापोहो यथा ध्यानात् न्हुतिःस्स्यात्पाप्मनस्तथाः नित्यमुक्त इति ॥ सदेव अहमहमेव सदस्मि नित्यमुक्त इत्येवं चेत् तद्परोक्षा मतिर्वेदान्तवाक्यान्न भवेत् तर्हि एवं सिद्धवन्निर्देशेन तल्वमसीति श्रुतिः किमर्थं कस्मात् आदता आदरवती पुनः- पुनर्मोतेव पुत्रहितैषिणी आवयेदित्यर्थः ॥ २ ॥</p>
+<p>नित्यापरोक्षस्वभावात्मस्वरूपत्वाद्र्ह्मणो वाक्यादेवापरोक्षज्ञानमारो पितानर्थनिवृत्तिफऌमुत्पद्यत इत्याह—सिद्धादेवेति ॥ अहमित्यत्रा- हंशब्दलक्ष्यादपरोक्षतया स्वतःसिद्धादात्मनः सकाशात् युष्मद्धर्भः परागर्थोहंकारादिः तत्त्वमित्यादिशासनैः युक्तचा सहितैः शोधि- तार्थेरितियावत् । निषिघ्यते अमगृहीतपारोक्ष्यसद्वयत्वाकारावे- ल्लापनेनात्मतत्त्वं प्रतिपाद्यत इत्यर्थः । तत्रदृष्टान्तार्थः स्पष्टः ॥ ४ ॥</p>
+<p>तनिवृत्ति दृष्टान्ताभ्यां स्पष्टयति--शास्त्रेति ॥ यदा--नित्यापरो- क्षात्मैव ब्रह्म तद्वगमश्चानर्थनिवृत्तिहेतुरित्येतक्रमेण दृष्टान्ताभ्यां साध- यति—्ञास्त्रेति । तथा ब्रह्मण एवात्मलेन अस्तिता ‘अनेन जीवेनात्मनाऽनुप्रीवश्य ’ ‘तत्त्वमसि ’† इति शास्त्रप्रामाण्यतो झेयेति दार्ष्टान्तिकं योज्यम् । ध्यानात् गरुडादिमन्त्रवीजस्मरणात् विपापोहः सद्यो विषनिवृत्तिः तथा पाप्मनोऽविद्याद्यनर्थरूपस्य वाक्यादात्मत-</p>
+<p>*बो-निवृत्तिः पाप्मनस्तथा ॥.</p>
+<p>†छा. ६-३,-६. सद्रह्याहं करोमीति प्रत्यवायात्मसाक्षिकौ । तयोरज्ञानजस्यैव त्यागो युक्ततरो मतः ॥ ६ ॥ सदस्मीति प्रमाणोत्था धीरन्या तन्निभोद्ववा । प्रत्यक्षादिनिभा वाऽपि बाध्यते दिग्भ्रमादिवत्॥णा कुरु भोक्तेति यच्छास्तं लोकबुद्वचनुवादि तत् । च्वावगममात्रेण सद्य एव न्हुतिः बाधरूपा निवृत्तिः स्यादि- त्यंर्थः ॥ ५ ॥</p>
+<p>ननु वाक्योत्थाहंब्रह्मास्मीति प्रत्ययवदहंकरोमीत्यपि प्रत्ययोऽनुभ- वसिद्धस्तत्र को हेतुरयमेवापरेण बाध्यत इत्यत्रेति राङ्कते---- सद्भ- ह्माहमिति ॥ तत्र नियामकं हेतुं वदन्नुत्तरमाह—तयोरिति । युक्ततर इति तरपोऽयमर्थः---यथा पूर्वप्रवृत्तयागविनियोजकश्चत्या पश्चात्प्रवृत्ता लिङ्गाद्योऽप्राप्ता एव बाध्यन्ते, यथा वा पूर्वमेव प्ररुते- र्विकतावतिदेशप्राप्तानामङ्गानां विकृतिगतविश्नेषे(पदेशेन पाश्चात्येन बाध इति युक्तत्वेऽप्यनियमो बाध्यबाधकयोेः पूर्वापरीभावस्य न तथाऽस्य न्यायस्येति [त्यागन्येति] युक्ततर इत्युक्तमिति ॥ ६ ॥</p>
+<p>अत्र कः प्रमाणजः प्रत्ययः को वा ज्ञानज इति वीक्षायां विविच्य दर्शयति--सदस्मीति ॥ धीः तत्त्वमसीति निर्दुष्टवाक्य- प्रमाणोत्था अन्या कर्ताऽहमित्यादिधीः तन्निभोद्भवा प्रमाणाभास-<sup id="fnref:p364-1"><a class="footnote-ref" href="#fn:p364-1">1</a></sup> सदस्मीति श्रुतेर्जाता बाध्यतेऽन्या तयैव धीः॥&lt;॥ सदेव त्वमसीत्युक्ते नात्मनो मुक्तता स्थिरा । प्रवर्तते प्रसंचक्षां अतो युक्तघाऽनुचिन्तयेत् ॥ ९ ॥ सकदुक्तं न गृण्हाति वाक्यार्थज्ञोऽपि यो भवेत् । अपेक्षते त एवान्यत् अवोचाम द्वयं हि तत् ॥१० चर '* ‘ स हि कर्ता '† ‘ भेे।क्तेत्याहुर्मनीषिणः '‡ इत्यादिवचनात् शास्त्रसिद्धलं तुल्यमिति कथं तस्याः बाध्यलमित्याशङ्कचाह---कुष् भोक्तेति ॥ शास्त्रानभिज्ञानां तदभिज्ञसंगतिहीनानामपि कर्ता भोक्ताऽ हमस्मीति धियः सिद्धवात् कुर्वित्यादिशास्त्रं लोकसिद्धार्थानुवादि नानधिगतार्थबोधकमित्यर्थः । सद्स्मीतिधीस्तु अन्तेरनन्यसिद्धार्थायाः सकाशाज्जातेत्यर्थः । तस्मादेतयैव निरवकाशया सदस्मीतिश्रुति जातया घियेव अन्या सावकाशानुवाद्वाक्यजन्या बाध्यते बाध्यत एवेति वाऽन्वयः ॥ ८ ॥</p>
+<p>तदेवं वाक्यादेवापरोक्षज्ञानमात्मविषयमुत्पद्यते तच्च निरपेक्षेमेवा नर्थनिवृत्तिहेतुः इति स्वमतमुपन्यस्य स्वयूथ्यमतमुत्थापयति---सदे- वेति ॥ भसंचक्षां प्रसंख्यानं राब्दावृत्तिं युक्तचा सहाभ्यस्येदि- त्यर्थः ॥ ९ ॥</p>
+<p>उक्तमेव साधयति-स्कुदिति ॥ योपि वाक्यार्थज्ञः सरू- दुक्तं न गृण्हाति न जानाति न सम्यक् प्रतिपद्यते यतोत- एवान्यत्सहकारिभूतमपेक्षते यदपेक्षते तद्वयं वाक्यानुचिन्तनं यु क्तचालोचनं च पूर्वश्ळोके वयमवोचामेत्यर्थः ॥ १० ॥</p>
+<p>*ते. १-११.</p>
+<p>†बृह. ६-३-१०. ींकठ. ३-४. नियोगोऽप्रतिपन्नत्वात्कर्मणां स यथा भवेत्। अविरुद्धो भवेत्तावद्यावत्संवेद्यताऽहढा ॥ ११ ॥ चेष्टितं च तथा मिथ्या स्वच्छन्दः प्रतिपद्यते । प्रसंख्यानमतः कार्यं यावदात्मानुभूयते ॥ १२ ॥ सदस्मीति च विज्ञानमक्षजो बाधते धुवम् । राब्दोत्थं दृढसंस्कारो दोषैश्चाकृष्यते बहिः ॥ १३॥</p>
+<p>ननु तत्त्वमस्यादिवाक्येषु विधिं नोपलभामहे ब्रह्मात्मभावस्य च स्वत एव सिद्धेर्मुमुक्षोर्नियोगोपि न घटत इत्याह------------------------------------ इति ॥ वाक्यमात्रादेकात्म्यस्य अमातेपन्नत्वात् साक्षात्छतत्वाभावात् तावन्नियोगोऽविरुद्धो भवेत् यावत्संवेद्यता ब्रह्मात्मेकात्मता अटटा टटा न प्रतीयत इति योजना । स नियोगः कर्मणामझिष्टोमादीनां यथा भवेद्वाक्याद्वगतानामपि फल्प्राप्तय इइि टष्टान्तार्थः ॥ ११ ॥</p>
+<p>किंच विधिमन्तरेण चेत् ब्रह्मात्मेक्यं वाक्यात्स्वयमेव प्रतिपद्येत तदा यमनियमादिकमनुष्ठीयमानं मिथ्या स्यात् उपकार्याभावादित्याह ---चेष्टितमिति ॥ चेष्टितं अनुष्ठितं यमादि स्वच्छन्दः स्वे- च्छावान् अनियुक्त इति यावत् । प्रतिपद्यते चेदित्यध्याहारः । आत्मानुभूयते साक्षात्क्रियत इत्यर्थः ॥ १२ ॥</p>
+<p>इतोपि प्रसङ्ख्यानं विधितोनुष्ठेयमित्याह---सद्स्मीति ॥ सदस्मी- तिशब्दोत्थं विज्ञानं अक्षजः त्रत्यक्षत्रत्ययः कर्तामोक्तेत्येवमाद्याकारो बाधते घ्रुवं निश्चितमेतत् । अक्षजस्य प्राबल्ये हेतुगर्भं</p>
+<p>विशे- षणं--हढसंस्कार इति । किञ्च तेन मुमुक्षुः दोषैः रागा- श्रुतानुमानजन्मानौ सामान्यविषयौ यतः । प्रत्ययावक्षजोऽवइयं विशेषार्थो निवारयेत् ॥१४॥ वाक्यार्थप्रत्ययी कश्चिन्निर्दुःखो नोपऌभ्यते । यदि वा हृइयते कश्चिद्वाक्यार्थश्रुतिमात्रतः ॥१५॥ निर्दुःखोऽतीतदेहेषु कृतभावोऽनुमीयते । चर्या नोऽझास्त्रसंवेद्या स्यादनिष्टं तथासति ॥१६॥ दिभिश्च बहिराकृष्यते बहिर्मुखीक्रियते अतः प्रसङ्ख्यानं दोषनिवृ- त्तये च कार्यमित्यर्थः ॥ १२ ॥</p>
+<p>न केवलं चिरं निरूढवासनाघटितलेन प्रत्यक्षप्राबल्यं, अपि तु विरोषविषयत्वाच्चेत्याह—-श्रुतेति ॥ श्रुतः राव्दः अनुमानं लिङ्ग- ज्ञानं विप्रलिप्साभ्रान्त्योरपि तत्र सम्भाव्यमानत्वात् गत्यन्तरसम्भवाच प्रत्यक्षस्य तदभावाद्युक्तं बाधकत्वमित्यर्थः ॥ १४ ॥</p>
+<p>यदि वाक्यार्थज्ञानमात्रात्छतछत्यता कस्य चिद्रृश्येत</p>
+<p>तदा प्रसङ्ख्यानकल्पनमनर्थकं स्यान्नतु तथा कश्चिद्दृइयते अतः</p>
+<p>प्रस- ङ्कचानमावश्यकमित्याह—-वाक्यार्थप्रत्ययीति ॥ ‘तंद्धैतत्पश्यन् ऋ- षिर्वामदेवः प्रतिपेदे’* ‘तद्धास्य विजज्ञों ’† इत्यादों वाक्यार्थज्ञानमा- त्राद्वामेदवादिः रुतरुत्यो दृश्यत इति चेत्तत्राह---- यदि वेति । टश्यते निर्दुःख इत्युत्तरश्ठोकगतेनान्वयः ॥ १५ ॥</p>
+<p>निर्दुःखोऽतीतेति ॥ वाक्यार्थश्रवणमात्रात्कश्चिद्यदि निर्दुःखो हरयते श्रुतिपुराणादौ सोऽतीतदेहेषु कृतभावः अनुष्ठितन्रसङ्ख्यानः</p>
+<p>*बह. १-४.</p>
+<p>ेछा. ६-७, सदसीति फलं चोक्ता विधेयं साधनं यतः । न तदन्यत्प्रसंख्यानात् प्रसिद्धार्थमिहेष्यते ॥ १ ७॥ तस्मादनुभवायैव प्रसंचक्षीत यत्नतः । त्यजन्साधनतत्साध्यविरुद्धं इामनादिमान् ॥१८॥ नैतदेवं रहस्यानां नेतिनेत्यवसानतः । अनुमीयते निर्दुःखत्वलिङ्गेनेत्यर्थः । किञ्च----सक्तद्विज्ञातवाक्यार्थस्य विध्यनभ्युपगमे नः अस्माकं चर्या परमहंसाश्रमाचारा अशास्त्रसंवेद्या स्यात् शास्त्रविहिता न स्यात् । तथासति अनिष्टं स्यात् यत्या- श्रमचर्यां परित्यांगेऽप्यारूढपतितता न भवेदित्यनिष्टनसङ्ग इत्यर्थः ॥</p>
+<p>कर्स्तीई प्रसंख्यानविधिपक्षे सिद्धब्रह्मोपदेशस्यार्थः स्यादित्यत आइ—सदसीति ।। त्वं सद्रुह्मासीति वर्तमानोपदेेशेन फलमिदं साधनविधानार्थमुच्यते यतो यस्मात् सर्वत्र फल्रमुक्ता साधनं विधे- यमतो ब्रह्मात्मैक्यकामः प्रसंचक्षीतेति सार्थको विधिर्भवेदित्पर्थः । प्रसंख्यानेमव किमिति विधीयते, ज्योतिष्ठोमादि कस्माद्र्ह्मभावाय न विधीयते इत्यत आह----न तद्न्यदिति । प्रसंख्यानादन्यत् इह वेदान्तेषु प्रसिद्धार्थाभिव्यञ्जनसमर्थं साधनं यत्तन्नेष्यते । ज्यो- तिष्टामोदेर्व्यञ्जकत्वसामर्थ्याभावादित्यर्थः ॥ १७ ॥</p>
+<p>पूर्वपक्षमुपसंहरति-तस्मादिति ॥ किं कुर्वन् साधनतत्सा- ध्यविरुद्धं त्यजन् साधनं प्रसंख्यानं तत्साध्यं तत्फल्लमात्मैक्य- साक्षात्कारः तद्विरुद्धं कर्मनिष्ठत्वम् । शमनं शमः । आदिपदाद्दमो- परमौ इत्यादित्रहः । शमादियुक्तश्च सन्नित्यर्थः ॥ १८ ॥</p>
+<p>सिद्धान्तमुपऋमते----नैतदेवमिति ॥ किं वेदान्तेषु प्रसंख्यानं सा- कियासाध्यं पुरा श्राव्यं न मोक्षो नित्यसिद्धतः ॥ पुत्रदुःखं यथाऽध्यस्तं पिद्राऽदुःखे स्व आत्मनि । अहंकर्ता तथाऽध्यस्तो नित्यादुःखे स्व आत्मनि॥ सोऽध्यासो नेतिनेतीति प्राप्तवत्प्रतिषिध्यते । क्षादिधीयते ? किं वा वर्तमानोपदे रोन फलवचनानुपपत्त्या कल्प्यत इति ? तत्र नाद्य इत्याह-रहस्यानामिति । उपनिषदाक्याना- मित्यर्थः । नेतिनेति हृश्यनिपेधद्वारा तद्वधिमात्रे ब्रह्मात्मस्वरूपे पर्यवसानदर्शनादेदान्तानां न विध्यर्थतेत्यर्थः । द्वितीयं प्रत्याह---- कियासाध्यमिति । यत्कियासाध्यं फल्ठं तत्पुरा पूर्वकाण्डे आव्यं नोपनिषत्सु अत्र श्रूयमाणो मोक्षो न क्रियासाध्यः कुतः ? नित्यसिद्धतः असाध्यत्वादित्यर्थः ॥ १९ ॥</p>
+<p>तत्त्वमस्यादिवाक्यमपरोक्षाद्वितीयब्रह्मात्मज्ञानद्वारा तद्ज्ञानं तद- ध्यस्तं च दुःखित्वादिसंसारं निवर्तेयतीति वक्तुमज्ञानाध्यस्तं दुःखा- दीत्यत्र दृष्टान्तमाह—पुत्रेति ॥ अदुःखे ज्वरादिदुःखरहित इत्यर्थः । दार्ष्टान्तिकमाह-अहंकर्तेति । नित्यादुःखे सदा दुःखादिसंसारर- हिते स्वे स्वरूपे आत्मनि निरुपाधिके अहंकर्ता साभासान्तः- करणाविविक्तो दुःखादिधर्मकोऽविवेकल्रक्षणया अविद्यया तथाऽध्य- स्त इत्यर्थः । अहंकत्रेंतिपाठे स्व आत्मनीत्यत्रादुःखादिरिति<sup id="fnref:p369-1"><a class="footnote-ref" href="#fn:p369-1">2</a></sup> भूयोऽध्यासविधिः कश्चित् कुतश्चित्रोपपद्यते॥२१॥ आत्मनीह यथाऽध्यासः प्रतिषेघस्तथैव च। मलाध्यासनिषेघौ खे क्रियेते च यथाऽबुधैः॥२२॥ प्राप्तश्चेत्प्रतिषिध्येत मोक्षोऽनित्यो भवेडूवम् । सर्वेक्रियाधिकारनिवृत्तेः सुषुप्ताविव पुनरध्यासबीजाभावात्छतछत्यस्य न प्रसंख्यानविष्यवसर इति फलितमाह—सोऽध्यास इति । प्राप्तवदिति वतिप्रयोगाद्रस्तुवृत्त्या प्राप्तचभावादारोपितत्वं द्रढयति॥</p>
+<p>नन्वविषये ब्रह्मात्मनि विषयधर्माणां दुःखित्वादीनां कथमध्या- सः संभाव्यते यतः पुरोऽवस्थिते विषयभूते शुक्तिकादौ रजता- ध्यासो दृष्ट इत्याशङ्कच व्यभिचारान्नेवं नियम इत्याह---आ- त्मनीति ॥ यथा देहव्यतिरिक्तात्मवादिनामात्मनीह पुरः स्थिते देहजरामरणाध्यासः तत्प्रतिषेधश्र, यथा चेन्द्रियाविषयेऽपि खे मलाध्यासनिषेधावबुधैः क्रियेते तथैव च प्रत्यगात्मनि ब्रह्मण्यप्य- विषये संसाराध्यासनिषेधौ स्यातामित्यर्थः । आत्मनीइ तथाऽ- ध्यास इति पाठे दृष्टान्तदार्ष्टान्तिकपरतयोत्तरार्धपूर्वार्धी स्पष्टार्थी अधिष्ठानस्वरूपमात्रस्फुरणमध्यासेऽपेक्ष्यते, न विषयत्वेन स्फुरणं तदिह स्वप्रकाशे आत्मनि स्वतःसिद्धमिति नानुपपत्तिरिति भावः॥</p>
+<p>प्राप्तवत् प्रतिषिध्यत इत्युक्तं प्रपञ्चयति--प्राप्तश्चेदिति ॥ प- माणसिद्धश्चेत्संसारः प्राप्तवत्प्रतिषिच्येत तर्हि संसारबन्धनिवृत्तिरूप- स्य मेक्सिस्यागन्तुकत्वात् भ्रुवं निश्चितं मोक्षः अनित्यो मवेत् । परमार्थवृत्त्याऽऽत्मगतस्य बन्धस्य परमार्थत एव निवृत्तौ तस्यात्मनोऽ- वस्थान्तरापत्त्या विकारित्वादनित्यत्वमावइयकं तथाऽनादिभावरूपस्य अतोऽप्राप्तनिषेधोऽयं दिव्यग्निचयनादिवत् ॥२३॥ संभाव्यो गोचरे इाब्दः प्रत्ययो वा न चान्यथा। न संभाव्यौ तदात्मत्वात् अहङ्कर्तुस्तथैव च ॥२४॥ बन्धस्य परमार्थत्वे तन्निवृत्तिरेवासंभाविनी । सादित्वाभ्युपगमे तु त- स्यात्मनैव ऌतत्वान्निवृत्तसजातीयस्य पुनस्तस्मिन् पूर्ववदुत्पत्त्युपपत्ते- रनित्यो मोक्षः प्रसज्येतैवेति बन्धस्याविद्यकत्वमवश्यमेष्टव्यम्, तस्य च ज्ञानोदेव निवृत्तेर्निरर्थकं प्रसंख्यानमित्यभिन्नेत्योपसंहरति-अत इति । यथा ‘नान्तरिक्षे न दिव्यग्निश्चेतव्यः ’* इति प्रथिव्यामि- वाभिचयनमन्तरिक्षादावारोप्याप्राप्तमेव प्रतिषिध्यते तथा संसारबन्ध- रहित एवात्मनि तदारोपनिषेधाविति दृष्टान्तेनाह--दिच्यग्नीति । आदिपदादाकाशमालिन्यं लैकिकं गृह्यते ॥ २३ ॥</p>
+<p>आत्मनि बन्धसंबन्धबोधकप्रमाणाभावादपि न तत्र बन्धस्य सत्यतात्राप्तिरस्तीत्याह---संभाव्य इति ॥ अयमर्थः---आत्मनि बन्धसंबन्धबोधकं प्रमाणं शब्दः प्रमाणान्तरं वा सर्वथाऽपि नोप- शब्दो वा प्रत्ययो वा लोके गोचरे विषये संभाव्यः संभा- वनायोग्यो न चान्यथा विषयत्वायोग्ये । तथा च षष्ठीजातिगु- णक्रियादिशब्दप्रवृत्तिनिमित्तरहितस्यात्मनो न शब्दगोचरत्वं संभा- व्यते येनायमात्मा संसारीति बोधः शब्दादुत्पद्येतेति । तथा रूपादिहीनत्वान्न बाह्येन्द्रियवर्गस्तस्मिन्क्रमते अत एव न तत्स्वरूप- संबन्धतया लिङ्गविरोपाग्रहणादनुमानार्थापत्ती तस्मिन्संभवतः यवाद्यभावान्नोपमानं भावरूपत्वादेव नानुपल्लिभरपीति प्रतीतिमात्रं परि-</p>
+<p>*ते. सं. ५-२-७. अहङ्कर्त्राऽत्मनि न्यस्तं चैतन्ये कर्तृतादि यत् । नेति नेतीति तत्सर्वं साहङ्कर्त्रा निषिध्यते ॥ २५ ॥ उपलब्धिः स्वयंज्योतिः दृशिः प्रत्यक्सदाक्रियः । साक्षात्सर्वान्तरः साक्षी चेता नित्योऽगुणोऽहयः ॥ सनिधौ सर्वदा तस्य स्यानदाभोऽभिमानकृत्। शिष्यत इति न प्रमाणसिद्धो बन्धसंबन्ध इति यतो न संभा- व्यावात्मन्यपि शब्दप्रत्ययाविति । किञ्च---शब्दप्रत्यययोः प्रमा- णत्वाभिमतयोस्तंथैव चाहङ्कर्तुः प्रमातृत्वाभिमतस्य च तदात्मत्वाद्रू- ह्मात्मत्वान्न तद्रोचरत्वमुपभद्यते । न ह्यागन्तुकयोः शब्दप्रत्यययोर- हङ्कर्तुर्वो चिदात्मनः पृथक्र्वरूपमस्ति स्वात्मनि तु क्रियानुपप- त्तिरित्यर्थः ॥ २४ ॥</p>
+<p>तस्माद्ध्यस्तनिषेध एव वक्तव्य इति सिद्धमित्याह---अहङ्ग- र्त्रेति ॥ चैतन्ये चित्स्वरूप आत्मनि यदहङ्कर्त्रा सामासान्तःक- रणाविवेकेन कर्त्तृत्वादि न्यस्तं आरोपितं तत्सर्वं नेतिनेतीति निषिष्यते साहङ्कर्त्रा अहङ्कर्त्रा सहेत्यर्थः ॥ २९ ॥</p>
+<p>अध्यस्तनिंषेघ एव चेच्छास्त्रेण क्रियते कथं तर्ह्यात्मन: स्वरूपोपलब्धिरित्यत आह—उपलब्धियरिति ॥ अनुपलब्ब्यादि- स्वरूपत्वे प्रमाणाभावादितरत्र च साक्षादित्यादिनोत्तरार्डसूत्रित- श्रुतीनां प्रमाणत्वात् स्वप्रकाश एवात्मा सदा स्वतः सिद्ध इत्यर्थः ॥ २६ ॥</p>
+<p>नन्वात्मात्मीयमिति च द्वयं अहंममप्रत्ययगे।चरत्वेन प्रसिद्धं तथा सति कथमात्मा स्वतःसिद्ध इत्याद्राङ्कचोपाधिवद्यात्तथा प्रसिद्धिरि- आत्मात्मीयं दयं चातः स्यादहंममगोचरः ॥२७॥ जातिकर्मादिमत्वाद्धि तस्मिन् इाव्दास्त्वहंकृति । न कश्चिद्वर्तते इाव्दः तदभावात्स्व आत्मनि ॥२८॥ आभासो यत्र तत्रैव इाब्दाः प्रत्यग्हर्शि स्थिताः । त्याह---सन्निधाविति ॥ अभिमानकृत् अहङ्कारः तस्य चिदा- त्मनः सर्वदा सन्निधौ सति तद्ाभः चैतन्यप्रकाशयुक्ततया तदा- कारः स्यात् अतो हेतोरात्मात्मीयं दंदं च स्यादहंममेतिव्यव- हारगोचर इत्यर्थः । तथा च साभासान्तःकरणतद्रूच्यविवेकादात्मा अहमिति ममेति च भासमानोपि स्वतःसिद्ध एव स्वभावत इति भावः ॥ २७ ॥</p>
+<p>एवमहंप्रत्ययादेरन्यविषयत्वोपपादनेन ‘संभाव्यो गोचरे शब्दः ’* इति श्ठोकोक्तं प्रत्ययागोचरत्वमात्मनः प्रतिपादितम्, इदानीं श- ब्दस्यापि विषयान्तरं दर्शयन् तदगोचरत्वमुपपादयति---जातीति ॥ तस्मिन्नहङ्कति अहङ्कारे साभासे हि निश्चितं जातिकर्मोदिशब्द- प्रवृत्तिनिमित्तवच्ताच्छब्दाः प्रवर्तन्ते तद्भावात्प्रवृत्तिनिमित्तजात्याद्य- भावात् स्वे स्वरूपमूते आत्मनि निरुपाधिके कश्चिदपि शब्दो न वर्तते तं विषयीकुर्वन्नित्यर्थः । अत आत्मा स्वतःसिद्ध इति भावः ॥ २८ ॥</p>
+<p>स्वतःसिद्धस्वरूप आत्मनि प्रवृत्तिनिमित्तजात्याद्यभावात्कश्चिदपि शब्दो न प्रवर्तते चेत् कथं तस्य वेदान्तवेद्यतयोपनिषदत्वमुद्- घुष्यत इत्यत आह—-आभास इति ॥ यत्र अहङ्कारादौ</p>
+<p>*96-28. लक्षयेयुर्न साक्षात्तं अभिदध्युः कथं च न ॥ २९ ॥ न हाजात्यादिमान्कश्चित् अर्थः शब्दैर्निरूप्यते ॥ आत्माभासो यथाऽहङ्कत् आत्मशब्दैस्तथोच्यते । उल्मुकादौ यथाऽग्न्यर्थाः परार्थत्वान्न चाञ्जसा॥३ १॥ आभासः चैतन्यप्रतिबिम्बोद्यः तत्रैवाभासाविविक्तेऽन्तःकरणादौ वा- चकलेन स्थिता आत्मादिशब्दाः प्रसक्हांदां प्रत्यक्तया भासमानं टशिमात्मानं शुद्धं लक्षयेयुः लक्षणया ज्ञापयेयुः न तु तं साक्षा- दभिदध्युः कथं चन विरोषणादिप्रकारेणापीत्यर्थः । अतो नौप- निषद्तवप्रसिद्धिविरोध इति भावः ॥ २९ ॥</p>
+<p>कथं नाभिदध्युरित्यत्र हेतुमाह—न हीसर्धेन ॥ ३० ॥</p>
+<p>ननु हक्षणयाऽपि यत्र शब्दस्य तात्पर्यं स एव शब्दार्थः तथाचात्मादिराब्दानामहङ्कारातिरिक्ते प्रत्यगात्मनि चेद्वत्तिः</p>
+<p>कथं तर्हि लोका अहङ्कारादावात्मशब्दं प्रयुक्षते इत्यपेक्षायामुपचारा- दिति सदृष्टान्तमाह—आत्माभास इति श्लोकेन ॥ अहङ्कत् अहङ्कारो वस्तुतोऽनात्माऽपि आत्माभासः आत्मवद्स्मत्प्रत्ययालम्बनो भासते यथा तथाऽऽत्मादि्शब्देरपि यथाप्रतिभासमुच्यते । वस्तुगत्या तु शब्दप्रत्यययोः शुद्ध एवात्मनि पर्यवसानं यथा अग्न्यर्थाः शब्दा दहत्यादय उल्मुकं दहति अयो दहतीत्युल्मुकादेौ प्रयुज्यमाना अञ्जसा साक्षादुल्मुकादों न च पर्यवस्यन्ति तेषां दाहाद्याश्रय-<sup id="fnref:p374-1"><a class="footnote-ref" href="#fn:p374-1">3</a></sup> मुखादन्यो मुखाभासो यथाऽऽदर्शानुकारतः । आभासान्मुखमप्येवं आदर्ज्ञाननुवर्तनात् ॥ ३२ ॥ अहङ्कत्यात्मनिर्भात्तो मुखाभासवदिष्यते । अनुपपद्यमाना विचार्यमाणे झुद्ध एव पर्यवस्यन्तीति सर्वमुपपन्न- मित्यर्थः ॥ ३१ ॥</p>
+<p>‘आभासो यत्र '* इति श्लोके सिद्धान्तिनाऽऽभासोऽङ्गीकृतः स च भेदविपर्यासविशिष्टतया भासमानः परमार्थोऽपरमार्थो वेति वा- दिविप्रतिपत्त्या संशयेन परमार्थत इति सिद्धान्तं वक्तुं दृष्टान्त- माह----मुखादन्य इति ॥ यथा मुखाभासो मुखप्रतिविम्व आदर्शा- नुकारतः आदर्शभावाभावयोरनुकारादादर्श्शन्वियव्यतिरेकानुविधायि- त्वादिति यावत् । मुखात् दन्यो न पुनः स्वरूपेणेति योज्यम् । तथा सति विम्वचेप्टया विनाऽपि प्रतिबिम्बश्चेष्टेतेत्यर्थः । आभासान्मुखमप्येवमन्यदेव कुतः १ आदर्शाननुवर्तनात् आदर्शनिरपेक्षसत्तास्फुरणयोगादित्यर्थः । तथा च अीवास्थरेंयेव मुखस्यादर्डी प्रतिबिम्बितस्यादर्डास्थतावेशिष्टचेन भा- समानत्वमेवाभासत्वं तच्च न सत्यं मुखवियुक्तादर्शे तिर्यड्निरीक्ष्य- माणे वा तस्मिन्नदर्शनात् । नाप्यसत् अपरोक्षप्रतिभासात् । तस्मा- दनिर्वचनीय एवाभासः तस्पाच्चान्यन्मुखमिति भावः ॥ ३२ ॥</p>
+<p>दार्षान्तिकमाह—अहङ्कतीति ॥ अहङ्कति अहङ्कारे आत्म- निर्भासः चेतनावत्त्वावभासो मुखाभासवत् मुखान्मुखप्रतिबिम्बव-</p>
+<p>*१८-२९. मुखवत्स्मृत आत्माऽन्योऽविविक्तौ तौ तथैव च॥ संसारी च स इत्येक आभासो यस्त्वहङ्कृतिः । वस्तु छाया स्मृतेरन्यत् माधुर्यादि च कारणम् ॥ च्छुद्धादात्मनोऽभिन्न इष्यते । आत्मा शुद्ध आभासादन्यः स्पृ- तो ज्ञातः प्रतिबिम्बात् मुखवदित्यर्थः । मुखस्य मुखाभासस्या- दर्शस्य चाभासाश्रयस्य प्रतीतितो भेदेऽपि वस्तुतो भेदाभाववदा- त्माभासतदाश्रयान्तःकरणादीनां प्रतिभासतो भेदेऽपि वस्तुतो नात्मा- तिरिक्तं किञ्चिदस्तीति न परमार्थो भेद इत्यभिप्रेत्याह----अवि- विक्तो तौ तथैव चेति । तौ आत्मात्माभासी तथैव मुखमु- खाभासाविव वस्तुतः अविविक्तों परमार्थभेदरहितावित्यर्थः । चका- रादाभासाश्रयान्तःकरणं च न तद्विविक्तमिति योज्यम् ॥ ३३ ॥</p>
+<p>एवं चिन्मात्रं तत्रानाद्यविद्यायां तत्कार्ये चाहङ्कारादौ प्रति-</p>
+<p>तदेव चिदात्मस्वरूपमुपाधिस्थतावेैशिष्टचाध्यासवशात्सं- बिम्बितं सारीति स्वमतमुक्तुा तद्दृढीकरणायैकदेशिमतं दूषयितुमुत्थापयति— संसारीति ॥ यस्त्वहङ्घृत्याभासोऽस्माभिः पृथगुक्तः स एवं संसारीत्येके मन्यन्ते इत्यर्थः । नन्वामासस्यावस्तुत्वात्कथं तस्य बन्धमोक्षभागितया संसारित्वमित्याशङ्कच आभासशब्देन चिच्छा याया अभिप्रेतत्वात्तस्याश्च वस्तुत्वान्नानुपपत्तिरित्यभिप्रेत्याह—व- स्तु छायेति । छाया वस्तु परमार्था ‘नाक्रमेत्कामतइछायां गुर्वादेः ’ इति स्मृतेरिति योजना । तथा च याज्ञवल्क्यः----</p>
+<p>देवीत्विकुस्नातकाचार्यराज्ञां छायां परस्त्रियः।</p>
+<p>नाकमेद्रक्तविण्मूत्रष्ठीवनोद्धर्तनादिकम् ॥ ज्ञैकदेशो विकारो वा तदाभासाश्रयः परे । अहङ्क्तेव संसारी स्वतन्त्र इति केचन ॥ ३५ ॥ अहंकारादिसंतानः संसारी नान्वयी कचित्। इत्येवं सौगता आहुः तत्र न्यायो विचार्यताम् ॥ इति । न केवलं स्मृतिवचनादेव छायाया वस्तुत्वावगमेशितः ; अन्यच कारणं माधुर्यादि छायायामासीनस्य मुखे माधुर्योपलब्धेः शैत्सोप- लब्धेश्चेत्यर्थः ॥ ३४ ॥</p>
+<p>पुनरेकदेशिमतत्रयमाह-क्वेकदेश इति ॥ ज्ञस्य चित्सदान- न्द्परमात्मन एकदे्राः संसारी ‘मॅमैवांशो जीवलोके</p>
+<p>जीवभूत- रसनातनः '* इति स्मृतेरित्येके । अग्निविस्फुलिङ्गदृष्टान्तेन ‘ आत्मनः .....सर्वाणि भूतानि च्युच्चरन्ति ' इति अुतेः परमात्मनो विकारः संसारीत्यपरे । परे तु तदाभासाश्रयः चिदात्मामासविशिष्टोऽह ङ्कार एव संसारी ‘तन्मने। दिशं दिशं पतित्वा ’! इति श्रुते- रित्याहुरित्यर्थः । भाटादिमतमाह-अइङ्केतेचेति ॥ स्वतन्त्रो न परमात्मांशादिरूप इत्यर्थः ॥ ३९ ॥</p>
+<p>बौद्धमतमाह—अहंकारादीति ॥ संतानोऽविरलेोदयतयाऽवि- चिछन्नानि क्षणिकज्ञानान्येवात्मा संसारी न ततः प्रथगन्वय्थेको वि- ज्ञानोत्पत्तिविनाराद्रष्टा अस्तीत्येवं सौगता आहुरित्यर्थः । एवमुक्तेषु पक्षेबु वस्तुविषयत्वाद्विरोधाच्च विकल्पसमुच्चययेारसंभवात् अन्यतम· स्यैव कस्य चिदुपादेयत्वं अथवाऽस्मदुक्तस्य ब्रह्मैवाविद्ययाऽहंकारादि- गताभासानिवेकात्संसारीत्येतस्येति निर्धारणे न्यायो विचार्यतामित्याह- तत्रेति ॥ ३६ ॥</p>
+<p>*गी. १५-७. † बृह, ४-१-२०, ‡छा. ६-८-२. संसारिणां कथा त्वास्तां प्रकृतं त्वधुनोच्यते । मुखाभासो य आदशें धर्मो नान्यतरस्य सः॥ दयोरेकस्य चेद्रमों वियुक्तेऽन्यतरे भवेत् ॥ मुखेन व्यपदेशात्स मुखस्यैवेति चेन्मतम् । नादर्शानुविधानाज्ञ मुखे सत्यविभावतः ॥३&lt;॥ दयोरेवेति चेनन्न दयोरेवाप्यदर्शनात् ।</p>
+<p>प्रासङ्गिकीं संसारिचिन्तां हित्वा प्रकृतमाभासनिरूपणं प्रतिजा- नीते---संसारिणामिति ॥ स्पष्टम् । प्रकृतमाभासमेव निरूपयन्नादौ मुखाभास दृष्टान्तत्वेनापरमार्थमुक्तं विशदयति—मुखाभास इति । योऽयनादर्री मुखाभासो दृश्यते स कि मुखादर्रायोरन्यतरस्य</p>
+<p>यस्य कस्यचिद्धर्मः किं वा मुखरयैव धर्मः अथ वा द्वयोरपि धर्मो वस्त्वन्तरं किनिदिति विकल्प्याद्यं निराकरोति---धर्मो नान्यतरस्य स इति । एतदेव स्पष्टयति—दयोर्मध्ये एकस्यान्यतरस्य चेदा- भासो धर्मः स्यात्तदा वियुक्तेऽन्यतरे सति दर्पणवियुक्ते मुखे तद्गतरूपादिवद्दर्शनगाचरा भवेत् । मुखवियुक्ते वा दर्पणे दृश्यो भवेझ चैवमस्त्यता नान्यतरस्य धर्म इत्यर्थः ॥ ३७ ॥</p>
+<p>कल्पान्तरमुत्थापयति----मुखेनेति ॥ दूषयति----नेति । यद्यपि मुखाभास इति मुखेन व्यपदि्त्र्यते तथाऽपि न मुखघर्म आभासः आदर्शानुविधानात्, मुखैकधर्मत्वे तदयोगात् । किञ्च सत्यपि मुखे दर्पणवियुक्ते अविभावतः अदर्शनादित्यर्थः ॥ २८ ॥</p>
+<p>तृतीयं कल्पमनूद्य प्रत्याह-द्योरेवेति चेदिति ॥ द्वयोर-</p>
+<p>*बो --- सल्पप्यभासत अहइयस्य सतो हृष्टिः स्याद्राहोश्चन्द्रसूर्ययोः॥३९॥ राहोः प्रागेव वस्तुत्वं सिद्धं ज्ञास्त्रप्रमाणतः । छायापक्षे त्ववस्तुत्वं तस्य स्यात्पूर्वयुक्तितः॥४०॥ छायाक्रान्तेनिषेधोऽयं न तु वस्तुत्वसाधकः । प्यदर्शनोदेवेति संबन्धः । न हि मुखादर्शथोर्वियुक्तयोराभासो टश्यते नापि संयुक्तयोरयं धर्मों यथा कथं चन संयुक्तयोरपि तदर्शनप्रसङ्गान्न तथा टृश्यते तस्मान्न द्वयोधेर्मे इत्यर्थः । तहीस्तु परमार्थवस्त्वन्तरमेवाभास इति चतुर्थं पक्षं दृष्टान्तेन राङ्कते—अ- दृश्यस्येति । सतो विद्यमानस्यैव संर्वेः करणेरदृश्यस्य राहो- श्चन्द्रे सूर्ये चोपाधौ कदाचित् दृष्टिः दर्शनं यथा तथा मुखा- भासस्यापि वस्तुभूतस्य सतो मुखसन्मुखवद्दर्पणोपाधौ</p>
+<p>दर्शनं स्यादित्यर्थः ॥ ३९ ॥ ेवैषम्येण दूषयति---राहोरिति ॥ चन्द्राद्युपरागात्प्रागेव ज्यो- तिइशास्त्रप्रमाणतः पुराणादिशास्त्रप्रमाणतो वा राहोः सैंहिकेयस्य वस्तुत्वं सिद्धं निश्चितं नेह तथा निश्चायकं प्रमाणमस्तीति रोषः । न हि मुखदर्पणयोः संबन्धातपूर्वमूर्ध्वं वा तद्वचतिरिक्त- वस्तुता मुखाभासस्य केन चित्त्रमाणेन क्वापि संभावितेत्यर्थः । राहोर्वस्तुलमङ्गीकृत्य दार्षान्तिकाननुगुणलमुक्तं, इदानीं तस्यापि नास्ति वस्तुत्वमित्याभासस्य वस्तुत्वे नायं दृष्टान्त इत्याह—छाया- पक्षे त्विति । भूम्यादिछाया राहुरिति केपांचित्पक्षः, तस्मिन् छा- यापक्षे तु तस्य राहोरवस्तुत्वं स्यात् ‘मुखाभासो य आदर्शे ’* इत्यादौ पूर्वोक्तयुक्तितो युक्तिसञ्चारादित्यर्थः ॥ ४० ॥</p>
+<p>*96-30. न हार्थान्तरनिष्ठं सत् वाक्यमर्थान्तरं वदेत् ॥४९॥ माधुर्यादि च यत्कार्यं उष्णद्रव्याद्यसेवनात् । छांयाया न त्वदृष्टत्वात् अपामेव च दर्जानात्॥ ४२ आत्माभालाश्रयाश्चेवं मुखाभालाश्रया यथा ।</p>
+<p>‘ वस्तु छाया स्पृतेः ’* इत्यत्र छायाया वस्तुत्वे स्पृतिः प्रमाण- मित्युक्तम्, तत्राह-छायाकान्तेरिति ॥ न लित्यत्र छायाया इति रेाषः । ननु छायालङ्घनप्रतिषेधपरमपि वचनं तस्याः</p>
+<p>वस्तुत्वमपि बोधयिष्यतीति चेत्, तत्र वक्तव्यं साक्षादेव? उतार्थादिति? प्रसङ्गादित्यर्थः । न द्वितीयः, निषेधस्य प्राप्तिमात्रसापेक्षत्वात् निषेध्य- विषयादेर्वेस्तुत्वाभावे निषेधानुपपत्तिरित्यत्र नियामकाभावादिति द्र- ष्टव्यम् ॥ ४१ ॥</p>
+<p>यदप्युक्तं माधुर्यादिकार्यदर्शनादर्थक्रियाकारित्वेन छायावस्तुत्व- मिति तद्प्यन्यथासिद्धमित्याह – माधुर्यादीति ॥ छायायामुपवि- ष्टस्य यन्माधुर्यादिकार्यं दृश्यते तदुष्णद्रव्याद्यसेवनान्निमित्तात् न तु छायाया हेतुभूतायास्तन्माधुर्यादिकार्यं, कुतः ? अदृष्टत्वात् तातप्य- मानशिलाकूटच्ळायायां माधुर्या देरदर्शनादपामेव च दर्शनाद्यं धर्मः तास्वेव, अव्यभिचारात् अतः छायायामुपविष्टस्य निवृत्तातपसंसर्गस्य स्वा- भाविकस्योदकमाधुर्याभिव्यक्तौ छाया मधुरेति विभ्रम इत्यर्थः ॥४२॥</p>
+<p>तदेवं यथा मुखं तदाभासस्तदाश्रयश्चेत्येते त्रयो व्यवहारदृष्टचा विभक्ता अवभासन्ते न परमार्थदृष्टचा तथाऽऽत्मा तदाभासस्तदा-</p>
+<p>*96-38. गम्यन्ते शास्त्रयुक्तिभ्यां आभासासत्त्वमेव च॥४३ न दृ होरविकारित्वात् आभासस्याप्यवस्तुतः । अयश्रेत्यर्थत्रयं मिथो विऌक्षणं गम्यते व्यवहारदृष्टचेति दार्ष्टा- न्तिकमाह—आत्माभासाश्रयाश्चेवभिति ॥ आत्मा त्वंपदलक्ष्य- श्चिद्धातुः तस्यानाद्यविद्यातत्कार्यप्रतिबिम्बिततया तदुपाधिस्थत्वेवेशि- ष्टचं जीवत्वमाभासः । अविद्यातत्कार्योपाधिराश्रय इति त्वंपदार्थः । शास्त्रयुक्तिभ्याभिति । ‘रूपंरूपं प्रतिरूपो बभूव '* ‘इन्द्रो मायाभिः पुरुद्धप ईयते ' ' अनीशया शोचति मुह्यमानः ' इत्यादि अुतेः ‘एको वशी सर्वभूतान्तरात्मा एकं रूपं बहुधा यः करोति '* इत्यादिश्रुतेश्च तथा बुद्ध्यादेविषयान्तत्यागमापायिनो टश्यस्य नि- त्यसिद्धसाक्ष्यात्मन्यव्यासव्यतिरेकेण स्फुरणसत्तयेारनुपर्ततित्यादिशु- क्तेश्च प्रत्यगात्मन एकस्यैव सत्त्वमाभासादेः असच्वं परमार्थस- च्वाभावश्च गम्यते निश्चीयते इत्यर्थः ॥ ४२ ॥</p>
+<p>नन्वेवं सति त्वन्मते संसारमोक्षयोराश्रयाभावादनुपपत्तिरेव, न ह्यात्मतदाभासतदाश्रयाणामन्यतमस्य मिलितानां वा संसाराद्याश्रयत्वं घटत इति राङ्कते---- हरोरिति ॥ संसारो नाम ज्ञातृत्वक- र्तृत्वभोकृत्वादिऌक्षणो विकाररूप उपचयः, तदात्यन्तिकापचयश्च मोक्षः । तथा च ताभ्यां ऋमेण सम्बध्यमानो विकारी स्यात् तत्र हरोश्चेतन्यैकरसस्यापि न संसारिता भवेदिति संबन्धः । तत्र हेतुः---अविकारित्वादिति । कूटस्थत्वादित्यर्थः । तथाऽऽभासस्यापि न संसारिता भवेदिति पूर्वनकारमादायान्वयः । तत्र हेतुः--- अवस्तुत इति । पूर्वीक्तयुक्तचा तस्यावस्तुत्वनिश्चयादवस्तुनः शू- न्यस्य न कोप्यतिशयसम्भव इत्यर्थः । अहङ्कर्तुः अहङ्कारस्य</p>
+<p>* कठ. ५. ौबह. ४-५-१९. ‡मु. ३-१. नाचितित्वादहङ्कर्तुः कस्य संसारिता भवेत् ॥४४॥ अविद्यामात्र एवातः संसारोऽस्त्वविवेकः । कूटस्थेनात्मना नित्यमात्मवानात्मनीव सः ॥४५॥ रज्जुलपों यथा रज्ज्वा सात्मकः प्राग्विवेकतः । अवस्तुसन्नपि होष कूटस्थेनात्माना तथा ॥ ४६ ॥ आत्माशासाश्चयश्चात्मा प्रत्ययैः स्वैविकारवान । आभासाश्रयत्वनाभिमतस्य अचितित्वात् जडत्वान्न संसारिता भवेत् न हि ज्ञातृत्वसुखदुःखादिभोक्तृत्वस्वरूपस्य संसारस्य जडाश्रयत्व- सम्भवः अतस्त्वन्मते कस्य संसारिता भवेन्मोक्षो वेति च योज्यम् । न कस्यापीति वद्तः अनुभवविरोध इत्यमिप्रायः ॥ ४४ ॥</p>
+<p>सिद्धान्ती यद्येवमनिरूपिताश्रयौं संसारमोक्षौं तर्हि मा भुतां परमार्थों कस्यापीति परिहरति-अविद्येति ॥ यत एवमतः संसारः अविद्यासात्र एव आन्तिमात्र एव स्वप्तवदुस्तु अविवे- कतः आत्मरूपाविवेकात् संसार आत्मनीव आत्मधर्म इवावभासत इति योजना । अवस्तुभूतस्यात्मन्यपरोक्षतया सदिति प्रतिभासे निमित्तमाह—कूटस्थेनेति । तत्राघ्यस्तत्वात्तत्सत्तया सत्तावानित्यर्थः । नित्यमित्यन्याधीनात्मवतः तत्राध्यस्ततां सूचयति ॥ ४५ ॥</p>
+<p>आत्मसत्तया सत्तावानात्मधर्म इव भासते संसार इत्येतद्रष्टान्तेन स्पष्टयति-रज्जुसपों यथेति ॥ स्पष्टार्थः ॥ ४६ ॥</p>
+<p>मतान्तरमाश्रित्य कल्पनालाघवेन राङ्कते---आत्माभासाश्रय इति ॥ चकार एवकारार्थः । आत्मैव आत्माभासाश्रयः आ- सुखी दुःखी च संसारी नित्य एवेति केचन ॥ आत्माभासापरिज्ञानात् याथात्म्येन विमोहिताः । अहङ्कर्तारमात्मेति मन्यन्ते ते निरागमाः ॥ ४८ ॥ त्माभासत्वाभिमतस्य जीवत्वस्याश्रयोऽतः स एव स्वैः स्वधर्मभूतै: प्रत्ययेैः विकारवान् सुखी दुःखी चेत्येवं संसारी भवति । त- थाऽपि नित्य एव तरङ्गादिभिर्विक्रियमाणस्यापि समुद्रस्य स्थैर्यदर्श-</p>
+<p>आभासतदाश्रयात्मना भेदकल्पनात् तदविवेककल्पनात् नादतः तद्वशाद्वाऽऽत्मनि संसारकल्पना च गुर्वी आत्मैव संसारीति कल्पना लघीयसीति केचन मन्यन्त इत्यर्थः ॥ ४७ ॥</p>
+<p>उक्तं पुरस्तादस्माभिः ‘ सम्भाव्यो गोचरे शब्दः ’* इत्यत्रात्मनि संसारित्वग्राहकं प्रमाणं नास्तीति तन्न विस्मर्तव्यं त्वयेत्यभिप्रेत्यो- त्प्रेक्षामात्रमूलैवेषा कल्पना न प्रमाणमूलेति परिहरति--आत्माभा- सापरिज्ञानादिति ॥ आत्मा परमार्थः कूटस्थनित्यः आभासः त- च्छायारूपोऽन्यत्र सङ्कान्तो मिथ्याभूत इत्यात्माभासयोर्याथात्म्ये- नापरिज्ञानान्मोहिताः सन्तः अहङ्कर्तारं साभासान्तःकरणमेवात्मेति ते मन्यन्ते यतो निरागमाः आगमरहस्यपरिचयर्शून्या इत्यर्थः ‘निष्कलं निष्क्रियं शान्तं निरवद्यं निरज्जनम् ’†’ ‘ साक्षी चेता केवलो निर्गुणअ ’† ‘ कत्स्नः प्रज्ञानघन एव ’‡ ‘ अत्रायं पुरुषः स्वयंज्योतिः ’§ इत्यादिनित्यशुद्धत्वादिपरश्रुतिसन्दर्भं तथा ‘अनीशया शोचति मुह्यमानः ’ 🥤 ‘ अविद्यायमन्तरे वर्तमानाः ’ * * ‘ अनृतेन हि प्रत्यूढाः ’†† इत्यादिश्रुतिसन्दर्भं चात्मन आविद्यकसंसारित्वानु-</p>
+<p>†श्वे. ६. वृह. ६-५-१३. ‡बृह. ६-३-९**मु. १-२. ††छा. ८-३-२, *9८-२४.</p>
+<p>€सु. ३-१, संसारो वस्तुसंस्तेषां कर्तृओर्कुत्वलक्षणः । आत्माभासाश्रयाज्ञानात्संसरन्त्यविवेकतः ॥ ४९॥ चैतन्याभासता बुद्धेरात्मनस्तत्स्वरूपता । स्याचेनं ज्ञानशब्देश्व वेदः शास्तीति युज्यते ॥ वादपरं ते न पश्यन्त्यतः स्वोत्प्रेक्षया यत्किचिदेव वदन्तीत्यभि- प्रायः ॥ ४८ ॥</p>
+<p>मोक्षोप्येषां दुर्लभ इत्याह-संसार इति ॥ तेषां मते संसारो वस्तुसन् परमार्थः सन् भवेत् । तथाच ‘ नासतो विद्यते भावो नाभावो विद्यते सतः '* इति नियमस्मृतेरविनाशी संसार इति तेषां मते मोक्षासिद्धिरित्यर्थः । यदि मोक्षाप्राप्तिभयात्संसारस्याव- स्तुत्वं तेपि मन्येरन् तहीस्मदुक्तप्रकार एव स इत्यनुजानाति---- आत्मामासाश्रयाज्ञानादिति । आत्मादित्रयाणां तत्त्वाज्ञानात् अवि- वेकतो भेदाग्रहात्संसरन्तीति योजना ॥ ४९ ॥</p>
+<p>परपक्षे हानिं दोषमुक्ता स्वपक्षे तु आभासाम्युपगमे लामविरोष माह----चैतन्येति ॥ बुद्धेः अन्तःकरणस्य चैतन्याभासता आत्मनः चैतन्यस्वरूपता च चेत् स्यात् भवेत् तदा वेदः तं आत्मानं ज्ञान- शब्दैः ज्ञानसच्वानन्तानन्दात्मादिभिः शब्दैः शास्ति प्रतिपादयति इति युज्यते घटत इत्यक्षरार्थः । अयं भावः----प्रकाशस्वभावं वस्तु यत्र प्रतिबिम्बते तत्र प्रकाशाभासोदयहेतुस्तद्भवति, यथा जले प्रतिबिम्बि तः सविता । तथा बुद्धौ प्रतिविम्बितं चैतन्यं तत्र चित्प्रकाशोद्य हेतुर्भवति । ततः साभासायां बुद्धौ गृहीतसंबन्धैः ज्ञानादिशब्दैः वेद</p>
+<p>*म−ग. २-१६. प्रकृतिप्रत्ययार्थी यौ भिन्नावेकाश्रयौ यथा । करोतिगछतीत्यादौ दृष्टौ लोकप्रसिद्धितः ॥ ५१॥ नानयोर्द्याश्रयत्वं च लोके दृष्टं स्मृतौ तथा । जानात्यर्थेषु को हेतुः दयाश्रयत्वे निगद्यताम्॥५२ आत्मानं लक्षणया बाेधयतीति संगछते, अन्यथा निर्धर्मक आ- त्मनि इाब्दप्रवृत्त्यनुपपत्तेर्वेदान्तवेद्यता तस्य न सिध्येत् मानान्तरं च तत्र न ऋमत इति असिद्धिरेवात्मनः स्यादित्याभासाभ्युपगमः अतिस्मृतिन्यायविद्भिः कर्तव्य इति ॥ ९० ॥ यद्यप्येवमाभासाभ्युपगमे वेदप्रवृत्तिरात्मन्युपपद्यते तथाप्यस्मिन् जा नात्यादिशब्दा न प्रवर्तेरान्निति व्यवहारासिद्धिः प्रसज्येतेति श- ङ्क्रेते—ननु ज्ञानशब्दो व्युत्पाद्यमान आत्मनि मुख्यां वृत्ति ल- भत एव, अतः कथं साभासबुद्धिवाचकः सन् आत्मनि ऌक्षण- या वर्तिष्यत इति कल्पत इति वा राङ्कते--प्रकृतीति ॥ प्रकृत्यर्थः किया । प्रत्ययार्थः कर्तृत्वं । तावुभौ स्वरूपतो भिन्नावेकस्मिन्नाअये स्थितौ करोतिगछतीत्यादौ लोके दृष्टौ यथा तथा लोकप्रसिद्धि- त एव जानातिकरोतीत्यादेरप्यात्मेकाश्रयत्वं युक्तमित्यर्थः ॥५१॥</p>
+<p>यथेकाश्रयत्वमनयोर्द्षष्टं तथा भिन्नाश्रयत्वमापे कचित् किं न स्यादित्यत आह—नानयोरिति ॥ अनयोः मकृतिमत्यययोः द्वचाश्रयत्वं न लोकप्रयोगेषु दृष्टं तथा स्मृतौ व्याकरणरूपा- यामपि न दृष्टं । अतेो जानात्यर्थेषु द्रचाश्रयत्वे आत्मा प्रत्यया र्थाश्रयः बुद्धिः प्ररुत्यर्थाश्रय इति द्वचाश्रयत्वाभ्युपगमे को हेतुः स निगद्यतामित्यर्थः ॥ ५२ ॥ आत्माभासस्तु तिङ्वाच्यो धात्वर्थश्च धियः क्रिया। उभयं चाविवेकेन जानातीत्युच्यते मृषा ॥ ५३ ॥ न बुद्धेरवबोधोस्ति नात्मनो विद्यते किया। अतो नान्यतरस्यापि जानातीति च युज्यते ॥ नाप्यतो भावशब्देन ज्ञतिरित्यपि युज्यते ।</p>
+<p>प्रकृतिप्रत्यययोरेकाश्रयत्वमात्रमस्मन्मते न संगछत इत्युच्यते? किं वा परमार्थतस्तयोरेकाश्रयत्वं? तत्र नाद्य इत्याह सिद्धान्ती ----आत्मामास इति ॥ तु शब्दः शङ्कानिषेधार्थः । आत्मामासो बुद्धिगतः तिङ्गाच्यः प्रत्ययवाच्यः । धियो बुद्धेः क्रियावृत्तिरू- पा धात्वर्थ: प्रकृत्यर्थः । तथाचात्माभासो बुद्धिश्वेत्युभयं च अवि- वेकेन परमार्थात्माविवेकेन मृषेव जानातीत्युच्यते । तथाच आत्मा- भासव्याप्तक्रियावद्बुद्धचेक्याध्यासादात्मा जानातीत्येकाश्रयत्वावभासः प्रकृतिप्रत्यययोरिहापि नानुपपन्न इत्यर्थः ॥ ९३ ॥ बुद्धेः अवबोधः चित्प्रकाशो नास्ति, नाप्यात्मनोऽववोधस्वभावस्य क्रिया बिद्यते । अतो नान्यतरस्यापि जानात्यवगछतीति निर्देशो युज्यते । तथाच प्रतीतिमात्रशरणैरारोपिततदैक्यविषयत्वं जानात्या- देराश्रयणीयमिति न लोकव्यवहारविरोधः स्मृतिविरोधो वा भवतीत्पर्थः॥<sup id="fnref:p386-1"><a class="footnote-ref" href="#fn:p386-1">4</a></sup> न ह्यात्मा विक्रियामात्रो नित्य आत्मेति शासनात्॥ न वुद्धेर्बुद्धिवाच्यत्वं करणं न ह्यकर्तुकम् । नापि ज्ञायत इत्येवं कर्मशब्देनिरूप्यते ॥ ५६ ॥ यतेति घटते, अध्यासव्यतिरेकेण सन्निधेरनिरूपणात् । तथा ज्ञप्ति- र्ज्ञीनमिति भावव्युत्पत्त्यापि ज्ञानशब्दप्रयोग आत्मनि न घटत इत्या- ह---नाप्यत इति ॥ भावज्ञाब्देन धात्वर्थसामान्यवचनेन ज्ञाप्तिः ज्ञानमिति व्युत्पत्त्यापि ज्ञानशब्दप्रयोग आत्मनि न युज्यते । अत इत्युक्तं हेतुं व्यनक्ति---- हीति ॥ क्रियामात्रत्वे पारतन्त्र्येणा- त्मनोऽनित्यत्वप्रसङ्गः तच्चानिष्टं ; नित्य आत्मेति श्रुतिशासना- दित्वर्थः ॥ ५५ ॥</p>
+<p>यथा जानातीति ज्ञ इति कर्त्तृव्युत्पत्त्या ज्ञप्तिज्ञीनमिति भाव- व्युत्पत्त्या चात्मनि ज्ञानशव्दानुपपत्तिः तथा ज्ञायतेनेनेति करण- व्युत्पत्त्या ज्ञायत इति ज्ञानमिति कर्मव्युत्पत्त्या च आत्मनि ज्ञानशब्द- मवृत्तिर्ने युज्यत इत्याह—न बुद्धेरिति ॥ बुष्यतेऽनयेतिबुद्धिरिति- व्युत्पत्त्या नुद्धिशब्दवाच्यत्वं नुद्धरन्तःकरणस्य स्यात् नात्मन इति योजना । तत्र हेतुः---करणगिति । करणव्युत्पत्तिपक्षे बुद्धिज्ञ- ब्दवाच्यस्यात्मनः करणत्वापत्तौ कत्रेन्तराभावादकर्तृकं करणं स्यात् । न हि करणमकर्तृकं कचिद्दष्टमित्यर्थः । तथा ज्ञायते इति ज्ञानमिति कर्मदाब्देरप्यात्मा न निरूप्यते न सम्यगुच्यते । स्वस्य स्ववेद्यत्वानुपपत्तेः ज्ञात्रन्तरस्याभावाच्च न कर्मव्युत्पत्तिरपीहेत्यर्थः । ज्ञायतेऽस्मिन्निति ज्ञानमिति व्युत्पत्त्यन्तरमस्तीति चेत् तत्र वक्तव्यं रोयाधारत्वमात्रं ज्ञानशब्देनेहोच्यते ? ज्ञातृत्वे सति ज्ञेयाधारत्वं न येषामेक एवात्मा निर्दुःखोऽविक्रियः सदा । तेषां स्याच्छब्दवाच्यत्वं ज्ञेयत्वं चात्मनः सदा॥५७ यदाहंकर्तुरात्मत्वं तदा शच्दार्थमुख्यता । नाइानायादिमत्वानु श्रुतौ तस्यात्मतेष्यते ॥५८॥ वा ? । नाद्यः, ज्ञेयघटाद्याधारभूतलादेरपि व्युत्पत्तियोगात् ज्ञानश- ब्दाभिधेयलप्रसङ्गात् । न द्वितीयः, आत्मनो ज्ञातृलस्य निराकृत- त्वादित्ययं पक्षोऽतिस्थूल इत्याचार्येरूपेक्षित इति द्रष्टव्यम् ॥५६॥</p>
+<p>एवं मुख्यया वृत्त्या ज्ञानादिशब्दवाच्यत्वमात्मनो नेापपाद्यत इति प्रतिपादिते तवाप्येतत्तुल्यमित्याशङ्कच इष्टापत्त्या परिहरति-- न येषामिति ॥ येषां मते एक एवात्मा सदा निईःखादिलक्षणोऽ भ्युपगतः तेषामात्मनः सदा शब्दवाच्यत्वं ज्ञेयत्वं च न स्यात् पर- मार्थत इति योजना । यद्वा---आत्मानि मुख्यशब्दप्रवृत्त्यभावमुक्तं व्यतिरेकमुखेनापपाइयति—न येषामिति । येषां मंते एक एव यथानिर्दिष्ट आत्मा न भवति तेषां शब्दवाच्यत्वं ज्ञेयत्वं चा- त्मनः सदा स्यात् अस्त्विति योजना । तत्र कत्रीदिव्युत्पत्तेः संभवात्, न त्वेकात्मवादे श्रौते तत्संभव इत्यर्थात्सिद्धमित्यर्थः॥</p>
+<p>तर्ह्यस्तु इाब्दार्थमुख्यत्वाय सविकार एवात्मेति राङ्कते—यदेति ॥ अहङ्कर्त्तेत्याद्यभिमन्यमानाकारस्यात्मत्वमेव नास्तीति परिहरति— नेति । ‘योऽशनायापिपासे शोकं मेाहं जरां मृत्युमत्येत्येतं वैत- मात्मानं विदित्वा '* इति श्रुतावात्मनोऽश्वनायाद्यतीतत्वस्वाभाव्यावग- मात् अज्ञनायादिधर्मवन्त्वात् कहङ्कर्तुः तस्यात्मता नेष्यत इति योजना ।</p>
+<p>*बह. ५-५. हन्त तर्हि न मुख्यार्थों नापि गौणः कथं चन । जानातीत्यादिहाब्दस्य गतिर्वाच्या तथापि तु॥५९ इाब्दानामयथार्थत्वे वेदस्याप्यप्रमाणता । सा च नेष्टा ततो प्राह्या गतिरस्य प्रसिद्धितः ॥ प्रसिद्धिमूढलोकस्य यदि प्राह्या निरात्मता । अते। ज्ञानादिशब्दा आत्मानि न साक्षात्प्रवर्तन्त इत्याभासद्वारता अस्मदुक्ता तेषां सिद्धेति भावः ॥ ९८ ॥</p>
+<p>नन्वेवमुक्तरीत्या यदि जानात्यादेः आत्मनि अन्यत्र च मुख्यता न संभवेत्तींह वृत्त्यन्तरेणाप्यात्मनि प्रवृत्तिरनुपपन्ना । न हि काप्यमु- रूयं कचिदुपचर्यते इति संभवतीति राङ्कते-हन्त तहींति॥ स्पष्टम् ॥ ५९ ॥</p>
+<p>मास्तु मुख्याभावाझौणोपि, तथापि किमिति गतिर्वाच्येति चे- त्यादीनामप्रमाणता, किंतु वेदस्यापीत्यपिशब्दयोजना । लोकसिद्ध- व्युत्पत्त्यपेक्षत्वाद्वेदे बोधकत्वस्येत्यभिप्रायः । सा वेदस्याप्रमाणति नेष्टा । चकाराद्वेदस्यैवात्मनि प्रमाणतेष्टेति समुचीयते । अतो वेद प्रामाण्याङ्गीकारलोभादेव गतिर्वाच्येत्यर्थः । ताई प्रसिद्धैव गतिः, किमिह वक्तव्यमिति सिद्धान्तिनः राङ्कां गृण्हाति--ततो ग्राह्ये- ति । मसिद्धित इति । चेदिति रोषः ॥ ६० ॥</p>
+<p>तत्र वक्तव्यं प्राकृतजनप्रसिद्धचा गतिराश्रीयते ? पाणिन्या- द्यभियुक्तप्रसिद्धचा वा ? तत्राद्यमनूद्य दूषयति---प्रसिद्धिर्भूढलोक- लोकायतिकसिद्धान्तः सा चानिष्टा प्रसज्यते ॥ अभियुक्तप्रसिद्धिश्वेत्पूर्ववदुर्विवेकता । गतिइर्न्यं न वेदोऽयं प्रमाणं संवदत्युत ॥ ६२ ॥ आदर्शे मुखसामान्यं मुखस्येष्टं हि मानवैः । मुखस्य प्रतिबिम्बो हि मुखाकारेण दृइयते॥६३॥ यत्र यस्यावभासस्तु तयोरेवाविवेकतः । स्येति ॥ प्राकृतप्रसिद्धचाम्युपगमे देहात्मप्रसिद्धेरप्यभ्युपगमात् नि- रात्मवादाद्यापत्तिरनिष्टा प्रसज्यते इत्यर्थः ॥ ६१ ॥</p>
+<p>द्वितीयमनूद्य प्रत्याह—अभियुक्तेति ॥ पूर्ववदिति । बुद्धे- रात्मनो वा ज्ञातृत्वं दुर्निरूपमिति प्रागुक्तदोषप्रसङ्ग इत्यर्थः । यद्येवं तह्यात्मनो गतिराून्यमेव ज्ञातृत्वं वेदोऽनुवदिप्यतीति तत्राह गतीति । प्रमाणमिति हेतुगर्भं वेदविशेषणम् ॥ ६२ ॥</p>
+<p>चिदात्मन्येवौपाधिको जानात्यादिराब्दप्रयोगः संभवतीत्यभिप्रेत्य- सिद्धाान्ती दृष्टान्तमाह---आद्रेोति ॥ आद्र्शे दृश्यमानं यन्मु- खं तेन सामान्यं समानत्वमेकत्वं मुखस्य आदर्शाद्वहिस्तिष्ठतो मानवैः इष्टं हि प्रसिद्धमित्यक्षरार्थः । आदर्शे मुखव्यक्तचन्तरो- त्पादानुपपत्तिसहरूततया मदीयं मुखमितिप्रत्यभिज्ञया विम्वप्रति- विम्मभावेनोपाधितो भेदावभासेपि मुखेक्यं मानवैरिप्यत एव इत्यु- क्तं भवति । उक्तमेवैकत्वं स्फुटयति—मुखस्येति ॥ ६३ ॥</p>
+<p>यथा कल्पितमुखस्य परमार्थमुखस्य च अन्योन्याविवेकान्मलिनं मे मुखं अल्पं वक्रमित्यादिव्यपदेश उपाधिनिबन्धनः तथात्मन्यपि ज्ञातृ- जानातीति क्रियां सवों छोको वक्ति स्वभावतः॥ बुद्रेः कर्तृत्वमध्यस्य जानातीति ज्ञ उच्यते ॥ तथा चैतन्यमध्यस्य ज्ञत्वं बुद्धेरिहोच्यते ॥ ६५ ॥ स्वरूपं चात्मनो ज्ञानं नित्यं ज्योतिः श्रुतेर्यतः । न बुद्धचा क्रियते तस्मान्नात्मनान्येन वा सदा॥ देहेहंप्रत्ययो यदज्जानातीति च छौकिकाः। त्वादिव्यपदेश उपाधिनिबन्धन इत्युपपन्नमिति दार्ष्टान्तिकमाह— यत्रेति ॥ अवभास आभासः प्रतिबिम्बभाव इति यावत् ॥६४॥</p>
+<p>यच्छब्दाभ्यामुक्तमर्थं स्पष्टयति—बुद्धेंरिति ॥ बुद्धचात्मनोस्ता- दात्म्याध्यासे सति अन्योन्यधर्मसङ्करादात्मा जानाति अहञ्जा नामीति च व्यपदेशो भवतीति समुदायार्थः ॥ ६९ ॥</p>
+<p>ननु बुध्यादिभिरात्मनि ज्ञानमुत्पाद्यते, ततः कथमिदमुच्यते आत्मचैतन्यं बुद्धावध्यस्यत इति तत्राह---स्वरूपं चेति ॥ ज्ञान- मात्मनः स्वरूपं ‘तद्देवा ज्योतिषां ज्योतिः ’* ‘आत्मैवास्य ज्योतिः ’† ‘अत्रायं पुरुषः स्वयंज्योतिः ’† ‘साक्षी चेता ’‡ इत्यादिश्रुतिः । अतश्च नित्यमेव यतः तस्मान्न बुध्या ज्ञानं क्रियते आत्मना वा अन्येन वा चक्षुरादिना ज्ञानं सदा कदापि न क्रियत इत्यर्थः ॥ इ.इ. ॥</p>
+<p>बुद्धचात्मनोरन्योन्यधर्माध्यासेनैव व्यवहार इत्युक्तेर्थे दृष्टान्तमाह- देह इति ॥ रूपादिमत्त्वेन घटादिवदहंप्रत्ययायोग्येपि टेहे चेत-</p>
+<p>*बृह, ६-४. रेंब्रह, ६-३. ‡ श्व. ६-११. वदन्ति ज्ञानकर्तृत्वं तदहुद्वेस्तथाऽत्मनः ॥ ६७॥ वौद्धेस्तु प्रत्ययेरेवं क्रियमाणे श्व चित्रिभैः । मोहिताः क्रियते ज्ञानमित्याहुस्तार्किका जनाः॥ तस्माज्ज्ञाभासबुद्वीनामविवेकात्प्रवर्तिताः । नामध्यस्य यथाहंमनुष्यः रुशः स्थूल इत्यादिप्रत्ययो दृश्यते तथा बुद्धेर्जडलेन ज्ञातृलायोग्यलेपि चिदाभासव्याप्त्या ज्ञातृलमारोप्य जानामीति लौकिका वदन्ति व्यवहरन्ति । दार्ष्टान्तिकमाह---- तथाऽऽत्मन इति । विकाररहितस्याप्यात्मनो विकारिचितोऽ विवे- काडिकारित्वादिव्यपदेशसिद्धिरित्यर्थः । यद्या-स्थूलदेहे यद्वदहं- प्रत्ययो मनुष्योहमित्येवमादिः अहंप्रत्ययायोग्येपि व्यवह्रियते सर्वैः स्त्री- किकाश्च शास्त्रसंस्काररहिताः देवदत्तो जानाति मनुत इति च देहस्यैव ज्ञातृत्वं वदन्ति तद्वत् बुद्धेर्ज्ञानकर्तृत्वं तथाऽत्मनो ज्ञानाश्रयत्वं विकारवत्वं च व्यवहारास्पदं भवतीत्यर्थः ॥ ६७ ॥</p>
+<p>तार्किका ज्ञानस्योत्पत्तिविनाशौ पश्यन्तो ज्ञानमात्मना क्रियते इत्याहुः । तत्कयं नित्यं ज्ञानमात्मस्वरूपमित्युक्तमित्यत आहं-- बौद्धेस्त्विति ॥ एवं पूर्वोक्तप्रकारेणात्मबुद्धचोरन्योन्याध्यासात् चि- क्रिप्रैः चिच्छायापत्या चिदिव भासमानैः बौद्धैः बुद्धिप्रभवैः क्रियमाणोः प्रत्ययैः वृत्तिविरोंषैः मोहिताः तार्किका जना ज्ञानं क्रियते जायते इति आहुः वदन्ति तेषां बुद्धचात्मानिवेक एवा- पराधो न तु ज्ञानं क्रियते; तथासति प्रत्ययोप्तत्तिविनारायोरसा- क्षिकतया असिद्धिप्रसंगादिति भावः ॥ ६८ ॥</p>
+<p>यस्मादेवं विचार्यमाणे प्रमाणसिद्धकोटस्थ्यस्यात्मनो न विका- रित्वं प्रामाणिकं, यस्माच ज्ञानमात्मस्वरूपत्वश्रवणान्नित्यमेवेति न जानातीत्यादिशब्दश्च प्रत्ययो या च तत्स्मृतिः ॥ आदर्शानुविधायित्वं छायाया अस्यते मुखे । बुद्धिधर्मानुकारित्वं ज्ञाभासस्य तथेष्यते ॥ ७० ॥ बुद्धेस्तु प्रत्ययास्तस्मादात्माभासेन दीपिताः । याहका इव भासन्ते दहन्तीवोल्मुकादयः ॥ ७१ ॥ स्वयमेवावभास्यन्ते ग्राहकाः स्वयमेव च । केनापि क्रियते, यस्माच्च बुद्धिसंसर्गं विनाऽऽत्मनो न ज्ञातृत्वमुपल- भ्यते सुप्तावद्र्शनात् , बुद्धिश्च नात्मनः पृथक् ज्ञातृत्वाद्याकारोपल- भ्यते, तस्मात् आत्मबुद्धितत्स्थाभासानामविवेकात् यथाप्रसिद्धमेव व्याव- हारिकं बुद्धचात्मनोरेकत्वं गृहीत्वा जानात्यादिव्यपदेश उपपद्यते न परमार्थतो मुख्यमन्यदालम्बनमस्तीति प्रकृतमुपसंहरति-तस्मा- दिति । जानातीत्यादिशब्दश्च तदनन्तरभावी तद्विपयः प्रत्ययश्च या च तत्संस्कारजा स्मृतिः सा चेति त्रयोर्थाः ज्ञाभासबुद्धीनाम- विवेकात्प्रवर्तिता इति योजना ॥ ६९ ॥</p>
+<p>ज्ञाभासबुद्धीनामविवेकमूलः सर्वो व्यवहारो न पारमार्थिक इत्यु क्तमर्थं दृष्टान्तेन स्पष्टयति---आदर्शेति ॥ छायायाः मुखाभासस्य यदादर्शानुविधायित्वं तन्मुखे अस्यते अध्यस्यते यथेति रोषः । तथाध्यस्तस्य चिदाभासस्य बुद्धिधर्मानुकारित्वं ज्ञे आत्मनीप्यते अध्यस्य व्यवद्वियत इत्यर्थः ॥ ७० ॥</p>
+<p>यस्मादेवं चिदाभासाविविक्ता बुद्धिः तस्मात्तत्परिणामेषु याहक त्वप्रतिभाससिद्धिरित्याह- वुद्धेस्त्वति ॥ निगदव्याख्यातं पद्यम् ॥ इत्येवं प्राहकास्तित्वं प्रतिषेधन्ति सौगताः ॥७२॥ यद्येवं नान्यहृरयास्ते किं तदारणमुज्यताम् । भावाभावौ हि तेषां यौ नान्यग्राह्यौ सता यदि ॥ अन्वयी ग्राहकस्तेषामित्येतदपि तत्समम् ।</p>
+<p>एवमाभासविविक्तपदार्थस्वरूपाज्ञानात् यथा तार्किकाणां व्यामो हो ज्ञानं क्रियत इति तथा बौद्धानामपि बुद्धिव्यतिरिक्तो आहको नास्तीति व्यामोह एवेत्याह-स्वयमेवाति ॥ स्वयमेव च प्रत्य- या इति रोषः ॥ ७२ ॥</p>
+<p>यद्येवं प्रत्ययानां प्राहकमन्यं स्थिरमनादृत्य प्रत्ययमेव प्राह्य- त्राहकाकारं बौद्धा मन्यन्ते तर्हि तन्मतस्यानुभवानुसारित्वात् आ-- भासानभ्युपगमे कथं ते निराकर्तव्या इत्याशयेन स्वयूथ्यं प्रछ- नित्यसिद्धेन न आह्या इति यद्येवं बौद्धा वदन्ति तन्मतवारणं किमस्ति तदुच्यतां इत्युक्ते स्वयूथ्यः प्रत्याह-भावाभावा- विति । तेषां प्रत्ययानां यौ भावाभावौ उत्पत्तिविनाशौ सता स्वतःसिद्धेन साक्षिणान्येन आह्यें यद्यपि तथापि यस्मिन्प्रत्ययानां भावाभावों सोहमिति प्रत्यभिज्ञाबलात्तेषां आहकोन्वयी स्थाय्यात्मा सिध्यति किमाभासकल्पनयेति योजना ॥ ७३ ॥</p>
+<p>एवं स्वयूथ्येनोक्ते नैतावता बौद्धो वारयितुं शक्यत इति दूष- यति----एतदपीति ॥ एतदपि प्रत्यभिज्ञानसिद्धमपि माहकरूपं तत्समं प्रत्ययसमं जडमेवेति । अत्र हेतुमाह-अचितित्वस्येति ॥ अ- यमर्थः---प्रत्ययग्राहकः अप्रकाशः ? स्वप्रकाशो ? वा, आद्यं प्र- अचितित्वस्य तुल्यत्वादन्यस्मिन् प्राहके सति॥ अध्यक्षस्य समीपे तु लिद्धिः स्यादिति चेन्मतम् । नाध्यक्षेऽनुपकारित्वादन्यत्रापि प्रसङ्गतः ॥ ७५ ॥ अर्थी दुःखी च यः श्रोता स त्वध्यक्षोऽथवेतरः । त्याह---अचितित्वस्येति ॥ अन्यस्मिन् प्राहके सति प्राह्यको - टिपतितत्वेन जाड्यापरिहारात् स्वयमप्यसिद्धः कथं प्रत्ययानां ज्रा- हक इत्यर्थेः । अथ वा अन्यस्मिन् ग्राहकेऽसति स्वतःसिद्धे साक्षिण्यविद्यमाने प्रत्यभिज्ञात्राह्यस्यापि अचितित्वस्य तुल्यत्वात् आहकलासिद्धिरित्यर्थः । द्वितीये स्वप्रकाशस्य साक्षिणो निर्वि- कारत्वाभाससिद्धिरिति द्रष्टव्यम् ॥ ७४ ॥</p>
+<p>स्वप्रकाशे साक्षिण्यसति प्रत्ययानां भावाभावासिद्धिश्चेत्तर्हि सा- क्षिसान्निध्यमात्रेणेव तत्सिद्धेः ऌतमाभासाभ्युपणमेनेति द्राङ्कते— अध्यक्षस्येति ॥ तत्र वक्तव्यं---किं साक्षिसन्निधानमात्रं प्रत्यय- सिद्धिहेतुः ? किं वा तत्कृतविशेषयोगोपीति ? तत्र द्वितीयं ताव - दूषयति—नेति । निर्विकारेऽध्यक्षे उपकारित्वानिरूपणादित्यर्थः । पाठान्तरे अध्यक्ष्ये साक्ष्येऽहङ्कारादौ अनुपकारित्वात् उपकारपद- वाच्यातिशयाजनकत्वादित्यर्थः । प्रथमं दूषयति---अन्यत्रापीति । साक्षिणः पूर्णतया सर्वत्र सदा सान्निय्याविरोषात् काष्टलेष्टादीनामपि सिद्धिप्रसङ्गादित्यर्थः ॥ ७५ ॥</p>
+<p>एवमाभासानम्युपगमे बौद्धादिमतसाम्यदोषपरिहारानुपपत्ति स्वयू- थ्यान्प्रत्युक्ता शास्त्रीयो बन्धमोक्षव्यवहारोपि तेषां न सिध्यतीति वकुं विकल्पयति---अर्थीति ॥ यो दुःखित्वेन मोक्षाधित्वेन च प्रसिद्धो अध्यक्षस्य च दुःखित्वमर्थित्वं च न ते मतम् ॥ कर्ताऽध्यक्षः सदस्मीति नैव सद्ग्रहमईति । सदेवासीति मिथ्योक्तिः अुतेरपि न युज्यते ॥७७॥ अविविच्योभयं वक्ति श्रुतिश्चेत्स्याद्यहस्तथा । अस्मदस्तु विविच्यैव त्वमेवेति वदेर्यादे ॥ गुरूपदेेराश्रोता स एवाध्यक्षो मतः? ततोन्यो वेति? विकल्पार्थः। आद्ये निरनुग्रहाव्यक्षवादिनः तवापसिद्धान्तप्रसङ्ग इति दूषयति-अध्य- क्षस्येति । आत्माभासानङ्गीकारवादिनस्ते द्वाराभावादविद्यातत्कार्यसं- बन्धासिद्धेः तेन च विनार्थित्वाद्यसिद्धेराभासाभ्युपगमप्रसङ्ग इत्यर्थः ॥</p>
+<p>हितीयं दूषयति-कर्तेति ॥ श्रोतुर्राधनोव्यक्षस्य च भेदपक्षे कर्ता कर्तृत्वादिधर्मको विकारी श्रोता जडवर्गपतितत्वात् सदहमध्य- क्षोस्मीति सद्ग्हं सदादिशब्दनिर्दिष्टब्रह्मात्मप्रहं नाईति विरोधादि- त्यर्थः । यद्या---सद्ध्यक्षे निर्विकार आत्माहमस्मीति</p>
+<p>सद्गहं यथार्थबोधं नाहीती न लमत इत्यर्थः । श्रुतिबाधनसङ्गाच्चायं पक्षोंन युक्त इत्याह-सदेवेति ॥७७॥</p>
+<p>चिदाभासानभ्युपगमपक्षे बन्धमोक्षानुपर्शत्तमुपपाद्य स्वपक्षे तदुप-</p>
+<p>विवेकापन्नं अविविच्च्य विविक्तमकृत्वा माभासद्वारेण</p>
+<p>यथा- प्राप्तमर्थित्वाद्युपादाय श्रोतृत्वेन स्थितं प्रति तत्त्वमसीति श्रुति- र्वक्तचात्मतत्त्वमिति चेत्पक्षः तदा तथा थथा श्रुत्युक्तस्य</p>
+<p>ग्रहो ग्रहणं स्यादिति योजना । अयमभिप्रायः---अन्तःकरणादौ चि- दाभासोद्ये सति तद्गतविकाराध्यासादविविक्ताइंकार आत्मार्थित्वादि- प्रत्ययान्वयिनिष्ठत्वमुक्तदोषः प्रसज्यते ॥ ७८ ॥ त्वमित्यध्यक्षनिष्ठश्चेदहमध्यक्षयोः कथम् । संबन्धो वाच्य एवात्र येन त्वमिति लक्षयेत् ॥७९ द्रष्टृहृइयत्वसंबन्धो यद्यध्यक्षेऽक्रिये कथम् ॥ ८० ॥ संपन्नो मुमुक्षतां प्रतिपद्यते तं तथैव अविवेकावस्थं त्वमित्यनूद्य आभासद्वारा साभासान्तःकरणसाक्षितया लक्षयित्वा तेनोवन्नादिजगत्- कारणत्वेनोपलक्षितं सच्छब्दवाच्यं ब्रह्म तदित्यनृद्य जीवेनात्मना नामरूपसंघातानुप्रविष्टत्वेनापरोक्षप्रत्यक्तया लक्षयित्वा त्वं तदसीत़ि अुतिरुपदिशति आत्मतत्त्वमिति तथा त्रहणमुपपद्यत इति । अ- हङ्कार एव श्रोता स्यात् किमात्माभासाभ्युपगमेनेति साङ्खचमतमनूद्य दूषयति-अस्मद्स्त्विति । प्रत्ययान्वय्यहंकारः यदि वाक्यम- स्मदः प्रत्यक्चैतन्यादहंकारं विविच्यैव त्वमेवेति प्रत्ययान्वयिनि- छलं वदेत् तदोक्तो दोषः श्रुतेर्मिथ्योक्तित्वप्रसंगरूपः प्रसज्यत इत्यर्थः॥</p>
+<p>तर्ह्यहंकर्तृविषयोप्युपदेशोऽध्यक्षे पर्यवस्यतीत्याशङ्कचाभासान- भ्युपगमे तदपि दुर्घटमित्याह----त्वमिति ॥ त्वमितिपदं अहं कारवाचि सत् अध्यक्षं बोधयति चेत् अहंकाराध्यक्षयोः संबन्धग्रहमन्तरे- ण वाक्यार्थबोधानुषपत्तेः अहमध्यक्षयोः संबन्धोत्र वाच्य एव, स कथमुपपद्यते येन संबन्धेन त्वमितिपदमध्यक्षं लक्षयेदित्यर्थः ॥७९॥</p>
+<p>अस्ति संबन्ध इहेत्याराङ्कच परिहरति-इष्ट्रदृश्यत्वेति ॥ यदि द्रष्ट्रदृश्यत्वसंबन्धोभ्युपगम्यते तदापि संबन्धग्रहणमनुपपन्नम्, अहंका- रस्य जडत्वात् संबन्धग्रहणायोगात् अध्यक्षस्य तद्ग्रहणमिति वक्तव्यं, अक्रिये निर्विकारे अध्यक्षे कथं संबन्धग्रहणकर्तृत्वमित्यर्थः ॥८०॥ अक्रियत्वेऽपि तादात्म्यमध्यक्षस्य भवेद्यदि। आत्माध्यक्षो ममास्तीति संबन्धाग्रहणेन धीः ॥ संबन्धग्रहणं शास्त्रादिति चेन्मन्यसे न हि । पूर्वोक्ताः स्युस्त्रिधा दोषा प्रहो वा स्यान्ममेति च॥ अदृशिर्दशिरूपेण भाति बुद्धिर्यदा तदा ।</p>
+<p>मास्तुसंबन्धग्रहणं, तथापि तादात्म्योपदेशो भविष्यतीति शङ्घाम- नूच दृष्टविरोधान्मैवमिति परिहरति-अन्नियत्वेपीति ॥ यथा- लोके घटस्य शौक्षचमिति घटशौक्ल्ययोः संवन्धायहणे शुद्धो घट इति वाक्यतादात्म्यधीः नेदिति तथा ममात्माध्यक्षोस्तीति संब- न्याय्रहणे सति न तादात्म्यधाः श्रुतितो जायेतेत्यर्थः ॥ ८१ ॥</p>
+<p>‘ एष म आत्मान्तईद्ये अणीयान्.....एष म आत्मान्तईद्ये एतद्र्ह्म '* इति शास्त्रादस्त्यहङ्काराध्यक्षयोः संवन्धयह इति शङ्का- मुत्थाप्य निराकरोति---संवन्धग्रहणभिति ॥ न हीत्युक्तं व्यन- कि -- पूर्वोक्ता इति । अहङ्कारस्य जडलात्संबन्धग्रहीतृत्वं न घटते, नाप्यच्यक्षस्य निर्विकारत्वादिति द्वौ दोषौ, जडं प्रति श्रुते- र्वोधकत्वासम्भवस्तृतीयो दोष इति त्रिधा दोषाः स्युः । यदि कथं- चित्संबन्धग्रहणं करुप्येत तदापि ममाध्यक्षोस्तीति संबन्धग्रहणं स्यान्न त्वहमेवाध्यक्षोस्मीति तादात्म्याध्यासानङ्गीकारात्,</p>
+<p>चकारा- न्ममाध्यक्षोस्तीत्यपि न घटते, अहङ्कारस्य जडत्वादित्यभ्युच्चयः॥</p>
+<p>एवमात्मानात्मनोः परपक्षे संबन्धासिद्धिमुक्ता स्वपक्षे मिथ्या तादात्म्यसंबन्ध इति दर्शयति-अद्दशिरिति ॥ यदा अदृशिः प्रत्यया अपि तस्याः स्युः तप्तायोविस्फुलिङ्गवत्।। आभासस्तदभावश्व हरोः सीस्रो न चान्यथा । लोकस्य युक्तितः स्यातां तद्ग्रहश्च तथासति ॥&lt; ४ नन्वेवं दृशिसङ्गन्तिरयःपिण्डेऽग्निवझवेत् । मुखाभासवदित्येतदादशें तन्निराकृतम् ॥ ८५ ॥ अचेतना बुद्धिः टशिरूपेण सदा भातीत्वभ्युपगम्यते तदा तस्या बुद्धेः मसया वृत्तयोपि तप्तायोविस्फुलिङ्गानामय्नचात्यत्ववद्वृशिरूपाः स्युरित्यर्थः ॥ ८३ ॥</p>
+<p>अस्मिन्पक्षे होकिकवेदिकव्यवहारसिद्धिरपि सुसम्पादेत्याह— आभास इति ॥ सीझः अवधिमृतायाः हभेः चिदात्मनः सकाशादेव लोकस्य आभासः तद्भावश्च प्रत्ययश्च तद्भावश्च स्यातां युक्तितः युक्तेरुपपत्तेः न चान्यथा । तथास्रति आभासानभ्युपगमे सति प्रत्ययभावाभावयोः प्रत्ययग्राह्यत्वायोगात् ततोत्यन्तमेव विविक्तस्य चा- त्मनः तद्ग्राहकत्वानुपपत्तेः । आभासद्वारा तु संबन्धात्मने बुद्धि- वृत्तिभावाभावसाक्षित्वमुपपद्यते, बुद्धेश्च तङ्ग्र आत्मञ्रहः अहमस्मीत्युप- पन्नः स्यादित्यर्थः ॥ ८४ ॥</p>
+<p>तप्तायोविस्फुलिङ्गवदिति दृष्टान्ताभिधानादात्मनो विकारप्राप्ति शङ्कते—नन्धेवसिति ॥ अयःपिण्डेऽभिसंकान्तिवत् लुखो</p>
+<p>दुशि संक्रान्तिः विकारो भवेदित्यर्थः । परिहरति---मुखाभारतवादिति। तदेतचोद्यमादर्शे मुखाभासवादिति दृष्टान्तेन प्रबन्धेन लिराकृतमि- त्यर्थः । यथा मुखस्यादर्रे प्रतिबिम्बितस्य तत्स्थत्वेन रूपेण कृष्णायोछोहिताभासमित्येतदृष्टमुच्यते । दृष्टदार्षान्ततुल्यत्वं न तु सर्वात्मना क्वचित् ॥ &lt; ६ तथैव चेतनाभासं चित्तं चैतन्यवद्ववेत् । मुखाभासो यथाऽऽदर्शे आभासश्चोदितो मृषा ॥ चित्तं चेतनमित्येतच्छास्त्रयुक्तिविवर्जितम् । देहस्यापि प्रसंगः स्याचक्षुरादेस्तथैव च ॥ &lt;&lt; ॥ मिथ्यात्वं तथा बुद्धौ प्रतिविम्बितस्य चिदात्मनो बुद्धिधर्मत्वेनाव- भासो मृषेति पूर्वमुक्तं सर्वमिहानुसन्धेयमिति भावः ॥ ८९ ॥</p>
+<p>तहिं कथं तप्तायोविस्कुलिङ्गदृष्ठान्त उक्तः तत्र विकारप्रसि- देर्दाष्टर्गन्तिकाननुरूपत्वादित्याराङ्कच विवक्षितांशस्येहापि संभवान्मैव- मित्याह— रूष्णवर्णमयो छोहिताभासं छोहितवर्णमवभासते इस्रोत् एतावदेव दृष्टं दृष्टान्त उच्यते जडाया बुद्धेः चैतन्याभासत्व इत्यर्थः । सर्वांशसाम्यमनुपपन्नमित्याह--- दृष्टदार्ष्टान्तेति । अप्र- काशाद्यात्मनो मुखादेः चन्द्रादिदृष्टान्ताभावप्रसंगादिति भावः 🛚</p>
+<p>दृष्टान्ते विविक्षितमंशमुक्त्वा दाष्टीन्तिकेपि तथाविधमंशं दर्श- यति--- तथैवेति । चेतनाया आभासो यस्मिस्तत् चेतनाभासं चित्तं चैतन्यवत् चेतनमिव भवेत् । स चाभासो ययादर्रो मुखाभासोऽ- विकृत एवमेवेहापि द्रष्टव्यम् । आभासश्चोपाधिस्थतया दृश्यमानो मृषा मिथ्येति उद्तिः उक्त एवेत्यर्थः ॥ ८७ ॥</p>
+<p>कस्माचिद्राभासव्याप्तचा चित्तस्य चेतनतावभासोऽभ्युपगम्यते न स्वत इति राङ्का न कार्या। तत्र प्रमाणन्याययोरभावादित्याह---- तदृप्यस्त्वति चेत्तन्न लौकायतिकसंगतेः । न च धीईशिरस्मीति यद्याभासो न चेतसि ॥ सदस्मीति घियोऽभावे व्यर्थं स्यात्तत्वमस्यपि । युष्मदस्मदिभागज्ञे स्यादर्थवदिदं वचः ॥ ९० ॥ ममेदंप्रत्ययौ ज्ञेयौ युष्मयेव न संशयः । चित्तमिति ॥ उत्पत्तिविनाशवत्तया अन्यदृश्यस्यापिं चित्तस्य चेत् चेतनता स्वभावः स्यात् तदातिप्रसङ्गश्च दुप्परिहर इत्याह— देहस्येति ॥ ८८ ॥</p>
+<p>इष्टापत्तिमाशङ्कच परिहरति-तद्पीति ॥ अवैदिकत्वप्रसङ्गा- दित्यर्थः । किञ्च---आभासानभ्युपगमे द्वाराभावादहंब्रह्मास्मीति आग- न्तुकं वाक्यजन्यमैक्यज्ञानं न सिद्धचेदित्याह----न च धीरिति। चेतसि यद्याभासो न भवेत् तदा दृशिः ब्रह्मास्मीतिधीः न भवेत् केवलस्य चित्तस्य जडलाचिन्मात्रस्य च कूटस्थत्वादित्यर्थः ॥</p>
+<p>ब्रह्मास्मीतिधियोऽभावे का क्षतिरित्यत आह---सदस्मीति ॥ अ- प्यवधारणार्थः । तत्त्वमसिवाक्यमैक्यग्राहकं उक्तधियोऽभावे व्यर्थमेव अप्रमाणमेव स्यादित्यर्थः । अस्तु वैयर्थ्यं तद्वाक्य ओतूणां सर्वेषां झडिति ब्रह्मास्मीति बुध्युत्पत्त्यदर्शनादित्याशङ्कचाह----युष्मद्त्मदिति। अधिकारिणः प्रमितिजनको वेद इति न्यायात् सम्यक्पदार्थ- विज्ञानवत एव वाक्यार्थबोधे अधिकारात् आत्मानात्मविभागज्ञानवत्येव पुंसि इदं वाक्यमर्थवत् न सर्वान्प्रति झडितीत्यर्थः ॥</p>
+<p>तमेव युष्मदस्मद्विवेकं दर्शयितुमुपक्रमते---ममेद्मिसादिना ॥ इदं पुत्रादि ममेति च प्रत्ययौ युष्मदि अनात्मन्येव ज्ञेयौ पुत्रादि अहमित्यस्मदीष्टः स्यात् अयमस्मीति चोभयोः ॥ अन्योन्यापेक्षया तेषां प्रधानगुणतेष्यते । विशेषणविशेष्यत्वं तथा प्राद्यं हि युक्तितः ॥९२॥ ममेदंदयमप्येतन्मध्यमस्य विशेषणम् । धनी गोमान्यथा तद्ददेहोऽहङ्कर्तुरेव च ॥ ९३ ॥ बाह्यार्थरस्य देहाध्यासप्रणालिकंयैवास्मदर्थे प्रवेशात् बाह्यार्थसंबन्धो- प्यनात्मधर्म एवेति युक्तमुक्तं ममेदमितिप्रत्ययौ युष्मद्येवेति । न संशय इति सर्वत्रानुषज्जते । अहमिति प्रत्ययः आभासद्वारा आत्म- भूते व्यावहारिके अस्मदि आत्मनि अहङ्कर्तरीष्टः स्यात् अहमित्येवो- छेखदर्शनात् । अयं देहादिः अस्मीति च उभयोः आत्मानात्मनोः प्रत्यय इत्यर्थः ॥ ९१ ॥</p>
+<p>आत्मानात्मविषयाणां मत्ययानां सङ्कीर्णतया असङ्कीर्णतया च विषयानुक्ता उक्तविवेकसिष्यर्थं तेषां गुणप्रधानभावेन विशेषणवि- रोष्यभावो</p>
+<p>विरोषणविरोष्यत्वं युक्तितो प्राह्यमित्युक्तमेव विविच्य दर्श- यति---ममेदंद्वयमिति ॥ मध्यमस्य पूर्वश्ळोके मध्ये निर्दिष्टस्या- स्मदर्थस्यात्मनो विशेषणं इदं ममेति च द्वयं मनुष्योहमितिप्रत्य- यापेक्षयेत्यर्थः । तत्रोदाहरणं---धनी गोमान्यथेति । यथा धनादीदं त्वास्पदं सत् देहापेक्षया ममत्वास्पदमहङ्कर्तुः सिद्धं तद्वत्स्थूले देहोऽहङ्कर्तुरात्मने बाह्यधनाद्यपेक्षया अहंत्वास्पदतया विशेषणमेवे- त्यर्थः । चकारादात्मनोपि सोहं ज्ञातेत्याद्युछेले स्थूल्देहमपेक्ष्य प्रधानभूतोपि अहङ्कर्ता विशेषणमिति योज्यम् ॥ ९३ ॥ बुद्रघारूढं सदा सवं साहङ्कर्ता च साक्षिणः । तस्मात्सर्वावभासो ज्ञः किञ्चिदप्यस्प्इान्सदा॥९ ४॥ प्रतिलोममिदं सर्वं यथोक्तं लोकबुद्धितः । अविवेकधियामस्ति नास्ति सर्वं विवेकिनाम ॥</p>
+<p>एतत्सर्वं यद्धीनसत्ताप्रकाशकं तत्रारोपितं सत् तस्य सदा वि- रोषणं भवदपि तेन साक्षिणा न संस्प्टश्यत इत्येषु यो निरपे- क्षसिद्धः स शुद्ध आत्मेति युप्मदस्मद्रिभागज्ञस्य भवेदेव वाक्या- द्वाक्यार्थज्ञानमिति प्रमाणमेव वेदान्तवाक्यामित्याभिन्नेत्योपसंहरति---- बुद्धचारूढमिति ॥ बुद्धचारूढं बुद्धिवृत्तिकोडीकृतं सर्वे देहत- त्सम्बन्धिविषयजातं साक्षिणो विद्येषणं गुणभूतमिति योजना । न केवलमेतावत् । किंच साहंकत्ता अहङ्कर्त्रा साभासमनसा साहितः सूक्ष्मोपि संघातः साक्षिणो विशेषणं तस्मिन्नध्यस्ततया तद्वभास्य त्वादित्यर्थः । यस्मोदेवं परमार्थतः किञ्चिद्पि अस्पृशन् सद्। सर्वं साभासद्वारा अवभासयतीति सर्वावभासः तस्मात् ज्ञः ज्ञान- स्वरूप एव सदा आत्मेति विवेको युक्त इत्यर्थः ॥ ९४ ॥</p>
+<p>एष विवेकिनां मार्गः, विपरीतं त्वविवेकिनां क्षेत्रादावप्यात्मनो विशेषणत्वप्रतीतेरित्याह-पतिलोममितिं ॥ बाह्यार्थोपहतचेता लो- कः तस्य बुद्धिर्लीकबुद्धिः तस्या इति बाह्यार्थसत्वप्रधानां लोक- बुद्धिमपेक्ष्येति यावत् । तथाच बाह्यार्थं प्रधानीकृत्य यदिदं यथो- क्तविशेषणविशेष्यादि सर्वं प्रतिलोमं अनात्मभूतं तत् अविवे- कधियां विवेकज्ञानशून्यानां दृष्टचाऽस्ति वर्तते विवेकिनां तु दृष्टचा सर्वमेतद्विरोषणादिकं दृश्यरूपं नास्ति न वर्तते । अतोऽविवेकिनां अन्वयव्यतिरेकौ हि पदार्थस्य पदस्य च। स्यादेतदहमित्यत्र युक्तिरेवावधारणे ॥ ९६ ॥ नाद्राक्षमहमित्यस्मिन् सुपुत्रेन्यन्मनागपि । बुद्धिमात्मन्यवतारयितुं विरोषणविरोष्याद्पिवन्धकल्पना यथाप्रतीति- सत्तामादाय क्रियतेऽध्यारोपापवादन्यायेनेति भावः ॥ ९९ ॥</p>
+<p>नन्वन्वयव्यतिरेकाभ्यामेव सर्वसंसाराविनिर्मुक्तात्मावगमात् किं वा- क्येनेत्याशङ्कचाह—अन्वयव्यतिरेकौ हीति ॥ पदार्थस्यान्वयव्य तिरेकों नाम-अत्मपदार्थों द्रष्टा साक्षी न कदापि टश्यः सा क्ष्यो वा भवति तस्यालुप्तप्रकाशसन्मात्रतया स्वतःसिद्धत्वात् अतोऽ नन्याश्रयत्वात् न कदापि कस्यापि विरोषणमात्मा । तथा यदृत्र्यं साक्ष्यं च अहङ्कारादिविषयान्तं तद्न्याधीनप्रकाशसत्ताकतया अन्या- श्रयं सत् सदा विशेषणभावं न व्यमिचरति । तस्मादनागमापायिद्द- गात्मरूपं सत्यं शुक्तचादिवत् तद्विपरीतमसत्यं रजतादिवदित्यनृतजड- परिछिन्नपराधीनपरागर्थव्यावृत्तः सत्यज्ञानानन्तप्रत्यगानन्दरूप आ- त्मेति विवेचनम् । पद्स्यान्वयव्यतिरेकौ नाम—आत्मा चैतन्यं प्रज्ञानं ब्रह्म सदित्यादिपदानि कर्तेत्याद्युपपदविधुराणि केवऌस्यैवा- त्मनः समर्पकाणि न विशेषणतद्विशिष्टविषयाणि असामर्थ्यात् । कर्ता भोक्ता ज्ञाता द्रष्टा श्रोता वक्ता गन्ता रुशः स्थूल इत्यादीनि तु न केवल्रपूर्णात्मविषयाणि अन्याधीनक्रियाद्युपरागदशायामेव प्र- युज्यमानत्वादिति विवेचनम् । एवं पदस्य पदार्थस्य वा अ-<sup id="fnref:p404-1"><a class="footnote-ref" href="#fn:p404-1">5</a></sup> न वारयति दृष्टि स्वां प्रत्ययं तु निषेधति ॥ ९७॥ स्वयंज्योतिर्न हि द्रप्टुरित्येवं संविदोस्तिताम् । कौटस्थ्यं च तथा तस्याः प्रत्ययस्य तु छुन्नताम् ॥ स्वयमेवाब्रवीच्छास्त्रं प्रत्ययावगती पृथकू ॥ ९ ८ ॥ धारितेपि कोहं तर्हीति जिज्ञासाया अनुवृत्तेः तत्त्वमसीति वाक्यं जिज्ञासितस्वरूपविशेषसमर्पकमवश्यमपेक्षितव्यमेवेति भावः ॥ ९६ ॥</p>
+<p>किंच अवस्थात्रयं परस्परव्यभिचारि, चैतन्यात्मा तु न कदापि व्यभिचारीति प्रकारान्तरेणात्मानात्मविवेकं दर्शयति---नाद्राक्षीमति । अस्मिन्सुषुप्ते अत्रात्मनि अत्र स्थाने वा मनागपि ईषदपि अ- न्यत् आत्मस्वरूपातिरिक्तं अहं नाद्राक्षं न दृष्टवानस्मीति परा म्रशन् जनो न स्वां स्वात्मनो द्र्षि चैतन्यं वारयति प्रत्ययं तु पुनर्निषेधति प्रतीयत इति प्रत्यय इति व्युत्पत्या प्रमातृप्रमा णप्रमेयादिरूपः सर्वे एव विशेषो गृह्यते । तस्मात् परस्परव्यभि- चारितया दृष्टनष्टस्वभावाभ्योऽवस्थाभ्यो मिथ्याभूताभ्योऽव्यभिचारी चिद्रूपः साक्षी सत्य आत्मोति विवेकः सिध्यतीत्यर्थः ॥ ९७ ॥</p>
+<p>एवमुक्तावन्वयव्यतिरेकौ शास्त्रसंमतौ न स्वबुद्ध्युत्प्रेक्षामात्रऌता- विति विश्वासाय शास्त्रमुदाहरति---स्वयंज्योतिरिति सार्धेन ॥ ‘अत्रायं पुरुषः स्वयंज्योतिः ’* ‘न हि द्रष्टुर्दृष्टेविपरिलोपो वि- द्यते '* इत्येवमादिशास्त्रं संविदः चेतनाया अस्तितां सद्रावं त- स्याः संविदः कौटस्थ्यं निर्विकारतां च स्वयमेवाबवीदिति सबन्धः । तथा मसयस्य प्रमात्रादिभेदस्य छप्ततां असत्तां च ‘न तु तद्वि-</p>
+<p>₩बृह, ६-३, एवं विज्ञातवाक्यार्थे श्रुतिलोकप्रसिद्धितः । श्रुतिस्तत्त्वमसीत्याह श्रोतुर्मोहापनुत्तये ॥ ९९ ॥ ब्रह्मा दाशरथेर्यददुक्त्यैवापानुदत्तमः । तस्य विष्णुत्वसंबोधे न यत्नान्तरमूचिवान् १०० तीयमस्तिं ततोन्यद्विभक्तम् '* इत्यादि शास्त्रं स्वयभेवाबवीदिति पुनरेवान्वयः । एवं प्रत्ययावगती पृथगसंकीर्णे शास्त्रेणैव विवे- चिते इति शेषः । मसयो व्याख्यातः । अवगतिः चैतन्यम् ॥ ९८ ॥</p>
+<p>एवमवान्तरवाक्यऋतं युष्मदस्मद्विवेकमुपपत्तित उक्ता विज्ञातप- दार्थतत्त्वे पुरुषे महावाक्यं फलवद्विज्ञानं जनयतीत्याह—एवमिति ॥ एवं उक्तप्रकारेण श्रुतिप्रसिद्धितः लोकप्रसिद्धितः अन्वयव्यतिरे- कतश्च विज्ञातावान्तरवाक्यार्थे पुंसि सति महावाक्यात्मिका श्रुतिः श्रोतुः जिज्ञासोः सोहापनुत्तये सकार्याविद्यानिवृत्तिप्रयोजनाय तत् सदाख्यं ब्रह्म त्वमसीसाह उपदिशतीत्यर्थः ॥ ९९ ॥</p>
+<p>वाक्यश्रवणमात्रान्मोहापोहे दृष्टान्तं पुराणसिद्धमाह----ब्रह्मेति ॥ दाशरथिना रामेण देवकार्यसिद्धये मनुष्यावतारनाट्येन स्वमाहा- त्म्याच्छादनं सङ्कल्पपूर्वकं यत्ऋतं तदिह तमःशब्देनोच्यते । न त्वीश्वरस्य संमोहः संभवति । तदुक्तं संक्षेपशारीरके----</p>
+<p>संकल्पपूर्वकमभूद्रघुनन्दनस्य</p>
+<p>नाहं विजान इति कं चन कालमेतत्।</p>
+<p>ब्रह्मोपदेशमुपलभ्य निमित्तमात्रं</p>
+<p>तचोत्ससर्ज स कृते सति देवर्काये॥ इति ॥ हे राम त्वं विष्णुरसि न दशरथपुत्रमात्र इत्युक्तचैव ब्रह्मा दाशरथेः संकल्पमात्ररुतं तमो विष्णुत्वाच्छादनरूपमपानुदत् । एव- अहंशब्दस्य निष्ठा या ज्योतिषि प्रत्यगात्मनि । सैवोक्ता सदसीत्येवं फलं तत्र विमुक्तता ॥ १० ९॥ श्रुतमात्रेण चेत्र स्यात्कार्थं तत्र भवेद्रूवम् । कारार्थमाह---तस्येति । यत्नान्तरं वाक्योपदेराग्रहणातिरिक्तमि- त्यर्थः ॥ १०० ॥ यथायं दृष्टान्त एवं सद्सीतिवाक्येन सा निष्ठोक्तेव केवलं नानु- ष्ठापितेति योजना । सा का निष्ठेति तामाह---अहंशब्दस्येति । प्रखगात्मनि परागर्थेभ्यो व्यावृत्ते शोधिते आत्मनि निरुपाधिके ज्योतिषि साक्षिस्वप्रकाशस्वभावे अहंशव्दस्य या लिष्ठा ऌक्षणया पर्यवसिता वृत्तिः सेवेत्यर्थः । तत्र त्वं तदसीत्युपदेशमात्रात् अहं सत्बद्धास्मीति वाक्यार्थज्ञानोद्यमात्रे सति विमुक्तता मोहापो- हरूपा फल्रं भवतीत्यर्थः यद्वा दृष्टान्तस्य दाष्टीन्तिकमेव विज्ञातवा क्यार्थ इति पूर्वश्ळोक एव स्थितं द्राटव्यम् । अयं तु अन्यथोत्थाप्यते- ननु दारारथेर्भवेदेव विप्णुत्वोपदेरामात्राहिप्णुरहमस्मीति झडिति वोधो- दयः तस्य महामहिमसंपञ्चत्वात् ; कथमिदानींतनस्य कत्ताभोक्ते- त्यादिप्रत्यक्षाभिमतमिथ्याप्रत्ययगृहीतस्योपदेशमात्रात् अहं ब्रह्मा- स्मीति निर्विचिकित्सं ज्ञानं संभाव्यत इत्याराङ्कण शोधितत्वंपदा- र्थस्य पुंसः कत्रीदिसाक्षिण एवाहमादिशब्दलक्षितस्य ब्रह्मत्वोपदेशात् नानुपपत्तिरत्रापीति परिहरति-अहंशब्दस्येति । सदसीत्थेवंवा क्येन सैव निष्टोक्तेति संबन्धः । अन्यत्समानम् ॥ १०१॥</p>
+<p>एवमवगतपदार्थतत्त्वस्य वाक्यादेव समूळसंसारनिवृत्तिफल्ळं ज्ञानं जायत एवेति स्थिते श्रुतेः प्रामाण्यसिद्ध्यर्थं कार्यपरत्वं कल्प्य- व्यवहारात्पुराऽपीष्टः सद्घावः स्वयमात्मनः॥१०२ अशनायादिनिर्मुक्तयै तत्काला जायते प्रमा । तत्त्वमस्यादिवाक्यार्थे त्रिषु कालेप्वसंशयः १०३॥ मित्याय्रहो निरर्थको विद्वदनुभवविरोधादित्यभिप्रेत्याह—श्रुतमात्रे- णेति ।। यथोक्तन्यायेन वाक्यस्य श्रुतमात्रेण चेत् उक्तफलं विज्ञानं न स्यात् तत्र तदा कार्य कल्प्यं ध्रुवं अवश्यं भवेत् अन्यथाऽर्थवादादिवाक्यवत्स्वार्थे प्रामाण्यानुपपत्तेः । इह तु न तथा कल्प्यमस्ति फलस्य सद्य एवानुभवसिद्धत्वादित्यर्थः । ‘स्वयंज्यो- तिर्ने हि द्रष्टुः '* इति श्ठोंके पूर्वमर्घश्ठोकोऽधिकः स्थितः इह वा अयमर्ध एव श्ठोक इति सहगणनीयम् । किञ्च सिद्धे ब्रह्मा- त्मनि शास्त्रस्याप्रामाण्यं नाम विपर्यासलक्षणं वा निष्फलत्वं वा संशायलक्षणं वा अनुत्पत्तिलक्षणं चेति विकल्पान्क्रमेण दूषयति— व्यवहारादिसादिना । नादाः, यस्मात् व्यवहारात् ‘अहं ब्रह्मा- स्मि '† इति शास्त्रोपदेशव्यवहारात् पुरा पूर्वमप्यात्मनः स्वयमेव सद्भाव इष्टो बाधकाभावात् तस्माद्यथाऽवस्थितात्मस्वरूपस्यैव श्रुत्या निवेद- नात् न शुक्तिरूप्यज्ञानवत् अप्रामाण्यमित्यर्थः ॥ १०२ ॥</p>
+<p>न द्वितीयः अनुभवविरोधादित्याह-अशनायादीति ॥ तत्काला आप्तवाक्यश्रवणकाल एव कालो यस्याः</p>
+<p>सा तत्काला प्रमा। अशनायाद्युपलक्षितसंसारस्य निर्मुक्तचे निवृत्त्यर्थं जायते विदुषां प्रत्यक्षेमेवैतदित्यतो न निष्फलत्वराङ्कावकारा इत्यर्थः । तृतीयम- प्यनुभवविरोधेन निराकरोति-तत्त्वमसीति । असंशयः संशयो नास्तीत्यर्थः ॥ १०२ ॥</p>
+<p>†बृह. ३-४-१०.</p>
+<p>*94-94, प्रतिबन्धविहीनत्वात् स्वयं चानुभवात्मनः। जायेतैव प्रमा तत्र स्वात्मन्येव न संशयः ॥ १०४॥ किं सदेवाहमस्मीति किं वाऽन्यत्प्रतिपद्यते । सदेव चेदहं इाव्दः सता मुख्यार्थ इष्यताम् ॥ अन्यचेत्सदहंग्राहप्रतिपत्तिर्मृषैव सा ।</p>
+<p>चतुर्थं प्रत्याह—पतिवन्धेति ॥ पदार्थज्ञानं हि वाक्यार्थज्ञा- नोत्पत्तिप्रतिबन्धः तद्विहीनत्वात् अवगतपदार्थस्य पुंसः तत्र तस्मि- न्नेव वाक्यश्रवणकाले आत्मन्येव प्रमा जायेतैव न संशय इति योजना । आकाशपुप्पमस्तीत्यादिवाक्यार्थवत् अनुभवायोग्यार्थत्वराङ्कां ख्यातुमराक्यत्वादित्यर्थः । अतो हुंफडादिराब्दवदनुत्पत्तिलक्षणम- प्यप्रामाण्यं नास्तीति सिद्धे ब्रह्मात्मनि वाक्यस्य</p>
+<p>प्रामाण्य- मित्यर्थः ॥ १०४ ॥</p>
+<p>एवं प्रमाणस्वरूपनिरूपणेन ‘अहं ब्रह्मास्मि’ इति ज्ञानमुपपारेयुानीं प्रतिपत्तव्यार्थस्वभावनिरूपणेनापि तदुपपादयितुं विकल्पयति–किं स- देवेति ॥ तत्त्वमसीतिवाक्यअवणसमनन्तरं प्रतिपत्तौ अहमस्मीति कि सदेव प्रतिपद्यते ? किं वा अन्यदिति ? विकरुपार्थः । आद्य- मनद्य तत्र परस्यानिष्टापत्तिरित्याह-सदेव चेदिति । सता सच्छब्दार्थेन अहंशब्दो मुख्यार्थ इप्यताम् । तदा सच्छब्दाहं- शब्दयोरेकार्थपर्यवसानादैक्यात्म्यमेव वाक्यार्थो न संसर्ग इत्यपरो- क्षज्ञानसिद्धिरित्यर्थः ॥ १०५ ॥ तस्मान्मुख्यय्रहे नास्ति वारणाऽवगतेरिह ॥१०६ प्रत्ययी प्रत्ययश्चैव यदाभासौ तद्र्थता । तयोरचितिमत्त्वाच चैतन्ये कल्प्यते फलम् ॥ कूटस्थेऽपि फलं योग्यं राजनीव जयादिकम् ।</p>
+<p>द्वितीये दोषमाह-अन्यचेदिति ॥ प्रत्यगात्मनोऽन्यचेत्सत् तदा अहंग्राहरूपा या प्रतिपत्तिर्मृषेव सा भवेत् संपदादिज्ञानवत् । तत्र वाक्यस्याप्रामाण्यमेव प्रसज्येतेत्यर्थः । प्रमाणप्रमेयस्वभावपर्यालोचनया वाक्यादेवापरोक्षं फल्लवदात्मतत्त्वविज्ञानमुत्पद्यत इत्युपपन्नमित्युपसंह- रति--तस्मादिति । इह वाक्ये मुख्ययहे सति अवगतेः यथा- र्थानुभवस्य वारणा निवारणं नास्तीत्यर्थः ॥ १०६ ॥</p>
+<p>नन्वात्मनः कूटस्थत्वेन प्रतिपत्तृत्वानुपपत्तौ फल्लसंबन्धो नोपपद्यत इत्यस्ति आत्मग्रहे निवारणेत्याराङ्कचाह-प्रत्ययीति ॥ प्रत्ययी परिणाम्यन्तःकरणं मसयः तत्परिणामश्च यदाभासौ यस्य चिदात्मन आभासो ययोस्तौ यदाभासौ तयोः तद्र्थता तच्छेषभूततेति यावत् । तस्मिन् चैतन्ये चिदात्मनि तदाभासद्वारा फलं कल्प्यते । किंच--- तयोः प्रत्ययिप्रत्यययोः अचितिमत्त्वात् जडत्वादपि फल्लसं- बन्धायोगात् फल्रस्यात्मसम्बन्धः स्यादित्यर्थः ॥ १०७ ॥</p>
+<p>निर्व्यापारस्यापि फलसंबन्धे दृष्टान्तमाह-कूटस्थ इति ॥ ननु राजतद्भृत्ययोः स्वस्वामिभावसम्बन्धोस्ति राजनि जयादिसम्ब- न्धनिमित्तं, इह तु अघ्यक्षाध्यक्ष्ययोः ताददास्यादर्शनात् कथमयं<sup id="fnref:p410-1"><a class="footnote-ref" href="#fn:p410-1">6</a></sup> तदनात्मत्वहेतुभ्यां क्रियायाः प्रत्ययस्य च॥१०८॥ आदर्शस्तु यदाभासो मुखाकारः स एव सः। यथैवं प्रत्ययादर्शो यदाभासस्तदा हाहम् ॥ १०९॥ भ्यामिति भावप्रधानता योज्या । क्रिया अहमात्मिका वृत्तिः प्रत्य- र्थमयतीति व्युत्पत्तेः प्रत्ययोऽन्तःकरणं साभासमुच्यते साभासवृत्तिवृत्ति- मतोरिति यावत् । आत्मत्वं च हेतुत्वं च आत्महेतुत्वे तस्य फ- लस्य न आत्मत्वहेतुत्वे तदनात्महेतुत्वे ताभ्यां तदनात्मत्वहेतुत्वा- भ्यामिति योजना । तथा च क्रियाप्रत्यययोर्जेडयोः फलस्वरूपत्वा- भावात् फल्रोपादानत्वाभावाच तद्वचापारनिबन्धनं फलं तद्धिष्ठान एव निर्व्यापारेऽपि कृटस्थे योग्यमित्यस्ति दृष्टान्तदार्ष्टान्तिकसङ्ग तिरित्यर्थः ॥ १०८ ॥</p>
+<p>शुद्धस्यात्मनः प्रमातृत्वं नास्तीत्यभिप्रेत्येदं विशिष्टप्रमातृरूतं फर्छ कूटस्थे उपचर्यत इति राजदृष्टान्तेनोक्तं, वस्तुतस्तु चित्प्रतिविम्ब- स्यैव स्वोपाधिव्यापारेण स्वात्मन्यध्यस्तेन विद्यत एव प्रमातृत्व- मिति चिदात्मन एवाविकृतस्य प्रतिबिम्बभावनिबन्धनः फलसम्बन्ध इति सदृष्टान्तमाह---आदर्श्वास्त्वति ॥ येन मुखाकारेण विशि- ष्टतया आभासत इति यदाभासः सन् आदर्शों मुखाकारः । स एव त्रीवास्थ एव सः, न ततोऽन्यो यथा विम्बप्रतिबिम्बयो- रैक्यं लोके प्रसिद्धमित्यर्थः । एवं प्रत्ययादर्शः अहङ्कारो यदा- भासो येन चित्प्रतिबिम्बेन आभास्यत इति यदामासः स चित्प्रतिबिम्बः परमात्मैव न ततोऽन्योहङ्कारे अहमवभासगोचरः, तथा- सत्यहंब्रह्मेतिवाक्यार्थधीर्घटते अध्यस्तांशापोहमात्रेण विना नात्मनः कर्मलमित्यर्थः ॥ १०९ ॥ इत्येवं प्रतिपत्तिः स्यात् सदस्मीति च नान्यथा। तत्त्वमित्युपदेशोपि हाराभावादनर्थकः ॥ ११० ॥ श्रोतुः स्यादुपदेशश्चेत् अर्थवत्त्वं तथा भवेत् । अध्यक्षस्य न चेदिष्टं श्रोतृत्वं कस्य तद्ववेत् ॥ अध्यक्षस्य समीपे स्यात् बुद्धेरेवेति चेन्मतम् । न तत्कतोपकारोस्ति काष्ठाद्यदन कल्प्यते ॥११२</p>
+<p>अयमेव पक्ष आदरणीय इत्याह-इसेवमिति ॥ एवं सति चिदाभासाभ्युपगमे सति सदहमस्मि चकारादहं सदस्मीत्येवमाकारा त्रतिपत्तिः स्यात् नान्यथा आत्मन एव वा अहङ्कारस्येव वा प्रमातृत्वाभ्युपगमे इति यतोऽतोऽयमेव मार्गः अनिच्छद्भिरप्यादर- णीय इति योजना । एवमनभ्युपगमे न केवलं प्रतिपच्यनुपपत्तिः, अपि तु उपदेशस्याप्यनुपपत्तिरित्याह-तत्त्वमिति । त्वमर्थानु- वादद्वोरेण हि तदर्थभाव उपदेष्टव्यः तत्रानूद्यमानस्य चित्प्रतिवि- म्बस्याभावे तदर्थोंपदेशो निरालम्बनोऽनर्थकः स्यादित्येतदाह— द्वारामावादिति ॥ ११० ॥ ओतृत्वमध्यक्षादन्यत्र न सम्भवतीत्याह-अध्यक्षस्येति ॥ न कस्या- पीत्यथः ॥ १११ ॥</p>
+<p>यद्यध्यक्षस्य नापदेशः तथाऽपि न वैयर्थ्यामिति शङ्कते---- अध्यक्षस्येति ॥ तत्र बुद्धेः श्रोतृत्वं किमध्यक्षसन्निधिसत्तामात्रा- पेक्षं १ आहोस्वित्तत्ऌतोपकारापेक्षमिति १ विकल्प्याद्यं प्रत्याह—न तदि्ति । तत्कृतः सन्निहितान्यक्षरूत उपकारोऽतिशयो बुद्धेर्नास्त्येव बुद्धौ चेत्तत्वतः कश्चित् नन्वेवं परिणामिता। आभासेऽपि च को दोषः सति श्रुत्याद्यनुग्रहे ॥ आभासे परिणामश्चेत् न रज्ज्वादिनिभत्ववत् । सर्पादेश्व तथाऽवोचं आदर्शे च मुखत्ववत् ॥११४ यद्वत् काष्ठात् इन्धनादेः सन्निहितात् बुद्धावतिशयो न कल्प्यते तद्वदित्यर्थः ॥ ११२ ॥</p>
+<p>द्वितीयमुत्थाप्य दूषयति—ुबुद्धौ चेदिति ॥ एवं सति आभा- सानभ्युपगमे अध्यक्षस्य परिणामिता ननु निश्चितं प्रसज्येतेत्यर्थः । अतो ‘ रूपं रूपं प्रतिरूपो बभूव ' * ‘ एकधा बहुधा चैव टश्यते जलचन्द्रवत् ’† इत्यादिश्चतिस्मृत्यनुगृहीत आभासपक्षो निर्दुष्ट उपा- देय इत्यभिन्नेत्याह---आभासेंऽपि चेति । यद्वा----अस्तु परिणा- मिताSध्यक्षस्येति चेत् तर्ह्याभासेऽपि च प्रमाणसिद्धेऽम्युपगम्यमाने तव को देेाषो भविष्यतीत्याह---आभासेऽपीति ॥ ११३ ॥</p>
+<p>आभासपक्षे चिदात्मनः परिणामप्रसङ्गाभावं वक्तुं शङ्कामुत्थाप- यति---आभासे परिणामश्चेदिति ॥ नैवं आभासस्य मृषालो- पपत्तेरिति परिहारमाह—न रज्ज्वादीति । रज्ज्वज्ञानकल्पितस्य सर्पादे रज्जुनिभत्ववत् अनिदमात्मकस्य रजतादेरिदमात्मकत्ववच चि- दात्माज्ञानकल्पितस्य बुद्धचादेर्मृषेव चिन्निभत्वं चकारादभोक्तृस्वरू- पस्यात्मनो भोक्तृत्वाभासो मृषेवेति सूच्यते । यथैवं मृषात्वं तथा पूर्वमवोचं आदर्शे च मुखत्ववत मुखाकारत्ववदिति दृष्टान्तप्रण- येनेनेत्यर्थः । चकारान्मुखस्येवात्मनः अविकृतत्वमप्यवोचमित्यर्थः ॥</p>
+<p>*ब्रह, २-५-१९.</p>
+<p>विह्यविन्द. नात्माभासत्वसिद्धिश्चेत् आत्मनो ग्रहणात्पृथक् । मुखादेश्च पृथक्सिद्धिः इह त्वन्योन्यसंश्रयः॥११५ अध्यक्षस्य पृथक्तिद्वौ आभासस्य तदीयता । आभासस्य तदीयत्वे ह्यध्यक्षव्यतिरिक्तता ॥११६॥ नैवं स्वप्ने पृथक्तिहेः प्रत्ययस्य दृशेस्तथा ।</p>
+<p>अहंकतेरेवात्मत्वमिति मन्यमानः तस्य चिन्निभत्वमाक्षिपति---- नात्मेति ॥ आत्मनः केवलस्य प्रहणात् अवभासनात् पृथगेवा- त्मभासत्वस्य सिद्धिश्चेत् न भवेत् आभासावभासेनैवात्मभासो भवेत् तदा इह तु अस्मिन्मते अन्योन्यसंश्रय इति योजना । दृष्टा- न्तश्च विषम इत्याह—मुखादेरिति । दर्पणादिगताभासव्यतिरेकेण श्रीवास्थुत्वेन मुखस्य सदा सिद्धिरस्तीति न तत्रान्योन्यसापेक्षतेत्यर्थः॥</p>
+<p>अन्योन्याश्रयमेव स्पष्टयति-अध्यक्षस्येति ॥ तथाचाहमिति प्रतीयमानः अहंकृत्यात्मक एव चेतन आत्मेति युक्तमित्यभिप्रायः ॥</p>
+<p>अहंकृत्यात्मकस्यान्तःकरणस्य स्वप्ने दृश्यत्वेनेव व्यवस्थितत्वात् तदामासनिरपेक्ष एवात्मा तत्र सिद्ध इति नोक्तटष्टान्तासङ्गतिरिति आत्मनश्च स्वप्रावस्थायां तथा मुखतत्प्रतिबिम्बवत् पृथक् अन्योन्य- निरपेक्षतयैव सिद्धेरित्यर्थः । कुत एतदित्यपेक्षायामाह—रथादे- रिति । ‘न तत्र रथा न रथयोगा न पन्थानो भवन्ति ’* इत्यादिना स्वेन्ने रथादिदृत्र्यराहित्यस्य श्रूयमाणत्वात्प्रत्यस्येव रथा- द्याकारमापन्नस्य तत्र आत्मना स्वप्रकाशचैतन्येन ग्रहः तथाचात्माप्रत्य-</p>
+<p>*बह. ६-३-९ रथादेस्तत्र ज्ञून्यत्वात् प्रत्ययस्यात्मना यहः॥११७ अवगत्या हि संव्याप्तः प्रत्ययो विषयाकृतिः । जायते स यदाकारः स वाह्यो विषयो मतः ॥ कर्मोप्सिततमत्वात्सः तदान् कार्ये नियुज्यते । आकारो यत्र चार्प्यंत करणं तदिहोच्यते ॥ १९॥ यंसवल्रनविनिर्मुक्तः स्वप्रकाशतया भासमान एव स्वप्ने विषयाका- राकारितप्रत्ययसाक्षी सिद्ध इत्यर्थः ॥ ११७ ॥</p>
+<p>स्वमपर्योहोचनया चिदात्मनः प्रत्ययाद्विवेकं दर्शयित्वा जाग्रत्स्व- भावालोचनयाऽपि तमाह----अवगत्या हीत्यादिना ॥ विषयस्यारू- तिरिवाकृतिर्यस्य, अथ वा—विषयस्याकृतिरेवाकृतिर्यस्य स विषया- कतिरिति विग्रहः, आत्मचैतन्यव्याप्ते विषयाकारे प्रत्यये जायमाने तस्मिन्यो विषयाकारः स बाह्यो विषय इष्ट इत्यर्थः ॥ ११८ ॥</p>
+<p>किञ्च—स बाह्यो विषय ईप्सिततमत्वात् कर्तुः साध्यतयोदेश्य- लेनेष्टतमलात् कर्मे भवति तद्वान् तद्विपयेच्छावान् कार्ये नियुज्यते कुर्विति प्रेर्यते यत इत्यध्याहारः । आकारसमपेकस्य कर्मकारकतया विषयत्वमुक्ता प्रत्ययस्य करणत्वमाह--आकारो यत्रेति ॥ यत्र बुद्धिपरिणामे विषयेण आकारः अप्येत अप्येते तदिह विषया- भिव्यक्तौ करणमुच्यते तत्तद्वाह्येन्द्रियविशेषिता तत्तदर्थाकारा वु- दिवृत्तिः विषयप्रमितिं प्रतिं करणमित्यर्थः ॥ ११९ ॥</p>
+<p>विषयकरणे व्युत्पाद्य कर्तारं व्युत्पादयति---यदाभासेनेति ॥ यस्य चित्त्रतिबिम्बस्याभासेन संव्याप्तोऽहङ्कारः परिणमते स चिदाल्म- यदाभासेन संव्याप्तः संज्ञातेति निगदाते । त्रयमेतदिविच्यात्र यो जानाति स आत्मवित्॥ सम्यक्संशयमिथ्योक्ताः प्रत्यया व्यभिचारिणः । एकैवावगतिस्तेषु भेदस्तु प्रत्ययार्पितः ॥ १२१ ॥ आधिभेदाद्यथा भेदो मणेरवगतेस्तथा। अर्शुद्धिः परिणामश्च सर्वं प्रत्ययसंश्रयात्॥ १२२॥ प्रथनं याहणं सिद्धिः प्रत्ययानामिहान्यतः । प्रतिबिम्बो ज्ञातेति निगद्यते कथ्यते एवं साक्ष्यं निर्दिश्चय ततः साक्षिणं प्रथगुपलम्भयति---त्रयमिति । एतन्त्रयं ज्ञाता ज्ञानं ज्ञेयं चेति विविच्य असाधारण्येनावगम्य अत्र त्रये परस्परापेक्षास- द्धिके आगमापायिनि वर्तमानं स्वतःसिद्धं तदवधिभूतमनागमापायि साक्षिणं यो जानाति सम्यगवगच्छति स आत्मवित् त्वंपदल- क्ष्यप्रत्यगात्मविदिति योजना । तदुक्तं श्रीभागवते----</p>
+<p>एकमेकतराभावे यदा नोपलभामहे ।</p>
+<p>त्रितयं तत्र यो वेद स आत्मा स्वाश्रयाश्रयः॥ इति॥ १२०॥</p>
+<p>विवेकप्रकारमेव विशदयति-सम्यगिति ॥ १२१ ॥</p>
+<p>भेदुस्तु प्रत्ययार्पित इत्येतद्वष्टान्तेन स्पष्टयति-आधिभेदादिति॥ मणेः स्फटिकादेः प्रसयसंश्रयात् अहंकारप्रतिबिम्बरुताभाससंश्र- यात्रिमित्तादित्यर्थः ॥ १२२ ॥</p>
+<p>नन् त्राह्यग्रहणत्राहकातिरिक्तात्मसिद्धौ कि प्रमाणमुक्तमेतावता भवतीत्यपेक्षायां तदाह----प्रथनमिति ॥ प्रखयानां विषयाकाराणां आपरोक्ष्यात्तदेवोक्तं अनुमानं प्रदीपवत् ॥ १२३ ॥ किमन्यद्याहयेत्कश्चित् प्रमाणेन तु केन चित्। विनैव तु प्रमाणेन निवृत्त्याऽन्यस्य इोपतः ॥ शब्देनैव प्रमाणेन निवृत्तिश्वेदिहोच्यते । जाग्रत्स्वप्नावस्थानां मथनं स्फुरणं ग्रहणं उपादानं स्थितिर्श व्यवहारो वा सिद्धिः स्वरूपलामश्च इह व्यवहारभूमौ अन्यतः अन्यस्मात् आपरोक्ष्यात् अपरोक्षस्वभावाद्भवितुमर्हति । अचित्स्व- भावत्वात् अचित्स्वभावत्वं चागमापायित्वात्प्रदीपवदित्येतदेवानुमानमि- होक्तमित्यर्थः । विमताः प्रत्ययाः स्वविरुक्षणान्याधीनप्रथनग्रहण- सिद्धिकाः अचित्स्वभावत्वात्प्रदीपादिवदिति प्रयोगः । एवं सामान्यतो दृष्टानुमानेन ‘ अत्रायं पुरुषः स्वयंज्योतिः ’* ‘ आत्मैवास्य ज्योतिः’* ‘ तस्य भासा सर्वमिदं विभाति ’† इत्यादिश्रुतिप्रसिद्धस्वप्रकारो आत्मनि संभावनादर्शितेति द्रष्टव्यम् ॥ १२३ ॥</p>
+<p>एवमनुमानमात्मन्युपन्यस्य विधिमुखेन प्रमाणेनात्मसिद्धिरुक्ता, तत्र केचिन्निषेधमुखेनैव प्रमाणेनात्मसिद्धिः न विधिमुखेनापीति मन्यन्ते तन्मतनिराकरणाय विकल्पयति-कमन्यदिति ॥ प्रथमस्तुशब्द एवकारार्थः । द्वितीयस्तु वाशब्दार्थः । किं कश्चिद्वादी केन चित्प्रमाणेनैव देहादिभ्योऽन्यदात्मतत्वं आहयेत्? किं वा प्रमाणेन विनैवान्यस्य निवृत्त्या परिशेषत इति १ विकल्पार्थः ॥ १२४ ॥<sup id="fnref:p417-1"><a class="footnote-ref" href="#fn:p417-1">7</a></sup> अध्यक्षस्याप्रसंदित्वात् इत्रन्यतैव प्रसज्यते ॥ चेतनस्त्वं कथं देह इति चेन्नाप्रसिद्धितः । चेतनस्यान्यतः सिद्धौ एवं स्यादन्यहानतः॥ अध्यक्षः स्वयमस्त्येव चेतनस्यापरोक्षतः । तुल्य एवं प्रबोधस्स्यात् अन्यस्यासत्त्ववादिना ॥ अनात्मनि वृत्तिरेव चेदिहोच्यते इति संबन्धः l तदा अध्यक्षस्य अध्यक्षसंद्रावस्यान्यतोऽप्रसिद्धत्वात् परिशेषासिद्धेः शून्यतैवावशिष्येत नात्मेत्यर्थः ॥ १२५ ॥</p>
+<p>ननु चेतनाचेतनयोर्विरुद्धरूपत्वकथनेनान्यनिवृत्तिः राब्देन क्रि- यते तथाचाचेतनविरुद्धश्रेतनः परिशिष्यत इति न शून्यता- प्रसङ्ग इत्याद्यङ्कच परिहरति—चेतनस्त्वमिति ॥ अप्रसिद्धितो नैवमित्युक्तं साधयति--चेतनस्येति । अयमर्थः--सिद्धे हि ध- मिणि प्रतियोगिनि च अयमयं न भवतीति तादात्म्यनिषेधेन विरुद्धरूपत्वोपदेशः स्यात् न चाद्यापि चेतनपदार्थः पृथक्सिद्ध इत्येनेनैव तत्साघने अन्योन्याश्रयः स्यादिति ॥ १२६ ॥</p>
+<p>आत्मा नात्यन्तमप्रसिद्धः तस्य स्वतःसिद्धत्वादित्याशङ्कते---- अध्यक्ष इति ॥ चेतनस्य स्वतोऽपरोक्षत्वादित्बर्थः । दूषयति— तुल्य इति । एवं सति अन्यस्यासत्त्ववादिना शून्यवादिना तुल्यः समः प्रवोधः स्यात् यथा शून्यवादिनः प्रमाणं विना स्वतःसिद्धं शून्यमात्मेति न प्रबोधसिद्धिः तथाऽघ्यक्षस्यापि तवे- त्यर्थः ॥ १२७ ॥ अहमज्ञासिषं चेदं इति लोकस्मृतेरिह । करणं कर्म कर्ता च सिद्वास्त्वेकक्षणे किल ॥२८॥ प्रामाण्येऽपि स्मृतेइशैघ्रचात् यौगपद्यं विभाव्यते । क्रमेण ग्रहणं पूर्वं स्मृतेः पश्चात्तयैव च ॥ १२९॥</p>
+<p>इदानीं स्मृतिबलेन स्वतःसिद्धाध्यक्षसिद्धिं राङ्कते-अहमज्ञा- सिषमिति ॥ अहमिदमज्ञासिषमिति इह व्यवहारे लोकस्य युग- पत्स्मृतिदर्शनात् अननुभूते स्मृत्यभावात् करणकर्मकर्तारस्त्रयोप्येक- क्षणे प्राग्येन सिद्धाः सोस्त्यध्यक्षः स्वतःसिद्ध इति गम्यते । किले- त्यनभिमतत्वद्योतनात् पूर्वपक्षता द्योतितेत्वर्थः ॥ १२८ ॥ त्वेन प्रामाण्येऽपि न युगपत्रिततयसिद्धिगमकत्वं यतः पूर्वं ऋमेण कत्रोदीनां अहणमभूत् तथैव च पश्चात् उत्तरकालं स्मृतेः संभवः अतः शैघ्रचात् नैरन्तर्येणाविलम्बात् यौगपद्यं विभाव्यते स्वेषेवे- त्यक्षरार्थः । अर्थत्रयस्यैकस्मृत्यवभास्यत्वे निश्चिते सत्येवं स्यात् न तु तन्निश्चेतुं राक्यते यतोऽहमिदं जानामीति ऋमेण व्यपदि- श्यते अतो ग्राह्यस्फुरणस्य ग्राहकग्रहणाकारताऽसम्भवात् तत्काले तयोर्ने भानं सम्भवति । एवं याहकस्य प्रतीचः स्फुरणसमये त्राह्यस्य पराचो नास्ति स्फुरणं विरुद्धाकारद्वयस्यैकस्मिन्त्रमाण- ज्ञाने स्फुरणासम्भवात् तथा ज्ञानस्यापि विषयैकाकारत्वात् तत्स्फु- रणेन ज्ञातृस्फूर्तिरिति ऋमेणेव ज्ञात्रादिसिद्धिः प्रागुन्नेया तस्मा- दुत्पलपत्रशतभेदनयौगपद्याभिमानवत् युगपत्स्मृतिरित्यभिमानः शैघ्रच- निबन्धन इति भावः ॥ १२९ ॥ अज्ञासिषमिदं मां चेत्यपेक्षा जायते घ्रुवम् । विशेषोऽपेक्ष्यते यत्र तत्र नैवैककालता ॥ १३०॥ आत्मनो ग्रहणे चापि त्रयाणामिह संभवात् । आत्मन्यासक्तकर्तृत्वं न स्यात्करणकर्मणोः॥१३१</p>
+<p>स्मृतेयोंगपद्याभावे कारणान्तरमाह---अज्ञासिषमिति ॥ इद- मित्याकारो हि प्रत्यगपेक्षयोछिख्यते तथा मामिति परागपेक्षया धीर्जीयते । तथाच यत्र विशेषोऽन्यप्रतियोगिकोपेक्ष्यते तत्रैकका- लता यौगपद्यं नैव घटत इत्यर्थः ॥ १३० ॥</p>
+<p>स्मृतोर्विषयतः स्वरूपतश्च यौगपद्यासंभवातु कत्रोदिसिद्ध्येक्यानु- मापकत्वानुपपत्तिरित्युक्तं, संप्रति कत्रोदीनां युगपदनुभवसाधनाभा- वादापि न युगपत्तत्सिद्धिसंभावनेत्याह---आत्मन इति ॥ अयमर्थः---- यथा विषयस्य ग्रहणे कर्ता करणं कर्म चेति त्रितयमपेक्ष्यते एवं प्रत्येकं कर्त्रादिग्रहणेऽपि त्रितयमपेक्षणीयं तथाचात्मनः प्रमा तुः चकारात्प्रमेयस्य प्रमाणज्ञानस्य च ग्रहणेऽपि त्रयाणां कर्त्रा- दीनामिहापेक्षासंभवात् तत्तत्कत्रीदिस्फुरणमन्तरेण तत्तदर्थस्य तदनु- भूतत्वनियमासिद्धेः कर्त्राद्यनवस्था प्रसज्येतेत्यर्थः तैरेव कर्त्रा- दिभिः स्वस्वरूपसिद्धिसंभवात् किमित्यनवस्थेति शङ्कां वारयति- आत्मनीति । आत्मन्येकस्मिन्नेव स्वसिद्धावासक्तमुपक्षीणं यत्क- र्तृत्वं तदेव करणकर्मणोः सिद्धौ तन्नस्यादित्यर्थः । तथाच एक- सिमन्नवभासे कर्त्रादिभावेनान्वीयमानानां तद्वैवावभासान्तरसाधनत्वा- न्वयायोगात् न कर्त्रादित्रितयस्य युगपदनुभवसाधनसंभावनेति तद्- मिद्धिस्तटवस्थेत्यर्थः ॥ १३१ ॥ व्यासुमिष्टं च यत्कर्तुः क्रियया कर्म तत्स्मृतम् । अतो हि कर्तृतन्त्रत्वं तस्येष्टं नान्यतन्त्रता ॥ शब्दाद्वाऽनुमितेर्वाऽपि प्रमाणाद्वा ततोऽन्यतः । सिद्धिस्सर्वपदार्थानां स्यादज्ञं प्रति नान्यथा ॥ अध्यक्षस्यापि सिद्धिःस्यात् प्रमाणेन विनैव वा । विना स्वस्य प्रसिद्धिस्तु नाज्ञं प्रत्युपयुज्यते ॥ तस्यैवाज्ञत्वमिष्टं चेत् ज्ञानत्वेऽन्या मतिर्भवेत् ।</p>
+<p>कर्त्रोदीनां युगपत्सिद्धचभ्युपगमे व्याकरणविरोधोपि स्यादित्याह- व्याप्तुमिति ॥ कर्तुः क्रियया यद्वचाप्तुमिष्टतमं तत्कर्मे स्पृतम् । ‘कर्तुरीप्सिततमं कर्म ’ इति पाणिनिना स्मृतमित्यर्थः । हि यस्मा- देवमतः तस्य कर्मणः सकल्रकारकप्रयोक्तृस्वतन्त्रकर्तृतन्त्रत्वमिष्टं न तद्वचतिरिक्ताध्यक्षतन्त्रता उक्तन्यायेन तत्साधकासिद्धेरित्यर्थः ॥१२२॥</p>
+<p>तस्माद्विधिरूपेण प्रवृत्तादेव प्रमाणादभिमतवस्तुसिद्धिः नान्यानि- षेधमात्रावसानादिति निर्णीतमित्युपसंहरति—शब्दाद्वेति ॥ अन्यतः अन्यस्मात् प्रत्यक्षादेवेत्यर्थः ॥ १३३ ॥</p>
+<p>जडानां प्रवृत्तप्रमाणादेव सिद्धिरस्तु न स्वयं चेतनस्येत्याराङ्कचा- ह-अध्यक्षस्यापीति ॥ येयमध्यक्षस्य सिद्धिरज्ञस्य सा</p>
+<p>प्रमाणा- धीना न वेति विकल्प्य अन्त्ये स्वरूपप्रकाशमात्रस्य विना प्रमा- णेन सिद्धावांपे नान्यं प्रत्यध्यक्षता तस्य सिद्धचतीति दूषयनि- विना स्वस्येति ॥ १३४ ॥</p>
+<p>अध्यक्षस्वरूपमपि विकल्प्य प्रमाणाधीनसिद्धिकतां तस्य दर्श- यान्नद्यं पक्षमम्यनुजानाति-तस्यैवेति ॥ तस्यैव ज्ञानस्वरूपस्य अन्यस्यैवाज्ञतायां च तदिज्ञाने घ्रुवा भवेत् ॥ ज्ञातता स्वात्मलाभो वा सिद्धिस्स्यादन्यदेव वा। ज्ञातत्वेऽनन्तरोक्तौ त्वं पक्षौ संस्मर्तुमर्हसि ॥ सिद्धिस्स्यात्स्वात्मलाभश्चेत् यत्नस्तत्र निरर्थकः । सर्वछोकप्रसिद्धत्वात् स्वहेतुभ्यस्तु वस्तुनः ॥ ज्ञानज्ञेयादिवादेऽतः सिद्धिर्ज्ञातत्वमुच्यते । चेतनस्यैवाज्ञत्वमिष्टं चेत् तदा तस्य ज्ञानत्व चेतनत्वे अन्या प्रमाणजन्या मतिरपेक्षणीया भवेत् अन्यस्यैव अचेतनस्याहङ्कार- स्यैव अज्ञतायां तद्विज्ञाने अध्यक्षविज्ञाने च अन्या मतिर्ध्रुवा भवेदिति योजना । उभयथाऽपि विधिमुखप्रमाणाधीना अध्यक्षसि- दिरित्यर्थः ॥ १३९ ॥</p>
+<p>अध्यक्षस्य सिद्धस्वरूपत्वात् मानापेक्षा नास्तीत्याराङ्कच सिद्धि- शब्दार्थे एव तर्हि वक्तव्य इत्याह---- झाततेति ॥ किं ज्ञानं सि- द्धिः स्वरूपल्लामो वा स्यात् अन्यदेव वा उभयान्यप्रकारो वेति विकल्पार्थः । तत्राद्ये दोषमाह---ज्ञातत्वे इति । अनन्तरोक्तौ ‘तस्यैवाज्ञत्वमिष्टं चेत्’ इत्यादिना पूर्वश्ठोकोक्तौ पूर्वोक्तविकल्पदूष- णप्रसरात् नाद्यः कल्पः साधुरित्यर्थः ॥ १३६ ॥</p>
+<p>हितीयमनूदा दूषयति-सिद्धिः स्यादिति ॥ निरर्थकले हेतु- माह—सर्वछोकेति । वस्तुनः सर्वस्य स्वहेतुभ्यः स्वात्मलाभरूपा सिद्धिरिति सर्वल्लोकप्रसिद्धत्वात्तत्र प्रमातृप्रमाणप्रयासो व्यर्थः स्या- दित्यर्थः ॥ १३७ ॥</p>
+<p>तृतीयं पक्षमप्रसिद्धिपराहतं मत्वा वक्ष्यमाणपक्षविशेषज्ञापनार्थमु- अध्यक्षाध्यक्ष्ययोस्तिन्धिः ज्ञेयत्वं नात्मलाभता ॥ स्तीति यस्य वादः तस्मिन्वादे ज्ञातत्वमेव सिद्धिरुच्यते । अ- ध्यक्षाध्यक्ष्ययोस्तु पुनर्ज्ञेयत्वमेव सिद्धिर्न त्वात्मलाभतेत्यर्थः । अध्य- क्षस्यापीत्यादेः अपरा योजना---‘अहमज्ञासिषं चेदम् ’* इत्या- रम्य इयता सिद्धिर्नान्यथेति । प्रासङ्गिकमुपपादितमुपसंहृत्य अध्यक्षस्यापि वस्तु- त्वाविशेषात् प्रवृत्तप्रमाणादेव सिद्धिरिति प्रकृतमनुसरन्नाह—अध्य- क्षस्यापीति ॥ वाराब्दः कटाक्षे । अध्यक्षस्यापि द्रष्टुरपि प्रमा- णेन विनैव सिद्धिः स्याहेति योजना । नैव स्यादित्यर्थः । चेतन- त्वादध्यक्षस्य प्रमाणेन विना कथं न सिद्धिरित्यत आह---- विनेति ॥ प्रमाणेन विना स्वस्य वस्तुनः प्रसिद्धिस्तु ज्ञानं प्रमितिं प्रत्युपयुज्यते । ज्ञानस्यैव स्वरूपस्फुरणे प्रमाणानपेक्षा न ज्ञातुरघ्यक्षस्येत्यर्थः । कथमितिचेत्तत्र वक्तव्यं---अध्यक्ष एवाज्ञः सन् प्रमाणेन विनाऽर्थसिद्धिं साधयिष्यति किं वाऽन्योऽन्तःकरणा- दिरिति । तत्राद्यमनूद्य दूषयति—तस्यैवेति । चेतनस्य अध्य- क्षस्यैवेत्यर्थः । ज्ञानत्त्वेऽहमध्यक्ष इति ज्ञानवत्वेऽन्या मतिः प्रवृ- त्तप्रमाणजन्या मतिरपेक्षिता भवेदागन्तुकसिद्धेरन्यनिभित्तत्वादित्यर्थः । द्वितीयमनूद्य दूषयति—अन्यस्यैवेति ॥ तद्विज्ञान इति । तस्या- न्यस्य अन्तःकरणोदेरध्यक्षविषयविज्ञाने अन्या प्रमाणजन्या मतिः ध्रुवा भवेदिति योजना । उभयथाऽपि विधिमुखेन प्रवृत्तप्रमाणा- देवाध्यक्षसिद्धिरित्यर्थः । ज्ञाततेति । ज्ञातता ज्ञानवत्ता सिद्धिरिति पक्षे ‘तस्यैवाज्ञत्वमिष्टं चेत् ’ इति पूर्वेश्लोकोक्तविकल्पदूषणप्रसरण- मनिवारणं स्यादित्याह- ज्ञातत्वेऽनन्तरोक्ताविंति । यथाव्याख्यातौ स्वपक्षावित्यर्थः । अन्यत्समानम् ॥ १३८॥</p>
+<p>*96-76. स्पष्टत्वं कर्मकत्रीदेः सिद्धिता यदि कल्प्यते । स्पष्टताऽस्पष्टते स्यातां अन्यस्यैव न चात्मनः ॥ अद्रष्टुर्नेव चान्धस्य स्पष्टीभावो घटस्य तु । कर्त्रादेः स्पष्टतेष्टा चेत् द्रष्टृताऽध्यक्षकर्तृका ॥४०॥ अनुभूतेः किमन्यस्मिन् स्यात्तवापेक्षया वद ।</p>
+<p>ननु ज्ञातता आत्मलाभातिरिक्ताऽप्यस्ति स्पष्टता नाम सिद्धि- रतो नाम्रसिद्धं पक्षान्तरमिति भट्टमतमाराङ्कच परिहरति---------------------------------- त्वमिति ॥ स्पष्टत्वं प्राकटचं कर्मकत्रीदेः स्पष्टताऽस्पष्टते अपि अन्यस्यैव कत्रीदिविलक्षणस्य साक्षिणः चिदाभासजननेन स्यातां न त्वात्मनः कर्त्रादिस्वरूपस्य जडत्वादित्यर्थः ॥ १३९ ॥</p>
+<p>एतदेव व्यतिरेकप्रदर्शनेन स्पष्टयति-अद्रष्ट्ररिति ॥ अन्ध- स्य दर्शनवृत्तिरहितस्य ज्ञातुर्विषयीभूतस्य घटस्य यः स्पष्टीभावः स नैव ज्ञानविषयतातिरिक्तो भट्टमते संभवतीत्यर्थः । एवंसति भट्टमतानुसारिणा कत्रीदेः स्पष्टता प्राकटचरूपेष्टा चेत् तदा द्रष्ट्रता तद्विल्रक्षणाध्यक्षकर्तृकाऽवश्यमेष्टव्या । तस्मात् कर्मादेर्जडस्य स्पष्टतायाः प्रकाशापरपर्यायाया असंभवात् न स्पष्टतासिद्धिशब्दार्थः किंतु ज्ञानविषयतैवेति कत्रोद्गितचिदाभासनद्वारा तदघिष्ठानभूत- श्चिदात्मा विधिमुखेनैव प्रदीपादिदृष्टान्तानुमानादिना प्रमाणेनावग- न्तव्य इति भावः ॥ १४० ॥</p>
+<p>अत्र कर्त्रकर्मविहीन एवं प्रत्ययः स्वमहिम्रा भासत इति वदन्विज्ञानवादी बोद्धः प्रत्यवतिष्ठते-अनुभूतेरिति ॥ अनुभूतेः संवेदनस्य अन्यस्मिन्कत्रीदावपेक्षया तव किं फलं स्यात् तद्वद् in-52 अनूभवितरीष्टा स्यात् सोऽप्यनूभूतिरेव नः ॥ अभिन्नोपि हि बुद्धचात्मा विपर्यासितदर्शनैः । प्राह्यग्राहकसंवित्तिभेदवानिव लक्ष्यते ॥ १४२ ॥ भूतिर्येषां किया सैव कारकं सैव चोच्यते । सत्त्वं नाशित्वमस्याश्चेत् सकर्तृत्वं तथेष्यताम् ॥ न किंचित्पलं तस्याः स्वप्रकाशत्वादित्यर्थः । अनुभावितरि आश्र यभूते सैष्टव्या स्यात् तस्यास्तद्धीनत्वद्र्शीनादिति चेत् त्वं बूयाः ताईं सोपि अनुभविता नः अस्माकं मतेऽनू भूतिरेव न ततः पृथक् तत्सत्त्वे प्रमाणाभावादित्यर्थः ॥ १४१ ॥</p>
+<p>कथं तर्ह्यनुभूतिः अनुभविता अनुभाव्य इति भेददर्शनमित्यत आह—अभिन्नोपि हीति ॥ बुद्धचात्मा बुद्धिस्वभावः अभि- न्नोपि एकोपि विपयासितद्दीनैः आन्तिबुद्धिभिः पुरुषैः प्राह्य- ग्राहकसंवित्तिभेदवानिव लक्ष्यते प्रतीयते, संवित्तिशब्दो ग्रहणश- ब्दपर्यायः ॥ १४२ ॥</p>
+<p>बुद्धेः कारकत्वानङ्गीकाराच न कत्रीद्यपेक्षतेत्याह---भूतिरिति I येषां मते या भूतिः अनुभूतिः सैव क्रिया सैव कारकमुच्यते क्षणभङ्गुर त्विन विरम्यव्यापारायोगात् तेषां मते कस्तस्याः स्वव्यतिरिक्त अपेक्षणीयः स्यादित्यर्थः । प्रथममनुभूतेरन्यानपेक्षत्वं निराकरोहि सिद्धान्ती—सत्त्वमिति ॥ अनुभूतेरस्याः सत्त्वं स्वरूपसत्त्वं ना शित्वं क्षणभङ्गुरत्वमिष्टं चेत् तव तहि तथा सकर्तृत्वमपीष्यत अनुभवस्यात्रापि सद्रावादित्यर्थः ॥ १४३ ॥ न कश्चिचेष्यते धर्म इति चेत्पक्षहानता । नन्वस्तित्वादयो धर्मा नास्तित्वादिनिवृत्तयः । न भूतेस्तर्हि नाशित्वं स्वालक्षण्यं मतं हि ते१४४ स्वलक्षणावधिर्नाशो नाशोऽनाशनिवृत्तिता ।</p>
+<p>अथ सत्त्वादिरपि धर्मी नेप्यते इति मतं तदा क्षणिकत्वपक्ष- स्याप्यसिद्धिरित्याह----न कश्चिदिति ॥ ननु नास्मामिर्विज्ञानस्य क्षणिकत्वादयो धर्मा इष्यन्ते किंत्वक्षणिकत्वाद्यपोहरूप एव क्षणि- कत्वादिरिष्यते अतो नोक्तदोष इति शङ्कते---नन्विति । निरा- करोति-नेति । एवं चेत् तर्हि भूतेः अनुभूतेः नाशित्वं न सिद्ध्येत हि यस्मात् ते तव भूतेः स्वालक्षण्यं मतं स्वेनैव लक्ष्यते ज्ञायते इति स्वलक्षणं तस्य भावः स्वालक्षण्यं निर्विक- ल्पमात्रमिति यावत् । ततः सविकल्पत्वात् अक्षणिकत्वासत्त्वात् नाशित्वाज्ञत्वादिव्यावृत्तेः अनुभूतेश्च सविकल्पकज्ञानागोचरत्वान्न सत्त्वनाशवत्त्वादिधर्मसिद्धिरित्यर्थः ॥ १४४ ॥</p>
+<p>एतदेव स्फुटयति-स्वलक्षणेति ॥ अयमर्थः-कार्यं विन- श्यत् न निरवधि नञ्ज्यति इद्मत्र नास्ति इद्मिदानीं नास्ति नष्टमिति वा नाशो व्यवद्वियते यस्मात् तस्मात् किमप्यस्ति विनाशावधिभूतमविनश्यदनुत्पन्नं स्वतःसिद्धं चेत्यम्युपेयं तदेतदाह— स्वलक्षणावधिनींश इति । स्वरूपमेव लक्षणं प्रमाणं धर्मी वा यस्य स स्वल्रक्षणः सोऽवधिः सीमा यस्य विनाशस्य स तथेति विग्रहः । तथा च त्वन्मते आविर्भावतिरोभावयोरवधिभूतस्य स्थिरस्याभावान्न सत्त्वविनाशयोः सिद्धिरित्यर्थः । किश्च अपोह- अगोरसत्त्वं गोत्वं ते न तु तद्गोत्वलक्षणम् ॥११५ क्षणवाच्योपि योऽर्थः स्यात् सोप्यन्याभाव एव ते॥ भेदाभावेऽप्यभावस्य भेदो नामभिरिष्यते । नामभेदैरनेकत्वं एकस्य स्यात्कथं तव ॥ ४७॥ अपोहो यदि भिन्नानां वृत्तिस्तस्य कथं गवि। पक्षेऽन्योन्याश्रयश्च प्रसज्येतेत्याह---नाज्ञ इति । सिद्धे नाज्ञे तदिरोधिनोऽनाशस्य सिद्धिः तत्सिद्धौ तद्पोहरूपनाशसिद्धिरित्यर्थः। यत्तु सामान्यमनम्युपगच्छता बौद्वेन अगोव्यावृत्तिर्गालक्षणमित्यम्यु- पगम्यते तदनुपपन्नं अन्योन्याश्रयस्य तादवस्थ्यादित्यभिप्रत्याह---- अगोरिति । गोरन्यस्याश्वत्वादेः अगोपदाभिधेयस्य असत्त्वं निवृ- त्तिरभावो गोत्वमिति ते मतं तत्तु न गोत्वऌक्षणं सिद्ध्यति अ- श्वत्वस्यापि गोत्वव्यावृत्तिलक्षणतया परस्परोपक्षसिद्धित्वादित्यर्थः ॥</p>
+<p>अपोहवादे दोषान्तरमाह---क्षणवाच्योपीति ॥ अन्याभावः अक्षणिकाभावः क्षण इति ते प्रसज्यते अतः स्थिरोपि क्षणि- कताविरोधी त्वयाऽभ्युपगतः स्यादित्यर्थः ॥ १४६ ॥</p>
+<p>नन्वभावो नाम न सतो निवृत्तिरिष्यते येनातिष्रसङ्गः स्यात् किंतु निरुपाख्य एवान्यव्यावृत्त्यात्मना अभिलप्यत इति शङ्कते— भेदाभावेऽपीति ॥ अभावस्य स्वरूपतो भेदाभावेऽपि अगोत्वमश्वत्वं अनश्वत्वं गोत्वमित्यादिनामभिः स्वरूपमेद इप्यत इत्यर्थः । दूषयति---- नामभेदैरिति । एकस्य निःस्वभावस्याभावस्य नामभेदैः निर- र्थकसंंज्ञाभेदैः अनेकत्वं अनेकपदार्थासाधारणतया व्यावृत्त्यात्मत्वं तव कथं घटेतेत्यर्थः ॥ १४७ ॥ नाभावा भेदकाः सर्वे विशेषा वा कथञ्चन ॥४८॥ नामजात्यादयो यदत् संविदस्तेऽविशेषतः ॥१४९॥ प्रत्यक्षमनुमानं वा व्यवहारे यदिच्छसि । क्रियाकारकभेदैस्तत् अभ्युपेयं घ्रुवं भवेत् ॥१५०॥</p>
+<p>किंच भिन्नानां व्यावृत्तिरपोहः अभिन्नानां वा तत्राद्यमनूद्य दूषयति----अपोहो यदीति ॥ भेदप्रतियो।गेनामानन्त्यात् तदवग- ममन्तरेण तदपोहानवगमात् तस्यापोहस्य गवि वृत्तिः कथं सि- द्वेचेदिति रेाषः । तदसिद्धे च किंचिदभावस्य कचित्मुलभत्वात् व्यवहारानियमप्रसङ्ग इति भावः । द्वितीये देषमाह------------------------------------ इति । सर्वेऽप्यभावां अजत्वाश्वत्वाद्यपोहरूपा न भेदका न गोरि- तरेतरव्यावृत्तत्वबुद्धिजनकाः स्युः तथा विरोषा वा भावरूपाः खण्डमुण्डत्वाद्यो मेद्का न स्युः मेद्यमेद्कयोर्भेदासिद्वेरित्यर्थः ॥</p>
+<p>एवं चापोहवादे खण्डा गौः नीलमुत्पलमित्यादिविशिष्टव्यवहारा- सिद्धिः इयं गौः इत्याद्यसाधारणस्वरूपव्यवहारासिद्धिश्च स्यादित्य- भिन्नेत्यापोहनिराकरणमुपसंहरति—नामजासादय इसर्धेन ॥ ते तव मते संविदः अविश्वेषतो निर्विशेषत्वात् नामजात्यादयो यद्वन्न विशेषणं एवं गवादीनां अगवादिव्यावृत्तयः खण्डादयो वा न विशेषणमिति विशिष्टव्यवहारलोप एवेति जीवनमपि ते दुर्ल-<sup id="fnref:p428-1"><a class="footnote-ref" href="#fn:p428-1">8</a></sup> तस्मात्रीलं तथा पीतं घटादिर्वा विशेषणम् । संविदस्तदुपेयं स्यात् येन चाप्यनुभूयते ॥१५१॥ रूपादीनां यथाSन्यः स्यात् प्राह्यत्वाद्ग्राहकस्तथा । प्रत्ययस्तत्तथाऽन्यः स्यात् व्यञ्जकत्वात्प्रदीपवत् ॥ अध्यक्षस्य हहोः कीहकू संबन्धः संभविष्यति । अध्यक्ष्येण तु दृइयेन मुक्त्वान्यो द्रष्ट्रदृइयताम् ॥ अध्यक्षेण कृता दृष्टिः दृइयं व्याप्नोत्यथाऽपि वा। मित्याह---प्रयक्षमिति ॥ स्पष्टार्थः ॥ १५० ॥</p>
+<p>तथाच संवेदनातिरिक्तवेद्यवेदितृस्वरूपमनिच्छताऽपि अम्युपेयमिति बोेड्सतनिराकरणमुपसंहरति-तस्मादिति ॥ येन चाप्यनुभूयते सोपि ज्ञाताऽम्युपेयः स्यादित्यर्थः ॥ १९१॥</p>
+<p>संवित्साक्षिण्यनुमानं प्रमाणमाह---रूपादीनामिति ॥ यद्राह्यं तत्स्वान्यय्राह्यं यथा रूपादि याह्या च संविदिति बौद्धं</p>
+<p>प्रति प्रयोगो योज्यः । तथाऽवभासकः अवभास्यादन्योः व्यञ्जकत्वात् घटादेः प्रदीपवदिति अस्तिकान्प्रति प्रयोक्तव्यमित्यर्थः । यथा रूपादीनां प्राह्यत्वात् प्राहकोन्यः स्यात् तथा प्रत्ययस्य प्राह्य- त्वाड्राहकोन्यः स्यात् तथा आहकश्च आह्यादन्यः स्यात् व्यझक- त्वात्प्रदीपवदिति स्ठोकयोजना ॥ १५२ ॥</p>
+<p>कस्तर्हि प्रत्ययाध्यक्षयोः संबन्ध इत्यपेक्षायामाह-अध्यक्षस्येति ॥</p>
+<p>द्रष्ट्रदृश्यसंबन्धाभ्युपगमे बलादाभासोऽभ्युपगन्तव्य इति विकल्प- पति-अध्यक्ष्येणेति । अध्यक्ष्येण प्रत्ययेन दृशेरात्मनः कीदनसम्बन्धो नित्याध्यक्षकृतः कश्चित् उपकारो भवेडियाम् ॥ त चोक्तस्तन्निभत्वं प्राक् संव्याप्तिश्च घटादिषु । यथा लोकादिसंव्याप्तिः व्यञ्जकत्वाद्वियस्तथा ॥ आलोकस्थो घटो यददुद्वचारूढो भवेत्तथा । धीव्याप्तिः स्याद्धटारोहो घियो व्याप्तौ क्रमो भवेत्॥ भविष्यति पारमार्थिको वा अपारमार्थिको वेति विमर्शार्थः । तत्राद्यो टदोः परिणामादिविकारप्राप्तिप्रसंगात् सावयव इत्यभिप्रेत्य द्विती- यमङ्गीकरोति---निसाध्यक्षेति ॥ १९३--१९४ ॥</p>
+<p>कोसावुपकार इत्यपेक्षायामाह——स चोक्त इति ॥ स च नित्याध्यक्षकृतो बुद्धेरुपकारः तन्निभत्वं प्राक् पूर्वमेव मुखप्रतिबि- म्बद्दष्टान्तेनोक्त इत्यर्थः । उक्ताभासद्वाराऽऽत्मनो दृत्रयबाह्यविषयसं- बन्धं वक्तुं साभासाया बुद्धेः विषयव्याप्तिं सदृष्टान्तमाह- संव्या- प्तिश्चेति । यथा घटादिष्वाल्रोकादिसंव्याप्तिर्व्यअकत्वात् तथा घियो दृत्र्यघटादिव्याप्तिरित्यर्थः ॥ १९९ ॥</p>
+<p>उक्तमेव स्फुटयति---आल्लोकस्थ इति ॥ यद्वत् यथा आल्रोकनिविष्टो घट आल्रोकारूढो भवेत् तथा बुद्धिनिविष्टो बुद्धचारूढो भवेत् । आरूढ इत्युक्ते पुरुषाश्वयोरिवोपर्यधोभाव इति राङ्कां वारयति—धीव्याप्तिः स्यादिति । यद्येवं विष- यव्याप्तिमात्रमेव धियो विषयव्यञ्जकत्वं तर्ह्यात्मनो बुद्धेश्च को विशेष इत्याशङ्कच विशेषमाह-धियो व्याप्तौ ऋमो भवे- दिति ॥ १९६ ॥ पूर्वं स्यात्प्रत्ययव्याप्तिः ततोऽनुप्रह आत्मनः । कृत्स्नाध्यक्षस्य नो युक्तः कालाकाशादिवत्क्रमः॥ विषयग्रहणं यस्य कारणापेक्षया भवेत् । सत्येव याह्य होषे च परिणामी स चित्तवत् ॥१५८ अध्यक्षोऽहमिति ज्ञानं बुद्धेरेव विनिश्चयः।</p>
+<p>धियो विषयव्याप्तौ क्रमो भवेन्नात्मन इत्यर्थादुक्तं विरोषं विशदयति----पूर्वमिति ॥ धियो विषयव्याप्तिः पूर्वं प्रथममिव प्रथमं स्यात् ततो विपयाकारतायां सिद्धायामात्मनोऽनुग्रहः तदा- कारे प्रतिबिम्बभावः तद्वलाच विषयव्यञ्जकत्वमिति क्रमद्रपुलम- न्यशेषत्वं च धियः सिध्यति । न तथाऽऽत्मन इत्याह---क्वत्स्ना- ध्यक्षस्येति । प्रत्यर्थं परिणामभेदेन व्यञ्जकत्वात् बुद्धेरेव क्रमो युक्तः कृत्स्नाध्यक्षस्य सर्वविक्षेपास्पद्तया सर्वदा सर्वत्रानुगतप्रका- शरूपस्यापरिच्छिन्नस्य आत्मनो न युक्तः स क्रम इत्यर्थः। देशतः काल्लो वा क्रमाभावे दृष्टान्तः---कालाकाशादिवदिति ॥</p>
+<p>नन्वध्यक्षस्यापि भोग्यविषयावभासकत्वाद्धुद्धेरिव परिणामः प्राप्तो- तीत्याशङ्कचाह-विषयग्रहणमिति ॥ कारणापेक्षया कत्रांदि- कारकापेक्षया ग्राह्यरोषे स्वासंसृष्टविषयान्तरावरोषे च सति यस्य विषयग्रहणं भवेत् स परिणामी स्याचित्तवत् नैवमात्मनो विष- यावभासनं किंतु नित्यसिद्धप्रकाशस्वभावेन युगपत्स्वाध्यस्तसमस्ता- वभासनमित्यतो न तस्मिन्परिणामशङ्कावकाश इत्यर्थः ॥ १९८ ॥</p>
+<p>यद्यपि तस्योक्तरीत्या भोग्यविषयाकारपरिणामो नास्ति तथाऽ- पि ब्रह्मज्ञानाकारेण परिणामः स्यात् ब्रह्मणः स्वात्मत्वे सत्यपि नाध्यक्षस्याविशेषत्वात् न तस्यास्ति परो यतः ॥ कर्त्रा चेदहमित्येवं अनुभूयेत मुक्तता । सुखदुःखविनिर्माको नाहङ्कर्तरि युज्यते ॥ १६०॥ तदाकारावभासस्यागन्तुकज्ञानसापेक्षत्वादित्याराङ्कचाह — अध्यक्षोह- मिति ॥ तत्त्वमस्यादिवाक्यादृध्यक्षः परमात्मैवाहमिति यज्ज्ञानं जा- यते तन्नाध्यक्षस्य साक्षिणः परिणामः तस्याविशेषत्वात् स्वतः परतो वा निरवयवस्यासङ्गस्य विशेषासम्भवात् किन्तु बुद्धेरेव साभासाया विनिश्चयः अवस्थाविशेष इत्यक्षरार्थः । एतदुक्तं भ- वति—अनेकजन्मानुष्ठितयज्ञादिऌताटछदोषनिवृत्तिसंस्कारवत्याः सगु- णब्रह्मोपासनानिराकृतचाञ्चल्यायाः सांप्रतं विवेकवैराग्यशमादिगुण- संस्कृतायाः पदार्थद्वयपरिशोधनज्ञानाहितटढसंस्कारायाश्च बुद्धेः त- त्त्वमस्यादिवाक्यश्रवणसमनन्तरशोधितपदार्थगतकल्पितभेदांशतिरोधाने - नाखण्डाकारा काचिदवस्या जायते तस्यां प्रतिबिम्बितश्चिदात्मा ताट्टग्वृच्यविविक्ताकारेण अहमिति पराम्टर्येत अतो विविक्ताकार- मेवोपाध्यंशापोहेन स्वमेव रूपं ब्रह्मेति प्रतिपद्यत इति न तस्मिन् कोपि विरोष उपजायत इति चिदात्मनः परिणामाम्युपगमे परि- णामिनश्चित्तवत्स्वान्यवेद्यत्वनियमात् आत्मनोप्यन्यः साक्षी कल्प्येत तदन्पपन्नं अनवस्थानात् अप्रमाणकत्वाचेत्यभिप्रेत्याह----न तस्या- रित परो यत इति ॥ १९९ ॥</p>
+<p>यदाऽप्येवमन्तःकरणस्येव ज्ञानाकारपरिणामः तथाऽपि तस्य न ज्ञानफलभागिता किंत्वात्मन एवेत्यभिप्रेत्य अहङ्कर्तुः फलसंबन्धे दोषमाह-कत्री चेदिति ॥ कत्री विकारिणा चेत् अहं मुक्त इति मुक्तता अनुभूयेत तदा नाहङ्केतेति कर्तृत्वोपमर्दनेन सुखदुः- देहादावभिमानोत्थो दुःखीति प्रत्ययो ध्रुवम् । कुण्डलीप्रत्ययो यद्वत् प्रत्यगात्माभिमानिना ॥ बाध्यते प्रत्ययेनेह विवेकेनाविवेकवान् । विपर्यासेऽसदन्तं स्यात् प्रमाणस्याप्रमाणतः ॥ खविनिर्मोकः असंबन्धः तस्मिन्न युज्यते कर्तुः सुखदुःखादिमच्चानुभव- विरोधादित्यर्थः । कर्तुरपि क्रियया सह तदा विलीयमानत्वान्न तस्य फल्रसंबन्ध इति भावः ॥ १६० ॥</p>
+<p>आत्मन्यपि कथं फल्लसंबन्धः तस्य कूटस्थनित्यत्वादित्याराङ्कच तत्त्वज्ञानोद्यान्नान्तरीयकतया बाध्यमानाध्यस्तानात्मसम्भेदावभासस्य फल्लोपचारात् तस्य चात्मन्येवोपपत्तेरित्यभिप्रेत्याह—देहादाविति ॥ दुःखीत्युपल्रक्षणं सुखी रूशः स्थूलः कामी क्रोधीत्यादयः । कुण्ड- लस्य स्वसंबन्धित्वाभिमानकृते तत्संयोगवियोगयोः सुखदुःखे यद्व- दिति दृष्टान्तार्थः । एवं बाध्यस्याध्यस्तत्वमुक्त्वा तस्य बाधमाह---- प्रसगात्माभिमानिनेति । अविवेकवान् आभिमानिकः प्रत्ययो विवे- केन पर्यगात्माभिमानिना शुद्धत्वंपदार्थात्माभिमानिना प्रत्ययेन बा- ध्यत इत्यन्वयः । प्रत्यगात्माभिगामिनेति पाठान्तरं सुगमम् ॥ अत्र प्राग्वृद्धेनार्धेन सह गणनयेह वृद्धमर्धमेकीकृत्य ॥ १६१ ॥</p>
+<p>अविवेकवता विवेकी प्रत्ययः कस्मान्न बाध्यते विरोधस्य सम- त्वादित्यत आह—विपर्यास इति ॥ वैपरीत्वे प्रमाणस्याप्रमा- णतापातात्सर्वं असद्न्तं शून्यान्तं स्यात् । प्रामाणिकस्यार्थस्या- सत्त्वे प्रतिभासस्य निराल्यम्बनत्वापत्तौ निरवधिको बाध इति शू- न्यान्तताप्रसङ्ग इत्यर्थः अयमर्धोप्येकः ॥ १६२ ॥</p>
+<p>885 दाहच्छेदविनाशेषु दुःखित्वं नान्यथाऽऽत्मनः । नैव ह्यन्यस्य दाहारौं अन्यो दुःखी भवेत्कचित् ॥ अस्पर्शत्वाददेहत्वात् नाहं दाह्यो यतः सदा । तस्मान्मिथ्याभिमानोस्थं मृते पुत्रे मृतिर्यथा ॥ कुण्डल्यहमिति ह्येतत् बाध्येतैव विवेकिना । दुःखीति प्रत्ययस्तदत् केवलाहंधिया सह ॥ सिद्धे दुःखित्व इष्टं स्यात् तच्छक्तिश्छन्दसाऽऽत्मनः</p>
+<p>विवेकेनाविवेकबाधो भवतीति पूर्वमुक्तं प्रपञ्चयति-दाहच्छे- देति II दाहादि देहोपघातनिमित्तं हि दुःखमनुभूयते नान्यथा तच देहाभिमाननिबन्धनं अन्यथा सुषुप्तावपि प्रसङ्गात् । आत्मा च देहादेरन्य इति प्रमाणसिद्धं अतोन्यगतदाहादिनाऽन्यस्य दुः- खेऽतिप्रसङ्गाद्ध्यासनिबन्धनं दुःख्यहमस्मीति ज्ञानमित्यर्थः ॥१९९२॥</p>
+<p>आत्मनः स्वतो दाहादिसंबन्धाभावे प्रमाणमाह----अस्पर्शत्वा- दिति ॥ फल्लितं सदृष्टान्तमुपसंहरति—तस्मादिति ॥ १६४ ॥</p>
+<p>प्रागुक्तं दृष्टान्तं विवृण्वन् विवेकिप्रत्ययेनाविवेकी बाध्यत इत्यु- पपादितमुपसंहरति---कुण्डलीति ॥ केवले शुद्धे ब्रह्मण्येवाहंधीः केवल्लाहंधीः तयेति विग्रहः ॥ १६९ ॥</p>
+<p>नन्वदुःखिनो मोक्षोपदेशानुपपत्तेः आत्मनोपि दुःखिलमवगम्यते ततस्तात्सिद्धये शक्तिमत्त्वं गम्यते अतो नान्यगतेन निमित्तेनेव दुःखी किन्तु स्वतोपीति सुषुप्त्यादावपि शक्तिमच्वर्मनिवारितमिति चेत् तंत्राह—सिद्ध इति ॥ कस्यांचिद्प्यवस्थायां यद्यात्मनः मिथ्याभिमानतो दुःखी तेनार्थापादनक्षमः॥१६६॥ अस्पर्शोपि यथा स्पर्शं अचलश्वलनादि च । अविवेकात्तथा दुःखं मानसं चात्मनीक्षते ॥१६७॥ विवेकात्मधिया दुःखं नुद्यते चलनादिवत् । अविकेस्वभावेन मनो गच्छत्यनिच्छतः ॥ १६८॥ तदा नु दृइयते दुःखं नैश्वल्ये नैव तस्य तत् । केवल्रस्य दुःखित्वं प्रमाणसिद्धं स्यात् तथासति छन्द्सा इल्र्या तच्छक्तिः दुःखित्वराक्तिः कल्प्येत न सा कल्पयितुं शक्यते दुःखदर्शनस्यान्यथोपपत्तेरित्याह—मिश्येति । अत्र ह्यन्वयव्यति- रेको दर्शितौ । तेन मिथ्याभिमाननिबन्धनत्वेन अर्थापादनक्षमः दुः- खित्वानुभव इति योजना । अर्थोदनुपपच्या यत् दुःखित्वराक्ति- मत्त्वापादनं तस्य क्षमः समर्थोयमनुभव इत्यन्ययोपपत्तिरित्यर्थः । तथा- च यथादर्शनं दुःखशक्तिमत्त्वमपि मिथ्यैवेति भावः ॥ १६६ ॥</p>
+<p>तामेवान्यथोपपत्ति साधयति---अस्पर्शोपीति ॥ निरवयवस्य पूर्णस्यात्मनो यथा स्पर्शचलनादिदर्शनमविवेकादेव, आदिशब्दात् शयनोत्थानोपवेशनादि गृह्यते । चकारात्परिछिन्नत्वाभिमानः । तथा मानसं मनःकल्पितं च दुःखमविवेकादेवात्मनीक्षत इत्यर्थः ॥१६७॥</p>
+<p>अविवेकादेव दुःखदर्शनमात्मनीत्येतदन्वयव्यतिरेकाभ्यामुपपादयति-</p>
+<p>विवेकरूपया आत्मधियेत्यर्थः । यस्मात्स्थूल- विवेकेति देहविवेकात्मज्ञानेन चलनादि स्थूलदेहसंबन्धिमिथ्याध्यस्तमात्मनि नि- वर्त्यते । तथा सूक्ष्मदेहाविवेकनिमित्तं दुःखं ब्रह्मात्मज्ञानेन समूछं निवर्त्यत इत्यर्थः ॥ १६८ ॥ प्रत्यगात्मनि तस्मात्तत् दुःखं नैवोपपद्यते ॥ १ ६ ९॥ त्वंसतोस्तुल्यनीडत्वात् नीलाश्ववदिदं भवेत् ॥ निर्दुःखवाचिना योगात् त्वंशब्दस्य तदर्थता । प्रत्यगात्माभिधानेन तच्छब्दस्य युतेस्तथा ॥१७१ दशमस्त्वमसीत्येवं वाक्यं स्यात्प्रत्यगात्मनि ॥</p>
+<p>अनिच्छतोप्यविवेकस्वभावात् मनश्चछतीति निमित्तमुक्तुा नैमि- त्तिकमाह—तदेति ॥ नैश्चच्ये सति तस्यात्मनः तहुःखं नैवेत्य- न्वयः । उपसंहरति--प्रसगात्मनि तस्मादिति ॥ १६९ ॥</p>
+<p>एवं युक्तितः प्रत्यगात्मनो निर्दुःखस्वाभाव्ये सिद्धे वाक्यादेव ब्रह्मास्मीत्यपरोक्षज्ञानं भवतीत्याह---त्वंसतोरिति सार्धेन ॥ इदं वाक्यमखण्डार्थनिष्ठं भवेत् त्वंसतोः त्वंसत्पदयोस्तुल्यनीडलात् एका- र्थवृत्तित्वात् नीलाश्वपदवदित्यक्षरार्थः । नीलोऽश्व इति पदयोर्थ- द्यपि गुणगुणिरूपेण संस्पृष्टार्थविषयत्वं तथाऽप्येकद्रव्यपर्यवसायित्वेन सामानाधिकरण्ये दृष्टान्त इति द्रष्टव्यम् ॥ १७० ॥</p>
+<p>कथं पद्योरेकार्थनिष्ठत्वं? तद्दर्शयति---निर्दुःखेति ॥ निर्दुःखवा- चिना सच्छब्देन योगात् सामानाधिकरण्यात् त्वंशब्दस्य तद- र्थता सच्छब्दार्थता। तथा मखगात्माभिधानेन त्वंशब्देन तच्छ- व्दस्य सच्छब्दस्य युतेः योगात् सामानाधिकरण्यात् अपरोक्षात्मता सिध्यतीत्यर्थः ॥ १७१ ॥</p>
+<p>वाक्यमप्यपरोक्षवस्तुप्रतिपादकमित्यत्र दृष्टान्तमाह---द्वामस्त्वम- सीति ॥ स्पष्टम् ॥ १७२ ॥ स्वाथस्य ह्यप्रहाणेन विशिष्टार्थसमर्पकौ । प्रत्यगात्मावगत्यन्तौ नान्योर्थोऽर्थादिरोध्यतः ॥</p>
+<p>ननु तत्त्वंपद्योरेकार्थनिष्ठत्वे पर्थायत्वापत्तौ सहप्रयोगोऽनुपपन्न इति चेत् नास्ति पर्यायत्वं प्रवृत्तिनिमित्तभेदादित्यभिष्ठेत्याह--- स्वार्थ-</p>
+<p>प्रत्यक्षत्नपरोक्षत्वल्रक्षणस्वार्थस्य स्ववाच्यार्थस्य</p>
+<p>हीति स्य अप्रहाणेनेव अपरित्यागेनेव त्वंसछब्दो विशिष्टार्थसमर्पको अतो वाच्यमेदान्न पर्यायतेत्यर्थः । एवं तर्हि अखण्डार्थत्वं न स्यादित्याश- ङ्कचाह----प्रसगात्मेति । प्रत्यगात्मनः शुद्धसाक्षिणः अवगतिः तत्त्वा- वगतिः अन्तोऽवसानं ययोस्तौ तथा श्रूयमाणं पद्योः सामाना- धिकरण्यं मिथोविरुद्धवाच्यार्थसंसर्गे अन्यतरविशिष्टेऽन्यतेरे वा पर्यवसा- नमगच्छत् कल्पितभेदपरामर्रोन लक्षणया विगतपरोक्षत्वापरोक्षत्वाद्यंरो स्वरूपमात्रे सोयं देवदत्त इतिवत् अखण्डे पर्यवस्यतीति</p>
+<p>प्रत्य- गात्मावगत्यन्तौ तत्त्वंशब्दावुक्तावित्यर्थः । ननु तत्त्वंपद्योः सामा- नाधिकरण्यं अंशांशित्वादिविषयतयाऽप्युपपत्स्यते किमित्यखण्डार्थताप- क्षपात इत्यत आह---नान्योर्थ इति । अतः अस्मात् उक्ता- दखण्डार्थादेकरसात् विरोधी अन्योर्थों न वेदान्तेषु प्रतिपाद्यत इत्यर्थः । तदिदं विवक्षितं तत्त्वमर्थयोः सुवर्णेकुण्डल्रमितिवत् न कार्यकार- णभावेन संसर्गः संभवति । ‘ अन्यत्रास्मात्कताकृतात् ’* इति श्रुति- विरोधात् । नापि भूम्यूषरादिवदंशांशिभावेन ‘निष्कलं निष्कि- यम् ’† इत्यादिकूटस्थैकरसप्रतिपादकश्रुतिविरोधात् । नापि गुणगुणि- भावेन नील्रमुत्पलमितिवत् निर्गुणत्वश्चतिविरोधात् । नापि जातिव्य- क्तिविशिष्ठस्वरूपादिप्रकारेण संसर्गः । ‘एकमेवाहितीयम् ’! असङ्गो ह्ययं पुरुषः ’§ इत्यादिश्चृतिविरोधात् । तस्माद्विशिष्टसंसर्गविरोधिवस्तुमा-</p>
+<p>₩कठ. २-१४. †श्वे. ६-१९.</p>
+<p>101. 4-2. Sat. 4-2. नवबुद्धचपहाराद्धि स्वात्मानं दशपूरणम् । अपरयन् ज्ञातुमेवेच्छेत् स्वमात्मांनं जनस्तथा ॥ अविद्याबद्धचक्षुष्ट्वात् कामापद्यतधीस्तदा । विविक्तं दृशिमात्मानं नेक्षते दशमं यथा ॥ त्रनिष्ठत्वं वाक्यस्याखण्डार्थत्वमिह विवक्षितम् । तथा च विमतं अख- ण्डार्थानिष्ठं उपाधिपरामर्शमन्तरेण अविभाव्यमानभेदवस्तुनिष्ठत्वात् सोयं देवदत्तः खं छिद्रमित्यादिवाक्यवदिति ॥ १७२ ॥</p>
+<p>नन्वेवमखण्डार्थनिष्ठत्वेऽपि वाक्यस्य न तावन्मात्रे पर्यवसानं युक्तं बोधमात्रात्फलासिद्धिर्यत्नान्तरमेष्टव्यमिति क्रियापर्यवसायिता कस्मान कल्प्यत इत्याशङ्कच मुमुक्षोर्जिज्ञासितमर्थं विहायार्थान्तरपरत्वकल्पने अबुभुत्सितार्थपरत्वेन वाक्यस्याप्रामाण्यप्रसङ्गात् मैवमित्यभिप्रेत्य ज्ञा- नमात्रादेव फलसिद्धि दृष्टान्तेने।पपादयति नवबुद्धीसादिना ॥ नवैव वयमिति बुद्धचा भ्रमरूपया अपहारात् तिरोहितत्वात् तिरो- धानमात्रनिवृत्तिफल्रतया द्रात्वसंख्यायाः पूरणं स्वात्मानमपत्र्यन् ज्ञातुमेवेच्छेत् न तु किंचित्कर्तुमित्यर्थः । यथाऽयं दृष्टान्तस्तथा जनो मुमुक्षुरपि स्वमात्मानं केनापि हेतुना विस्मृतं ज्ञातुमेवेच्छति अमनिवृत्तिफल्लोयेव अतः क्रियापरत्वकल्पना नावकारां लभत इत्यर्थः ॥ १७४ ॥</p>
+<p>प्रकृते स्वात्मनः केनापहारः कृत इत्यपेक्षायां दार्ष्टान्तिकं विवृ- माछादितं चक्षुविवेकद्रीनं यस्य स जीवः तथा तस्य भावस्तत्त्वं तस्मादिति विग्रहः । आवरणमुक्ता विक्षेपमाह---कामापद्वतधी- दशमस्त्वमसीत्येवं तत्त्वमस्यादिवाक्यतः । स्वमात्मानं विजानाति कृत्सान्तःकरणेक्षणम्॥ इदं पूर्वमिदं पश्चात् पदं वाक्यं भवेदिति । नियमो नैव वेदेऽस्ति पदसाङ्गल्यमर्थतः । रिति । बहिर्विक्षिप्तचित्त इत्यर्थः । सद्ा सर्वदा दृश्यसङ्घा- ताद्विविक्तमेव परमार्थं हगात्मतत्त्वं नेक्षेते न पद्भयति यथा नव- स्वेव विक्षिप्तचित्तो दशमं नवभ्यो वस्तुतो विविक्तं नेक्षते तथेत्यर्थः ॥</p>
+<p>कथं तर्ह्यात्मानं जानातीत्यपेक्षायां शास्त्राचार्योपदेशान्निमित्तमा. त्रात् जानातीति सदृष्टान्तमाह--द्शायस्त्वमसीत्येवमिति ॥ कुत्स्ना- न्तःकरणेक्षणं अहङ्कर्तुरपि विविक्तं तत्साक्षिणमित्यर्थः ॥ १७६॥</p>
+<p>यच्छब्दयोगः प्राथम्यं इत्यायुद्देशलक्षणम् ।</p>
+<p>तच्छब्द पवकारश्च स्यादुपादेयलक्षणम् ॥</p>
+<p>इति न्यायेन प्रथमनिर्दिष्टमुहेश्यं चरमनिद्धिमुपदियीमति नि- यमो वक्तव्यः स इह नोपपद्यते यतस्तत्त्वमित्यत्र तदर्थस्य प्रा- थम्यं श्रूयते अहं ब्रह्मास्मीत्यत्र त्वमर्थस्य एवं तत्रतत्रान्यथाश्रू- यमाणत्वात् कथमिहोद्देर्यविधेयनियम इत्याराङ्कच वेद्पदानामर्थव- शादेव सम्बन्धो न पाठवशात् आहर पात्रं पात्रमाहरेतिवत् अर्थ- नियमं विवक्षन्नाह—इदं पूर्वमिति ॥ पाठस्यानियमेऽपि प्रसिद्धमुद्दि- श्यानूचाप्रसिद्धो बाघ्यत इति न्यायात् इदं प्रसिद्धार्थकं त्वमह- मादिपदं पूर्वे इदमप्रसिद्धार्थकं ब्रह्मसदादिपदं पश्चादित्येवं पदं विन्यस्तं वाक्यं भवेदित्यन्वयव्यतिरेकाभ्यामवधार्य ततो वाक्यार्थ- नेषिनं त्ममर्थस्य तदर्थात्मत्वप्रतिपत्तिरूपं भवेदित्यर्थः ॥१७७॥ अन्वयव्यतिरेकाभ्यां ततो वाक्यार्थबोधनम्॥१७७ वाक्ये हि श्रूयमाणानां पदानामर्थसंस्मृतिः॥१७८ यदा नित्येषु वाक्येषु पदार्थस्तु विविच्यते । वाक्यार्थज्ञानसंकान्त्यै तदा प्रश्नो न युज्यते ॥ अन्वयव्यतिरेकोक्तिः पदार्थस्मरणाय तु । स्मृत्यभावे न वाक्यार्थों ज्ञातुं शक्यो हि केन चित्॥ तत्त्वमस्यादिवाक्येषु त्वंपदार्थाविवेकतः । व्यज्यते नैव वाक्यार्थो नित्यमुक्तोऽहमित्यतः ॥</p>
+<p>उक्तेऽर्थे हेतुमाह-वाक्ये हीति ॥ स्पष्टम् ॥ १७८ ॥</p>
+<p>आचार्येण ब्रह्मासीत्युपदिष्टः खलु शिष्यः कथमहं ब्रह्म स्यामिति प्टच्छति, तदन्यथाऽनुपपत्त्या वाक्यं साक्षाद्वोधजननसमर्थं न भवतीति गम्यते इत्याशङ्कचाह----यदा निसेष्विति ॥ निसेषु अर्थाव्यभि- चारिष्वित्यर्थः ॥ १७९ ॥</p>
+<p>पदार्थतत्त्वानभिज्ञस्येव प्रश्नो घटत इत्युक्तं स्पष्टयति----अन्व- येति ॥ अन्वयव्यतिरेकोक्तिशब्देन अवान्तरवाक्यैः तदनुकूल्रेश्च तर्कैः आत्मानात्मविवेचनमुच्यते । पदार्थस्मृतिः पदोपस्थापितवाक्यार्थ- ज्ञानकारणमित्यत्र लोकप्रसिद्धिमाह—स्मृसभाव इति ॥ १८० ॥</p>
+<p>तत्रापि त्वंपदार्थविवेके अतीव प्रयतः कार्य इत्यभिप्रेत्याह---- तत्त्वमस्यादीति त्रिभिः श्लोकैः ॥ १८१ ॥</p>
+<p>विचारप्रयोजनं द्रढयति—अन्वयव्यतिरेकोक्तिरिति ॥ अत इति पूर्वश्ळोकगतं पदमस्मिन्योज्यम्, तद्विवेकाय त्वंपदार्थविवेका- अन्वयव्यतिरेकोक्तिः ताहिवेकाय नान्यथा । त्वंपदार्थविवेके हि.पाणावपितबिल्ववत् ॥ १८२॥ वाक्यार्थो व्यज्यते चैवं केवलोऽहंपदार्थतः । दुःखीत्येतदपोहेन प्रत्यगात्मविनिश्चयात् ॥१८३॥ तत्रैवं सम्भवत्यर्थे श्रुतहानाश्रुतार्थधीः । नैव कल्पयितुं युक्ता पदवाक्यार्थकोविदैः ॥१८४॥ प्रत्यक्षादीनि बाधेरन् कृष्णलादिषु पाकवत् । येत्यर्थः । पदार्थविवेकफलं स्पष्टयति—त्वंपदार्थविवेके हीति । के- वल्तः भेदसंसर्गज्ञून्यो वाक्यार्थ इत्यन्वयः । तत्र : हेतुमाह-अहं- पदार्थतो दुःखीसेतव्पोहेनेति । अहमिति प्रतीयमानात् पदार्थात् दुःखीत्येतस्येदमंशस्यापोहेन प्रत्यगात्मनः साक्षिणो विशेषेण निश्च- यादित्यर्थः ॥ १८२-१८२ ॥</p>
+<p>एवमुक्तेन न्यायेन वाक्यादेवापरोक्षाखण्डब्रह्मात्मज्ञानमुपपाचेदानीं पूर्ववादिकल्पनाया निर्मूऌतामाइ—तेत्रैवमिति ॥ स्पष्टम् ॥१८४॥</p>
+<p>यथाव्याख्यानं वाक्यस्य यथाश्रुतार्थे संभवति सति श्रुतहा- न्यादिकल्पनमनवकाशमित्युक्तमयुक्तं प्रत्यक्षादिविरुद्धेऽर्थे वाक्यस्य बाध- दर्शनादिति पूर्ववादी दृष्टान्तेन राङ्कते---प्रसंसादीनीति ॥ यथा<sup id="fnref:p441-1"><a class="footnote-ref" href="#fn:p441-1">9</a></sup> अक्षजादिनिभैरेतैः कथं स्याहाक्यबाधनम् ॥१ ८५॥ दुःख्यस्मीति सति ज्ञाने निर्दुःखीति न जायते । प्रत्यक्षादिनिभत्वेऽपि वाक्यान्न व्यभिचारतः॥१८६ स्वन्ने दुःख्यहमध्यासं दाहच्छेदादिहेतुतः । तत्कालुभाविभिर्वाक्यैः न बाघः क्रियते यदि॥ १८७ ब्रह्मत्वे पूर्णत्वादर्शनात् । अतः प्रसङ्घानेनात्मसंस्कारार्थता वाक्य- स्येति चेत् तत्रोत्तरमाह-अक्षजादीति । भवेदेवं यदि कर्तृ- त्वादिप्रतिभासस्य प्रत्यक्षप्रमाणता स्यात्; नैतद्स्ति, अध्यस्ताहङ्का- राद्युपरागमन्तरेण स्वत आत्मनि दुःखित्वादिधर्मसंबन्धस्य निराक्त- तत्वात् । अतः प्रत्यक्षाद्याभांसेरेतैः प्रमाणभूतवाक्यबाधनं कथं स्यात् नैव स्यादित्यर्थः । ‘ प्रयाजे रूष्णलं जुहोति ’ इतिवत्</p>
+<p>ब्रह्म- ज्ञाने संस्कृतस्यात्मनः अन्यत्र विनियोगाद्रीनादिह न संस्का- रार्थत्वं वाक्यस्योपपद्यते । सद्यो ब्रह्मत्वादर्शनं तु पदार्थमतिदाढर्चा- भावादित्युक्तमेवेति भावः ॥ १८५ ॥</p>
+<p>विरोधितालक्षणामामाण्याभावेऽपि स्यादनुत्पत्तिलक्षणमप्रा-</p>
+<p>नन्वेवं माण्यं वाक्यस्येति पूर्ववादी राङ्कते—दुःख्यस्मीति सतीति ॥ दुः खित्वादिभानस्योक्तरीत्या प्रत्यक्षाद्याभासत्वेऽपि दुःख्यस्मीति विरो- धिंगन्धिनि ज्ञाने सति वाक्यान्निर्दुःखीति विज्ञानं न जायत इति योजना । पूर्वसिद्धतया प्रत्यक्षस्यासआतविरोधित्वेन प्रावल्यमस्ती- त्यभित्रायः । दूषयति—न व्यभिचारत इति ॥ १८६ ॥ तमेव व्यभिचारमाह---स्वग्न इति ॥ स्वप्ने दाहच्छेदादिहेतुतो निमित्तात् अहं दुःख्यासं, तदाऽऽप्तेापदेशान्निर्दुःखोऽभूवमित्यनुभवसिद्ध- समाप्तेस्तर्हि दुःखस्य प्राक तद्वाध इष्यताम् । न हि दुःखस्य सन्तानो भ्रान्तेर्वा दृइयते कचित् ॥ प्रत्यगात्मन आत्मत्वं दुःख्यस्मीत्यस्य बाधया । दशमं नवमस्येव वेद चेदविरुद्धता ॥ १८९ ॥ नित्यमुक्तत्वविज्ञानं वाक्याद्रवति नान्यतः । वाक्यार्थस्यापि विज्ञानं पदार्थस्मृतिपूर्वकम् ॥ अन्वयव्यतिरेकाभ्यां पदार्थः स्मर्यते घुवम् । त्वात् नात्मधर्मो दुःखित्वादीत्यर्थः । तत्र पराभिनिवेशमनुवदति--- तत्काल्ठेति ॥ १८७ ॥ समाप्तेरूव्वं तद्वाधो दुःखवाध इप्यते एवं माक् च पूर्वमपि दुःखं नाभूदिति तद्वाध इप्यतां मध्ये दृश्यमानस्य शुक्तिरूप्यव- न्मिथ्यात्वाव्यीभचारादित्यर्थः । कुतो बाध इप्यत इत्यत्र हेतु- त्तदुःखित्वादेरात्मनि सति व्यभिचारात् आगन्तुकस्य च अविका- रिण्यात्मन्यनुपपत्तेः आरोपितत्वसिद्धौ प्रमाणज्ञानं शुक्तितत्त्वज्ञान- मिव रजतादिबाधनेन दुःखित्वादिबाधनं कुर्वदेव वाक्यादुदेतीति न वाक्यस्यासामर्थ्यशङ्कावकाश इति तात्पर्यार्थः ॥ १८८ ॥</p>
+<p>इतश्च वाक्यं न प्रत्यक्षाहुर्बछमित्याह-प्रत्यगात्मन इति ॥ स्पष्टार्थः ॥ १८९ ॥</p>
+<p>विस्तरेणोक्तं न्यायार्थं संक्षिप्याह श्ठोकचतुष्टयेन—नित्यमुक्त- त्वेत्यादिना ॥ १९०-१९१ ॥ एवं निर्दुःखमात्मानं अक्रियं प्रतिपद्यते ॥१९१॥ सदेवेत्यादिवाक्येभ्यः प्रमा स्फुटतरा भवेत् । दशमस्त्वमसीत्यस्माद्यथैवं प्रत्यगात्मनि ॥१९.२॥ प्रबोधेन यथा स्वाप्नं सर्वदुःखं निवर्तते । प्रत्यगात्मधिया तहत् दुःखित्वं सर्वदाऽऽत्मनः ॥ कृष्णलादौ प्रमाऽजन्म तदन्यार्थाऽमृदुत्वतः । तत्त्वमस्यादिवाक्येषु न त्वेवमविरोधतः ॥१९४॥ वाक्ये तत्त्वमसीत्यस्मिन् ज्ञातार्थं तदसिहयम् ।</p>
+<p>प्रमा स्फुटतरा अपरोक्षा । निगद्व्याख्याताः श्लोकाः ॥१९२ --- 1993 11</p>
+<p>पुरोक्तरुष्णलदिपाकदृष्टान्तवैषम्यं स्फुटयति--कृष्णलादाविति॥ प्रमाया अजन्म यत्ऋष्णलादौ तद्युज्यते यतस्तत्र अन्यार्था प्रभा अदृष्टार्था न पाकार्था अमृदुत्वतः अमृदुत्वात् रुप्णला- नामिति योजना । ऋष्णलपाके पुरुषस्यानैश्वर्यादराक्यार्थे च नि- योगानुप्रपत्तेरित्यर्थः ॥ १९४ ॥</p>
+<p>प्रकृते न तथाविधो विरोधोस्तीत्याह---तत्त्वमिति ॥</p>
+<p>तत्त्वमस्यादिवाक्येषु त्वंपदार्थाविवेकतः ।</p>
+<p>व्यज्यते नैव वाक्यार्थः नित्यमुक्तोहमित्यतः ॥*</p>
+<p>इत्युक्तं प्रपञ्चयन् त्वंपदार्थविवेचने यत्नाधिक्यं सूचयति---- वाक्ये तत्त्वमिति ॥ पदत्रयात्मके अस्मिन्वाक्ये तत्पदमसिपदं चेति</p>
+<p>*96-969, त्वमर्थं सत्यसाहाय्यात् वाक्यं नोत्पादयेत्प्रमाम् ॥ तत्वमोस्तुल्यनीडार्थमसीत्येतत्पदं भवेत् ॥१९६॥ तच्छव्दः प्रत्यगात्मार्थः तच्छव्दार्थस्त्वमस्तथा । दुःखित्वात्प्रत्यगात्मत्वं वारयेतामुभावपि ॥१९७॥ एवं च नेतिनेत्यर्थं गमयेतां परस्परम् ॥ १९८ ॥ एवं तत्त्वमसीत्यस्य गम्यमाने फले कथम् । द्रयं ज्ञानार्थं प्रसिद्धार्थं त्वमर्थे त्वंपदार्थे सति अविज्ञाते असा- हाय्यात् साहाय्यशून्यत्वात् सहकारिविरहाद्वाक्यमेतत् प्रमां नोत्प- द्येत् अपरोक्षनिश्चयरूपामित्यर्थः ॥ १९५ ॥</p>
+<p>असिपदस्योपयोगमाह-तत्त्वमोरिति ॥ तुल्यनीडार्थं कुरु चिन्त- येत्यादिक्रियाकांक्षानिवारणेन सामानाधिकरण्यसिद्धचैक्यालम्बनत्वस्पष्टी- करणार्थं अस्यस्भीत्यादिषदमुपयुज्यत इत्यर्थः ॥ १९६ ॥</p>
+<p>निराकांक्षे सामानाधिकरण्ये सति को ऌाभ इत्यंपेक्षायामाह— तच्छब्द इति ॥ अत्यगात्मा अर्थो यस्य स प्रत्यगात्मार्थः तच्छब्दः स्यात् त्वंपदेन सामानाधिकरण्यादिति योज्यम् । तथा त्वमः त्वंपदस्य तच्छब्दार्थः अर्थो भवेत् । तत्पदेन सामानाधि- करण्यादिति योजना । तदा वा को लाभ इति तमाह--दुःखित्वेति । उभावपि शब्दो त्वमर्थस्य दुःखित्वांशं तदर्थस्य अनात्मत्वं परोक्षत्वांशं च वार्रेयेतामित्यर्थः ॥ १९७॥</p>
+<p>एवं वाक्यार्थवर्णने आद्वितीयत्वपरश्रुत्या विरोधः सिद्धचतीत्यमि मेस्रोपसंहरति---- एवं चेति ॥ नेतिनेतिवाक्यसिद्धमर्थमित्यर्थः ॥१९८ अप्रमाणत्वमस्योक्ता कियापेक्षत्वमुच्यते ॥ १९॥ तस्मादाद्यन्तमध्येषु कुर्वित्येतदिरोध्यतः । न कल्पामोऽश्रुतत्वाच श्रुतत्यागोऽप्यनर्थकः।२०० यथाऽनुभूयते तृतिः भुजेर्वाक्यात्र गम्यते । वाक्यस्य विधृतिस्तदत् गोइाकृत्पायसीक्रिया। २०१</p>
+<p>पूर्वपक्षे श्रुतहान्यश्रुतकल्पना निष्प्रमाणिकेत्युक्तमुपसंहरति---- एवमिति । कथंशब्द आक्षेपार्थः ॥ १९९ ॥</p>
+<p>यस्मादेवं विचार्यमाणे क्रियाया अनवकाशः तस्मादित्युपसंह- रति---तस्मादिति ॥ आदो तत्त्वमसीति प्रथमोपदेरो मध्ये पदार्थपरिशोधनान्वयव्यतिरेकग्रहणकाले अन्ते च निर्विचिकित्सव- द्यानुभवकाल्रे कुर्वित्येतत् अनुष्ठानकल्पनं तत्तदर्थप्रतिपत्तिविरोधि यतः अतो न कल्पामः न कल्पयामः क्रियामिति रोषः । किञ्च अश्रुतत्वादपि न कल्पयामः । न केवल्रमश्रुतत्वात्क्रिया त्याज्या, अुतत्यागस्यानर्थकरत्वादपीत्याह---अुतेति । न हि तत्त्व- मर्थयोः स्वरूपमप्राप्तं चिन्तनीयतया विधातुं शक्यते तत्प्राप्तेश्च अन्यतोऽसम्भवात् । अस्मादेव तत्प्राप्तिमाशंसतो वाक्यभेदादिदोषप्रा- सिरपरिहार्या स्यात् । तत्त्वमोस्तत्त्वं सिद्धमनपेक्ष्यैव यथाकथांचिचि- न्तनविधानाभ्युपगमे चिन्त्यब्रह्मसाक्षात्कारस्याप्रमात्वात् अविद्यानिवु- त्तिफलासिद्धेर्निरर्थकः प्रसङ्खचानविधिरिति भावः ॥ २०० ॥</p>
+<p>उक्तार्थानभिज्ञः पुनराक्षिपति-यथेति ॥ भुजेः भोजनात् तृप्तिः फलं वाक्यात् वाक्यार्थज्ञानमात्रात् न गम्यते मोक्षफलमिति रोषः । तस्माद्यथा गोशकुतो गोमयात् पायसीक्रिया पायसकरणं नो- सत्यमेवमनात्मार्थवाक्यात्पारोक्ष्यबोधनम् । प्रत्यगात्मनि न त्वेवं संरव्याप्राप्तिवद्घुवम् ॥२०२ स्वयंवेद्यत्वपर्यायः स्वप्रमाणक इष्यताम् । निवृत्तावहमः सिद्धः स्वात्मतोऽनुभवश्च नः ॥२०३ बुद्धीनां विषयो दुःखं नो यस्य विषया मताः । पपद्येते तस्य तद्साधनत्वात् तद्वत् वाक्यस्य विधृतिः विधारण- मर्थतोऽवधारणं न वाक्यार्थापरोक्षसाधनमित्यर्थः ॥ २०१ ॥•</p>
+<p>उत्सर्गतो वाक्यं नार्थापरोक्ष्यार्थमित्येतदङ्गीकुर्वन् प्रच्ठते तस्या- पवादकमाह सिद्धान्ती—सत्यमिति ॥ प्रत्यगात्मनि तु नैवम- ध्रुवं अनिश्चितं किन्तु सङ्घाप्राप्तिवत् दरामसङ्घाप्राप्तिवत् अपरोक्षज्ञानसाधनत्वं वाक्यस्य ध्रुवमेवेत्यर्थः ॥ २०२ ॥</p>
+<p>कुत इत्यपेक्षायां स्वतोऽपरोक्षप्रत्यगात्मन एव ब्रह्मत्वोपदेशादि- तास्वभाव आत्मेष्यतां स्वयंज्योतिष्ट्वादिश्रुतेरित्यर्थः । तथाच वाक्यात् अहमः अहंकारस्य ब्रह्मभेदकनिवृत्तौ स्वात्मनोऽनुभवश्च सिद्ध एव नः अस्माकमिति न किंचिदनुपपन्नमित्यर्थः । विमतं परोक्षज्ञा- नाजनकं वाक्यत्वात् संमतवदित्यादिप्रयोगेषु अनात्मविषयत्वमुपा- धिः, द्रामस्त्वमसीत्यादौ व्यभिचारश्चेत्युक्तं भवति ॥ २०३ ॥</p>
+<p>अत्र दुःखानुभवविरोधराङ्का न कार्या दुःखस्य व्यभिचा-<sup id="fnref:p447-1"><a class="footnote-ref" href="#fn:p447-1">10</a></sup> कुतोस्य दुःखसंबन्धो दृशेः स्यात्प्रत्यगात्मनः ॥ हशिरेवानुभूयेत स्वेनैवानुभवात्मना । तदाभासतया जन्म घियोस्यानुभवः स्मृतः ॥ अज्ञनायादिनिर्मुक्तः सिद्धो मोक्षस्त्वमेव सः । श्रोतव्यादि तवेत्येतत् विरुद्धं कथमुच्यते ॥२०६॥ सेत्स्यतीत्येव चेत्तत्स्यात् श्रवणादि तदा भवेत् । मोक्षस्यानित्यतैवं स्यात् विरोधे नान्यथा वचः॥ तस्य विषयभूतं दुःखं न बुद्धिवृत्त्याश्रयाहङ्कर्तृसाक्षिण आत्मने वर्मः सम्भवतीत्यर्थः ॥ २०४ ॥</p>
+<p>सर्वधर्मरहितश्चेत्प्रत्यगात्मा कथं तस्यानुभव इत्यत आह---- हरिा- रेवेति ॥ दृशेरनुभवस्वभावत्वात् तस्य स्वरूपे को नामान्योनुभ- वोऽपेक्ष्येतेत्यर्थः । तर्हि कथं तस्य विरोषानुभव इति तत्स्वरूप- माह—तदाभासतयेति । चैतन्याभासव्याप्ततया घियो जन्मैव आत्मन आगन्तुकोनुभवः स्मृतो विद्वद्गिरित्यर्थः ॥ २०५॥</p>
+<p>प्रकारान्तेरेण प्रसङ्खचानप्राप्ति निराकरोति---अश्वनायादीति ॥ सर्वसंसारविनिर्मुक्तो नित्यसिद्धो मोक्षो ब्रह्म खमेवेत्याचार्योपदेशे सति तव श्रोतव्याद्यनुष्ठेयं विद्यत इति कथं विरुद्धमुच्यते। न ह्यवि- क्रियं ब्रह्म त्वं कर्ता चेति वचः प्रमाणं स्यादित्यर्थः ॥२०६॥</p>
+<p>अथ तत् त्वं सेत्स्यतीति विपरिणाम उपदेशवाक्यस्याम्युपेयत इति राङ्कामनूद्य तत्रैकं सन्धित्सतोऽपरं प्रच्यवत इति न्यायेन मो- m—55 श्रोतृश्रोतव्ययोर्भेदो यदीष्टः स्याद्रवेदिदम् । इष्टार्थकोप एवं स्यात् न युक्तं सर्वथा वचः ॥ सिद्धो मोक्षोऽहमित्येव ज्ञात्वाऽऽत्मानं अवेद्यदि। चिकीर्षुर्यस्स मूढात्मा शास्त्रं चोद्घाटयत्यपि॥२०९ न हि सिद्धस्य कर्तव्यं सकार्यस्य न सिद्धता। उभयाऌम्बनं कुर्वत्र् आत्मानं वश्चयत्यपि ॥२१०॥ सिद्धो मोक्षरत्वमित्येतत् वस्तुमात्रं प्रदर्झ्यते । क्षानित्यत्वप्रसङ्गदेषमाह--सेत्स्यतीति ॥ एवमुभयथा विरोधे सति वचो वाक्यं नान्यथा न विपरिणामवद्युक्तमित्यर्थः ॥ २०७ ॥</p>
+<p>इतश्च प्रसङ्ख्यानवादोनुपपन्न इत्यत आह---- श्रोतृश्रोतव्ययो- रिति ॥ श्रोत्रादिभेदो यदीष्टः स्यात् तदैवं प्रसङ्घचानं</p>
+<p>भवेत् कर्तृकर्मभेदाभावे कार्यानुपपत्तेरित्यर्थः । अस्तु भेद इति चेत्तत्राह- इष्टार्थेति । जीवस्य ब्रह्मभावो हीष्टार्थः सोन्यस्यान्यभावायोगा- दिहन्येत अतः सर्वथा वचो वाक्यं न युक्तं अयुक्तं अप्रमाणमेवं प्रसङ्ख्वचानपक्षे भवेदित्यर्थः ॥ २०८ ॥</p>
+<p>न युक्तं वच इत्येतत्प्रकटयति---सिद्ध इति ॥ उक्तप्रका- रेणात्मानं ज्ञाला यो यदि चिकीर्षुभेवेत् स मूढात्मेत्यन्वयः। उद्घाटयति उत्सादयतीत्यर्थः ॥ २०९ ॥</p>
+<p>मूढात्मत्वं प्रकटयति—न हीति ॥ स्पष्टम् ॥ २१० ॥</p>
+<p>ननु किमित्यस्मान्निन्दथ अस्मदभिप्रायमज्ञात्वैवेति पूर्ववादी स्वाभि- प्रायमाविष्करोति---सिद्धो मोक्षरूवमिति ॥ मुमुक्षोरात्मविज्ञाने श्रोतुस्तथात्वविज्ञाने प्रवृत्तिः स्यात्कथं त्विति ॥ कर्ता दुःख्यहमस्मीति प्रत्यक्षेणानुभूयते । कर्ता दुःखी च मा भूवं इति यत्नो भवेत्ततः।२१२ तहिज्ञानाय युक्त्यादि कर्तव्यं श्रुतिरव्रवीत् । कर्तृत्वाद्यनुवादेन सिद्धत्वानुभवाय तु ॥ २१३ ॥ निर्दुःखो निष्क्रियोऽकामः सिद्धो मोक्षोऽहमित्यपि। गृहीत्वैव विरुद्धार्थं आदध्यात्कथमेव सः ॥२१४॥ प्रवृत्त्यर्थं सिद्धब्रह्मरूपो मोक्षस्त्वमसीति वस्तुमात्रकथनपरमिदं वा- क्यं न तत्त्वे पर्यवसितमित्यर्थः ॥ २११ ॥</p>
+<p>उक्तमेव विवृणोति--कतेंति ॥ स्पष्टम् ॥ २१२ ॥</p>
+<p>वाक्यश्रवणानन्तरं ‘मन्तव्यः ’* इति श्रुत्या कर्तव्यविधानाद्पि एवमेवाभ्युपेयमित्याह-तद्विज्ञानायेति ॥ त्वमिति कर्त्वत्वमनूद्य वस्तुगत्या त्वं सिद्धमेक्षिब्रह्मरूपोसि अतस्तज्ज्ञानाय यतस्वेति वा- क्यतात्पर्यमित्यर्थः ॥ २१३ ॥</p>
+<p>नेयं कल्पना श्रुत्यनुसारिणीति सिद्धान्ती दूषयति---निर्दुःख इति ॥ निर्दुःखादिविरोषणो मोक्ष एवाहमिति गृहीत्वाऽपीत्यन्वयः । वाक्याद्वाक्यार्थज्ञानं न जायत एवेति न वक्तुमुचितं अप्रामाण्यप्रस- ङ्गादनुभवविरोधाच । तथा चोत्पन्ने ज्ञाने तद्विरुद्धप्रतिपत्तिः न संजा- घटीतीत्यभित्रायः ॥ २१४ ॥</p>
+<p>*ब्ह. ४-४. सकामः सक्रियोऽसिद्ध इति मेऽनुभवः कथम् । अतो मे विपरीतस्य तद्ववान्वकुमर्हति ॥२१५॥ इंहैव घटते प्रश्नो न मुक्तत्वानुभूतये । प्रमाणेन विरोधी यः सोत्रार्थः प्रश्नमर्हति ॥२१६ अहं निर्मुक्त इत्येव सदसीत्यन्यमानजः । प्रत्यक्षाभासजन्यत्वात् दुःखित्वं प्रश्नमईति॥२१७ पृष्टमाकाङ्कितं वाच्यं दुःखाभावमभीष्तितम् २१८ कथं हीदं निवर्तेत दुःखं सर्वात्मना मम ।</p>
+<p>यदि वाक्यादेव निर्दुःखादिल्रक्षणमोक्षात्मसाक्षात्कारः कथं ताईं तदा तद्दिरुद्धाकारानुभव इति पृच्छति---सकाम इति ॥ अतः सकामत्वादिरूपात् विपरीतस्य मे ब्रह्मभूतस्येत्यर्थः ॥ २१९ ॥</p>
+<p>अन्यस्वभावस्य सतो ममान्यस्वभावानुभवः कथमित्यस्मिन्नर्थे सकुच्छुतवाक्यस्य पुंसः प्रश्नो घटते युज्यते । ननु कथमहं निर्दुः- खादिरूप इति मुक्तत्वानुभवार्थे इति प्रश्नविषयं विविच्य प्रति- वक्ति—इंहेवेति ॥ स्पष्टम् ॥ २१६ ॥</p>
+<p>अज्ञातज्ञापनस्वभावेन प्रमाणेन अपूर्वार्थे बाधिते तद्विरोधी यः प्रमाणाभासगृहीतोर्थः स प्रश्नमईतीत्युक्तं प्रपञ्चयति---अहं निर्मुक्त इति ॥ सदसीति यद्न्यन्मानं तज्ज इत्यर्थः ॥ २१७ ॥</p>
+<p>इदानीं शिष्याकांक्षावरोनापि कार्यकल्पनं न घटत इत्याह---- पृष्टीमति ॥ किं तदाकाङ्कितं तदाह-दुःखाभावमभीप्सितीमति। दुःखस्याभावो यस्मिस्तहुःखामावं ब्रह्मरूपं मोक्षलक्षणमित्यर्थः ॥ इति प्रभानुरूपं यत् वाच्यं दुःखनिवर्तकम्॥२१९ श्रुतेः स्वात्मनि नाइाङ्का प्रामाण्ये सति विद्यते । तस्मादात्माविमुक्तत्वं प्रत्याययति तदवः । वक्तव्यं तत्तथाऽर्थं स्यात् विरोधेऽसति केनचित् ॥ इतोऽन्योनुभवः कश्चित् आत्मनो नोपपयते । अविज्ञातं विजानतां विज्ञातारमिति श्रुतेः ॥२२१ त्वंपदार्थविवेकाय संन्यासः सर्वकर्मणाम् ।</p>
+<p>प्रश्नस्वरूपमुपन्यस्य तद्नुरूपत्वं प्रतिवचनस्य निगमयति—कथं हीति ॥ स्पष्टम् ॥ २१९ ॥</p>
+<p>ननु पृष्टमेवोच्यते प्रसङ्ख्यानदारेण तद्वचतिरेकेण श्रुतेईःखा- पनयनसामर्थ्याभावादित्याशङ्केच प्रमाणस्य प्रमेयावबोधनमेव कार्यं न कार्यान्तरमस्तीति परिहरति--श्रुतेरिति ॥ श्रुतेः स्वतः सिद्ध- प्रामाण्ये सति स्वात्मनि स्वप्रमेये नाशङ्का विद्यते स्वप्रमेयावभास- सामर्थ्याभावाशङ्का न विद्यत इत्यर्थः । कि ततः सिद्धं तदा- ह-तस्मादिति । मुक्तत्वप्रत्ययं प्रति कारणलं यातीत्पर्थः । विरोधपरिहारस्य ठतत्वादिति भावः ॥ २२० ॥</p>
+<p>वाक्यस्योक्तार्थानुभवहेतुतां विहाय गत्यन्तरं नास्त्यनुभवमार्गग- र्तमित्याह—इतोन्य इति ॥ प्रकारान्तरकल्पना चात्रानुपपन्ना अतिविरोधादित्याह—अविज्ञातमिति ॥ २२१ ॥</p>
+<p>यदुक्तं पूर्वपक्षिणा प्राक् ‘ चर्या नोऽशास्त्रसंवेद्या स्यादनिष्टं तथा सति '* इति तदन्यथेवोपपत्तेर्ने प्रसङ्ख्वानकल्पकमित्याह----त्वं-</p>
+<p>*96-95, साधनत्वं व्रजत्येव शान्तोदान्तानुशासनात् ।२२२ त्वमर्थं प्रत्यगात्मानं पद्येदात्मानमात्मनि । वाक्यार्थं तत आत्मानं सर्वं पर्टयति केवलम् ॥ सर्वमात्मेति वाक्यार्थं विज्ञातेऽस्य प्रमाणतः । पदार्थेति ॥ ‘शान्तो दान्त उपरतस्तितिक्षुः समाहितो भूलाऽत्म- न्येवात्मानं पश्चेत् '* इति अुतरुपरतिशब्दनिर्दिष्टस्य संन्यासस्य आत्मज्ञानं प्रति साधनत्वावगमात् न तस्याशास्त्रसंवेद्यतया परि- त्यागप्रसङ्ग इत्यर्थः । तथा च वाक्यार्थज्ञानस्य पदार्थज्ञानपूर्व- कत्वात् पदार्थावधारणपर्यन्तमेवाअमधर्माणां विधितोनुष्ठानं, ततः परं तु वाक्यादवगतब्बह्यात्मतत्त्वस्य मयेदमस्मै कर्तव्यमिति नियोज्य- विषयप्रयोजनबुद्धेः अनुत्पत्तेर्ने तस्य कापि विधितः प्रवृत्तिः; किन्तु साधकावस्थायामभ्यस्तस्य निवृत्तिरूपस्याश्रमधर्मस्य ज्ञाना- विरोधिनः संस्कारमात्रेणानुवृत्तिर्भवति, ततश्च न यथेष्टचेष्टाऽप्यवकाशं लभत इति सर्वमवदातमेवास्मन्मत इति भावः ॥ २२२ ॥</p>
+<p>एतदेव प्रपञ्चयिष्यन् वाक्यार्थोदयप्रकारं श्रोतं व्युत्पादयति- त्वमर्थमिति ॥ शान्त्यादिसाधनसम्पन्नो भूत्वाऽऽत्मन्येव आत्माभासव्याप्ते स्वकार्यकारणसङ्घात एव न बहिरात्मानं प्रत्यक्चेतयितारं पश्येदिति श्रु- त्यर्थः प्रथमार्धेनोक्तः । सर्वमेनं पश्यतीति श्रुत्यर्थमुत्तरार्धेनाह---तत इति । एनं शोधितं प्रत्यगात्मानं सर्वं ब्रह्म पश्यतीति श्रुत्यर्थे दर्शित इति द्योतयति-वाक्यार्थमिति ॥ २२३ ॥</p>
+<p>एवं विज्ञातवाक्यार्थस्य विधिगाचरता नैव सम्भवतीत्याह----</p>
+<p>बृह. ६-४, असत्त्वेद्यन्यमानस्य विधिस्तं योजयेत्कथम् ॥ तस्मादाक्यार्थविज्ञानात् नोध्वं कर्मविधिर्भवेत् । न हि ब्रह्मास्मि कर्तेति विरुद्धे भवतो धियौ ॥ ब्रह्मास्मीति च विद्येयं नैव कर्तेति बाध्यते । सकामो बद्ध इत्येवं प्रमाणाभासजातया ॥२२६॥ शास्त्राह्मास्मि नान्योहं इति बुद्धिर्भवेदृढा । यदा युक्ता तदैवंधीः यथा देहात्मधीरिति ॥२२७॥ सभयादभयं प्राप्तः तदर्थं यतते च यः । स पुनः सभयं गन्तुं स्वतन्त्रश्चेन्न हीच्छति॥२२८॥ सर्वमात्मेति ॥ स्पष्टम् ॥ २२४ ॥</p>
+<p>वाक्यार्थविज्ञानात्प्रागेव विधयोऽवकाशं लभन्ते नोर्घ्वमित्युपसंह- रति--तस्मादिति ॥ ऊर्ध्वं विध्यसम्भवे हेतुमाह--न हीति ॥२२९</p>
+<p>नन्वेक्यज्ञानेन भेद्ज्ञानमेव किमिति बाध्यते विपरीतमेव किं, प्रमाणाभासजाता तयेति विग्रहः ॥ २२६ ॥</p>
+<p>स्वभावप्रवृत्ताया बुद्धेः प्रमाणजातया बाध्यत्वं दृष्टान्तेनोपपा- त्येवंधीः अयुक्तेत्यन्वयः । यथा देहात्मधीः मनुष्योऽहमित्यादिरूपा शास्त्राद्विदितात्मतत्त्वस्य न भवति तथेत्यर्थः ॥ २२७ ॥</p>
+<p>विदितात्मतत्त्वस्य कर्ता कामीत्यादिधीरनवकारोत्युक्तेऽर्थे दृष्टान्ता- न्तरमाह्—सभयादिति ॥ लोकप्रसिद्धार्थानुवादिश्लोकः स्पष्टार्थः ॥ यथेष्ठाचरणप्राप्तिः संन्यासादिविधौ कुतः । पदार्थाज्ञानबुद्धस्य वाक्यार्थानुभवार्थिनः ॥२२९॥ अतः सर्वमिदं सिद्धं यत्प्रागस्माभिरीरितम्॥ यो हि यस्माहिरक्तः स्यात् नासौ तस्मै प्रवर्तते । लोकत्रयादिरक्तत्वात् मुमुक्षुः किमितीहते ॥ क्षुधया पीडचमानोऽपि न विषं ह्यनुमिच्छति । मृष्टात्रध्वस्ततृड्जानन् नामूढस्तजिघत्सति ॥</p>
+<p>यदुक्तं नियोगाभावे ज्ञानिने। यथेष्टचेष्ठाप्राप्तिरिति तत्राह---- यथेष्टेति ॥ आदिपदाच्छ्वणादिविधिर्ग्रह्यते । पदार्थयोरासमन्तात् ज्ञानं पदार्थाज्ञानं पदार्थस्वरूपालोचनं तेन बुद्धस्य देहाद्यभिमान- शून्यस्येति यावत् । पदार्थाज्ञानद्रुद्धस्य प्रतिबुद्धस्येति वा। वाक्यार्थानुभवमर्थयमानस्य तत्रैव लग्नचित्तस्य कुतो यथेष्टाचरणप्राप्तिः निमित्ताभावादवसराभावाच्चेत्यर्थः । त्रबुद्धवाक्यार्थस्य तु मिथ्याज्ञा- नलेशस्याप्यभावात् तन्मूला यथेष्टचेष्टा नोन्मिपतीति भावः ॥२२९॥</p>
+<p>प्रकरणार्थमुपसंहरति-अतः सर्वमिद्मिति ॥ २३० ॥</p>
+<p>मुमुक्षोरपि नास्ति यथेष्टचेष्टा कुतः सा मुक्तस्य स्यादिति कैमुतिकन्यायमाह—यो हीति ॥ २३१ ॥</p>
+<p>विदुषो नियोगपारतन्त्र्याभावेऽपि भिक्षाटनादिप्रवृत्तिवद्विषयान्तरेऽपि प्रवृत्तिः कदाचित्स्यादिति चेत्तत्राह—क्षुधयेति ॥ विषयाणां दुःख- साधनतावधारणपूर्वकं प्रागेव विषवत्त्यक्तानां न पुनरुपादानममूहस्य सम्भवति । भिक्षाटनादेस्तु ज्ञाननिष्ठाविरोधाभावात् शरीरस्थिति- वेदान्तवाक्यपुष्पेभ्यो ज्ञानामृतमधूत्तमम् । उज्जहाराछिवद्यो नः तस्मै सद्भुरवे नमः ॥</p>
+<p>इति तत्त्वमसिप्रकरणम.</p>
+<p>अथ भेषजप्रयोगप्रकरणम् (१९).</p>
+<p>प्रयुज्यतृष्णाज्वरनाशकारणं</p>
+<p>चिकित्सितं ज्ञानविरागभेषजम् । मात्रहेतुतया आवश्यकत्वेऽपि अपूर्वोपचयहेतुत्वाभावाच संस्कारवशा- दनुवृत्तिरिति न दोष इति द्रष्टव्यम् ॥ २३२ ॥</p>
+<p>उत्पन्नतत्त्वज्ञानस्य यद्यपि किमपि कृत्यं नास्ति तथाऽपि गुरु- शास्त्रे माननीये एवेति शिष्यान् शिक्षयन्निव गुरुप्रणामं निब- धाति—-वेदान्तवाक्येति ॥ स्पष्टम् । नः अस्मदर्थमित्यर्थः ॥२३३॥</p>
+<p>इति तत्त्वमसिप्रकरणमष्टादशं विवृतम् ॥ १८ ॥</p>
+<p>तदेवं संक्षेपविस्ताराम्यां तत्त्वंपदार्थपरिशोधनपूर्वकं ब्रह्यात्मैक्य- लक्षणवाक्यार्थज्ञानं सफलं सर्ववेदान्तप्रत्ययं प्रमाणयुक्तिभ्यामुपपा- दितं, नित्यशुद्धबुद्धमुक्तसत्यज्ञानानन्तानन्दस्वभावस्य प्रत्यगात्मनो भेद्विपर्यासाद्यनेकानर्थहेतुश्च अहङ्कारमनोबुद्धिचित्तवाच्यमन्तःकरण- मिति च तत्र तत्रोक्तं, इदानीं प्राधान्येन मनोध्यासनिबन्धन एवा त्मनः संसारः, अतो मनःस्वरूपतचेष्टानुसन्धानेन तदिलापने यत्नः कार्य इत्यभिन्नायेण आत्ममनस्संवादरूपं प्रकरणमार- भमाणो भगवान् भाष्यकारः प्रकरणप्रयोजनं तावदाह----प्रयुज्येति ॥ चिकित्सितं चिकित्सा, भावे निष्ठा। ज्ञानं विवेकरूपं विरागरूपं ii1-56</p>
+<p>न याति कामज्वरसन्निपातजां</p>
+<p>शरीरमालां शतयोगदुःखिताम् ॥ १ ॥</p>
+<p>अहंममेति त्वमनर्थमीहसे</p>
+<p>परार्थमिच्छन्ति तवान्य ईहितम् ।</p>
+<p>न तेऽर्थबोधो न हि मेऽस्ति चार्थिता</p>
+<p>ततश्च युक्तः शम एव ते मनः ॥ २ ॥</p>
+<p>यतो न चान्यः परमात्लनातनात्</p>
+<p>सदैव तृप्तोऽहमतो न मेऽर्थिता । विराग औदासन्यिं मनोवृत्तिविषयेप्वनासक्तिलक्षणं च भेषजं यस्मिन् तचिकित्सितं तृष्णारूपज्वरनाशकारणं प्रयुज्य दुःखितां दुःखित्वं न याति पुमानिति योजना। काम एव ज्वरः तन्निमित्तः स- त्रिपातो मूर्छी आत्मानात्माविवेकल्रक्षणा ततो जातां शरीरपरम्परां शतयोगैः संबन्धेः दुःखितामित्यर्थः । यद्वा---चिकित्सितमिति भेष- जविरोषणं योज्यम् । सम्यग्यथाशास्त्रं साधितमित्यर्थः ॥ १ ॥</p>
+<p>भेषजप्रयोगप्रकारमात्ममनस्संवादेन प्रपञ्चयति—अहंममेखादिना ॥ हे मनः अहंममेति इदमित्यपि द्रष्टव्यं, त्वं अनर्थं व्यर्थं ईहसे चेष्टसे । ननु त्वद्र्थमेवाहं चेष्टे अतः कथमानर्थक्यमिति चेत्, नाहं साङ्कचो यं प्रत्येव मभिमानः तवेत्युत्तरमाह----परार्थाम- च्छन्तीति । तवेहितं परार्थं पुरुषस्य भोगापवगर्थिं अन्ये साङ्ख्या इच्छन्ति न वयं वेदान्तसिद्धान्तवेदिनः विचार्यमाणे तन्मनीषि- तमपि मुधा, यतस्ते अर्थबोधो न संभवत्यचेतनत्वात्, नापि मे लय्यर्थिताऽस्ति ततश्च ते रामो लय एव युक्त इत्यर्थः ॥२॥</p>
+<p><em>Scan pages 362–457 of the <a href="https://archive.org/details/dli.ernet.383246">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p364-1">
+<p>समुद्र्ता अविवेकदोषास्कन्दितत्वादित्यर्थः । वाक्यजन्यज्ञानस्यापि प्रत्यक्षाभासवाधनं दृष्टान्तेन वुद्धिमारोहयति—प्रत्यक्षादीति ॥ ७ ॥</p>
+<p>ननु ब्रह्मास्मीति बुद्धिवत् कर्तृत्वादिबुद्धेरपि ‘सत्यं वद । धर्म&#160;<a class="footnote-backref" href="#fnref:p364-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p369-1">
+<p>रोषः ॥ २० ॥</p>
+<p>नो ब्रह्मस्वभावाज्ञानिनाध्यस्तसंसारस्तत्स्वभावज्ञानमात्रात् ‘ने- ति नेति '* ' तत्त्वमासि '† इति च शास्त्रोत्थान्निवर्त ते तदात्मनः</p>
+<p>*बृह. २-३-६.</p>
+<p>†छा. ६-८-७.&#160;<a class="footnote-backref" href="#fnref:p369-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p374-1">
+<p>लानुपपत्तेः, दहत्यादिशब्दानां परार्थेत्वात्तदभिव्यक्ताप्न्यर्थत्वात् तेऽ- त्रावेव पर्यवस्यन्ति । तथाहङ्कारस्यात्माभिव्यक्तचर्थत्वात् तस्मिन्जडे परिच्छिन्ने पराधीनप्रकाशे आत्मादिशब्दाः चित्सदानन्दानन्ताद्यर्था&#160;<a class="footnote-backref" href="#fnref:p374-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-1">
+<p>यथा जानातीति ज्ञ इति कर्तृव्युत्पत्त्या बुध्यात्मनोरकैकस्मिन् जानात्यर्थोनुपपत्तिः । नापि मिलितयोस्तदुपपत्तिः, परमार्थतो</p>
+<p>স্বা जडयोरैक्यायोगात् । नाप्यन्यतरसन्निधिनिमित्ता अन्यतरस्मिन्नुभयाश्र-&#160;<a class="footnote-backref" href="#fnref:p386-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p404-1">
+<p>न्वयव्यतिरेकाविति यदेतत्तदहमित्यत्रास्मदर्थविषये अवधारणे युक्ति- रेव स्यात् विवेकावधारणोपायमात्रं स्यात् न तु वाक्यार्थे पदार्थेक्ये व्यापारोऽस्येत्यर्थः । तस्मोदतावतापि विवेकेन देहादिवैद्रक्षण्येऽव-&#160;<a class="footnote-backref" href="#fnref:p404-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p410-1">
+<p>दृष्टान्तः मरुते संगतः स्यादित्याराङ्कचात्रापि अस्त्याधिष्ठानाधिष्ठेय- भावः फल्लसम्बन्धहेतुरित्याह----तदि्ति । हेतुभ्यामित्यत्र हेतुत्वा-&#160;<a class="footnote-backref" href="#fnref:p410-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p417-1">
+<p>प्रथमपक्षे विधिमुखेनैव प्रमाणप्रवृत्तिः सिध्यततिष्टिहानिः स्पष्टे-</p>
+<p>र्वकठ. ५-१५.</p>
+<p>₩बह. ६-३.&#160;<a class="footnote-backref" href="#fnref:p417-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p428-1">
+<p>भमिति भावः ॥ १४९ ॥</p>
+<p>यदुक्तं ‘भूतिर्येषां किया सैव '* इत्यत्र संविदः क्रियाकारकभेदा- पेक्षा नास्तीति तत्प्रत्यक्षमनुमानं चेति प्रमाणद्वयाभ्युपगमविरुद्ध-</p>
+<p>*9&lt;-983.&#160;<a class="footnote-backref" href="#fnref:p428-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p441-1">
+<p>रूष्णलान् अपयेत् ’ इति रूष्णलशब्दवाच्यसुवर्णमयकणेषु अुतोपि पाकः प्रत्यक्षेण बांध्यते तेषु विक्ठित्तेरदर्शनात् किंत्वदृष्टार्थ एव संस्कारः तत्र पाकक्रियासाध्यः एवमिहाप्यखण्डार्थतां</p>
+<p>वाक्यस्य म्रत्यक्षादीनि प्रमाणानि भेदु आहकानि बाधेरन् । श्रुतेऽप्यात्मनो&#160;<a class="footnote-backref" href="#fnref:p441-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p447-1">
+<p>रित्वेन आत्मधर्मत्वस्य निरस्तत्वात् विषयंधर्मत्वाच्चेत्यर्भिंप्रेत्याह---- बुद्धीनामिति ॥ दुःल्यहमस्मीति दुःखधर्मवत्त्वेन अहङ्कर्तुरेवानुभवात्&#160;<a class="footnote-backref" href="#fnref:p447-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-19.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 18. १७. सम्यझतित्रकरणम्">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+18. १७. सम्यझतित्रकरणम्
+</div>
+</div>
+</a>
+<a href="chapter-21.html" class="md-footer__link md-footer__link--next" aria-label="Next: 20. १९. भेषजप्रयोगप्रकरणम्">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+20. १९. भेषजप्रयोगप्रकरणम्
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

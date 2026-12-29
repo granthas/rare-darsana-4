@@ -1,0 +1,475 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-4/rare-darsana-4/lib-wg1135-text/chapter-3.html">
+<link rel="prev" href="chapter-2.html">
+<link rel="next" href="chapter-4.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b35f9611d5"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>रघुवंशका संक्षेप - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+रघुवंशका संक्षेप
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1907 -Raghu Vansh Mahakavyam (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+कविकालिदास
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+रघुवंशका संक्षेप
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+रघुवंशका संक्षेप
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+रघुवंशका संक्षेप
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+रघुवंशं महाकाव्यम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. रघुवंशमहाकाव्यम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयः सर्गः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयः सर्गः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. पञ्चमः सर्गः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. षष्ठः सर्गः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. सप्तमः सर्गः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अष्टमः सर्गः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. एकादशः सर्गः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+रघुवंशका संक्षेप
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">रघुवंशका संक्षेप<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">रघुवंशका संक्षेप<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>प्रथसत्तर्ग</p>
+<p>शिवपार्वतीको बन्दना, रधुवंशके गुण कथन, राजा दिलीपकी मनुवंशम उत्पत्ति, उसका कोर्तिका वर्णन, पुत्र न होनेके कारण पृथ्वीको पाळना रक्षामें मंत्रियोंको नियुक्त कर राजाका गुरुवशिष्ठके आश्रममें रानीसहित जाना, और अपना दुःख कहना, वशिष्ठका ध्यानसे राजाके सन्तान न होनेके कारण जान फर राजासे कहना कि इन्द्रलेकसे लौटते हुये तुमने कामघेनुकी प्रदक्षिणा नहीं की, इस कारण उसने शाप दिया है कि मेरी सन्तानके आराधन विना राजाके सन्तान न होगी, आकाशगंगामें दिग्गर्जोके स्नान करनेके शब्दसे तुमने वह शाप न सुना, इस समय वह गी वरुणके यहां यज्ञमें है, उसकी पुत्री नन्दिनी हमारे यहां है, इसकी तुम विधिपूर्वक टहरू करो, जब यह चले तो चले। बेठने पर बैठो, जल पनिपर पिको संध्याको। इसके पीछे आओ, इसके सोजाने पर रायन करो, और आते जाते समय रानी इसकी पूजा करे, इस प्रकार कारनेसे यह प्रसन्न हो सर्व मनोस्य पूर्णकारदेगी राजाने यह स्वीकार किया और रात्रिको गुरुकी वताई पर्गशालामें दोनों सोरहे ॥ १ ॥</p>
+<p>दूसरासर्ग.</p>
+<p>प्रातःकाल होतेही स्नीस हेत राजाने गौका प्रजन कर वळडेको दूध पिछाय गौको वनजा- नेके निमित्त छोडा, और साप उसकी सेवा करनेको साथ चला, थोडी दुर चल्कर रानीको छौटादिया, और गुरुन्ने कहे अनुसार सेत्रा करने लगा, डांस उडाता, सुन्दर घास लकर खवाता, खडी होने पर खडा होता, वैठने पर वैठता, बहुत दया छायाकी समान राजा उसके पछि चढने ढगा, संध्याको आश्रममें आता, उस समय रानीभी गौकी पूजा करती, दूघ दुहजाने पर राजा फिर उनकी सेवा करता, इस प्रकार सेवा करते २ इक्रीस दिन वीतगये, तव गऊ राजाकी परीक्षा छेनेकी इच्छासे हिमालयपर्वतर्का गंगाकिनारेव:ली गुफामें प्रवेश कर गई, वहां उसे एक सिंहने पकडल्यिा, राजाने यह देख घनुपार वाण चढाया, परन्तु राजाका हाथ वैसेही स्थित रहगया, तव सिंहने कहा राजा में कुम्मोदर नाम शिवजीका गण हूं, तुसारे आगे जो यह देवदारकों दक्ष है, इसे पार्वतीने सीच कर पुत्रवत् पालहे,</p>
+<p>वनैले हाधियोंने सानकर शिर खुजाकर इसको छाल छुटा दी, तब</p>
+<p>समय पार्वतीके शोचकरने पर शिवजीने मुझे सिंह वनाकर इस वृक्षकी रक्षाको यहां रखदिया है, और कह दिया है जो कोई जीव इस गुफामें आजाय, उसे मक्षण करो, सो आज परमेश्व- रकी दी हुई यह गी आगई है सो मै इसे नहीं छोईंगा, तेरा पराक्रम मुझपर नहीं चढेगा, त्तव राजाने कहां शिवभी मेरे मान्य है, परन्तु यह गुरुका धनभी नेत्रोंके सामने नष्ट नहीं किया जि सक्ता, इस्से इसके बदलेमें तू मुझे खा ले और गुरूकी गौको त्यांगन कर, सिंहने कहा राजा तू वडा मूर्ख है, जो एक गौके पीछे सुंदरशरीर और चक्रवर्तीराजको नष्ट करता है, तेरे मक्षणसे केवळ एक गौ ही बचैगी, और जो तू वचरहा तो अनेक विघ्नोंसे प्रजाकी रक्षा करसकेगा, और इसमें तेरा वश नहीं चलता, इससे तेरा यशभी नष्ट नहीं होगा, परन्तु राजाने यही हठ की कि इसे छोड मुझे खा छे, तब सिंहने कहा यही हो, आओ ! ज्यों ही राजा शेरके भाग जाकर गिरा,,भीर सिंहके खानेकी वाट देखने लगा, कि राजाके ऊपर फ़लोंकी वर्षी विद्या- खरोंने की, और गौने राजासे कहा 9त्र ठठ, और वर मांग ! मैं तुझसे, प्रसन हूं, मैंने तेरी परीक्षा छी थी, ऋषिके प्रतापसे मुझे कालकाभी भय नहीं है, राजा उठकर देखे तो सिंह नहीं है, केवल माताकी समान गौ स्थित है, तव राजाने हाथ जोड कर कहा सुदक्षिणामें कुल्वढाने वाला कीर्तिमान पुत्र के गौ वोली अभी मेरा दूध दुहकर पी ले; राजाने कहा, गुरुके कार्यसे वचा दूध पिऊंगा, इससे गौ वहुत प्रसन्न हुई, और आश्रममें आ गुरुसे समाचार सुनाय राजानें यज्ञसे वचा दूध पिया, फिर गुरु गुरुपत्नी और गोकी प्रदक्षिणा कर राजा अपने नगरमें आया, और रानी गर्भवती हुई. ॥ २ ॥</p>
+<p>तीसरासगी.</p>
+<p>दरावें महीने रानीके पुत्र हुआ, राजाने उसँका नाम रघु रक्खा, और वडे होने पर स्वयं राजाने उसे विचा पढाई, और दिर्छापके ९९ निन्यानवें यज्ञ करनेपर सौधे यज्ञका घोडा छोडने पर इन्द्रने मायासे गुप्तकर घोडा हरण-किया, तव नन्दिनी गौके पसीनेके जलको रघुने आंखे में लगाकर इन्द्रको देखा, और कहा जव तुम ही ऐसा काम करते हो फिर श्रेष्ठमार्गमें कौन चलेगा, इन्द्रने कहा सत्य है, परन्तु यशकी रक्षा करनी सबको उचित है, मैंने सीं यज्ञ किये हैं, मेरे सामने कोई सी यज्ञ नहीं करसक्ता, इससे मैं घोडा नहीं दूंगा, इस वातके ऊपर रघु और इन्द्रका घोर युद्ध हुआ, तत्र रघुने इन्द्रके धनुपकी ज्या छेदन कैरदी, इस पर कोध कर इन्द्रेने रघुके वज्र मारा, और रघु, गिरपडा परन्तु पलमात्रमें उस व्यथाको सहन कर फिर उठ बैठा, इंस पर इन्द्रने प्रसन्न होकर कहा. तैंने मेरे वज्यकी चोटसही, इससे घोडेके सिवाय जो इच्छा हो सो मांग, तब रघुने कहा कि यही वर दो कि विना इस घोडेके भी पिताको सौ यज्ञका फल प्राप्तहो, और यह वत्तान्त तुम्हारा दूत हमारे पितासे कहै, इन्द्रने स्थीकार किया तब इन्द्र स्वर्गको और रघु अपने स्थानको छोट गया, दिछीपने पहले ही वृत्तान्त सुनलिया था, धुत्रके आनेगर प्रसन हुआ और कुछ दिन पछि उसे राज्य दे आप वनको चलागया.</p>
+<p>चौथासर्ग.</p>
+<p>शरदऋतुमें रघु दिग्विजयको गया पूर्वदिशा जीत कर सुंहदेश वंगदेश जीता गंगाके द्वीपमें जैतखम्भ गाडे, कपिशा नदी तर कर कार्छगदेशके राजाको जीता, फिर समुद्रके किनारे किनारे दक्षिणमें पहुंचा, कावेरी पार हो मलयागिरिके निकट डेरा कर पाण्डुदेशके राजासे मोती भेट ले मलय दर्दुरपर्वतोंको लांघ पश्चिममें आया, केरलदेशको जीत त्रिकूटपर्वतको देखता पारसीक देशमें आकर यवनोंको जीता, फिर उत्तर दिशामें जाकर हूण और काम्बोजोंसे मेंट- छे हिमालय वासियोंसे कर छे कैछाससे छीटा, छीहित्या नदी उत्तर प्रागुज्योतिष और कामरूपदेशके राजासे मेंटले सब दिशाजीत अपनी राजधानीमें आया और विश्वजित् यज्ञकर सव धन वाहाणोंको दे दिया...</p>
+<p>पाँचवाँ सर्ग.</p>
+<p>जिस समय राजा सबधन दानकर चुका तब कौत्सनाम ब्रह्मचारी. वरतन्तुऋषिका शिष्य गुरुदक्षिणाकी इच्छासे राजाके पास आया, राजा जव महीके पात्रमें अर्घ छे उसके निकट आयां, तब उसने राजाको निर्धन देख अन्यत्र जानेकी इच्छा की, राजाने आगमनका कारण पूछा, तब ऋषिने कहा मुझे गुरुदक्षिणाके निमित्त जीदहक्तोंड अशरफी जाहिये, और तुम्हारे पास कुछ है नहीं, इससे मैं अन्य स्थान में जाताहूं, राजाने कहा दो तीन दिन ठहरो, ब्राह्मण ठहरगया, राजाने अपने रथमें शस्त्र रखवाये, और प्रातःकाल कुवेरपर च- ढनेकी इच्छा की, प्रातःकाल्ही सेवकोंने कहा, महाराज रात आपके कोषमें सुवर्णकी वर्षी हुई है, राजाने कहा वह सब इस ब्राह्मणको देवो, ऋषिने कहा में गुरुदक्षिणासे आधिक नहीं छंगा, और चौदहकरोड धन छेकर चला, राजाको आशार्वाद दिया, कि तेरे तुझसाही गुणी पुत्र होगा, यह कहकर गया, रघुके अज पुत्र हुआ, वडे होनेपर विदर्भ देशके राजाने उसे अपनी बहनके स्वयंवरमें बुलाया, वह सेनासहित चला, मार्गमें नर्मदाके तटपर डेरा हुआ, वहां नदीसे एक हाथी निकला, जिसे देख सब सेना व्याकुल हुई, अजने एक साधारण बाण मारा जिसके लगतेही वह हाथी शरीर छोंड गंधर्व होगया, और बोला में प्रियम्वद नाम गंधवों के राजाका पुत्र हूं मैं मतंगमुनिके शापसे हाथी होगया था, प्रार्थनाकरने पर उन्होंने कहा था कि अजके बाणप्रहारसे फिर तू अपने शरीरको प्राप्तहोगा, आज मनोरथ पूर्ण हुआ, इसके बदले में अपना सम्मोहन नाम अस्त्र देताहूं, इसके प्रयोगसे रात्रुओंकी हिंसा बिनाही जीत होतीहै, अज वह अस्त्र छे विदर्भदेशको गया, राजान वडा सत्कार किया, अजको पहली रातमें कन्या मिछनेके विचारके कारण देरमें निद्रा आईथी, इससे प्रातःकाल वन्दियोंने उसे स्तुति कर जगाया.</p>
+<p>छठा सर्ग.</p>
+<p>प्रातःकाल अज राजवेष धारणकर समामे गया, इसका रूप देख सब राजा इन्द्रमतीके मिछनेसे निराश हुए अजभी राजोंके वीचमें सिंहासनपर बैठा, शंखध्वनि होनेके उपरान्त इन्दुमति सुखपालमें वैठकर आई, और जयमाला हाथमें लिये सुनन्दा दासीक संग राजोंको क्रमसे देखने लगी, सुनन्दाने राजोंका वंशगुणकहना प्रारंभ किया. मगधदेशके राजा परन्तपका वंखानकर कहा इसके संग विवाहकर पटने नगरकी शोभा देख, इन्दुमतींक मनमें वह राजा न भाया, तब भंगदेशके राजा, उज्जैनके राजा, अनूपदेशके राजा, प्रतीप शूरसेनदेशके राजा सुषेण कगिंददेशके राजा, हेमांगद नागपूरके देवस्वरूप आदिराजाओंके सामने छेगई, और उनका कुछ गुण वर्णन किया, परन्तु इन्दुमतीके मनेमें कोई न भाया, अन्तमें जब अजके निकट गई तब उसका गुणवंशसुनकर मोहित हो उसके गळेमें जयमाळा डालदी, और सव राजा यह देख उद्रास होगये.</p>
+<p>सातवाँ सर्ग.</p>
+<p>इन्द्रमतीको विवाह कर जब राजा अज अयोध्याको चला, तव मार्गमें स्वयम्बरके राजोंसे उसका महा संप्राम हुआ, अजने गन्धर्नके दिये अस्त्रका उनपर प्रयोग किया, जिससे सब राजोंकी सेनाको नींद आगई, उन्हें जीता छोड अज आनन्दपूर्वक अयोध्यामें आया, तव रघुने उसे राजदे आप वन जानेकी इच्छा की.</p>
+<p>· आठवाँ सर्ग.</p>
+<p>रघुने संन्यास हिया परन्तु पुत्रके विनय करनेपर वनको न गयां, और कुटी बनाकर नगरके वाहर रहा, और कुछ दिनोमें योग समाधिले शरीर त्यागन किया, अजके राज्य करनेपर प्रजा रघुको भूलगई, अजके इन्दुमतीमें दशाय पुत्र उत्पन्न हुआ, एकदिन इन्दु- मती सहित राजा वनविहार करनेगया, उसी समय गोकर्ण नाथजीको वीना सुनानेके निमित्त नारदंजी आकाशमार्गमें जाते थे, कि पवनके छगनेसे उनकी वीनाके ऊपरसे फ़लेंकी माला उडकर इन्दुमतीके हृदयपर गिरी, और रानी उसके लगतेही मरगई, राजाने महा- विलाप किया, जब उसके मृतककर्मकर चुकने परभी राजाके शोक की शान्ति न हुई, तब वशिष्ठजीका शिष्य आनकर राजाकों समझाकर कहने लगा कि गुरुजीने कहा है आगे तृणविन्दु राजाने बडा जप कियाथा, उसके तपसे शंकित हो इन्द्रने हारेणी नाम अप्सरा उसका तप डिगानेको भेजी, राजाने उस अवसरकी चेष्टा जानकर उसे शाप दिया कि तू मानुषी हो, तव वह अप्सरा चरणोंमें गिर प्रार्थना करने लगी, कि भगवन् मैं पराधीन हूँ, आप मेरा अपराध क्षमा कर शापानुप्रह कोजिये, तव राजऋषिने कहा जव स्वर्गके पुष्पका स्पर्श करेगी, तत्र अपने स्थानपर आजायगी सो उसीने - विदर्भ देशमें आकर जम लिया, और तुम्हारी रानी हुई, अब सुरपुष्प स्पर्श कर अफ्ने स्थानको गई, इत्यादि गुरुका संदेशा कहकर शिष्य चलागया, तथापि राजाका शोक दूर न हुआ, और दशार्थके वालक होनेके कारण व्यों त्यों आठ वर्षे विताकर अन्तमें पुत्रको राज्यदे गंगासरयू संगममें देह त्याग स्वर्गमें झदुमतीसे जा मिला.</p>
+<p>नववाँ सर्ग.</p>
+<p>राजादशारथने उत्तमप्रकारसे प्रजापालनकी, और कौशल्या सुमित्रा कैकेईसे विवाह कर अनेकप्रकार विहार किया-एकसमय राजा मृगयाको गया, रातमें तमसानदीके किनारे उसे हाथीके जल पीनेका शब्द सुनाई दिया, राजाने शब्दवेधी वाण छोडा, ज्योंही वह वाण लगा त्योहीं हाय पिता यह शब्द सुनाई पंडा, राजा तत्काछ शीघ्रतासे जाकर देखे तो एकतपस्ती कुमारके वाण लगाहै, पूछनेपर कहा मैं करण जाति तपस्वीका पुत्र हूं, अंधे पितामाताके निमित्त जल लेने आयाथा, मुझे मातापिताके निकट पहुंचादो, राजाने पहुंचादिया, और अपना वृत्तान्त उनसें कहा, ज्योंही कुमारकी छातीसे वाण निकाला कि, वह तत्काल मरगया, अंधे मातापि- ताने काठ मंगाय चिता वनाय अपना शरीर लागते समय राजाको शाप दिया कि जिसप्रकार हम पुत्रवियोगमें शरीर त्यागन करते हैं, इसीप्रकार तूभी मृत्युको प्राप्त होगा, यह कह वे स्वर्गको गये और राजा उदासहो राजघांनीमें आया</p>
+<p>द्शवाँ सर्ग.</p>
+<p>वृद्धावस्था प्राप्त होनेपरभी दशरथके सन्तान न हुई, तव श्रंगीऋषिको वुखाय राजाने ष्ट्रत्रेष्टी यज्ञ किया, इसी समय विष्णुके निक्तट रावणसे दुःख पाये हुए देवता प्रार्थना करने लगे, कि भगवन आप इस दुष्ट रावणको मारं हमारा दुःख दूर करो, भगवानने कहा मैं दशरथके यहां जन्म द्यगा, तुम् भय मत करो, यहां यह चात्ती होरहीथी कि इसी समय दशरथके यह्नमें अग्निदेवता खीर टेकर प्रगटहुए, और कहा यह रानियोंको वांटदो, राजाने आधा भाग कौश- ल्याको, आधेका आधा कैर्केइको शेष चौथाईके दोभाग कर कैकेई कौशल्याके हाथमें देकर सुमित्राको दिवाये, दशवें महीने कौशल्यासे रामचंद्र, कैकेईके भरत, सुमित्राके लक्ष्मण और शत्रुझ हुए.</p>
+<p>ग्यारहवाँ सर्ग। थज्ञकी रक्षाके निमित्त विश्वामित्रने कुमार राम और उद्मणको मांगलिया, और अपने स्थानको छे चछे, गार्गमें रामचन्द्रने ताडका का वब किया, आगे चडकर ऋषिने उन्हें वंडा और अतिवला विद्या सिखाई, पीछे आश्रममें जाकर ऋषिने यज्ञ किया वहां रामचन्द्रने सुवाहुका प्राण संहारकर मारीचको सागरपार फेंक दिया, यज्ञ पूर्णहोनेपर जनकजीके यहांसे बुडावा आया, विश्वाभित्रजी ऋषि और रामलक्ष्मणको साथ लेकर जनकपुर चले, मार्गमें गौतमकी खीको जो शापसे शिला होगईथी तारकर जनक पुर गये, वहां और राजोंसे उठानेको अशक्य धनुष राम- चन्द्रने उठांकर तोडदिया, जनकने प्रसनहो अयोध्यासे दशारथको बुलाया, रामके संग साता लक्ष्मणके संग जर्मिलाका, और भरतशत्रुप्नका जनककी भतीजी कुशध्वजकी कन्या मांडवी श्रुतिकीर्तिके संग विवाह हुआ, जव दशरथ अयोध्याको चले, मार्गमें परछरामने उनको रोकलिया तब रागने उनके धनुषको चढांकर उनका तेज हरण किया, और स्वर्ग प्राप्तिमी रोकदी.</p>
+<p>ं बारहवाँ सर्ग.</p>
+<p>रामचंद्रके युवा होनेपर दशरथने रामको युवराजदेनेकी इच्छा की, उस समय कैकेईने राजासे दो वरदान मांगे, एकसे रामचंद्रको वनवास दूसरेसे भरतको राज्य, सीता उक्ष्मण सहित राम चौदह वर्षको वनवासी हुए, यहां रामकेवियोगमें राजा दशायने शरीर त्यागन किया, तव वशिष्ठजीने भरतको ननसालसे बुलवाया, उन्होंने आकर राजाकी मृतक किया की, और राजको स्वीकार न करके रामचंद्रको मनाने चित्रकूटपर गये; रामने अपनी पाढुका देकर भर- तर्जाको छीटादिया, वे खडाऊं गद्दीपर स्थापितकर नन्दिप्राममें तप करने छगे, रामचंद्र चित्र- कूंटसे चल ऋषियोंके आश्रममें रहे, जयन्तको एक आंखसे हीनकर रामचंद्र पंचवटीमें जारहे वहां लक्ष्मणने शूर्पणखाकी नासिका, कानो सहित काटली, जिस्से चौदह सहस्र राक्षसोंकेंसंग रामचंद्रका युद्धहुआ, उनके मरनेपर रावणने मारीचके साथ आय छल्लर जानकीको हरण किया; और मार्गमें जटायुको मार. जानकीको छंकामें छेगया, रामचंद्र जानकीकी खोजमें चले, जटायु मार्गमें रामचंद्रको मिला, उसने जानकीहरणका वृत्तान्त रामचन्द्रसे कह प्राणत्याग दिये, रामने अपने हाथसे उसका संस्कार किया, पछि कत्रन्धको मार, , सुग्रीवसे मिळ वाळीको मारा, सुग्रीवकी आज्ञासे हनुमानादि वानर सीताकी खोजमें गये, और संपातीसे समाचार पाय हनुमानजी ४०० कोश सागर छांवगये, वहां जानकीको देख उनसे समाचार कह- ठंकाजछाय फिर' छोट आये, रामचन्द्र समाचार- सुन वानरोंकों सेना लेचले, समुद्रके उस पारही रामचन्द्रसे विभीषण आमिला, पीछे सागरका पुळ बांध उसपार उतरकर वानर राक्षसोंका संग्राम हुआ, मेधनाद कुम्भकरणने महायुद्ध किया, पीछे वे रामठक्ष्मणके हाथसे मृतक हुए. रामचन्द्रने रावणका वध किया, पीछे विभीषणको राज्यदे सीतासे अग्निपरीक्षाले पुष्पकमें बैठ मुख्यवानरों सहित अयोध्याको चले.</p>
+<p>तेरहवाँ सर्ग.</p>
+<p>पुष्पक्षेंमं चलते हुए रामचन्द्रने जानकीको सागर दिखाया, उसकी महा महिमा वर्णन कर जहां जानकीको हूंढते किरेथे वह सव स्थान दिखाये, एकस्थानका वर्णन किया कि यहां मुझे तुसारा चरणसे गिराहुआ नू पुर मिळाया, यहां हरणियोंने मुझे दुखी देख द- क्षिणकोओर मुखकर तुम्हारा दक्षिणगमन जतायाथा, यह माल्यवान है यहां तुम्हारे विना महा व्याकुलता हुई थी, इसी प्रकार पंपासर, पंचवटी, गोदावरी, अगस्त्याश्रम दिखाया, शातकर्ण मुनिका पांच अपसराओं सहित जहां निवास था वह सरोवर दिखाया, फिर सुतीक्ष्ण, ऊर्ध्वबाहु, और शरभंगका आश्रम दिखाया, मन्दाकिनीके निकट अत्रिका आश्रम दिखाकर कहा चित्रकूटमें यह वही वटवृक्ष है. जिसकी तुम पूजा करती थीं यह गंगा यमुनाका संगम है, जहां स्नानसे मुक्ति होती है, यह निपाद राजका गांव है यहां मुझे जटा वांधते देखकर सुमंतने राकर कहाथा 'केकई अब तेरे मनोरथ सिद्ध हुए' यह सरयू वहती हैं, वह देखो हमारे मिळनेको भरत आते हैं भरतके आनेपर रामचन्द्रने पृथ्वीपर विमान उतारा और भरतशत्रुप्त गुरुमंत्रियोंसे मिळ अयोध्याके उपवनोमें डेरा किया.</p>
+<p>. चौदहवाँ सर्ग.</p>
+<p>रामचन्द्रके नगरमें प्रवेश करने पर वडा आनन्द हुआ, रामने रनवासमें जाकर कीशल्या केकई सुमित्राके पग वन्दन किये, फिर रामचन्द्रको राजतिल्क दिया गया, सब ऋषि भौर सुम्रीव विभीपणादिको रामचन्द्रने विदा किया, रामचन्द्र धर्मराज करने लगे, इसी अवसरमें सीता गर्भवती हुई, रामके मनोरथ पूछने पर उन्होंने गंगा किनारे तपस्विनि- योंसे मेंट करनेकी इच्छा प्रगटकी, रामने खीकार किया, फिर भद्र नामक सेवकके सहित रामचन्द्र अयोध्या देखनेको महलकी छत्तपर चढे, वहां रामने उस्ते पृछा लोग हमारे विषयमें क्या चरंचा करते हैं, उसने कहा आपकी सब प्रकार बडाई करते हैं, परन्तु रावणके घरमें रही जानकीको घरमें फिर रखटेनेके विषयमें अच्छा नहीं कहते, इसपर रामचन्द्र महाक्वीशत हुए और जानकांका त्यागनाही उचित जान रक्ष्मणसे कहा, तुम वाल्मांकिजीके आश्रमके निकट जानकीको त्याग आओ, टक्ष्मण रथमें बैठाकरछे चले, जानकी वन देखकर, , प्रसन्नहों बोली, रघुनाथ हमारी सब इच्छा पूरी करते हैं, जब गंगा पार हुई तब लक्ष्मणजीने उन्हें सागका समाचार सुनाया, जानकी सुन्तेही मूर्छित हुई चैतन्य होनेपर रामको कोईभी कुवचन न कहा केवल अपने भागकी ही निन्दा करने लगी, लक्ष्मण हाथ जोड लोट आये, जानकी ऊंचे खरसे रोदन करने लगी, वाल्मीकिजी वनमें वुशालेने आयेथे वह जानकीजीक ढाढस बंधा अपने आश्रममें छेगये, मुनिकन्याओंके साथ जानकी रहने छगी, रामनेभी दूसरा विवाह न किया, सोनेकी सीता बनाकर यज्ञ किया करते रहे.</p>
+<p>पन्द्रहवाँ सर्ग.</p>
+<p>एक समय यमुनातीरवासी ऋषि रामचन्द्रके पास आये, और उन्होंने छवणासुरसे कष्ट पानेका वत्तान्त कहा, रामचन्द्रने शत्रुघ्नको सेना लेकर भेजा, रात्रुघ्नजी चले, और वाल्मी- फिर्जाके आश्रममें मार्गवश प्राप्त हुए, उसीरातमें जानकीके छव और कुश दो पुत्र हुए, शत्रुघ्न. जीने मधुवनमें पहुंच शूलहीन लवणासुरको मारडाला, और वहां मधुपुरी बसाकर रहने लगे, वाल्मीकिजीने वालकोंके संस्कार कर उन्हें रामायण पढाई, दो दो पुत्र देाष तीनों भाइयोंके हुए रात्रुन्नजीने अपने पुत्र रात्रुघातीको मथुराका, और सुवाहुको विदिशाका राज्य दे रामचन्द्रके निकट प्रस्थान किया, और ढव कुशके . इत्तान्तके अतिरिक्त सब इत्तान्त रामचंद्रसे . सुनाया, ल्य कुराका वृत्तान्त सुनानेको वाल्मीकिजीने निषेघ कर दियाथा, कुछ दिनोंके उपरान्त एक आ- क्षण मृतक हुए वालकको लेकर रामचंद्रके द्वारे रखकर कहने लगा, कि तुम्हारे अपराधसे मेरा पुत्र गर गया, रामचंद्रने उसे ढ़ाढस वंधाय पुष्पकविमानको स्मरण किया, उसके आतेही रामचंद्र चढकर यमराजको जीतनेकी इच्छांसे चले उस समय गूढवाणी हुई, हे राजन् ! तुम्हारे राज्यमें कुछ धर्ममें विपरीतता हुई है, उसे खोजकर कृतकार्य होगे, रामचंद्र ढूंढने छगे, दक्षिणमें एकं पुरुषको तप करते देखकर रामचन्द्रने उसका कुछ नाम पूछा, उसने कहा मैं शम्वूक नाम शृद्ध स्वर्ग्रजा नेकी इच्छासे तप करताहूं, शूदका तपमें अधिकार न देख रामचंद्रने खङ्गसे उसका शिर काटलियां, उसके मरतेही ब्राह्मणका पुत्र जीगया, वहांसे राम अगस्त्यजीके दर्शनको गये, उन्होंने एक आभूषण दिया वह लेकर रामचन्द्र आये, और फिर अश्वमेध यज्ञ किया, वाल्मीकिके साथ ंटवकुश आये, उनके गानेकी प्रशंसा सुन रामचंद्रने उन्हें वुलाया, और रामायण सुनकर कतीका नाम पूछा, उन्होंने वाल्मीकिजीको वताया, रामचन्द्रने वाल्मीकिजीको</p>
+<p>अपनेको छोड रोप सव राज्य भेंटमें दिया, वाल्मी फिजीने राज्य न छे जानकी के खीकारको कहा, राम. चन्द्रने कहा प्रजाको जानकीके विपयमें संदेह है, वे उनके सन्मुख परीक्षा दें तो मैं उन्हें ग्रहण करूंगा यह सुन वाल्मी किजीने जानकी जीको बुझाया, और दूसरे दिन सभामें जानकी- जीने आचमन कर कहा हे पृथ्वी देवी ! जो मन वचन कर्मसे रामचन्द्रके सिवाय मैंने अन्य पुरुषका स्मरण नहीं कियाहे तो तुम फटजाओ और मैं उसमें समाजाऊं जानकीके यह व.हतेही पृथ्वी फटगई, और जानकी उसमें समागई, रामचन्द्रने पुत्रोंको अपनेपास रक्खा सिन्धु देशका राज्य भरतको दिया, और तक्ष पुष्कल नाम अपने दो पुत्रोंको उन्हाके नामोंसे दो राजधानियोंको वसाय भरतजीने उन्हें वहांका राजदिया, लक्ष्मणने अपने अंगद और चन्द्र. केतु वेटेको कारापथ देशका राज्य दिया, एकसमय मुनिके वेषमें काल्ठपुरुषने आकर् रामचन्द्रसे कहा जवतक हम तुम वाती करें तबतक कोई न आवे, और जो आवे वह वधके योग्य है, रामने स्वीकार किया तव काळपुरुषने कहा मुझे व्रसाजीने मेजा है और कहा है स्वर्गको जानेका समय होगया, इसी समय दुर्वासा द्वारे पर आये और छक्ष्मणसे रामके दर्शनको आनकर कहा, लक्ष्मणने शापके डरसे भीतर जा रामसे दुर्श- . साका आना निवेदन किया, रामने कालपुरुषको विदाकर वाहर आय दुर्वासाका दर्शन किया, शीर लक्ष्मणंको त्याग दिया, उन्होंने सरयूतीर जाकर योगविधिसे शरीर त्यागदिया किर कुशावती का कुराको और रारावतीका छवको राज्यदे महावीर और विमीषणको पृथ्वीपर रहनेकी आझादे तीनोंमाई वानर और पुरवासियों सहित वैकुंठको पधारे.</p>
+<p>सोलहवाँ सर्ग.</p>
+<p>रामके साकेत लोकमें पधारने पर वह राज उनके पुत्र और मतीजे भोग करने लगे, कुश कुशावतीमें राज्य करता था. एक समय रात्रिमें अयोध्याके अधिदेवताने किवाड लगे मन्दिरमें प्रवेश कर प्रार्थना की, रामचन्द्रके स्वर्गजानेसे मेरा स्थान शून्य पडाहै, आप चलकर फिर अयोध्याको बसाइये, कुराने यह स्वीकार कर कुशावतीपुरोहितोंको सोंप प्रातः काल्ही अयोध्याको प्रस्थान किया, और अयोध्या वसाकर उसमें रहने लगा, प्रांध्म ऋतुमें एकवार कुश जलविहार करने छुगा रामचन्द्रको अगरत्यजीने जो वाज्झंद दियाथा और रामचन्द्रने कुशको दियाथा वही उससमय जलमें गिरगया कुशने धविरोंको उसके खोजनेकी आज्ञादी. उन्होंने खोजा परन्तु न मिला, तव उन्होंने कहा महाराज नदीमें वह भूषण नहीं मिलता, इससे सन्देह होताहै कि कदाचित् दहमें रहने वाले कुमुद नाम नागने लेलियाहै कुशने यह सुनकर धनुष पर गरुडास्त्र चढाया, तव डरकर नाग कुमुद्रती वहनको संग छे वह सूषण लिये निकला और हाथ जोड कहने लगा कि मेरी वहनं गेंद खेलतीथी उससमय तुम्हारा मुजवन्द गिरा सो इसने गैंदजानकर उठालिया, सो यह आप भूषण छीजिये और मेरी वहन कुमुद्रतीका अपराध क्षमाकर इसे व्याहिये, कुशने यह ,वचन सुन भूषण छे नागकन्यासे विवाह किया.</p>
+<p>सत्रहवाँ सर्ग.</p>
+<p>कुशका पुत्र उस कुमुद्रतीमें अतिथि उत्पन्न हुआ, वह वालकही था कि कुशने इन्द्रकी सहा- यताके निमित्त एकदानवसे युद्ध किया, और उसे मार कर आपभी उसीके हाथसे मृतक हुआ, मंत्रियोंने अतिथिको अभिषेक किया, यह राजा महा प्रतापी ज्ञानी और चक्रवर्ती हुआ.</p>
+<p>अठारहवाँ सर्ग. इस सर्गमें अतिथिके पुत्रपीत्रोंका थोडा थोडा वर्णन है, अतिथिका पुत्र निषध हुआ, उसको राज दे अतिथि वनको गया. निषधका पुत्र नल, उसका नम, उसका पुंडरीक, उसका क्षेम- धन्वा उसका देवानीक, उसका अहीतगु, उसका पारियात्र, उसका शिल, उसका उनाभ, उसका वज्रनाभ, उसका राखन, उसका व्युपिताश्व, उसका विश्वसह, उसका हिरण्यनाभ, उसका कौशल्य, उसका त्रसिष्ट, उसका पुष्प, उसका ध्रुवसन्धि हुआ, यह राजा आखेटको गयाथा वहां सिंहसे मारागया, मंत्रियोंने इसके वालक वेटे सुदर्शनको गद्यपर वैठाया यह राजा वडा प्रतापी हुआ.</p>
+<p>उन्नीसवाँ सगें.</p>
+<p>अपने पुत्र अग्निवर्णको राज दे. सुदर्शन नैमिषारण्यमें तप करने चला गया, अग्निवर्ण महा कांमी हुआ दिन रात स्त्रियोंके संग विहार करतारहा, राजकाज सव भूळ गया, मंत्रियोंके कहनेसे कभी प्रजाको दर्शन देता तो वाहर खिडकीसे अपना चरण छटकादेता अन्तमें वहुत विषय करनेसे क्षयारीग्गी हो मृतक हुआ, तव मंत्रियोंने उसकी गर्भवती पटरानीको राजपर वैठाया वह यथायोग्य राज करने लगी:</p>
+<p>सम्पूर्णम् ।</p>
+<p>पुस्तक भिलनेका ठिकाना--</p>
+<p>खेमराज श्रीकृष्णदास,</p>
+<p>“श्रीवेङूटेश्वर” स्टीम् प्रेस-वस्वई.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0028.jpg" alt="Page 28 of the scan: a picture, a plate or a page with little text." loading="lazy" width="724" height="1140">
+<figcaption><strong>Scan page 28.</strong> Page 28 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 18–28 of the <a href="https://archive.org/details/wg1135">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: कविकालिदास">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+कविकालिदास
+</div>
+</div>
+</a>
+<a href="chapter-4.html" class="md-footer__link md-footer__link--next" aria-label="Next: रघुवंशं महाकाव्यम्">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+रघुवंशं महाकाव्यम्
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

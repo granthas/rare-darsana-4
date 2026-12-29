@@ -1,0 +1,541 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-4/rare-darsana-4/lib-wg1135-text/chapter-2.html">
+<link rel="prev" href="chapter.html">
+<link rel="next" href="chapter-3.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b35f9611d5"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>कविकालिदास - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+कविकालिदास
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1907 -Raghu Vansh Mahakavyam (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+कविकालिदास
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+कविकालिदास
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+कविकालिदास
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+रघुवंशका संक्षेप
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+रघुवंशं महाकाव्यम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. रघुवंशमहाकाव्यम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयः सर्गः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयः सर्गः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. पञ्चमः सर्गः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. षष्ठः सर्गः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. सप्तमः सर्गः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अष्टमः सर्गः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. एकादशः सर्गः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+कविकालिदास
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">कविकालिदास<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">कविकालिदास<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>१ भिथिलामें प्रवाद है कि कालिदास भिथिलाके निवासी ये Journal Asiatic Society Of Bengal Vol XLVII. 1879 pt I P 33 इसी प्रकार दक्षिण देशमें भी प्रवाद है (Indi an Antiquary 1879) इसप्रकार अनेक स्यानके प्रवाद पाठ करनेसे बोध होताहै कि वहांपर किसी समयमें विख्यात पांडित लोग रहते थे वहांके मनुष्य ही महाकवि कालिदासको अपने देशका और एक ही ग्रामका रहनेवाला कहते हैं । वंगालेके अन्तर्भत रंगपुरमें इसी प्रकार प्रवाद है Martin's East<sup id="fnref:p8-1"><a class="footnote-ref" href="#fn:p8-1">1</a></sup> ·खोल्लदिया कालिदासने ‘ अस्ति ’ ‘ कश्चित ’ ‘ वाक् ’ इन्ही तीन पदोंपर एक एक पद उचारण करके तीन काव्य स्त्रीको सुनाये ! आस्तिपदके अनुसार “अस्तुत्तरस्यां दिशि देवतात्मा” इस प्रथम स्लोकसे प्रारम्भकर सत्रह सर्ग कुमारसम्भव । कश्चित् शब्दके अनुसार ‘‘कश्चित्कांता- विरह गुरुणा” इसक्षोकसे आरम्भकर मेघदूत काव्य और वाग्विशेष पदका वाक् पद अनुसरणकर “वागर्थाविव संपृक्ती” इस प्रथम श्लोकसे आरम्भकर रघुवंश निर्माण किया.</p>
+<p>इन्होंने रघुवंश कुमारसंभव यह दो महाकाव्य और मेघरूत नामक खण्डकाव्य, अभिज्ञानशा- .कुन्तल विक्रमोर्वशी, सालविकाग्निमित्र, यह तीन नाटक प्रणयनकिये, इस समय विशेष प्रमाण्तेस यह बात सिद्ध है कि विक्रमादित्यकी समामें जिन नैवरत्नोंका नाम कथित, है, वे पंडित एक समय नहीं थे शिलालिपी और प्राचीन प्रन्थोंसे एकसे अधिक विक्रमादित्योंका नाम सुना जातहि किस विक्रमादित्यके समय कालिदासथे यह निश्चय होना कठिन है, एवं उपरोक्त प्रन्थोंके छन्दो- .बन्ध भाषा भौर कविताको मनेाहरता मिळानेसे प्रथम कहे छःग्रन्थोंके अतिरिक्त और ग्रंथ इन महाकवि कालिदासके निर्माणकिये प्रतीत नहीं होते, इन्ही सब कारणोंसे केवल प्रवादके उत्पर निर्भरकर कालिदासकी जीवनी नहीं लिखी जा सक्ती.</p>
+<p>कालिदासकी जीवनी लिखना और अन्धकारसागरमें गोता मारना एकही वात है कालिदासके सम्वन्धमेंभी भिन्न छोकोंके भिन्न २ मत हैं, बछाछ सेनके भोजप्रबन्धके अनुसार वोध होता &lt; है कि कालिंदास उज्जयनीनिवासी मोजराजाके समासद थे, इन मोजराजका राजत्वकाल ११०० खिस्ताब्दमें निश्चय किया है.</p>
+<p>भोजप्रवन्धमें कालिदासके समय इन पंडितोंका नाम पाया जाता है, कर्रूर, कालिंग, कामदेव / कोकिल, गोपाल देव, तारेन्द्र, दामोदर, धनपाल, प्रसन्नराघव प्रंथकार जयरेव, बाणभट, भन्भृति, भास्तर, मयूर, महिनाथ, महेश्वर, माघ, मुचुकुन्द, रामेश्वरादि, वेदान्ताचार्यकृत विश्वगुणादर्शसे जाना जाता है कि कालिदास, श्रीहर्ष और भवभूति यह भोजराजके समयमें वर्तमान थे, किन्तु विशेष प्रमाण पायागया है कि यह सवही पंडित कालिदासके समयमें नहीं थे।</p>
+<p>ज्योतिार्वदाभरण नाम एक ज्योतिषका ग्रंथ कालिदासके नामसे प्रसिद्ध है, ग्रंथमें लिखा है ाके धम्बन्तारे, क्षपणक, अमरसिंह; शंकु, वेतालभट, घटखर्पर, कालिदास, सुविख्यात वराह- मिहर, और वरराचि विक्रमके नवरानोंमेंसे थे ‘‘शकराजाओंमेंसे पिचानवेंको मारकर विक्रमने कालियुगमें अपना सम्वत् स्थापन किया, मुझ कालिदासने कालियुगके ३०६८ वर्ष वीतंनेपर वैशाखमासमें इस प्रंथको प्रारम्भ कर कार्तिक मासमें परिपूर्ण किया” इसके सिवाय २० अध्या- यके ४६ वें स्ठोकमें लिखा है इस समयमी काम्बोज गौड अन्ध मालव और सौराष्ट्र देशीय गण विख्यात वदान्यवर विक्रमके गुण वर्णन करते है.</p>
+<p>१ बुद्धगया के १००५ विक्रम सम्वत्की खोदी हुई अमरदेवकी शिलालिपिमें इन नवरत्नोंका नाम ई<sup id="fnref:p9-1"><a class="footnote-ref" href="#fn:p9-1">2</a></sup></p>
+<p>भिन्नविषयोंके होनेसे भोजप्रवन्व भौर ज्योतिर्विदाभरणको प्रमाणिक ग्रंथ नहीं मानसक्ते. क्योंकि प्रथम तो पहले लिखे नवरत्न एकसमयमें नहीं हुए, द्वितीय ज्योतिर्विदाभरणकी रचनाका प्रकार देखनेसे वह किसी प्रकार इन कालिदासका वनाया विदित नहीं होता, ज्योतिर्विदाभर- णका अन्तिम वर्णन जो अभी वीसेंवे अध्यायसे उद्धत करचुके हैं, उसके पढनेसे विदित होता है कि ज्योतिविंदाभरण वनाये जानेसे वहुत पहले राजा विक्रमादित्य वर्त्तमान थे, और ज्योति- र्विदाभरणके समयमें राजा विक्रमादित्यका सम्वत् और यश चारोंओर फैछ गया था.</p>
+<p>जर्मनदेशीय पंडित लासनका कथन है कि काल्टिदास खिष्टान्दकी दूसरी शतान्दीमें समुद गुप्तकी समामें विद्यमान थे विलफोर्ड भीर प्रिन्सेप साहेव कालिदासको १४०० चीदहसी वर्ष हुए बताते हैं, जर्मनपंडित वेवरने ईसाकी दूसरी शताब्दीसे लेकर चौथी शताब्दीके वीचमें कालि- दासका होना लिखा है, जेकोविसाहवने कालिदासके प्रंथमेंसे 'ज्योतिषिक' शब्द प्रहण करके निर्णय किया है कि कालिदास ग्रीकदेशके ज्योतिपको जान्ते थे, और इसके अनुसार ३५० खिष्टाब्दसे पहले उनका होना उपपन्न नहीं हो सँका ज्योतिषी केर्न एव्य माउदाजी व मैक्स- म्यूलर इत्यादि कालिदासका होना ईसाकी छठी शताब्दीमें मान्ते हैं.</p>
+<p>इस देशके पंडित अक्षयकुमार ईसाको चौथी शताब्दीके मध्यभागके पश्चात् छठवीं शता- • न्दीके शेष भागसे पहले और ऐतिहासिकरहस्यके बनानेवाले श्रीयुत डाक्टर रामदास छठी झताब्दीमें कालिदासका होना मान्ते हैं, वह कहते हैं कि उज्जयनीक राजा हर्ष विकमा- दित्यने मातृगुप्त कविपर प्रसन्न होकर उसे काश्मीरका राज्य देदिया, वरन ऐसाभी सुन्नेमें भाता है कि विक्रमादित्यने कालिदासको आधाराज्य देदियाथा, राजतरंगिणीमें कल्हन पंडितने राजा मातृगुप्तको कवि लिखा है हर्षचारत्रके प्रारंभमें प्रवरसेन और कालिदासका नाम पाया जाता है । वितस्तानदीके ऊषर प्रवरसेनने एक वडाभारी पुछ वनायाथा, कालिदासने उसही पुल्के वर्णनमें 'सेतुकाव्य' लिखा, सेतुप्रवन्यके टीकाकार रामदासनेभी कालिदासको सेतुवन्धका वनानेवाला कहा है, प्रवरसेनको काश्मीरका राज्य देकर मातृगुप्त काशीको चलागया राधवभट्टने राकुन्तलाकी टीकामें मातृगुप्ताचार्यके प्रंथमेंसे कितने एक अलंकारके स्लोक ानेकाले हैं उनके पढनेसे वह किसी बडेमारी काविके बनाये पाये जाते हैं, वरन काल्टिदासकोभी उनका कर्ता कहा जा सकता है, तोरमानका पुत्र प्रवरसेन, वज्रेन्द्रकी वेटी अंजनाके गर्भसे उत्पन्न हुआथा, पहले तोरमानका चाता हिरण्य काश्मीरमें राज्य करताथा, उसने तोरमानको बन्दी</p>
+<p>¿ Journal Asiatique Sept 1844 P 250)</p>
+<p>3 Indische ALterthumskunde II 457, 1158-60</p>
+<p>3 Monats berichte der Konigleek Preussischen</p>
+<p>Akademie der Wissenchaften Zu Berlin 1873 P 554-558. v Kern's Brihat-Sanhita p. 20 Bhan Daji in the journal of the Bombay Branch Roy. As. Soc. 1861 P. 19, 30, 200, 207, Max Muller's India, What can it teach us. P. 320 करछिया, तोरमान और हिरण्यके मरनेपर पहले तो प्रवरसेनने उत्तराधिकार नहीं पाया, वरन इस वातका बहुतही झगडा किया कि यथार्थ कीन इस राज्यके पानेका अधिकारी है, उस समय उज्जयनीका राजा विक्रमादित्य (• दूसरा नाम हर्ष) मारतवर्षमें एकछत्र राज करता था, उसनेही मातृगुप्तको काश्मीरका राज्य देदिया, यही मातृगुप्त कालिदास हुवा मेक्समूलरके मतसे तोरमान खिष्टाब्द सन् ५०० और प्रवरसेन ५५० खिष्टाब्दमें विद्यमानथों इस कारण कालि- दास और विक्रमादित्यका उस समयमें वर्तमान होना संभव नहीं.</p>
+<p>अपर की कोईभी सम्मति सत्य नहीं जान पडतीं, मातृगुप्त और कालिदासको एक पुरुष नहीं माना जासका, प्रथम तौ किसी प्राचीन पुस्तकमें काळिदास और मातृगुप्तका एक होना नहीं लिखा है, राजतरंगिणीमें कविने मातृगुप्तके वर्णनमें वहुंतेंसी वातें लिखी हैं, परन्तु कल्हन पंडितने एकवारभी उसको कालिदास नहीं कहा, यदि मानुगुतका कालिदास होना पंडित कल्हनको विदित स्रोता तो वह अवश्य लिखजाता, वस जो वात कल्हन पंडितको विदित न थी, उसबातका अनुमान करके हम कैसे विश्वास करलें, क्षेमेन्द्रके वनाये औचित्य विचार चर्ची सुमाषितावली और सूक्तिकर्णामृत प्रंथमें कालिदास और मातृगुप्तके स्त्रोक पृथक् २लिखे हैं, जो स्त्रोक मातृगुप्तके नामसे इन प्रंथोंमें लिखे हैं, उनमें किसीमें भी कालिदासके नामका चिह्न नहीं है, परन्तु जो श्लोक काळिदासके नामसे उतारे गये हैं वह सब कालिदासके वनाये काव्य नाटकादिमें पाये जाते है, उक्त पुस्तकोंसेमी काछिदास और मातृगुप्तका पृथक् पृथक् होना निश्चित हे.</p>
+<p>कईरमंजरीके बनानेवाले वासुदेवने अपने प्रंथमें मानूगुप्तको अर्छकार बनानेवाला कहा है, सुन्दर मिश्रके नाटच प्रदीप पढनेसे विदित होता है कि मातृगुप्तने भरत मुनिके बनाये नाटच शास्त्रकी विवृत्ति वनाईथी, परन्तु कालिदासही जो मातृगुप्त होता तो प्रवादके बीच अवश्यही उसका नाम इन प्रंथोंकी रचनामें पाया जाता. इतने प्रमाणोंसे बिदित हुआ कि मातृगुप्त अलगही कोई कवि था, अब यह देखा जाता है कि कॉलिदास, प्रवरसेन, हर्ष विक्रमादित्य और मातृगुप्त एकही समयमें हुएथे, इसी कारण जो कालिदासकोभी इसही समयका मानलिया जाय तो उन पंडितोंकेभी अनुमानमें विवश होकर कुछ कुछ सत्य मानना- पडेगा.</p>
+<p>डा॰ भाऊदाजी इत्यादि पुराईत जानेवाळोंने हर्षचरित्रमें प्रवरसेन और फालिदासका नाम देखकर इंन दोनोंका एकही समयमें होना माना है वह स्ठोक यह है-</p>
+<p>कीर्तिः प्रवरसेनस्य प्रयाता कुमुदोज्ज्वला ।</p>
+<p>सागरस्य परं पारं कथिलेनेव सेतुना || १४ || 9 Dr. Bhao Daji in Journal of the Royal Asiatic Society Bombay Vol VIII P 249-50</p>
+<p>२ Max Muller's India What can it Teach us P. 319. परन्त्र शिल्पलिपिसे तो मरमान सन् ई० ५०० के कुछ पहले और उसका पुत्र मिहरकुल ई० ५३३ । ५३४ छे कुछ पहले हुआ जान पडता है, Elect's inscription indienr Vol III,</p>
+<p>सूत्रधारकतारम्मैर्नाटकॅर्वहुमूमिकुः</p>
+<p>सपताकैर्य्शोल्टेम भासो देवकुलैरिव + ॥ १६ ॥</p>
+<p>निर्गतासु न वा कस्य कालिदासस्य सूक्तिषु ॥</p>
+<p>प्रीतिर्मधुरसान्द्रासु मझरीष्ट्रिव जायते ॥ १७ ॥ इन छोकोंसे प्रवरसेन और कालिदासका प्रसिद्ध कवि होना विदित होता है, परन्तु स्फुट ् इनका एक समयमें होना बुद्धिमें नहीं आता, राजा रामदासरचित रामसेतुप्रद्वीप नामक सेतुवन्वकी च्याख्याकी सूचनामें लिखाहे-</p>
+<p>‘‘इह तावन्महाराजप्रवरसेननिर्मितं महाराजाधिराजविकमादित्येनाइसो निखिलकविचक चूडा - मणिः कालिदासमहारायः सतुप्रवन्धंचिक र्षुः”</p>
+<p>अर्थात् राजा प्रवरसेनके निमित्तं राजा विक्रमादित्यकी आज्ञासे काळिदासने सेतुवन्ध नामक. म्रंथ वनाया ।</p>
+<p>राजतरंगिणीमें लिखाहै कि जव प्रवरसेन काइमरिका राजा हुआ तवसे वहुत पहलेही हपे विक्रमादिसकी मृत्यु होगई थी।</p>
+<p>राजतरंगिणी ( २ २८५ २९० इसकारण विकमादित्यकी आज्ञासे प्रवरसेनके लिये कालिदासका प्राकृत भाषामें सेतुवन्व वनाना संगव नहीं होसका, रामदास खिष्टान्दकी सोलहवीं शताब्दीमें हुआथा, उससे पहछे हुए कुछनाथने अपने वनाये रावणवयँके टीकाकी सूचनामें छिखाहे.</p>
+<p>‘श्रीचन्द्रचूडचरणाम्वुरुहं प्रणम्य, देवीं प्रसाद्य च गिरं कुननाथनाम्ना ॥ व्याख्यायते प्रवरसेन- नृपस्य सूक्तं सन्देहानिर्भरदशास्यवधप्रवन्वम्’</p>
+<p>यहांपर बुल्लनाथने राजा प्रवरसेनकोही सेतुबन्वका वनानेवाला कहा है.</p>
+<p>ओचित्य विचारचर्चा, सूक्तिकर्णागृतादि प्रंथोंके पढनेसे प्रवरसेनका प्रसिद्ध कवि हो. ना प्रनाणित होताहै, हर्षचरितके दो छो.क मनलगाकर पढनेसे विदित होताहै कि वाणभड़के पहले राजा प्रवरसेन सेतुकाव्य और कालिदास काव्य और नाटक वनाकर प्रसिद्ध हुए थे,</p>
+<p>अव जानागया कि कालिदास और मारूगुप्त पृथक् पृथंक् थे, कालिदासने सेतुवन्व नहीं वनाया, और वह प्रवरसेन अथवा हर्षविक्रमादित्यके संमय में थे या नहीं इसवात का कोई पूरा प्रमाण नहीं मिलता, अब फिरमी प्रश्न उठा कि कालिदास किस समयमें वर्तमान थे. ्रप्राचीन कवि वाणभद्द, वाक् पति, खण्डनखाचके वनानेवाले श्रीहर्ष, क्षेमेम्झ, वामनादि अनेक प्राचीन कवियोंने कलिदासका नाम लिखाहै, वरन शकाब्द ९९६ में दियेहुए चौलुक्य राज्य पुलिकेशीके ताम्रशासनमें कालिदास और भारविका नाम पाया जाता है.</p>
+<p>येनायोजित वेइम स्थिरमर्थविधो विवेकिना जिनवेरम</p>
+<p>स विजयतां रविकार्तिः कवित्ताश्रितकालिदासभारविकीर्तिः ॥<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">3</a></sup><sup id="fnref:p12-2"><a class="footnote-ref" href="#fn:p12-2">4</a></sup><sup id="fnref:p12-3"><a class="footnote-ref" href="#fn:p12-3">5</a></sup><sup id="fnref:p12-4"><a class="footnote-ref" href="#fn:p12-4">6</a></sup></p>
+<p>सुप्रसिद्ध कुमारिल भट्टने अपने किये तन्त्रवातिक में कालिदासकी शकुन्तलाका 'सत्यं हि सन्देहपदेषु' यह वचन उद्धृत कियाँहै इसके सिवाय मोटदेशके तज्जीर प्रंथमें कालिदासका नाम एवं यव और वलिद्वीपकी कविभाषामें रघुवंश और कुमारसंमवका अनुवाद पाया जाताहै.</p>
+<p>पाश्चात्यपंडितों का मत है कि हिन्दुओंने ५०० खिंशव्दमें यवद्वीपमें जाकर वासकिया, इससे .यह बात कुछ असंभव नहीं ज्ञातहोती, कि उनके यैवद्वीप में जानेसे पहछे कालिदास विद्यमानथे.</p>
+<p>विलायतवाले और कोई कोई देशी लोगभी लिखतेहैं कि कालिदास के प्रंथोंमें होंरा शास्त्रीय ंग्रीक शब्दका वर्णन है; ग्रीकलोगोंका होराशास्त्र ईसांकी तीसरी शताब्दीमें बनकर पूर्ण हो गया, इसकारण इस शताब्दीके उपरान्त भारतवासियोंने यह शास्त्रप्रहण किया है जिसशास्त्र में जातक यात्रिक, और विवाह लग्नादिकही हैं, वराहमिहिरने उस शास्त्रकाही होरा नाम रक्खा है.</p>
+<p>यद्यपि होरा इार्ड्द किसी प्राचीन ग्रंथमें नहीं पाया जाता, परन्तु इस शब्दका प्रतिपादन करनेवाले अनेक मूल विषय रामायण महाभारतादि अतिप्राचीन प्रथो में पाये जाते हैं, वस होरा ,शास्त्रका प्रतिपादन कुरने वाले मूलतत्त्वको प्रांक होरा शास्त्र बनाये जाने के बहुत पहले भारत- वासी जान्तेथे. इसमें कोईमी सन्देहनहीहै, वराहमिहिरने यवनाचार्यके प्रन्थसे होरा शास्त्रकी अनेक बातोंका संग्रह किया है. * यवनाचार्य वा यचनेश्वर अणीत अष्टक वर्ग, विन्दुफल, ताजक, शास्त्र नक्षत्र चूडामणि मीन- राज जातक, यवनसार, यवनहोरा, रमलामृत, लग्नचन्द्रिका, वृद्धयवनजातक, स्त्रीजातकादि कितने एक ग्रंथ मिलतेहें, वराहमिहर कृत बृहजातक भद्दोत्पल केशवाकी और मार्तण्डचिन्तामणि- की टीकामें विश्वनाथ ने यवनाचार्य के संस्कृत वचन छिखे हैं, इनके सिवाय रोमक सिद्धान्त नामक संस्कृत भाषामें ज्योतिषका प्रंथ पायाजाता है शाकल्य संहिता हायनरत्न ज्ञानभास्तरादि - ग्रंथोंमें और वराहमिहरादि ज्योतिषियोंनेभी रोमाचार्य के संस्कृत वचन अपने २ प्रथोंमें लिखे हैं।</p>
+<p>जपरके प्रमाणों से विदित होतां है कि भारतवर्षीय ज्योतिषियों ने होराशास्त्रकां किसी २ बातमें संस्कृत भाषामें लिखेहुए यवन और रोमांचार्य के प्रथों से सहायता लीहे,परन्तु यह बात नहीं पाई जाती कि उन्होंने ग्रीक वालों के ग्रंथ पढकर होरा शास्त्रे लिखाथा पहले तो यह देखनाचाहिये कि काहिदासने यवन शब्दसे किसदेशके मनुष्य वा किसजातिका वर्णनकिया है रघुवंशमें लिखाहै-</p>
+<p>पारसीकांस्ततोजेतुं प्रतस्थे स्थळवर्त्सना । यवनीमुखपद्मानां सेहे मधुमदं न सः ॥</p>
+<p>संप्रामस्तुमुलस्तस्य पाश्चात्येरश्वसाधनैः, शाईकूर्जिताविज्ञेयप्रतियोधेरजस्यभूत्॥</p>
+<p>भछापवर्जितैस्तेषां शिरोभिः इमश्रुळैर्महीम् । अपनीतशिरखाणाः शेषास्तं शरणं ययुः ॥</p>
+<p>रघुने पारसियोंके जीतनेके निमित्त थलके मार्गसे गमन किया, वे युवनियोंके मुखकमलका मधु न सहसके, उस काल उन घुडसवार ( पारसी ) यवन मनुष्योंके साथ उसका घोर संप्राम</p>
+<p>&amp; Webers Sanskrit Literature P. 208.<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">7</a></sup><sup id="fnref:p13-2"><a class="footnote-ref" href="#fn:p13-2">8</a></sup> हुआ, घूरिसें रणभूमि छा गई, उस समय धनुषकी टकारके राव्दसेके योधाओंका ज्ञान हाताया महावीर रघुने यवनोंके डाढीमूळोंसे शोभित शिर मछाख़से काट कर रणभूमिको ढक दिया तव बच हुय यवनोंने माथेकी टोपी उतार कर रघुकी शरण छी.</p>
+<p>कालिदासने पारसियोंको यवन और उनकी स्त्रियोंको यवनी लिखा है, कालिदासके सिवाय महाभारतमें भी फारसके निकट रहनेवाले बाल्हीक लोगोंकी झियोंको मदिरा पीनेमें आसक्त बताया है, यास्क निरुक्त पढऩेसे यह विदित होता है, कि वाल्हीकसे पूर्वकी ओर रहनेवाले प्राचीन कम्बोज देशके मनुष्य संस्कृतभाषामें बात चीत करते थे, सब पुराणोंकी सम्मतिसे भार- तवर्षकी पश्चिमसीमा पर यवन और महाभारतमें रोमनामक देश मांरतवर्षके अन्तर्गत कहा गयी है, समापर्व मीष्म ए० अ०' ९ इन प्रमाणों से यवनाचार्य और रोमकाचार्यको रोम या प्रीस देशका रहनेवाळा नहीं कहा जा सक्ता.</p>
+<p>प्राचीन पारसीळोगोंकी व्यवहार की हुई प्राचीन जन्दभाषा वैदिक छान्दस भाषाका दूसरारूप भौर अपमंश है पुराने समयके पारसीळोग होराशास्त्रका मूळ तत्त्रजान्ते थ, इस - चातका अनुमान प्राचीन अवस्था और यवनादि प्रंथोंके पढनेसे मिछतां है.</p>
+<p>सूर्यसिद्धान्तके मतसे सूर्यके अंशसे उत्पन्नहुये मयनामक असुरने ज्योतिरशास्त्रका प्रचार किया, विलायतके पंडितोंने मयको ग्रीक ज्योतिषी तुरमय ( Ptolemaios ) मानों हे ( २ ) परन्तु हमारे विचारसे पारसियोंके अवस्ताशास्त्रमें कहा हुआ ज्योतिःप्रकाशक सूर्याश ' अहुर. स्यद ' संस्कृतमें कहा हुआ ‘‘ असुर मय '' विदित होताँ है:</p>
+<p>यदि असुरमयसेही प्रथम ज्योतिःशास्त्रको निकाला हो तो यह वात असंगत नहीं होगी कि भारतवासियोंने कोई२ बात ज्योतिषकी प्राचीन पारसी अथवा उनके निकट रहनेवाले यवनोंसे सीखीथी इस्से ग्रीक होराशास्त्रके प्रमाणोंसे कालिदास ४०० चारसी खिष्टाब्रके उपरान्त हुए थे यह नहीं कहा जा सक्ताँ</p>
+<p>१ यूरोपीय रोमदेश ‘रोम्लस ’ ( Romulus ) नाम एक एक आदमीके नामसे वसा है ( ७५३ एः ) ट्रेययुद्धते आर्थे हुए इनियततेमी पीछे ( रोमूलत ) हुवाथा, परन्तु उत्त इनियतकेमी ब त पहले महामारतमें रोमक और रोमनदेशका वर्णन रहनेसे उसको वर्तमान रोमका नाम नहींदे सक्ते.</p>
+<p>R See Edicst Of Asok Inscriptionum Ludicarum Vol I and Weber's. Sanskrit Literature P. 253.</p>
+<p>र संस्कृत असुर पारसीमें ‘ अहुर ' और ‘ मय ' स्थानमें ' मयद ' हुआ है जिस प्रकार सिंधुके स्थानमें हिंदु और सप्तस्थानमें इक पद सिद्ध हुआ है वैसे ही संस्कृत सौर स्थानमें पारसिफ ' होर ( पुं. सूर्य ) पद सिद्ध होता है ' प्राचीन पारसी सूर्यको पुछिंग ' कहुत ' परन्तु हेाराज्ञास्त्रमें इसका व्यवहार ग्रीकलोग स्त्रीलिंगधे करते हैं इस मांति होरा शन्द ग्रीक मापामें स्त्रीलिंगरूपको प्राप्त हुआ है See English Cyclopadia Science Vol I. P. 657 *</p>
+<p>- ४ कालिदासके कुमारसम्मवर्मे जामित्र शब्द रहनेसे अनेक लोग उस शब्दको ग्रीक हारा शालमें कहा हुआ (डियामिट्स वा डियामिट्न) शब्दका अपभ्रंश कहते हैं, परन्तु इमने ग्रीक होरा शास्रके</p>
+<p>पूर्ण होने और ईशके जन्मसे बहुत पहलेके बने हुए ( होमरू ) आदि ग्रंथोंमें ' डियामिट्न ' शब्द दखा है फिर इस शब्दके ऊपर भरोस, रखकर कालिदासको तीसरी शताब्दीका मनुष्य नहीं कहा जा सक्ता.</p>
+<p>कालिदासकी शकुन्तलामें धनुप और वनके फुलोंकी माला धारण करनेवाली यवनिये मृगया प्रेमी हिन्दुराजाक़े साथ रहनेवांछी कही गई हैं, यथा “ एसी वाणासणहत्याहिं जव- णीहिं वणपुष्फमाला धारिणीहिं पडि वुदो इदो एवव आभच्छदि पिभवअस्सो ( अभि० श० २ अं०)</p>
+<p>इतिहासजान्नेवालोंने इन लियोंको वाल्हीक लोगोंकी लियें वताया है, इस प्राचीन काल्से वाल्हीक छोगोंके साथ भारतवर्षका सम्वन्ध रहनेके बहुतसे प्रमाण मिछते हैं परन्तु ईसाकी पहली शतान्दीसे यह सम्वन्ध टूटगया ऐसे अवसर पर जब कि वाल्हीकदेशीय पुरुषोंके साथ भारतव- र्षके रहनेवाळे आयोंको. सम्बन्ध था, तब उस समय कालिदासका होना कुछ असम्भव विदित नहीं होतौ</p>
+<p>सिष्टाब्दकी पहली शताब्दीका एक पत्थर नासिकसे निकला है इसमें शकारि नाम खुदा है विक्रमादिसका एक नाम शकारिमी था, भारतवर्षमें वहुत लोग कहते हैं कि कालि- दासभी इसी राजा विक्रमादित्यके समयमें हुये, यदि लोगोंके कहने में कुछ सलता हो तो पहली शताब्दी के भी पहले शकारिके समयमें कालिदासका होना बहुत ठीक है, मेचदूतमें २९ से छेकर ४२ इल्रोकतक मन देंकर पढनेसे कुछ २ अनुमान होता है कि कालिदास उज्जय- नीके निवासी थे.</p>
+<p>बहुतसी पुस्तकोंमें कालिदासका नाम चल रहा है, परन्तु यह सवही महाकवि कालि- दासकी बनाई विदित नहीं होतीं, प्रसिद्ध टीकाकार मल्जिनाथने रघुवंश, कुमारसम्भव, और मेघ- दूत महाकान्यकोही महाकवि कालिदासका वनाया हुआ लिखों है, नाटकोंके बीचमें शकुन्तल और विकमोर्वशीही महाकविजीके करकमळसे निकली हैं, कोई कोई मालविकासिमित्र नाटक भीर ऋतुसंहार खण्डकाव्यको कालिदासका वनाया हुआं मान्ते हैं, परन्तु शकुन्तला और मालविकाग्निमित्रकी रचनामें बहुत भेद है, इस कारण मालविकाग्निमित्रको इन कालिदासरचित कहनेमें सन्देह है. यह औरोंका मतहै पर इमारीसमझमें इन्हींका। छिदासके अनेक प्रंथहें पर वहु- तसे ओरोंके भी हैं.</p>
+<p>संस्कृतके साहित्यमें संसारमें कालिदास एक महाकवि हुए, मनुष्यका चित्र खेंचने, स्वभाव वर्णन करने, और मधुरछन्दं गूथनेमें कालिदासकी बराबर काव्य संसारमें वाल्मीकिजीके सिवाय और किसीने जन्म नहीं लिया, कालिदासने अपने बनाये प्रत्येक ग्रंथमें अपनी अनुपम कवित्वश-<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">9</a></sup><sup id="fnref:p15-2"><a class="footnote-ref" href="#fn:p15-2">10</a></sup><sup id="fnref:p15-3"><a class="footnote-ref" href="#fn:p15-3">11</a></sup></p>
+<p>उपरोक्त प्रंथोंके सिगय अम्त्रास्तव, कालीस्तोत्र, कान्यनाटकालंकार, घटखंपर, चण्डि- कादण्डस्तोत्र, दुर्घटकाव्य, नलोदय, नवरत्नमाला, नानार्थकोष, पुष्पवाणविलास,प्रश्नोत्तरमाला, राक्षसकाव्य, लघुस्तव, विद्वदिनोदकाव्य, वृत्तरत्नावली, वृन्दावनकाव्य, श्रंगारतिलक, श्रंगारसार, रयामलादण्डक, श्रुतवोध इत्यादि यद्यपि कालिदासके वनाये कहे जाते हैं, परन्तु निःसन्देह यह पुस्तकें प्रथक २ पंडितोंने समय २ पर वनाई हैं, बहुत मनुष्योंका विश्वास है कि नलोदय महाकविकालिदासने बनाया है परन्तु हमने विशेष प्रमाण पाया है कि यह ग्रंथ नारायणके पुत्र रविदेवने निर्माण किया है, इस ग्रंथकी रामऋषिकृत प्राचीन टीकामें इसका प्रमाण पाया जातों है.</p>
+<p>देवभूरचित कविकल्उलता, और राजशेखरके प्रवन्धकोषमें तीन कालिदास पाये जाते हैं वल- भद्रके पुत्र कालिदासका वनाया कुण्डप्रवन्व और रामगोपालके पुत्र कालिदासकी वनायी त्रिपुर- सुन्दरीस्तुति टीका प्रचलित हो रही है:</p>
+<p>ज्योतिर्विदाभरण, रत्नकोश, द्युद्धिचन्द्रिका, गंगाष्टक, और मंगलाष्टक इत्यादि प्रंथ कालि- दास नामधारी प्रथक् ष्ट्यक् मनुष्योंके लिखेहुए हैं, इसके सिवाय कालिदास गणकनामक एक. मनुष्य था, उसका वनाया हुआ शत्रुपराजय, शास्त्रसार, अभिनव कालिदासका वनाया हुआ अभिनव भारतचम्यू और भागवत चम्पू, अभिनवकाश्यप कालिदासकृत श्रङ्गारकोष, भाण नवकालिदास रचित सारसंग्रहकाव्य पाया गर्यो है.</p>
+<p>‘‘पिछले वर्ष नेपालसे रघुवंशकी एक पुस्तक पाई गई थी उसमें पहलेको दो पृष्ठ नहीं रोष सब हैं पुस्तकके पीछे छेखकने सम्वत् भी दिया है ”</p>
+<p>‘‘इति मिश्रकालिदासक्वती रघुवंशे महाकान्ये एकोनविंशः सर्गः समाप्तः ।</p>
+<p>छसम ४१७ माधी पूर्णीमायां तिथी कुजे ए दीने वीरपुरप्रामे लिखितमिदं पुस्तकं श्रीविश्व- नाथ शर्मभिरिति"</p>
+<p>लसम लक्ष्मण सम्वत् का चिह्न है लक्ष्मणाब्दके आरम्भ होनेके विषयमें पंडित लोगोंका मतमेद है पं० किल हरणाने Endiau Antiquary इण्डियन एनटीकायरी नामक पत्रिकाके उन्नीसवें खण्डमें लिखा है कि सांतवें। अक्टूबर १११९ खिष्टाब्दमें कार्तिक शुक्र प्रतिपदा अतीत राकाव्द १०४१ लक्ष्मणाव्द आरम्भ हुआ इस हिसावसे यह पुस्तक १९३० खिष्टाव्दके प्रारंभमें लिखी गई थी, अर्थात् वह पुस्तक ३५८ वर्षकी पुरानी है.</p>
+<p>यह पोथी तिरहुत बंगाला अक्षरमें लिखी है र के नीचे-ऐसा चिह्नहें व व में कोई भेद नहीं है, पोथीमें पाठमेद अधिक हैं,स्याही कहीं कहीं अधिक फीकी पडगई है कोई रस्यछ नहीं पढा जाता.</p>
+<p>इस पुस्तकके अन्तमें मिश्र कालिदास यह शब्द होनेसे कालिदासके बाह्यण होनमें कोई सन्देह नहीं, हम जहांतक जान्ते हैं वहांतक माछ्म होता है कि उडीसा और विहारके ब्राह्मणोंकी</p>
+<p>? R. G. Bhandarkar's Reports Sanskrit Miss For 1883-4 ) P. 16</p>
+<p>R Prof, Petersom's Brd Report on the Search For sans. Miss P. 337</p>
+<p>३ यह ग्रंथ सन् १७५१ ईस्वीमें वना,</p>
+<p>४ माध्याचार्यने अपने संक्षेप शॅकरजयमें अपना नाम अभिनव कीलिदास लिखा है. मिश्र उपाधि है उडीसाके मिश्र वाजपेयी शतपथी इत्यादि ब्राह्मणलोग अपनेको कान्यकुन्ज ब्राह्मण कहते हैं, इसी प्रमाणसे कालिदासको भी कान्यकुब्ज ब्राह्मण कहा जा सक्ता है,न वह महाराष्ट्रीय ्ये न बंगाली, काशी या कोशलामें कहीं उनका जन्म हुआथा, फिर वे उज्जयनीके सभासद हुए. इधर एक और दूसरा प्रमाण देखनेसे इनके समयका प्रौढ निश्चय दूसरी प्रकारसे होता है साधारण भौर पुष्ट प्रमाण इस विषयका यह है कि कुमारिलमहने अपने बनाये तंत्रवार्तिक नामक ग्रंथके एक पद्यार्धको पूर्ण करनेके छिये ‘‘सतांहि सन्देहपदेषु वस्तुषु प्रमाणमन्तःकरण प्रवृत्तंयः” इस कालिदासकृत शकुन्तलाके पद्योत्तरार्धको उद्धृत कियाहै, और कुमारिलमहकाः होना रांकराचार्यके समकालीन निर्विवाद है जिनका आविर्माव युधिष्ठिर सम्वत् २६३१ में हुआ है इस समय युधिष्ठिर सम्वत् ५००९ होनेसे इतना तो स्पष्टही है. कि उक्त महाकवि अवसे २३७८ वर्ष पूर्व अवस्य थे, उक्त समयमें आदि शंकराचार्यके होनेमें प्रमाणरूपसे इतना ही वहुत- है कि श्रीमान् आदि शंकराचार्यजी महाराजको दिये हुए राजा सुधन्वाके ताम्रपत्रमें युधिष्ठिरकाः सम्वत् २६६३ है इससे यह स्पष्ट है कि यह पत्र रांकराचार्यकी ३२ वर्षकी अवस्थामें छिखा- गया, ऐसे शंकराचार्यका समय निर्णय होनेसे उनके समकालिक कुमारिलभट्टका भी समय निर्णय होगया, जपरकहे हुए हेतुके अनुसार निःसन्देह यह सिद्ध है कि कालिदास कुमारिलमइसे पूर्व हुए परन्तु विशेष निश्चय ऐसे होसकता है कि कालिदासकृत मालविकाग्नि भित्र नाटकके अन्तमें काविकें 'सम्पत्स्यते न खलुगोर्तारेनाग्निमित्रे' इस पदमें गोसरि इस वर्तमानताबोधक सप्तम्यन्त भ्रयोगसे जाना जाताहै कि उक्त कवि आग्निमित्रके शासन कालहीमें उत्पन्न हुए और 'अग्निमित्र सुंगवंशका दितीय राजा था, अग्निमित्रकी समयव्यवस्था यह.हे. पाण्डवाके उपरान्त १००० वर्षतक वाईद्रथ, फिर १३८ वर्षतक प्रद्योत, पश्चात् ३०० वर्ष तक शिछनाग, फिर १०० वर्षतक नन्द पश्चःत् १२७ वर्षतक मौर्य और पछि छुंगवंशी राजा हुए. जिनमें यह दूसरे थे इन वषाका जोड १६७५ होताहै और वर्तमान युधिष्ठिर सम्वत् , ५००९ मेंसे इसको निकालनेसे ३३३४ वर्ष अवशिष्ट रहतेहैं यही शुंगवंशकी स्थितिका समयहै इसी अवसरमें कालिदासमी थे इससे स्पष्ट है कि महाकविकालिदासने ईसवी सन् से पन्दह- वीं शताब्दी पूर्व इस भारतवर्षको शोभित कियाथा. ं यह हिसाब निर्धान्तहै यदि किसीप्रकारसे इस गणितको कोई उछंघनभी करसके तो भी काछिदासका समय महाराज विक्रम वा भोजके समयसे पाछे किसी प्रकारभी प्राचीन प्रमाणोंसे सिद्ध नहीं होता, इसका अविकल इतिहास न मिलनेसे ही हमको इतना अनुमान और प्रमाण्ड संप्रहकरना पडाहे आशा है कि पाठक इस निबन्धको देखकर प्रसन्न होंगे</p>
+<p>सजनोंका अनुगृहीत.</p>
+<p>२१।१२।०७</p>
+<p>ज्वालाप्रसाद मिश्र,</p>
+<p>े दिनदारपुरा-मुरादाबाद्-</p>
+<p><em>Scan pages 8–17 of the <a href="https://archive.org/details/wg1135">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p8-1">
+<p>ern India III P. 513 . २ कपाटमुद्घाटय चारुलोचने ! कन्दपंशजुर्मम प्रष्ठलनः । तस्यैव शान्त्यर्थ मिहागतोहं चन्द्रानने ! त्वां ज्ञरणं प्रपद्य,&#160;<a class="footnote-backref" href="#fnref:p8-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p9-1">
+<p>कालिदास और बाण यह श्रीहर्पसे बहुत पूर्व ये यह वाणमहका हर्षचरित्र पाठ करनेसे जानाजातोंहै Reber's Sanskrit Literature P 204&#160;<a class="footnote-backref" href="#fnref:p9-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-1">
+<p>भाऊदाजीने मेक्समूलरादिके हर्षचरित्रसे जहांपर यह श्लोकउत्तारे हैं वहांपर यह श्लोक नहीं लिखा।]&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-2">
+<p>त्रिगर्तानाम्भुवं जित्वा सवजन्नर्थ भूपतिः । विक्रमादित्यमश्टगोत् कालधर्ममुपागतम्&#160;<a class="footnote-backref" href="#fnref:p12-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-3">
+<p>राजतरांगिणीमें ३ ३९०&#160;<a class="footnote-backref" href="#fnref:p12-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-4">
+<p>सेतुवंधका दूसरा नाम रावणवध या दशास्य प्रवन्ध है,&#160;<a class="footnote-backref" href="#fnref:p12-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>जो यवनाचार्चके इन ग्रंथोंका ग्रीकमापामें अनुवाद होता तो अवस्य ही कोई २ मूल ग्रंथभी ग्रीक- चालोंके यहां मिलता परन्तु अवतक वहां कोई मूलप्रय नहीं मिलता.&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-2">
+<p>‘ पाश्चात्यैर्यवनैः सह, इति मछिनायः ।&#160;<a class="footnote-backref" href="#fnref:p13-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>क्तिका प्रमाण दिया है.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-2">
+<p>और किसी संस्कृत काल्य नाटकमें हिन्दु राजाके साथ रहनेवाली घनुपवाण धारण किये हुए यव- नियोंका ऐसा चित्र अंकित नहीं हुआ यह वातमी ऊपरके मतको पुष्ट करती है।&#160;<a class="footnote-backref" href="#fnref:p15-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-3">
+<p>मछिनाथकविः सोयं मन्दात्मानुजिघृक्षया । व्याचष्टे कालिदासीयं काव्यत्रयमनाकुलम् ॥ कालिदा- सगिरांसारं कालिदायः सरस्वती । चतुर्मुखो यथा सालादिदुर्नान्येतु माहशाः ॥</p>
+<p>रघु० महिनाथ कृत संजीविनी टीका ।&#160;<a class="footnote-backref" href="#fnref:p15-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: भूमिका">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+भूमिका
+</div>
+</div>
+</a>
+<a href="chapter-3.html" class="md-footer__link md-footer__link--next" aria-label="Next: रघुवंशका संक्षेप">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+रघुवंशका संक्षेप
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

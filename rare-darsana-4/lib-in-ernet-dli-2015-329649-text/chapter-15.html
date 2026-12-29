@@ -1,0 +1,705 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-4/rare-darsana-4/lib-in-ernet-dli-2015-329649-text/chapter-15.html">
+<link rel="prev" href="chapter-14.html">
+<link rel="next" href="chapter-16.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b35f9611d5"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>12. सर्वत्रप्रसिद्धधिकरणम् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#121" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+12. सर्वत्रप्रसिद्धधिकरणम्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Sri Sharerak Mimamsa Basyo Pradhamabagam (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्रीः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+शारीरकमीमांसामाष्ये
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्रीशारीरकमीमांसाभाष्यवेदान्तसारदीपानां प्रथमाघ्यायस्य
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अथातो ब्रह्मजिज्ञासा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. जिन्माद्यधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. शास्त्रयोनित्वाधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. समन्वयाधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ईक्षत्यधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. आनन्दमयाधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अन्तरधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. आकाशाधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. प्राणाधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ज्योतिरधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. इन्द्रप्राणाधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+12. सर्वत्रप्रसिद्धधिकरणम्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-15.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+12. सर्वत्रप्रसिद्धधिकरणम्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 सर्वत्रप्रसिद्धधिकरणम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. अन्नधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. अन्तराधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. अन्तर्याम्यधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. अदृश्यत्वादिगुणकाधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. वैश्वानराधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. द्यभ्वाद्यधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. भूमाधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. अक्षराधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. ईक्षतिकर्माधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. दहराधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. प्रमिताधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. देवताधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. मध्वधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. अपशुद्राधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. अर्थान्तरत्वादिव्यपदेशाधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. आनुमानिकाधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. चमसाधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. संख्योपसङ्ग्रहाधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. कारणत्वाधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. जगद्वाचित्वाधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. वाक्यान्वयाधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. प्रकृत्यधिकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+अधिकरणसारावल्याम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 सर्वत्रप्रसिद्धधिकरणम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-12">Chapter 12: सर्वत्रप्रसिद्धधिकरणम्<a class="headerlink" href="#chapter-12" title="Permanent link">&para;</a></h1>
+<h2 id="121">12.1 सर्वत्रप्रसिद्धधिकरणम्<a class="headerlink" href="#121" title="Permanent link">&para;</a></h2>
+<p>रस्मिल्लेॉके पुरुषो भवति तथेतः मेत्य भवति स कतुं कुर्वांत मनोमयः प्राणशरीरो भारूपः" इत्यादि ॥</p>
+<p>अत १ ‘‘स ऋतुं कुर्वीत’’ इति प्रतिपादितस्योपासनस्योपास्यः १ ‘‘मनोमयः प्राणशरीरः’’ इति निर्दिश्यत इति प्रतीयते। तत्र संशयः---- किं मनोमयत्वादिगुणकः क्षेत्रज्ञः ; उत परमात्मा---इति । किं युक्तम्? क्षेत्रज्ञ इति । क्रतः १ मनःप्राणयोः क्षेत्रज्ञोपकरणत्वात् , परमात्मनस्तु &lt; “अश्राणो ह्यमनाः” इति तत्प्रतिंषेधाच । न च १ “सर्वे खल्विदं ब्रह्म” इति ३पूर्वनिर्दिष्टं ब्रह्मातोपास्यतया सम्बद्धं शक्यते, ‘‘‘शान्त उपासीत” इत्युपासनोपकरणशान्तिनिर्टच्युपायभूतव्रह्मात्मकत्वोपदेशायोपात्तत्वात् । न चः‘‘स ऋतुं कुर्वीत’’ इत्युपासनस्योपास्यसाकाङ्कत्वाद्वाक्यान्तरस्थम- पि ब्रह्म सम्बध्यत इति युक्तं वक्तुम्, खवाक्योपात्तेन मनोमयत्वादि- गुणकेन निराकाङ्कत्वात् ; १‘‘मनोमयः प्राणशरीरः’’ इत्यनन्यार्थतया निर्दिष्टस्य विभक्तिविपरिणाममात्नेणोभयाकाङ्घानिष्टत्तिसिद्धेः ।</p>
+<p>एवं निश्चिते जीवत्वे ?‘एतद्रह्म’ इत्युपसंहारस्थब्रह्मपट्मपि जीव एव पूजार्थ मयुक्तमित्यध्यवसीयत इति ॥</p>
+<p>एवं पाप्ते व्रूमः-सर्वत्र प्रसिद्धोपदेशात्-मनोमयत्वादिग्रुणकः पर- मात्मा । कुतः १ सर्वत-वेदान्तेषु परस्मिन्नेव ब्रह्मणि मसिद्धस्य मनो- मयत्वादेरुपदेशात् । प्रसिद्धं हि मनोमयत्वादि ब्रह्मणः । यथा-४५ मनो- मयः प्राणशरीरनेता” ५५ एषोऽन्तईदय आकाशः । तस्मिन्नयं पुरुषो मनोमयः । अमृतो हिरण्मयः” ६“हृदा मनीषा मनसाऽभिकृप्तो य एनं विदुरमृतास्ते भवन्ति” ७५५न चक्षुषा गृह्यते नापि वाचा” ८५५मनसा तु १. छा. ३-१४-१॥</p>
+<p>५. ते, शिक्षावल्ल्यां. ६-३॥</p>
+<p>इ. तै, नारायण. ३॥ २. स. २-१-२॥ ३. पूर्ववाक्यनिर्दिष्ठ. पा॥</p>
+<p>७, 핏, 弐-१-८॥ विश्चद्वेन” तथाश्“प्राणस्य प्राणः” २्“अथ खछ प्राण एव प्रज्ञात्मेदं ज्ञ- रीरं परिग्रह्योत्थापयति" ३ “सर्वाणि ह वा इमानि भूतानि प्राणमेवाभि- संविश्वन्ति प्राणमभ्युज्जिहते” इत्यादिषु । मनोमयत्वं-विशुद्धेन मनसा ग्राह्यत्वम् । प्राणशरीरत्वं -प्राणस्याप्याधारत्वं नियन्तृत्वंच ॥</p>
+<p>एवं च सति अर्भएष म आत्माऽन्तईट्य एतद्रह्म” इति ब्रह्मश्च- ब्दोऽपि मुख्य एव भवति । ५ ‘‘अप्राणो ह्यमनाः’’इति मनआयत्तं ज्ञानं प्राणायत्तां स्थितिं च ब्रह्मणो निषेधति ॥</p>
+<p>अथवा ६‘‘सर्वे खल्विदं ब्रह्म तज्जलानिति शान्त उपासीत” इत्यत्नैवोपासनं विधीयते-सर्वात्मकं व्रह्म ज्ञान्तस्सन्तुपासीतेति । ६“स कतुं कुर्वीत” इति तस्यैव गुणोपादानार्थोऽनुवादः। उपादेयाश्च गुणा म- नोमयत्वादयः ; यतस्सर्वात्मकं ब्रह्म मनोमयत्वादिगुणकम्रुपासीतेति वा- क्यार्थः । तत सन्देहः-किमिह ब्रह्मशब्देन प्रत्यगात्मा निर्दिश्यते ; उत परमात्मा-इति । किं युक्तम् १ पत्यगात्मेति । कुतः १ तस्यैव सर्वपदसा- मानाधिकरण्यनिर्देशोपपत्तेः। सर्वशब्दनिर्दिष्टं हि ब्रह्मादिस्तम्बपर्यन्तं क्र- रसं जगत्। ब्रह्मादिभावश्च प्रत्यगात्मनोऽनाद्यविद्यामूलकर्मविशेषोपाधि- को विद्यत एव ; परस्य तु ब्रह्मणस्सर्वज्ञस्य सर्वशक्तेरपहतपाप्मनो नि- रस्तसमस्ताविद्यादिदोषगन्धस्य समस्तहेयाकरसर्वभावो नोपपद्यते। मत्य- गात्मन्यपि कचित्कचिद्रह्मशब्दः प्रयुज्यते । अत एव परमात्मा परं ब्रह्मेति परमेश्वरस्य कचित्सविशेषणो निर्देशः । प्रत्यगात्मनश्च निर्म्धक्तो- पाधेर्बृहत्त्वं च विद्यते "" स चानन्त्याय कल्पते " इति श्रुतेः । अविदुष- स्तस्यैव कर्मनिमित्तत्वाज्जन्मस्थितिलयानां तज्जलानिति हेतुनिर्देशोऽ- १. केनोप. १-२॥</p>
+<p>२. कौ. ३-२. ४. छा. ३-१४-४॥ अथ खल्विल्यभिक: पाठोनो पनिषदि॥</p>
+<p>५. स. २-१-२॥ え、可. く-くく-41</p>
+<p>६. छा. ३-१४-१॥</p>
+<p>19. A. 4-9 !! प्युपपद्यते । तदयमर्थः-अयं जीवात्मा खतोऽपरिच्छिन्नखरूपत्वेन ब्र- ह्मभूतस्सन्ननाद्यविद्यया देवतिर्यञ्चनुष्यस्थावरात्मनाऽवतिष्ठते-इति ॥</p>
+<p>अत प्रतिविधीयते-सर्वत प्रसिद्धोपदेशात्-सर्वत-१्भ्सर्वे खल्वि- दम् " इति निर्दिष्टे सर्वस्मिन् जगति ब्रह्मशब्देन तदात्मतया विधीय- मानं परं ब्रह्मैव न प्रत्यगात्मा । कुतः? प्रसिद्धोपदेशात्, ? “तज्जलान्” इति हेतुतः ‘सर्वे खल्विदं ब्रह्मे’इति प्रसिद्धवदुपदेशात्। ब्रह्मणो जातत्वा- इसणि लीनत्वाद्रसाधीनजीवनत्वाच हेतोर्ब्रसात्मकं सर्वे खल्विदं ज- गदित्युक्ते यसाज्जगज्जन्मस्थितिलया वेदान्तेषु प्रसिद्धास्तदेवात ब्रह्मेति मतीयते । तच परमेव ब्रह्म ;तथाहि २,,, यते। वा इमानि भूतानि जायन्ते। येन जातानि जीवन्ति । यत्प्रयन्त्यभिसंविशन्ति । तद्विजिज्ञासस्व । तद्व- स्र” इत्युपक्रम्य ३“आनन्दो ब्रह्मेति व्यजानात् । आनन्दाब्सेव खल्वि- मानि भूतानि जायन्ते ” इत्यादिना पूर्वानुवाकप्रतिपादितानवधिकाति- शयानन्दयोगिनो विपश्चितः परस्ताद्रह्मण एव जगदुत्पत्तिस्थितिलया निर्दिक्यन्तेः तथा ४‘‘ स कारणं करणाधिपाधिपो नचास्य कश्विज्ञनिता नचाधिपः ” इति करणाधिपस्य जीवस्याधिपः परं व्रह्मैव कारणं व्यपदिक्यते । एवं सर्वत परस्यैव ब्रह्मणः कारणत्वं प्रसिद्धम् । अतः पर- ब्रह्मणो जातत्वात्तस्मिन् प्रलीनत्वात्तेन प्राणनात्तदात्मकतया तादात्म्य- म्रुपपत्रम्। अतस्सर्वप्रकारं सर्वशरीरं सर्वात्मभूतं परं ब्रह्म शान्तो भृत्वो- पासीतेति श्रुतिरेव परस्य ब्रह्मणस्सर्वात्मकत्वमुपपाद्य तस्योपासनमुप- दिशति । परं ब्रह्म हि कारणावस्थं कार्यावस्थं सूक्ष्मस्थूलचिदचिद्वस्तुज्ञ. रीरतया सर्वदा सर्वात्मभूतम् । एवम्भूततादात्म्यस्य प्रतिपादने परस्य ब्रह्मणस्सकल्रहेयप्रत्यनीककल्याणगुणाकरत्वं न विरुध्यते, प्रकारभूत- १. छा. ३-१४-१ ॥</p>
+<p>इ. तै. भू. इ ॥ २. ते. मृ. १॥</p>
+<p>¥. À. E-4 II शरीरगतानां दोषाणां प्रकारिण्यात्मन्यप्रसङ्गात् ; प्रत्युत निरतिशयैश्वर्या- पादनेन गुणायैव भवतीति पूर्वमेवोक्तम् ॥</p>
+<p>यदुक्तं जीवस्य सर्वतादात्म्यमुपपचत इति ; तदसत्, जीवानां प्रतिशरीरं भिन्नानामन्योन्यतादात्म्यासम्भवात् । मुक्तस्याप्यनवच्छिन्न- खरूपस्यापि जगत्तादात्म्यं जगज्जन्मस्थितिप्रलयकारणत्वनिमित्तं न सम्भवतीति १ “जगब्यापारवर्जम् ” इत्यत वक्ष्यते । जीवकर्मनिमित्तत्वा- ज्जगज्जन्मस्थितिलयानां स एव कारणमित्यपि न साधीयः, तत्कर्मनि- मित्तत्वेऽपीश्वरस्यैव जगत्कारणत्वात् । अतः परमात्मैवाऽत ब्रह्मशब्दा- भिधेयः।इममेव सुतार्थमभियुक्ता बहुमन्वते । यथाह दृत्तिकारः २५ सर्व खल्विति सर्वात्मा ब्रह्मेशः” इति ॥ १ ॥</p>
+<p>विवक्षितगुणोपपत्तेरच । १।२।२॥</p>
+<p>वक्ष्यमाणाश्च गुणाः परमात्मन्येवोपपद्यन्ते ३५ मनोमयः प्राणज्ञ- रीरो भारूपस्सत्यसङ्कल्प आकाशात्मा सर्वकर्मा सर्वकामस्सर्वगन्धस्सर्व- रसस्सर्वमिदमभ्यात्तोऽवाक्यनादरः” इति । मनोमयः--परिशुद्धेन मनसै- केन लीक्रतेन हि मनसा ग्रह्यते । अनेन हेयप्रत्यनीककल्याणैकतानतया सक- छेतरविल्रक्षणखरूपतोच्यते ; मलिनमनोभिर्मलिनानामेव ब्राह्यत्वात् । प्राणशरीरः-जगति सर्वेषां प्राणानां धारकः ; प्राणो यस्य शरीरम् आ- धेयं विधेयं शेषभूतं च स प्राणशरीरः । आधेयत्वविधेयत्वशेषत्वानि श्वरीरञब्दप्रद्वत्तिनिमित्तानीत्युपपादयिष्यते । भारूपः−भास्वररूपः; अ- प्राकृतस्वासाधारणनिरतिशयकल्याणादेव्यरूपत्वेन निरतिशयदांप्तियुक्त इत्यर्थः।सत्यसङ्कल्पः--अप्रतिहतसङ्कल्पः।आकाशात्मा--आकाशवत्सूक्ष्मस्व- १. शारी. ४.४-१७॥</p>
+<p>३. छा. ३-१४-२॥ ২. ৰূমি:. च्छसरूपः; सकलेतरकारणभूतस्याऽकाशस्याप्यात्मभूत इति वा आका- शात्माः खयं च मकाशते अन्यानपि मकाशयतीति वा आकाशात्मा। सर्वकर्मा--- कियत इति कर्म ; सर्वे जगद्यस्य कर्म, असौ सर्वकर्मा; सर्वा वा किया यस्यासौ सर्वकर्मा । सर्वकामः–काम्यन्त इति कामाः–भोग्य- भोगोपकरणादयः ; ते परिशुद्धाः सर्वविधास्तस्य सन्तीत्वर्थः । सर्व- गन्धः सर्वरसः-१“ अज्ञब्दमस्पर्श्तम्”इत्यादिना प्राक्वतगन्धरसादिनिषे- धादपाकृताः खासाधारणा निरवद्या निरतिज्ञयाः कल्याणाः खभोग्य- भूतास्सर्वविधा गन्धरसास्तस्य सन्तीत्यर्थः। सर्वभिट्मभ्यात्तः-उक्तं रस- पर्यन्तं सर्वमिदं कल्याणगुणजातं स्त्रीकृतवान् । ‘अभ्यात्तः’ इति ‘ धुक्ता बाह्मणाः' इतिवत्कर्तरि क्तः प्रतिपत्तव्यः। अवाकी-वाकः उक्तिः ; सो- ऽस्य नास्तीत्यवाकी । कुत इत्याह−अनाट्र इति−अवाप्तसमस्तकामत्वे- नादर्तव्याभावादादररहितः। अत एव अवाकी-अजल्पाकःः परिपूर्णेश्व- र्यत्वाद्वह्मादिस्तम्बपर्यन्तं निखिलं जगचृणीकृत्य जोषमासीन इत्यर्थः । त एते विवक्षिता गुणाः परमात्मन्येवोपपद्यन्ते ॥ २ ॥</p>
+<p>अनुपपत्तेस्तु न शारीरः । १ । २ । ३ ॥</p>
+<p>तमिमं गुणसागरं पर्यालोचयतां खद्योतकल्पस्य शरीरसम्ब- न्धनिवन्धनापरिमितदुःखसम्बन्धयोग्यस्य बद्धमुक्तावस्थस्य जीवस्य प्र- स्तुतग्रणलेशसम्बन्धगन्धोऽपि नोपपद्यत इति नास्मिन् प्रकरणे शारीरप- रिग्रहशङ्का जायत इत्यर्थः ॥ २ ॥</p>
+<p>कर्मकर्त्तव्यपदेशाच । १ । २ । ४॥ व्यपदिश्यते , भाषतया च जीवः । अतः भाषा जीव उपासकः , भाष्यं परं ब्रह्मोपास्यमिति माप्तुरन्यदेवेटमिति विज्ञायते ॥ ४ ॥</p>
+<p>え、雨石、 え-え-えら 川</p>
+<p>२. छा. ३-१४-४॥</p>
+<p>शब्दविशेषात् । १। २। ५॥</p>
+<p>१“ एष म आत्माऽन्तईद्ये” इति शारीरष्षष्ठचा निर्दिष्टः उपा- स्यस्तु प्रथमया । एवं समानप्रकरणे वाजिनां च श्रुतौ शब्दविशेषइश्र- यते जीवपरयोः ; यथा २/ व्रीहिर्चा यवो वा झ्यामाको वा झ्यामाकत- ण्डुल्रो वा एवमयमन्तरात्मन् पुरुषो हिरण्मयो यथा ज्योतिरधूमम् ” इति । अल २ अन्तरात्मन् ” इति सप्तम्यन्तेन शारीरो निर्दिश्यते; २ अरुषो हिरण्मयः ” इति प्रथमयोपास्यः । अतः पर एवोपास्यः ॥</p>
+<p>इतश्व शारीरादन्यः--</p>
+<p>रम्टतेश्च। १। २। ६॥</p>
+<p>३ सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्पृतिर्ज्ञानमपोहनः अग ४ भो मामेवमसम्मूढो जानाति पुरुषोत्तमम् ”५ भईश्वरस्सर्वभूतानां ह- देशेऽर्ज्जन तिष्ठति । आगयन्सर्वभूतानि यन्त्रारूढानि मायया । तमेव श्वरणं गच्छ ” इति ज्ञारीरमुपासकं, परमात्मानं चोपास्यं स्मृतिर्दर्ज्ञ- यति ॥ ६ ॥ अर्भकोकस्त्वात्तद्वचपदेशाच नेतिचेन्न निचाय्य-</p>
+<p>त्वादेवं व्योमवच्च। १।२।७॥</p>
+<p>अल्पायतनत्वमर्भकौकस्त्वम् ः तद्यपदेशः-अल्पत्वव्यपदेशः । ६‘‘एष म आत्माऽन्तईृदये’’इत्यणीयसि हृदयायतने स्थितत्वात्६‘‘अणी- यान त्रीहेर्वा यवाद्वा” इत्यादिनाऽणीयस्त्वस्य खरूपेण व्यपदेशाच नायं १. छा. ३-१४-३॥</p>
+<p>४. गी. १५-१९ ॥ २. सतपथनाहाण. १-६-२ ॥</p>
+<p>५. गी. १८-६१॥ ३. गी. १५-१५॥</p>
+<p>६. छा. ३-१४-३ ॥</p>
+<p>२३७ परमात्मा,अपि तु जीव एव; १ सर्वगतं सुम्रूक्ष्मं तदव्ययं यद्भूतयोनि परिपञ्यन्ति धीराः” इत्यादिभिः परमात्मनोऽपरिच्छिन्नत्वावगमात्, जीवस्य चाराग्रमातत्वव्यपदेशादिति चेत----</p>
+<p>नैतदेवम् , परमात्मेव हाणीयानित्येवं निचाय्यत्वेन व्यपदिइयते; एवं निचाय्यत्वेन-एवं द्रष्टव्यत्वेन, एवग्रुपास्यत्वेनेति यावत् । न पुन- रणीयस्त्वमेवास्य स्वरूपमितिःव्योभवचायं व्यपदि्त्र्यने, स्वाभाविकं मह- त्त्वं चात्नैव व्यपदि्इयते-२. ज्यायान् पृथिव्या ज्यायानन्तरिक्षाज्ज्या- यान् दिवो ज्यायानेभ्यो लोकेभ्यः ” इति । अत उपासनार्थमेवाल्प- त्वच्यपदेशः । तथाहि २ सर्वे खल्विदं ब्रह्म तज्जलानिनि शान्त उपा- सीत ” इति सर्वोत्पत्तिमलयकारणत्वेन सर्वस्याऽत्मतयाऽनुमवेशकृतजी- वयितृत्वेन च सर्वात्मकं ब्रह्मोपासीनेत्युपासनं विधाय रें अथ खछ ऋतुमयः पुरुषो यथाऋतुरस्मिङ्घोके पुरुषो भवति तथेतः प्रेत्य भवति ” इति यथोपासनं भाष्यसिद्धिमभिधाय ? “स ऋतुं कुर्वीत ” इति गुणवि- धानार्थमुपासनमनूद्य २/ मनोमयः प्राणग्नरीरो भारूपस्सत्यसङ्कल्प आ- काशात्मा सर्वकर्मा सर्वकामस्सर्वगन्धस्सर्वरसस्सर्वमिदमभ्यात्तोऽवाक्य- नादरः ” इति जगदैश्वर्यविशिष्टस्य खरूपगुणांश्रोपादेयान् प्रतिपाद्य र“एष म आत्माऽन्तईद्रयेऽणीयान् वीहेर्वा यवाद्वा सर्षपाद्वा क्यामाका- द्वा पास्यस्य परमपुरुषस्योपासनार्थमवस्थानग्रुक्त्वा २ “एष म आत्माऽन्तर्हू- दये ज्यायान पृथिव्या ज्यायानन्तरिक्षाज्ज्यायान् दिवो ज्यायानेभ्यो ल्रोकेभ्यस्सर्वकर्मा सर्वकामस्सर्वगन्धस्सर्वरसस्सर्वमिदमभ्याचोऽवावय- नादरः ” इत्यन्तईदयेऽवस्थितस्योपास्यमानस्य प्राप्याकारं निर्दिश्य र्भंएष म आत्माऽन्तईदय एतद्रह्म” इत्येवम्भूतं परं ब्रह्म परमकारुण्ये- १. मुण्ड, १-१-६ ॥</p>
+<p>२. छा. ३-१४-१,४॥ नास्मदुज्जिजीवयिषयाऽस्मद्भृदेये सन्निहितमितीदमनुसन्धानं विधाय सन्धानं च विधाय ? “इति यस्य स्यादद्धा न विचिकित्साऽस्ति” इत्ये- वंविधमाप्यप्राप्तिनिश्वयोपेतस्योपासकस्य प्राप्तौ न संज्ञयोऽस्तीत्युपसंहू- तम् । अत उपासनार्थमर्भकौकस्त्वमणीयस्त्वं च ॥ ७॥ सम्भोगप्राप्तिरिति चेन्न वैशेष्यात् । १। २। ८॥</p>
+<p>जीवस्येव परस्यापि त्रह्मणक्कारीरान्तर्वर्तित्वमभ्युपगतं चेत--- तद्वदेव शरीरसम्बन्धप्रयुक्तसुखदुःखोपभोगपाप्तिरिति चेत्-तन्न, हेतु- वैशेष्यात्−नहि शरीरान्तर्वर्तित्वमेव सुखदुःखोपभोगहेतुः; अपि तु पुण्य- पापरूपकर्मेपरवज्ञत्वम् ; तत्त्वपहतपाप्मनः परमात्मनो न सम्भवति । तथा च श्रुतिः२५५तयोरन्यः पिप्पलं स्वादत्त्यनश्ननन्यो अभिचाकशीति” इति ॥ ८ ॥</p>
+<p>इति श्रीशारीरकमीमांसाभाष्ये सर्वतप्रसिद्ध्यधिकरणम् ॥ १ ॥</p>
+<p>-----(श्रीवेदान्तसारे सर्वत्रप्रसिद्धधिकरणम् ॥ १॥)-----</p>
+<p>सर्वत्र प्रसिद्धोपदेशात् । १ । २ । १ ॥</p>
+<p>३‘‘सर्वे खल्विदम्’’इति निर्दिष्टेन सामानाधिकरण्येन निर्दिष्टं ब्रह्म परमा- त्माः कुतः ‘, प्रसिद्धोपदेशात् ३‘‘तज्जलान्’’ इति हेतुतस्सर्वात्मकत्वोपदेशादि स्पर्धः । प्रसिद्धं हि हेतुतया व्यपदिश्यते । सकलोपनिषत्सु ब्रह्मैव हि जगज्ज- ग्मलयजीवनहेतुतया प्रसिद्धं ४‘‘यतो वा इमानि” इत्यादिषु ॥ १ ॥</p>
+<p>विवक्षितगुणोपपत्तेश्च । १ । २ । २ ॥</p>
+<p>मनोमयत्वसत्यसंङ्कल्पत्वादयो विवक्षितगुणाः ब्रह्मण्येवोपपद्यन्ते॥ १. छा. ३-१४-४ ॥</p>
+<p>३. छा. ३-१४-१॥ '२: मुण्ड, ३-१-१ ॥</p>
+<p>४. तै. मु. १॥</p>
+<p>अनुपपत्तेस्तु न शरीरः । १।२।३॥</p>
+<p>दुःखभिश्रपरिमितसुखलवभागिनि शारीरे तु एषां गुणानाम् अनुपपत्तेर्न शारीरोऽयम् ॥ ३ ॥</p>
+<p>कर्मकर्तृव्यपदेशाच । १ । २ । ४ ॥</p>
+<p>१‘‘एतमितः प्रेत्याभिसंभविताऽस्मि’’इत्यभिसंभाव्याभिसंभवितृत्वेन प्रस्तु- तब्रह्मजीवयोर्व्यपदेशादमिसंमाव्यं व्रह्म जीवादर्थान्तरम् ॥ ४ ॥</p>
+<p>शब्दविशेषात् । १।२।५॥</p>
+<p>२‘‘एष म आत्माऽन्तईद्ये’’इति षष्ठचा प्रथमया च जीवो ब्रह्म च ब्यप- दिश्यते । ततश्चार्थान्तरम् ॥ ५ ॥</p>
+<p>रस्टतेश्च । १।२।६॥</p>
+<p>अत्रापि प्रथमया निर्दिष्टः पुरुषोत्तम इति निश्चीयते। ३''सर्वस्य चाहं ह- वि सन्निविष्टः” इति हि स्मृतिः ॥ ६॥</p>
+<p>अर्भकोकस्त्वात्तद्व चपदेशाच नेतिचेन्न</p>
+<p>निचाय्यत्वादेवं व्योमवच्च। १। २।७॥<sup id="fnref:p258-1"><a class="footnote-ref" href="#fn:p258-1">1</a></sup></p>
+<p>सर्वत्रप्रसिद्धोपदेशात् । १ । २ । १ ॥</p>
+<p>छान्दोग्ये श्रूयते, १"सर्च खल्विदं ब्रह्म तज्जलानिति शान्त उपासीत, अध खलु कतुमयोऽयं पुरुषः यथा कतुरस्मिल्लाके पुरुषो भवति, तथेतः प्रेत्य भवति, स कतुं कुर्वीत मनोमयः प्राणशरीरः”इति । अत्र, १“सर्व खल्विदं ब्र- ह्र'' इति सर्वात्मकत्वेन निर्दिष्टं ब्रह्म, किं प्रत्यगात्मा, उत परमात्मेति संशयः। प्रत्यगात्मेति पूर्वः पक्षः, सर्वत्र तादात्म्योपदेशो हि तस्यैवोपपद्यते । परस्य तु ब्रह्मणः सकल्हेयप्रत्यनीककल्याणैकतानस्य समस्तहेयाकारं सर्वतादात्म्यं विरोधादेव न सम्भवति । प्रत्यगात्मनो हि कर्मनिमित्तो ब्रह्मादिस्तम्बपर्य- न्तसर्वभाव उपपद्यते । सृष्ट्यादिहेतुत्वञ्च तत्तत्कर्मनिमित्तत्वेन सृष्ट्यादे- रुपपद्यते । ब्रह्मराब्दोऽपि बृहत्त्वगुणयोगेन २‘‘तस्मादेतद्रह्म नाम रूपमन्नञ्च जायते ” इतिवत्तत्रैव वर्तते । राद्धान्तस्तु— १“तज्जलान्” इति १“सर्वे सल्विदं ब्रह्म” इति तज्जन्मस्थितिलयहेतुकं तदात्मकत्वं प्रसिद्धवन्निर्दिच्यमानं परस्यैव ब्रह्मण उपपद्यते । परस्माइह्मण एव हि जगज्जन्मस्थितिलयाः मसिद्धाः ३( सोऽकामयत बहु स्यां प्रजायेयेति” ३( इदं सर्वमस्रजत ” इत्यादिषु । तथा सर्वात्मकत्वञ्च जन्मादिहेतुकं परस्यैव ब्रह्मणः प्रसिद्धम्, ४"सन्मुलास्सोम्येमास्सर्वाः प्रजास्सदायतनास्सत्प्रतिष्ठाः” ५"ऐतदात्म्यमिदं सर्वम्”े इति । हेयप्रत्यनीककल्याणैकतानात्मनश्च परस्य हेयाकरसर्वभूता. त्मत्वमविरुद्धम् । ६''यः पृथिव्यां तिष्ठन्...यस्य पृथिवी शरीरम्'' ७''य आ त्मनि तिष्ठन्...यस्यात्मा शरीरं स त आत्माऽन्तर्याम्यमृतः” इत्यादिना शरी- रात्मभावेन सर्वात्मत्वोपपादनात् ; शरीरात्मनोश्च खभावव्यवस्थानात् । सर्व ब्रह्मेति सामानाधिकरण्यनिर्देशश्च सर्वशब्दस्य सर्वशरीरके ब्रह्मण्येव प्रवृत्तेरु- पपचते । शरीरवाची हि शब्दः शरीरिण्यात्मन्येव पर्यवस्यतिः देवमनुष्यादिश- ब्द्वत् । स्त्रार्थस्तु — सर्वत्र--- १''सर्वे खल्विदं व्रह्म''इति निर्दिष्टे वस्तुनि स- र्वराब्दवाच्ये सामानाधिकरण्येन तदात्मतया निर्दिष्टं परं ब्रह्मैव । कुतः ? १. छा. ३-१४-१॥</p>
+<p>4. छा. ६. ८. ७॥ २. सुण्ड, १-१-९ ॥</p>
+<p>€. E. 4. 0, 3 11 इ. ते. जा. इ॥</p>
+<p>७. इ.. ५-७-२२ मध्यन्दिनपाठः ॥ ¥. W. Ę. Z. Ę 1 प्रसिद्धोपदेशान्; १ “तज्जलान्” इति ‘सर्वमिदं ब्रह्म खलु’इति प्रसिद्धवत्तस्यो- पदेशात् ,सर्वात्मकत्वस्योपदेशाच । तदेव हि जगज्जन्मस्थितिलयहेतुत्वेन वेदा- न्तेषु प्रसिद्धम् ॥ १ ॥</p>
+<p>विवक्षितगुणोपपत्तेरच । १ । २ । २ ॥</p>
+<p>मनोमयत्वादिकास्सत्यसङ्कल्पत्वमिश्रा विवक्षिता गुणाः परस्मिन्नेवोपप- द्यन्ते॥ २॥</p>
+<p>अनुपपत्तेस्तु न शारीरः । १।२।३ ॥</p>
+<p>पतेषां गुणनाम् अनन्तदुःखमिश्रपरिमितसुखलवभागिनि अत्रे कर्मपर- वशे शारीरे प्रत्यगात्मन्यनुपपत्तेश्चायं न शारीरः, अपि तु परमेव ब्रह्म ॥ ३ ॥</p>
+<p>कर्मकर्तुव्यपदेशाच । १।२।४॥</p>
+<p>२‘‘एतमितः प्रेत्याभिसम्भविताऽस्मिं’ इति प्राप्यतयोपास्यो निर्दिश्यते; प्राप्तृतया च जीवः । अतश्च जीवादन्यदेवेदं परं व्रह्म ॥४ ॥</p>
+<p>शब्दविशेषात् । १।२।५॥</p>
+<p>३‘‘एष म आत्माऽन्तर्हृदये’’ इति शारीरष्षष्ठवा निर्दिष्टः,उपास्यः प्रथम- या । अतश्च जीवादन्यः ॥ ५ ॥</p>
+<p>रम्टतेश्च । १।२।६॥</p>
+<p>४''सर्वस्य चाहं हदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च'' इति स्मृ- तेश्च । अतश्च जीवादन्य उपास्यः परमात्मा ॥ ६ ॥ अर्भकौकरत्वात्तद्वचपदेशाच नेतिचेन्न निचाय्य-</p>
+<p>त्वादेवं व्योमवच्च। १।२।७॥</p>
+<p>१''एष म आत्माऽन्तईद्ये'' इति अल्पस्थानत्वात्,१''अणीयान्वीहेर्वा य- वाद्वा'' इत्यल्पत्वव्यपदेशाच न परं ब्रह्मेति चेन्न, निचाय्यत्वादेवम् , एवमुपा</p>
+<p>१. छा. ३-१४-१॥</p>
+<p>र. छा. २. १४, २॥</p>
+<p>४. गी. १५-१५॥ २, छा. ३. १४. ४॥ स्यत्वाद्धेतोरल्पायतनत्वाल्पत्वव्यपद्देशः न स्वरूपाल्पत्वेन, १‘‘ज्यायान्पृथिव्याः’ इत्यादिना सर्वस्माज्जचायस्त्वोपदेशात्।ज्यायसोऽप्यस्य दृदयायतनावच्छेदेना- ल्पत्वानुसन्धानमुपपद्यते । व्योमवत् —यथा महतोऽपि व्योम्नस्सूचीपथादि- ष्वल्पत्वानुसन्धानम्। चराब्दोऽवधारणे। तद्वदेवेत्पर्धः । रखाभाविकं चास्य म- हत्त्वमत्राभिधीयत इत्यर्थः । १५ ज्यायान्पृथिव्याः ज्यायानन्तरिक्षाज्जयायान्दिवो ज्यायानेभ्यो लोकेम्यः” इति ह्यनन्तरमेवोपदिझ्यते ॥ ७ ॥ सम्भोगप्राप्तिरितिचेन्न वैशेष्यात् । १।२।८॥</p>
+<p>यद्युपासकशरीरे हृद्येऽयमपि वर्तते ; ततस्तद्वदेवास्यापि शरीरप्रयुक्त- सुखदुःखसम्भोगप्राप्तिरिति चेन्न, हेतुवैशेष्यात् । न हि शरीरान्तर्वर्तित्वमात्र- मेव सुंखदुःखोपभोगहेतुः ; अपि तु कर्मपरवदात्वम् ; तत्त्वपहृतपाप्मनः पर- मात्मनो न सम्भवति ॥ ८ ॥</p>
+<p>इति श्रीवेदान्तदीपे सर्वत्रप्रसिद्ध्यधिकरणम् ॥ १ ॥<sup id="fnref:p261-1"><a class="footnote-ref" href="#fn:p261-1">2</a></sup></p>
+<p><em>Scan pages 250–261 of the <a href="https://archive.org/details/in.ernet.dli.2015.329649">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p258-1">
+<p>''एष म आत्मा ऽन्तर्हदये अणीयन् वीहेः'' इत्यादिना अल्पायतनत्वात्, सरूपाल्पत्वस्य व्यपदेशाञ्च,नायं पर इतिचेन्न, उपास्यत्वाद्वेतोस्तथा व्यपदेशः, नत स्वरूपाल्पत्वेनाव्योमवत्---स्वरूपमहत्वं चात्रैव व्यपदिश्यते---२"ज्यायान् पृथिव्याः ज्यायानन्तरिक्षात्” इत्यादिना ॥ ७ ॥ सम्भोगप्राप्तिरितिचेन्न वैशेष्यात् । १।२।८॥</p>
+<p>परोऽप्यन्तइरारीरे वसति चेत्---जीववत् सुखदुःखोपभोगप्राप्तिस्स्या- दितिचेन्न, हेतुवैशेष्यात् ; परस्य हि छन्दतो जीवरक्षायै शरीरान्तर्वासः॥</p>
+<p>इति श्रीवेदान्तसोरे सर्वलप्रसिद्खधिकरणम् ॥ १ ॥ १, छा, ३-१४-४ ॥ २, छा, ३-१४-३ ॥ ३, गो, १५-१५ ॥&#160;<a class="footnote-backref" href="#fnref:p258-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-1">
+<p>यदि परमात्मा न भोक्ता, एवं तर्हि सर्वत्र भोक्ततया मतीयमा- नो जीव एव स्यादित्याशङ्कचाह-</p>
+<p>अत्ता चराचरग्रहणात् । १। २। ९॥</p>
+<p>कटवछीष्वाम्नायते ३‘‘यस्य ब्रह्म च क्षतं च उभे भवत ओदनः। मृत्युर्यस्योपसेचनं क इत्था वेद यत सः” इति । अत्नौदनोपसेचनस्नचि- तोऽत्ता किं जीव एव, उत परमात्मेति सन्दिह्यते । किं युक्तम् ? जीव इति । कुतः १ भोक्तृत्वस्य कर्मनिमित्तत्वाज्जीवस्यैव तत्सम्भवात् ।।</p>
+<p>अत्रोच्यते-अत्ता चराचरग्रहणात्-अत्ता परमात्मैव । कुतः ? चराचरग्रहणात्-चराचरस्य छत्स्नस्याचृत्वं हि तस्यैव सम्भवति । न चेदं कर्मनिमित्तभोकृत्वम्; अपि तु जगज्जन्मस्थितिलयहेतुभूतस्य पर- १. छा. ३. १४. ३॥ २. ग्योमवचायं व्यपदिश्यते स्वामाविकं. पा॥ ३. कठ. १-२-२५ ॥&#160;<a class="footnote-backref" href="#fnref:p261-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-14.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. इन्द्रप्राणाधिकरणम्">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+11. इन्द्रप्राणाधिकरणम्
+</div>
+</div>
+</a>
+<a href="chapter-16.html" class="md-footer__link md-footer__link--next" aria-label="Next: 13. अन्नधिकरणम्">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+13. अन्नधिकरणम्
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

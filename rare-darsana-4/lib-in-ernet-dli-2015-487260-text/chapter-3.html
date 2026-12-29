@@ -1,0 +1,882 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-4/rare-darsana-4/lib-in-ernet-dli-2015-487260-text/chapter-3.html">
+<link rel="prev" href="chapter-2.html">
+<link rel="next" href="chapter-4.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b35f9611d5"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. द्वितीय अध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. द्वितीय अध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Aswalayansritasutrasya (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliotheca-indica-collection-of-oriental-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOTHECA INDICA; / COLLECTION OF ORIENTAL WORKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. आश्वलायनश्रौतसूत्रस्य प्रथमः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. प्रथम अध्याय प्रथमा कण्डिका
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. द्वितीय अध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. द्वितीय अध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 द्वितीय अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. तृतीय अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. चतुर्थ अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. आश्वलायनश्रौतसूत्रम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 द्वितीय अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3">Chapter 3: द्वितीय अध्याय<a class="headerlink" href="#chapter-3" title="Permanent link">&para;</a></h1>
+<h2 id="31">3.1 द्वितीय अध्याय<a class="headerlink" href="#31" title="Permanent link">&para;</a></h2>
+<p>हितीयाध्याये</p>
+<p>कण्डिकाः ९— २०। इष्टयः ।</p>
+<p>श्रय दितीये प्रथमा कण्डिका। सूत्रम्।</p>
+<p>पीर्यमासेनेछिपश्चसामानामुपदिखत्मम्।</p>
+<p>उपदिष्ठेरिष्टिपश्वसीमेरमावाखायां पार्श्वमाखां व। यागख</p>
+<p>कर्त्तचलक चनम्। र चचियवैग्ययेाः पर्वयोदेवाग्नि हेात्रहामकर्त्तयताविधानम्।</p>
+<p>राजनावैश्वयाः पर्वेतरेषु कालेषु ब्राह्मगायीदनदानम् ।</p>
+<p>भरतसत्यखभावस्य सेामयाजिनस चानियस्य वेग्रयस्य वा सदा</p>
+<p>हामविधानं न मेवसं पर्व्योहिति। इ वद्धनां समानानां पञ्चादिधाने सति क्रमेग सम्बन्धकथनम्।<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">1</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">2</a></sup><sup id="fnref:p20-3"><a class="footnote-ref" href="#fn:p20-3">3</a></sup><sup id="fnref:p20-4"><a class="footnote-ref" href="#fn:p20-4">4</a></sup> र:भमः</p>
+<p>आयदि आधानपत्ते कालनियमाभावकथनम्।</p>
+<p>हतसामयागसन् खस्य</p>
+<p>षाधानमिच्छत</p>
+<p>खाधाननालान-</p>
+<p>व च्चाम्।</p>
+<p>धावार्धमध्वर्धयजमानयाः शमीगर्भाद खादर खाइरब-</p>
+<p>বিधिः।</p>
+<p>चान्धाधेयम्य पूर्णाइवन्तस्य कर्त्तन्यलक्षयनम् ।</p>
+<p>\: ग्रीनामसिसाधकत्वकधनम्।</p>
+<p>प्रथगायामिष्ठी केवलासिपवमानासिनामके दे देववे।</p>
+<p>प्रधानगणनस्य दिनीयस्याग्रेयांज्यानुवान्धानधनम्।</p>
+<p>सि एकत्सम्बन्धिनेार्याज्यानुवाक्वये। ऋंचेाः संयच्यालसं ज्ञा-</p>
+<p>क धनम ।</p>
+<p>सर्वेत्र देवतागमे पात्रतीनां सर्व्वामां देवतानां उडारकणनम्।</p>
+<p>चाज्यभागी सिछत्रतं चान्तरा यख्यानां देवतानानुदर्त्तवालं</p>
+<p>विक्रते। प्नर्विश्वितानां तडमिंभलञ्चति । २8 देवताम्धे। अच्चापि श्वतिदिष्टस्य विधेरेननार्यत्वनथनम् ।</p>
+<p>दिनीयायामिछे। पावनामिश्रचपिनामने दे देवते।</p>
+<p>साइगनित्यादि ऋचादयस्य संय ज्यालमधनं, त्वीयायानिष्ठा</p>
+<p>चयिकसामिधेनोडयायकथनच ।</p>
+<p>अन्नीवेामाविन्द्रामी विष्णुरित्यस्य वैकल्पिकत्वम्। २० चदितिनामिका इष्टिः। २८ खांदतोष्टंयांज्याकथनम्। १० ग्रेडी खब रमें। खप रत्यनयोः संयाच्यात्वकचनं विराजे।</p>
+<p>धाये इति वाधनस्। ११ खाद्यात्तमे रछी। ३१ आदा वा इषिः। ३३ खाद्यायां धाय्या विराजी। स पम । वैराजतम्नाया इष्टे भागम्। चाधानेनेष्टिभिच सिद्धा चययो बादग्राहोराणाबि सर्वे</p>
+<p>खरूपेग्रेव धार्यने इत्वेतदजखधारगक्षणनम् । गतत्रियामसयो यावज्जीवमजबा अवन्ति न दादशाइमे- वेतिषाधनम् ।</p>
+<p>इति दितीये प्रथमा कयिडका॥ •॥</p>
+<p>श्रथ दितीये दितीया कण्डिका। गार्भ्रात् ज्वलदाइवनीयाद्धरतम्। देवं खेति मन्त्रेयामिहात्रार्थमुद्धर्यम्। खाइदनीयं प्रति मन्तपूर्वेकं खाग्निप्रययनम् । खाइवनीयायतमेऽझिनिधानम्। सायं पातरावः कालेषु निघानान्त- जर्मः करताम्। राचां यदेन इति सन्त्रेणामिप्रणयनम्। चाहितामेर्त्रतचारित्वस्थापनम्। खन्दित होमिन खोदयादृतचारित्वक धनम्। खल्तमनसमये छामविधानम्। खाचमनस्य नित्यत्वम्। पूर्वेक्ताचमनस्थास्थाक्रखेन कर्फयत्वम् । खमीनामुत्पणिकमस्य द्वामकमस्य च विधावम्। दत्तियाभिगाईपत्याइवनीयपर्यन्त्रे जमकामनम्। गाईपवादविष्टित्रोदनधाराइरगम्। अधिअयगार्थं गाईपत्यात् नतिपयाक्तारप्टयक् नरणविधानम्। क्रीमसाधगभूता सिक्रीणाधिवयान्।</p>
+<p>AMATIC SOCIETY, CALOUTTA</p>
+<p>AC. NO E.6.12 .. DATE . 30. 9. 91 सुत्रम् । १३ अधिमयरी मन्तविकस्यः। १८ दश्धश्विश्वयक्षानधिश्वयक्षविवस्यः ।</p>
+<p>इति दितीये दितीया वाग्रिवा ॥ • ॥</p>
+<p>ऋध दितीचे हतीया कण्डिका।<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">5</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">6</a></sup><sup id="fnref:p23-3"><a class="footnote-ref" href="#fn:p23-3">7</a></sup><sup id="fnref:p23-4"><a class="footnote-ref" href="#fn:p23-4">8</a></sup><sup id="fnref:p23-5"><a class="footnote-ref" href="#fn:p23-5">9</a></sup> स्वम। १८ प्वां ऊतेः प्रागुदक् उत्तरते। वा उत्तराज्जक्य प्रकीत्यादनवि-</p>
+<p>धानम्।</p>
+<p>चामेषु सर्वंत्र प्रजापतिधानविधानम्।</p>
+<p>अ्यिष्ठ द्रवपूर्ण खुष् भग्ग नमारं तद्भत के पावित-</p>
+<p>बातलेपमार्जनस् ।</p>
+<p>लेपनिमर्जनकुश्रमूलानां दक्तियत उत्तानाष्ठुलिनिधानम् ।</p>
+<p>कुश्रमूमानां दत्त्वियते। जणावनिकयविधानम् ।</p>
+<p>मुङ्निधानानन्तरं जसोपसप्रांगम्।</p>
+<p>खाति हासिकटेकानुमन्मगविधानम् ।</p>
+<p>समन्वकं आधीयमानसमिदन्मन्वसम्।</p>
+<p>ता बसेख्वा प्वांडियग्मम्मगम्। २७ समीप खेन सकटा सं चाऊ खन्मनवम्।</p>
+<p>याभिः काभिच व्यवराभिराग्नेयीभिर्च्चाभरतराज्जनाम-</p>
+<p>क्वयम्।<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">10</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">11</a></sup> द्र जम्। • प्रथमेशिरअखबदयबचनम्। समिदाधानपूर्वकी गाईपत्वे हीमविधिः। ट उत्तराज्जतेनित्वलकचनम्।<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">12</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">13</a></sup><sup id="fnref:p25-3"><a class="footnote-ref" href="#fn:p25-3">14</a></sup><sup id="fnref:p25-4"><a class="footnote-ref" href="#fn:p25-4">15</a></sup><sup id="fnref:p25-5"><a class="footnote-ref" href="#fn:p25-5">16</a></sup><sup id="fnref:p25-6"><a class="footnote-ref" href="#fn:p25-6">17</a></sup><sup id="fnref:p25-7"><a class="footnote-ref" href="#fn:p25-7">18</a></sup><sup id="fnref:p25-8"><a class="footnote-ref" href="#fn:p25-8">19</a></sup><sup id="fnref:p25-9"><a class="footnote-ref" href="#fn:p25-9">20</a></sup><sup id="fnref:p25-10"><a class="footnote-ref" href="#fn:p25-10">21</a></sup><sup id="fnref:p25-11"><a class="footnote-ref" href="#fn:p25-11">22</a></sup><sup id="fnref:p25-12"><a class="footnote-ref" href="#fn:p25-12">23</a></sup><sup id="fnref:p25-13"><a class="footnote-ref" href="#fn:p25-13">24</a></sup></p>
+<p>त्राच दितीचे पद्धभी कण्डिका। ख्यम्।</p>
+<p>धवत्यत आहिताचेरप्रिप्रज्यासमाचमनातिकमानन्तरं तदु-</p>
+<p>पस्थानम् । १ दक्तिणाग्यासनानमारं सममात्रं गार्डपथाइवनीयेत्तववि-</p>
+<p>धानम्। १ आहवनीयदचिगारन्युपासनपूर्वकं गार्हपत्याहवनीयेत्ताणं छ-</p>
+<p>त्याचवगीयसमीमं गत्था तदुपस्थानम्।</p>
+<p>एछते। प्रीनवेलमाणसाहिता मेर्यं चेठामनम्। १ अपिसमीपं गला वाग्विसगंविधानं, इतः प्राक् वाग्यमविधा-</p>
+<p>লশ্ব। d अभिकवितदेशगामिनं प्रयानं प्राप्य खदासगः पितुरिति</p>
+<p>सनमपाठः । यदि दैवात् मानुवादा निमित्तात् खनुपस्थितामेः प्रीधितस्य</p>
+<p>इच्चेति मन्त्रपूर्वनं प्रतिदिधमग्युपस्थानम्।</p>
+<p>प्रोष्य खयामसमीपं प्राप्य अपि प्रश्वामिति मन्त्रपाठः।</p>
+<p>समित्यायेवींग्यतस्याचिताभेरपिव्यजन्त्रानाभिकमपूर्वकं चा.</p>
+<p>भवनीयेच्याम्।</p>
+<p>नानामिषु समिध उपनिधायाइवनीयोपस्थापनम् ।</p>
+<p>उपनिद्वितानां सनिधानम्याधानम्। १९ दच्चियाभिसमीपे स्थितस्थाधिताघेः मार्छपत्याधवनीयेच्छ-</p>
+<p>विधानम्। बाग्विसग्रंख नियमविधानम्।<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">25</a></sup><sup id="fnref:p26-2"><a class="footnote-ref" href="#fn:p26-2">26</a></sup> संघम। १० चनाचिताग्रेरपि ईत्त्ववप्रपदनयेाः चर्त्तवालविधानं न केव-</p>
+<p>जमाचिताग्रेसदिति ।<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">27</a></sup><sup id="fnref:p27-2"><a class="footnote-ref" href="#fn:p27-2">28</a></sup><sup id="fnref:p27-3"><a class="footnote-ref" href="#fn:p27-3">29</a></sup><sup id="fnref:p27-4"><a class="footnote-ref" href="#fn:p27-4">30</a></sup><sup id="fnref:p27-5"><a class="footnote-ref" href="#fn:p27-5">31</a></sup><sup id="fnref:p27-6"><a class="footnote-ref" href="#fn:p27-6">32</a></sup><sup id="fnref:p27-7"><a class="footnote-ref" href="#fn:p27-7">33</a></sup><sup id="fnref:p27-8"><a class="footnote-ref" href="#fn:p27-8">34</a></sup><sup id="fnref:p27-9"><a class="footnote-ref" href="#fn:p27-9">35</a></sup> सुजम् । १० सम्रदाच्छित्रावस्तीर्गाभ्यचितरेखायां ध्रुवास्थितमाञ्च दचि-</p>
+<p>गता दक्तिगाम्रेनिधाय तेनाच्येन सभिघारितस्य स्थाली-</p>
+<p>पाकस् दत्तिगामेः पखादासादनम्। ११ आञ्चनादीनां दत्तिगाग्नेर्दत्तिगतेा निधानम्। १२ प्राचीनावीतिनेा यजमानस्य उपसमाचितेरिध्नीमेंचा ग्र-</p>
+<p>श्वीतेरवदानसम्पदा होमः। १३ खधानमः प्रब्दस्य स्थाने खाइाकारं कला होमः । १8 खमी मेचगानुप्र इरगपूर्वनं पिखस्प्रानेषु लेखायां चिभिमन्ते-</p>
+<p>स्तिनिंगयनम्। १५ देखायां पिण्डनिपरगम्। १६ गातागारिमते पित्रादीनां त्रयात्रां ये स्टताः स्यक्तेषां पिख-</p>
+<p>दानं जीवतां प्रवद्तार्चनम। १० ताैल्वलिमते पित्रादिग्यस्तिभाः प्रेतेभ्रो जीवझाख सर्वेभ्रो</p>
+<p>निपरयम्। १८ ग्रीतमसते चयागामेकसिन् दयोः सर्वेषु वा जीवत्य यावदधं</p>
+<p>परान् पितृन् ग्रहोत्वा चिभ्यः प्रेतेभ्यः पिग्छनिपरग्रम्। १८ पित्रादीनां जीवितानां स्तानाञ्च पिखदाने उपायविश्वेम-</p>
+<p>कचनप्रतिज्ञा। २० जमेग गीतमगागगारिते ज्वलीनां मतद्वमानि ।</p>
+<p>जीवव्यवचितभ्यः पिढभ्या न निपरसम्। २२ जीवेभ्या हामः स्तेभ्या निपरगम्।<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">36</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">37</a></sup></p>
+<p>त्रय दितीये सप्तमी बखिका। स्वम् । १ नियूत्तीनां पिखानां खनुमन्तयम्। उत्तानुमन्त्रयप्रयोगे नियमक्षयनम् । तुष्णीमेद चरेाः प्रायाभद्ययस्य कार्यत्वम्। उदकोपनयननिनयनत्वस्य कर्त्तवात्मम्। पिछेषु अभ्यञ्जनाज्जगदानम्। पिगडेषु वासोदानं तदीय विग्री वक्षयन घा यजमानस्य पित्रुपासनं तन्मन्तस्य। तिस्भिम्हीमः पित्रपस्तानम्। पिखसानां पित्यां प्रवाहनम् । यजमानसा दत्तिगामिप्रतीतिः। दत्तिणामिप्रतीखनन्तरं यजमानस्य ग्राईपत्यामिप्रतीतिः। यजमानकर्टनं पिखानां मध्यमादानम । पत्नीकहेंकं तादग्रार इतिमध्यमपिखप्राग्रनम्। खवग्रिष्टपिखदयसाधु प्रचेयः। खतिप्रगीते वाऽमा प्रचिप्य तादप्रापिग्छदयदाषः। यस्याम्नेच्छाभावे। नूतनस्तस्य सादप्रापिखप्राग्रनम् । चयकुष्ठादिमचारे। गवतः ताटगपिखाग्रने सदा रवारोगिल</p>
+<p>मरगयोरन्यतरगतिकाभकचनम्। १८ खनाचिताचेरप्येवं पिगडपिटयज्जकर बम्। चरत्रप्रानन्तरं तदतिप्रखयनं ततस्तद्रपसमाधानतत्परि-</p>
+<p>सरगे कत्या चेामकरगम्। दिशः चरपूर्यपात्रायामुत्सर्गः । रक्सातिरिक्तस वयेन दिखं सन्पाच तदुत्स गैकर बविधानम्।</p>
+<p>इति दितीये सप्तमी कण्डिका । •।</p>
+<p>श्रथ दितीये श्रष्टमी कण्डिका । स्त्रम्। दर्श्वपूर्णमासावारप्यमानस्यान्यारमानीयेखिकरणम्। खन्नेभंगीतिगुगाकधनम्। इष्टे यांच्यान्वाकाकयनम्। णाधानानन्तरं तत्संवत्सरे रोगार्थशनिरूपनिमित्तसद्भावे पुनराधेयसा पुनराधेये च वच्छमाणाया इष्टेः कर्त्तचलम्। उक्तायामिछी विभक्तिभिः सच्चितानां प्रयाजानुयाजानां या-</p>
+<p>गक्ष चनम् । नरार्श्वसनां नरार्श्वसः। खामेववाराज्यभागयाः कथनम्। चाच्यभागयीग्रंगदयमचनम्। निगमेषु सगुग्रयोरेवानुरुत्तिमधनम् । याच्यायां देवतादेग्ररूपाया इच्यायाः काणनम्। अनुवाद्धायिनां आचार्यायां मते पूर्वस्य केवलस्यामेः, अपि-</p>
+<p>र्वत्रागीत्यनुवाक्यायास नित्यत्वम्। उक्तमंते उत्तरस्थापि केवसस्थामेरुकानुवास्थाया निव्यत्ववि-</p>
+<p>धानम्। उत्तरे याच्यामन्त्रे इविःग्रब्दस्य नित्यत्वन्यगम्। याच्यामन्त्रपाठः ।</p>
+<p>इति दितीये खरुमी काखिका ॥ । श्रय दितीये नवमी कण्डिका। सूचम् ।<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">38</a></sup><sup id="fnref:p31-2"><a class="footnote-ref" href="#fn:p31-2">39</a></sup><sup id="fnref:p31-3"><a class="footnote-ref" href="#fn:p31-3">40</a></sup><sup id="fnref:p31-4"><a class="footnote-ref" href="#fn:p31-4">41</a></sup><sup id="fnref:p31-5"><a class="footnote-ref" href="#fn:p31-5">42</a></sup></p>
+<p>श्रथ दितीये द्यमी कण्डिका। ख् जम्। वातुमाखेभ्यः पूर्वे काम्या इष्ठयः । षायुष्कामेछां जीवातुमत्या हे देवतेऽमिरिन्द्रस । अक्तयोर्देवतयोर घेराययाचं गुगाः, इन्द्र स्व चाहलं गुगाः। खायुष्कामेछां खमीन्त्रयेदिवतये। संयाच्ये। खर्बयनीष्ठ्यां रचितवन्ती देवे। खझिः से।मस्य। उत्तयारमीवामयाः संयाच्वे। उआयोरपरे संयाच्ये। मुजनामेछी। चानिः मुची देवता । उक्तायामिष्टे। दे संयाच्ये। वच्चभागये।रिष्ठ्यीरपिदेवतालम्। मूर्खम्बताऽपोर्नित्वे संयाच्ये। कामगुगक खामेर्था ज्या गुवाको । उत्तर योरिष्ठीविंसथालं, तयोगंज्या गुवाच्यायुगल येविच्यमा- बयोरिन्द्रदेवतत्वं, तस्य चेन्द्रस्य विम्टद्र यक्तलं वैम्ध्यर्थग- यात्रालं वा, खतस्तयोवें मध्यसंज्ञाभाक्षच । पुष्टिमामस याज्यानुवाको। रन्द्री दाता स पुनरीता वा देवता भवति । उभयचापि रन्द्रस्य याच्यानवाको। आणागमाणापालागां वा देवतालम्। चाप्राप्रापाचानां याच्यानुवाक्यासाम्यम्। रशिविश्वेषस्य जीवेशिसंज्ञावणगम्। ष्टियियादीनां ष्टयग्देवतात्ववचनम् । त्रयासां इविषां याज्यानुवाक्वारूपास्तिस अटचः। षयागां इविधां तिख्यां ऋचां विनिवेशनम्।</p>
+<p>इति दितीये दश्रमी काखिका ॥•॥ श्रध दितीये एकाद श्री कण्डिका। स्त्रम्।<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">43</a></sup><sup id="fnref:p33-2"><a class="footnote-ref" href="#fn:p33-2">44</a></sup><sup id="fnref:p33-3"><a class="footnote-ref" href="#fn:p33-3">45</a></sup><sup id="fnref:p33-4"><a class="footnote-ref" href="#fn:p33-4">46</a></sup><sup id="fnref:p33-5"><a class="footnote-ref" href="#fn:p33-5">47</a></sup><sup id="fnref:p33-6"><a class="footnote-ref" href="#fn:p33-6">48</a></sup><sup id="fnref:p33-7"><a class="footnote-ref" href="#fn:p33-7">49</a></sup></p>
+<p>ष्त्रच दितीये दादशी कण्डिका। राजमा</p>
+<p>संवत्यरमतिप्रवसतः युद्धिकामस्य पविचे हिविधानम्।</p>
+<p>पविचेष्ठी पावनवत्वी धाये। । पवित्रेष्टे। याच्ये।</p>
+<p>पविचेये। संयाच्ये।</p>
+<p>इति दितोये दादणी कारिडका ॥०॥</p>
+<p>श्रय दितीये त्रयोदग्री कण्डिका । १ वर्षकामानां कारीरी नामेखिः। २ कारीयां धायाइयम्। वर्षकामेखिमात्रे अधुमन्ते। गायचा देवे।। वर्षकामेछिमाचेऽग्नेः सामस्य च मन्त्रभेदः। उक्तेछिमाचे धामच्छह् गकीऽगिः। इ उत्तरासिखेा मरद्वेत्या इष्टयः पिछीसंचताः। ७ धानच्छद्र गणस्या मेर्या ज्यानुवाक्यायुग सदयस्य खवस्यया थे।-</p>
+<p>जनीयत्वम्। &lt; पिगडीयागस्य करणम्। ८ संस्थितायामिछे। सर्वासां दिशां उपासनम्।</p>
+<p>इति दितीये चयादग्री काण्डिका ॥०॥</p>
+<p>श्रय दितीये चतुर्दंगी कण्डिका। ९ इद्यायनसंखवानि कर्माया। १ रवानेनसंवखरसाधानि सांवत्यरिकाणि कर्माखि। स्वम्। सांवत्यरिषायां कर्मयां फाज्तान्यां पीर्यमास्यां चैन्यां वा प्रयोगः। तुरायणं नाम रछायनम्। अष्टन्यहनि अग्निदेवत्या इन्द्रदेवत्या विश्वदेवदेवत्या चैतासिस इष्टयः, त्रिषु सवनेषु यथासक्कीन रक्तेकेछेः कार्यात्वद्य। चिष्टविष्काया रवस्या रवे छेरुकाभिर्देवताभिर्युकायाः प्रति- दिगम् प्रातःसवन एव कर्त्ते वितम्। दाचायगयचे पार्श्वनाखामावाखयागदययुगलम्। खारत्तयोः पर्वे ये ते नित्ये न विज्ञते । उत्तरयोन्तु एव विकारेा यत् मेार्यमाखां दितीयं इविक्तस रेन्द्रलम्। खमावास्यायां दितीयस्य इविवेा मैचावरू खत्म। प्रतिपर्व्वकर्त्त्वं प्राजापतां इडादधा नामेछायनम् । द्यावाष्टचिचेारयनं नामेछ्ययनम्। उन्नस रछायनस सरूपनचनम्। रतका खानामाता सिष्टिषु पार्णमासात् तकान्यल विधानम्। यजुर्वेद एव प्रष्ठतं तन्त्रं नान्यदपरमिति। खामम्यनसंयुक्तायामिछै। वैराजसेव तन्त्रम्।<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">50</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">51</a></sup> स्त्रम्। देवतापदे आक्ते वच्चवस्य गाययादेराययबीयलम्। देवतागामगधिगमे शाखानारादा इर्त्त धतवायमम्। सर्वथाउनधिगमे याश्यां चाश्याचिटग्स्यां यागोऽन्वचनच। वाचतिभिर्वा यागानुवचने। २८ दितीयया विभन्नया देवतामादिग्र प्रयावनं यजनच् । गम्तरांचाभ्यां भराभ्यां या प्रस्वनयजने। ११ गमसंचवे आधी। देवतापदर चिते साने खमिदेवत्वे ऋची भवत इति ।</p>
+<p>हति दितीये चतुई भी मखिना !​!!</p>
+<p>श्रय दितीये पश्चदशी कण्डिका। १ जातुमी साखेख्ययनसारकाण्यं पूर्वे युर्वे श्वानरपार्जन्याया प्रदेः म संखलम् । जान्याधेवादीनां वैश्वानदपार्जन्यालाणां द्रष्टीनां उपांश्रप्रधा- • जत्वजायजम् । सीमीत्पन्ना इडयः। प्रायचित्रधनारवीत्पना रखयः। धाषात्वाणां धवावपावाणाच बागानां उपांखनरोक्तवलम्। खर्वभ वादवयाजवर्म खपांश्वम्। चातुर्माखेषु साविषयात्राख्य उपांश्वम्। वैश्वदेववद्यव्यवासमाचेन्द्रमुग्धनावीरीणावां उपांमुलम्। तन्त्रयुक्तानां धिवेषयत्रातवागानिष्ठीनानुषांश्वलम् । खननादनुवाजात् घाष् पुनदाधेवेदेः वतन्त्रीपांश्वम् । बतन्त्रीयांडलविधिडानां क्षत्रांबानिडीनां हमन्त्रवन्तलम् । सु भम्।</p>
+<p>बागुःग्रवववट्बारायां सर्वत्र उच्चेभाववचनम् ।</p>
+<p>बाग्रवबेची बाबेज्रस रेजापस वा प्रचमस इविष उचे-</p>
+<p>भाववाचनम्।</p>
+<p>उषविधितस्य मुरोऽनुवाक्याप्रयवस्य प्रायसन्ततलम्।</p>
+<p>याच्याया आगुर्वेषट्वारयोः प्रावसमतत्वम्। १६ उपांग्रीसमसरावां उचलम्। १० उपांश्वतमाश्रां तानि उचानि मण्डखराखि भवनोति ।</p>
+<p>इति दितीये पखदग्री वाखिना !​!!</p>
+<p>भाष दितीये वाउमी कण्डिका। १ प्रास्वें खदेवां प्रेवितस्याप्रिमज्यनीयानुवचनाभिधिष्ठतिषर्धे।</p>
+<p>संग्रेषअवयपर्यनां पूर्व ऋगवसाने आरामो नेात्तरादानम्।</p>
+<p>मध्वे भरगवसाने यत्रारामविधिः तत्राप्यासम्मेवाद्रीत्तरारमाः ।</p>
+<p>मध्यमानीऽभिचेत्र जायते तदाऽमेराजन्मनः पुनः पुनः खन्ने</p>
+<p>चंसीति सत्तावापनम्।</p>
+<p>बाग्निजन्ममबाननारं उल्लसतीयप्रयवेन जिन्दार्धचेंापस-</p>
+<p>मानम्। 4 अनावापपछी जातमवबानलारं शिष्टेनाईचेन उत्तराया</p>
+<p>भाष उपसनामम्।</p>
+<p>बच्चेमेबनया भाषा समापनम्। व सर्वेष इंखादिषु उत्तमाया ऋषः परिधामीयालम् । ८ वच्चियम इति प्रवाजानमारं प्रयाजाम्तराषीनामावपणम्। १० देवतांडवे। झेवा । अवतां अतवच्चेति गुववचगच । स्वम्। ११ प्रवरववडितामां निर्मुवानां अवतां धायादयक्ष धनम् । १२ अनुवायानां देख बरयम्।</p>
+<p>अवायामव्यतमस्मिन् माने वाजिभ्धेा यागः। १ 8 अर्डवामुनारनवानं वाख्णप्रयोगः । १॥ वण जाप विषये रवसिन्नेवाध्वर्यंसंप्रेये तुच्यरूपयोरतुत्त-</p>
+<p>स्पर्वार्धवार्यवारयाः समस्तयार्विरनुमन्त्रयम्। १८ बाज्याधर्मस इसरेषु चनुवषट्कारादिषु चागुरः प्रतिषेधः। १० इडशिष्टं बाजिनं इंडामिव अच्चार्थं चज्जनो निधाय उपचृत.</p>
+<p>यात्रमम्। १८ आध्य में आधामी शार्था समीपे उपचया चमन् । १८ उत्तवाजिनस विचिदादाय सत्रीत्तमन्त्रेगावघायम्।</p>
+<p>द्वीतुर्भेश्वयानग्नरं अध्वर्युत्रद्धायोंधायां अमेख वाजिन-</p>
+<p>अख्यम्। ११ बणमानादितरेवां सर्वेवां दोक्तितानां म्हपतेरन्येवाच प्रय-</p>
+<p>चनिव तद्वचायम्। १९ वैषदेवीडिदिवसादपरस्मिन् दिने पें। बेमासेने हा तदानीमेव</p>
+<p>वक्समायानां चातुमास्यत्रतानां केग्रनिवर्त्तनम्बादिवर्जन-</p>
+<p>क्यायां आपरवारमः। ९३ बीछविवर्भवम्।</p>
+<p>आस्वाधनाधः इविवनधुनांस बबब स्व व जे खनवर्जनम्।</p>
+<p>बाखविचेवे बविविवद्य प्रतिप्रखवाचें परती भार्योपगमन-</p>
+<p>विधावम्। १८ अत्रद्विवचाचानुवावच्यां सर्वधर्वत वायनम् । ९० आखीआमदीवा वर्षवार्वावमं ज मध्यमयादिति ।</p>
+<p>इति दिवीचे केडची पविषा ! •।</p>
+<p>अध हितीचे सप्तद भी कण्डिका। र मा १ ज्ञतवेश्वदेवीविज्ञां पीर्वामासीमारभ्य पश्चम्यां पीर्व्यमास्यां</p>
+<p>वर्षाप्रधासैर्यगाविधानम् । २ प्रगोयमानस्वाग्नेः पञ्चादुपविस्य प्रेावितस्याग्निप्रणयनीया प्र-</p>
+<p>तियत्तिः ।</p>
+<p>खासीनस्य सप्रखवायाः प्रथमाया उपांचनुवचनम् । 8 उपांश्रसरस्थानां सरान्तरस्थानसङ्मणे प्रणवेनावसाय खनु-</p>
+<p>क्स उत्तराया ऋच चारसः।</p>
+<p>उत्तावसागानुद्धासपूर्वमं उत्तरारम्भस्य प्रायसन्तभावित्वम्।</p>
+<p>प्रगीयमानयोईयेाचतुरमसिमनुत्रजत उत्तरावां ऋषामनु-</p>
+<p>वचनम् । • राजनावैश्वयोराचे श्वती। च वेदिदित्वात् उत्तरसा वेदेः प्रखादवस्याय ग्रेषसमापगम्।</p>
+<p>सेमिध उत्तरवेदेः पद्यादवस्त्राय समापनम्।</p>
+<p>यसिन्नेवासने पूर्वेाज्ञमनुवचननावडं तसिन्नुपविख याच-</p>
+<p>तित्रयस्यवातिवसर्जनम्।</p>
+<p>खन्यत्रापि चनुवचनानुहनयीवांग्विसगः।</p>
+<p>तिछतः संग्रेबेधु तिखत रव वाग्विसर्गः ।</p>
+<p>बेन्बदेखा समामाऽप्रिमत्वमा नाम इषिः।</p>
+<p>वयादीनां सिङ्खां चुविवां खाने रन्त्राज्यादीनां चतज्ज्यां</p>
+<p>बर्भवात्मन् । १५ सतत्स्पगतनमाद्य खपदवयावने हतीयतन् अछवे चतु-</p>
+<p>र्थलं। अपच्चयाचनअखबयाच विग्रेषप्रधनम्। वैच-</p>
+<p>देखामपि एवकापदा। १८ दही वश्चितावामवस्रतवमीणिमित्तं खखगूँवां उदयामगम्। र चम्। १० बवस्तस्यानित्यसं इष्ठ्यभावेऽन्येषामपि खवधानादीनां सम्भ-</p>
+<p>वस्त। १८ चातुर्माखाङ्गसेन बयोमासयोरीन्द्राघनासकपश्वनारविधानम्।</p>
+<p>इति दितीये सप्तदशी काखिका ॥ •॥</p>
+<p>भ्रथ दितीये भ्रष्टादगी कण्डिका।<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">52</a></sup><sup id="fnref:p40-2"><a class="footnote-ref" href="#fn:p40-2">53</a></sup><sup id="fnref:p40-3"><a class="footnote-ref" href="#fn:p40-3">54</a></sup> द्य मा पीर्वदर्वसद्भिर खर्गभिद्यां तरिप्रेरिते बाच्या मुवाखाववे छिन्।<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">55</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">56</a></sup><sup id="fnref:p41-3"><a class="footnote-ref" href="#fn:p41-3">57</a></sup><sup id="fnref:p41-4"><a class="footnote-ref" href="#fn:p41-4">58</a></sup><sup id="fnref:p41-5"><a class="footnote-ref" href="#fn:p41-5">59</a></sup><sup id="fnref:p41-6"><a class="footnote-ref" href="#fn:p41-6">60</a></sup><sup id="fnref:p41-7"><a class="footnote-ref" href="#fn:p41-7">61</a></sup><sup id="fnref:p41-8"><a class="footnote-ref" href="#fn:p41-8">62</a></sup><sup id="fnref:p41-9"><a class="footnote-ref" href="#fn:p41-9">63</a></sup> स्त्रम वार्यार्थमन्मनीपेऽपि बार्यालोपप्राप्ती कार्यस्यापि प्रतिवेधः। पित्रायामिळी खवासरेडाभक्तवेडाभक्तवयेारभावस्यमम् । रहाभच्च मार्जनाभाववचनम्। स्ततवाचे यजमाननामादेशाभावः।<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">64</a></sup><sup id="fnref:p42-2"><a class="footnote-ref" href="#fn:p42-2">65</a></sup><sup id="fnref:p42-3"><a class="footnote-ref" href="#fn:p42-3">66</a></sup><sup id="fnref:p42-4"><a class="footnote-ref" href="#fn:p42-4">67</a></sup><sup id="fnref:p42-5"><a class="footnote-ref" href="#fn:p42-5">68</a></sup><sup id="fnref:p42-6"><a class="footnote-ref" href="#fn:p42-6">69</a></sup> सूषम्। १४ आइवमीयेापसामम्। १५ रक्षयाचा गाईपत्थापस्थानम्। १६ प्रादच्छिन गाईपत्यमभितः समागमनम्। १० गार्षपत्वानन्तरं सचायद्विस्त्यमकार्धं वजनम्। १० मध्वर्थ्तासासादीयरेप मार्तथतम्। १८ अदितिदेवताकया ऋचा समाचरणम्। ४० पुष्टिमन्ती धायो विराजी।</p>
+<p>इति दितीये रकोनविंगतितमा कण्डिका ॥ • ।</p>
+<p>श्रथ दितीये विंगतितमा कण्डिका । १ सालनेधकालमारभ्य पद्ममां पेर्गामस्यां मुनासीरीया</p>
+<p>नामेष्टिः ।<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">70</a></sup><sup id="fnref:p43-2"><a class="footnote-ref" href="#fn:p43-2">71</a></sup><sup id="fnref:p43-3"><a class="footnote-ref" href="#fn:p43-3">72</a></sup><sup id="fnref:p43-4"><a class="footnote-ref" href="#fn:p43-4">73</a></sup></p>
+<p><em>Scan pages 20–43 of the <a href="https://archive.org/details/in.ernet.dli.2015.487260">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p20-1">
+<p>रक्स रक्स देवताया दे दे ऋची याच्यानुवाको। c देवताविभ्रेषस्य तसिङ्गयाच्यानुवाक्यानादेभ्रे नित्ययोक्तरो-</p>
+<p>र्यहोतवालनायनम्।</p>
+<p>कर्मानुछानभूतानामग्न्याधेयप्रभुतीनां मध्ये गार्ईपत्यादान्यु-</p>
+<p>त्यच्च में मुझार निधान रूपाउन्याधान क चनम्।</p>
+<p>छत्तिकादीनां</p>
+<p>सप्तानां नद्यत्रायामन्यतमसिमन्नगन्याधान-</p>
+<p>षाधनम् ।&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>उन्नानां सप्तानां कसिंखित् नद्यत्रे पर्व्याय वाद्यन्याधानस्य</p>
+<p>कर्त्तवम्।&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-3">
+<p>श्वसन्ने ब्राह्मणगुणकाधानविधिः ।&#160;<a class="footnote-backref" href="#fnref:p20-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-4">
+<p>यीको चाचियगुग्रामं वर्षास वैष्यगुग्रामं प्ररदि उपम्र छग्राममं</p>
+<p>चेति आधानत्रयविधानम्।&#160;<a class="footnote-backref" href="#fnref:p20-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>खन्नामकर्टकस्य नित्याग्निक्रोत्रक्रीमस्य पयसा कर्त्तवालम्।</p>
+<p>यामात्राचीन्द्रयतेजस्तामानां यवाग्या खोदनदधिसपीं वि</p>
+<p>यधासक्कीनाग्निहात्रव्याणि भवन्तीति ।</p>
+<p>बालविक्तेमं विना अधिमितमात्र रवावक्वजःविधानम्।</p>
+<p>अपतादयोापणचात्रावधिश्रयदध्यवज्यणनविधिः ।</p>
+<p>एयसा होने समस्तमं देाइनपाषप्रद्वाजनखुवेब प्रतिघेषः।</p>
+<p>रकसिन् पृष्ठे प्रतिधेकाप्रतिधेकयोरसङ्घरत्वकथनम्।</p>
+<p>धावव्यलनार्धं अन्वपूर्वनं गाईपत्वात् एडीतेनेास्मुकेव पुनः</p>
+<p>यरिष्ट्यविधानम्।</p>
+<p>पच्चमानपयोऽवतारबविधानम्।</p>
+<p>गाइंबलेऽक्राराबां प्रचेपः।</p>
+<p>चाचिताग्रेरतिसर्जन महत्वम् ।</p>
+<p>खाण्डितागः पत्यास इतिवर्णयतावजापः ।&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>चतिस्टरसोाइयनविधानम्।&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-3">
+<p>पुत्राकां तारतम्यसिष्क्तः सपुत्रस्य यजमानस्य काम्यवस्यः।&#160;<a class="footnote-backref" href="#fnref:p23-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-4">
+<p>रबपुत्रस्थापि वान्यवस्यः। १॥ समिद्धरयानमारं समम्बनं तदाधानविधानम्।&#160;<a class="footnote-backref" href="#fnref:p23-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-5">
+<p>समिदाधानानमारं आधमनपूर्वत्रं तदशिष्टामविधानम्।</p>
+<p>पूर्वा ज्यानमारं कुशेषु कृष्मारमपूर्वकं गाईपत्वावे द्यायम्।&#160;<a class="footnote-backref" href="#fnref:p23-5" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>पूर्वस्त्रचात्रास्य ऋत्तात्रयनिरूपणम्।</p>
+<p>रति दितीये टतीया मखिमा॥ •॥</p>
+<p>श्रथ दितीये चतुर्थी कण्डिका।&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>पूर्वे पूर्वे संयस्टर्डिकाभिक्टीग्भः सलदनुमन्त्वम्।</p>
+<p>पर्वविधितयवाग्वादिना सायम्पातर्छामेषु यजमानस्य खयं-</p>
+<p>कर्त्र त्यम् । इ पूर्यासंवत्सरतरका के येन केनापि ऋत्विजाऽ मिच्चा अच्चानः।</p>
+<p>पुत्र श्रि श्र योरन्यतरे यान्ते वासिना द्वामस्तद्गतवि भ्रेष अथन स् ।</p>
+<p>होमवर्तुः खुगतप्रेषभद्ययविधानम्।</p>
+<p>चपर लिं जे हिं। मण्रवें खुगत ग्रेष अच्च सम्।&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>समिदाधानपूर्वेषं दत्तिशामिहोमविधानम्।&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>उत्तराज्वतेः पूर्ववत् शिखलकणनम् ।&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-3">
+<p>उक्क प्रेमसदायाननारं खुचाऽपां निमयनम्।&#160;<a class="footnote-backref" href="#fnref:p25-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-4">
+<p>खुक्धकाजनानन्तरं प्रागुदीचीः चतुर्यां पूर्यानां खुघां निमय-</p>
+<p>नीयत्वम्।</p>
+<p>कु प्रदेशे पश्चमी खुक् गाईपत्यपञ्चात् घष्ठीति ।</p>
+<p>षाइवनीये प्रतापितस्याः खुची (मार्वे दिदेग्रे निधानम्।&#160;<a class="footnote-backref" href="#fnref:p25-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-5">
+<p>परिचारकरूपाय परिकर्मिये वा ताटणाय खुचेा दानम्&#160;<a class="footnote-backref" href="#fnref:p25-5" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-6">
+<p>विधिपूर्वकं समिलयाधानं पर्युच्चबादिकरबाक्ष।&#160;<a class="footnote-backref" href="#fnref:p25-6" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-7">
+<p>तिख्वां समिधां प्रथमायाः समन्तवलम्।&#160;<a class="footnote-backref" href="#fnref:p25-7" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-8">
+<p>आडवनीयमाईपत्यदचिणामिषु दीदिडि दीदाय दीदिदा-</p>
+<p>येति मन्नायां खाद्दान्तानां कर्त्तवावम् ।</p>
+<p>उक्तवार्थे पूर्ववत् पर्य्यचगविधानम्।&#160;<a class="footnote-backref" href="#fnref:p25-8" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-9">
+<p>पर्युच्च सहयेन परिसमूहनदय वाखानम्।&#160;<a class="footnote-backref" href="#fnref:p25-9" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-10">
+<p>पर्युच्चणभां परिसमू इनयोः पूर्वभावित्वम्।&#160;<a class="footnote-backref" href="#fnref:p25-10" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-11">
+<p>सायंप्रातरभयत्रामिहे।त्रहोमयोरेकाकारत्वम्।&#160;<a class="footnote-backref" href="#fnref:p25-11" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-12">
+<p>द्वर्येंादयसमीपनानग्रेवकाणादित्वेदयनानागां प्रातर्ष्टीमस्य</p>
+<p>प्रधानका का मा&#160;<a class="footnote-backref" href="#fnref:p25-12" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-13">
+<p>प्रातर्ष्टीमे विग्रेषकचनम्।</p>
+<p>इति दितीये चतुर्थी नखिका । • ।&#160;<a class="footnote-backref" href="#fnref:p25-13" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>दग्रराचार्र् प्रोख चतुर्र्ष्डोतेगाच्चेग छोमविधानम्।&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-2">
+<p>रकानेकासिक्वाजविच्छेदे पूर्वे सयाजत्वा होमविधानम्।</p>
+<p>उत्ताङतिद्वामागनारं प्रतिद्वामविधानम्।&#160;<a class="footnote-backref" href="#fnref:p26-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>प्रवासादागतस्य तदष्टनि विदितस्याप्यकीकस्य न निवेदनी-</p>
+<p>यत्वम् ।&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-2">
+<p>मवासादागतस्याइरइरमिड्रीत्रहोने।पस्पानं तस्वयोगज्ञमच।</p>
+<p>इति दितीये पद्मनी काण्डिका । • ।</p>
+<p>श्रथ दितीये षष्ठी कण्डिका।&#160;<a class="footnote-backref" href="#fnref:p27-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-3">
+<p>अमावास्यायामपराक्वे पिखपिटयभविधानम्।&#160;<a class="footnote-backref" href="#fnref:p27-3" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-4">
+<p>दच्चिंगामेरेकी लाक ग्रहीला तस्तादेव प्राग्दत्ति यस्तां दिप्रि</p>
+<p>मन्तपूर्वमं तत्प्रयायनम्।&#160;<a class="footnote-backref" href="#fnref:p27-4" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-5">
+<p>अत्रिणि छदिक्कानां सर्वेधां कर्मवां प्राग्दत्तियां दिशमभि-</p>
+<p>कर्त्तचलम्।&#160;<a class="footnote-backref" href="#fnref:p27-5" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-6">
+<p>उभवोरपि बाग्गोरपसमाधानपरिसरवपूर्वनं दक्तिवाग्नेः</p>
+<p>प्रागुदक् प्रत्मगुदक् वा रक्षे क्र भः चबस्त्राचीप्रस्तीनां यज्ञ-</p>
+<p>पात्रामां सादनम्। पू अग्निसमीपस्थितं प्रकटं दक्तिबत आवद्य मुर्पोपरि वीषि-</p>
+<p>प्र्यंखात्तीनिमर्जनरूपतदाखदेशादत्रीष्टिपातनम् ।&#160;<a class="footnote-backref" href="#fnref:p27-6" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-7">
+<p>खाच्यास्यदेशात् प्रूपें।परि पतितानां त्रोद्दीयां प्रकटे नि-</p>
+<p>धानम्।&#160;<a class="footnote-backref" href="#fnref:p27-7" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-8">
+<p>तत्वाजिमनिषिते उष्रखने खाच्यमार्गतावण्चिष्ठान् बोष्टोन्</p>
+<p>कात्वा यजमामप्रदीकटककतदाधातः। &lt; व्यवहतान् त्रीहीन् दच्चियांग्री अपवम् ।&#160;<a class="footnote-backref" href="#fnref:p27-8" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-9">
+<p>दत्तिबाग्चतिप्रबीतयीदनाराले उन्नेखनम्।&#160;<a class="footnote-backref" href="#fnref:p27-9" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>सर्वजीविनः सर्वज्जतविधाने तत्र पिखडीमस्य निपरगम-</p>
+<p>म्तेय खाद्याकारेग कर्त्तवलं, चन्येवामपि प्रयोजनानां</p>
+<p>दित्वनीयत्वच् ।&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>पित्रादीनां नामाज्ञाने तत्पितामहप्रपितामहर्ण्यदानां नाम-</p>
+<p>खाने प्रयोगः।</p>
+<p>इति दितीये घछी कण्डिका ॥ ० ॥&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>ब्रीइिखामालयवैः संवत्सरे प्रथमनिष्यव्वैः खाग्रयणकर्म-</p>
+<p>कर यम। र खारायग्रीनानिङ्गा नवनिष्यत्रस्य भाजननिषेधः ।&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-2">
+<p>वर्षटप्रस्य जोकस्य खाग्रयगेन यागविधानं त्रीच्चाययणे घर-</p>
+<p>. लाबस प्राधान्यम्। बाग्रयणाखा इधिः प्रथमः बल्यः, तदसम्भवेऽग्निं होत्रीयां धेनुं</p>
+<p>त्रीच्छिश्वानावायवानामन्यतमं चाग्रयित्वा तत्पयसा सायं-</p>
+<p>पातरप्रिहोपहोम इति दितीय इति कल्पदयम्। म यवराग्रयग्रस्य क्रियाऽक्रिया वा इति विकल्पः।</p>
+<p>खविश्रेषेण वर्णवयागां कल्पदये प्राप्ते राख रहिरेव नान्य</p>
+<p>इति विग्रेषनाधनम्।</p>
+<p>एकेधां मते सर्वधां इष्टिरेवेति खवस्थापनम्।</p>
+<p>वर्षायां ग्रामाकात्मयग्रेकी सामदेवत्वचरव्यवस्थापनम्।</p>
+<p>खवानारेडाजपाननारं सचे पांगा काला तदभिमर्भनम्।</p>
+<p>इडाप्राश्चाननारं चाचमनप्वेका नामालमाः !</p>
+<p>उन्नेन विधिना सर्वभन्नेषु सर्वयां भन्तिगां सर्वभन्तगम्।&#160;<a class="footnote-backref" href="#fnref:p31-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-3">
+<p>त्री ही गां यवानां चायय गे िक धनं। यवा ग्रयणस्य वसना-</p>
+<p>कालविधानम् धायाविराजग्रहगञ्छ।&#160;<a class="footnote-backref" href="#fnref:p31-3" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-4">
+<p>म्हामाकाग्रयणस्य समानतन्तेण करणे सामस्य हतीयत्ववन-</p>
+<p>खापनम।&#160;<a class="footnote-backref" href="#fnref:p31-4" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-5">
+<p>इन्द्राग्रेशः सामस्य च याजानुवाच्याः।</p>
+<p>इति दितोये नवमी कखिका॥ •॥&#160;<a class="footnote-backref" href="#fnref:p31-5" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>मित्रबबिइतुभूता महावैराजी नामेछिः।</p>
+<p>र मचावैराज्यामान्यादीनां दग्रानां देवतानां एकाप्रदानत्वम् ।</p>
+<p>उत्तानां दशानां देवतानामन्वाचाक्रचनम्।</p>
+<p>प्रतिलेगममादिष्ठानामुक्तानां दशानां यजनम्।</p>
+<p>खरी वैराजतन्ता इष्टयः।</p>
+<p>तासां प्रथमाः वडिष्टय रकइविषः।</p>
+<p>ख्याश्वश्वरीया नाम चाभिचारिकी इण्टिः। - खुषाश्वश्वरीयेष्टेा याच्यानुवान्यालिङ्गात् देवतायाः झत्स्पनी-</p>
+<p>यलं, सा चेन्द्रः, इन्द्रः सरगुगो। वेति।</p>
+<p>पूर्वे साया देवतायाः संयाच्ये।</p>
+<p>खामिम्टवयोः समातितामानां संचानी नाम इष्टिः।</p>
+<p>संज्ञान्यां चतच्हणां सगुगानां देवतानां रुक्तप्रदानत्वम्।&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-2">
+<p>चमिसेमिन्द्रादित्यानां सगुगानां देवतानां प्रतिपादनम्।&#160;<a class="footnote-backref" href="#fnref:p33-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-3">
+<p>भेदकामानां ऐन्द्रामबलती इष्टिः।</p>
+<p>रन्त्रसं नित्वे याच्यानुवाको।&#160;<a class="footnote-backref" href="#fnref:p33-3" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-4">
+<p>रन्द्रमयतार्विकल्पविधानम्।</p>
+<p>माबताधागादुई रेन्द्रा यागः।&#160;<a class="footnote-backref" href="#fnref:p33-4" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-5">
+<p>राजविश्रीयसम्पत्तिकामानां आहितामीनां प्रक्तस्वेव संज्ञानी</p>
+<p>नामंदिः।&#160;<a class="footnote-backref" href="#fnref:p33-5" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-6">
+<p>ग्रत्नुभिः प्रधृष्यमात्रानां रेन्द्राबार्डस्पत्या नाम इष्टिः।&#160;<a class="footnote-backref" href="#fnref:p33-6" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-7">
+<p>अभ्वर्यवच्चेत् रिम्नाबाईस्पत्यं निरूप्य इन्द्राय चे।दधेयुः, यदा</p>
+<p>बाईस्पत्वं निरूप्य इन्द्राय चेादयेयुः, तदा उभयेारपि</p>
+<p>पद्ययेः याज्यामुवाक्यासाम्यम्।</p>
+<p>इति वितीये रकादगी कयिडका ॥•॥&#160;<a class="footnote-backref" href="#fnref:p33-7" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>अपिमन्धने सत्यपि धाये एव केवचे तननं न तदन्यत्।</p>
+<p>याच्यानुवाक्याखरूपकथनम् ।</p>
+<p>अनुवान्धालच्चायनम्।&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>असम्भवे विद्तित्व्हन्दसेा अयस्य वा यान्धानुवान्धानां कर्त्त-</p>
+<p>खलम् ।</p>
+<p>सर्वथाऽनुवाक्यापेक्तया याज्याया न इसीयस्वम् ।</p>
+<p>उव्यिग्रहस्योनं याज्यालम्।</p>
+<p>चामनष्ट इतदग्धवतीनां वर्जनम्।</p>
+<p>देवतापदसचे न सत्त्वयान्तराम्वेधयम्।&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>वसमप्रधासेभ्यः परं ऐन्द्रामवत् ऐन्द्रात् परं खनी कवदाद्या-</p>
+<p>दित्यान्तकर्मरूपायां साकमेधानां यजनम्। साममेधीयपीर्थांमास्याः पूर्वेद्युः सवने सवने एकैका इछिः। उक्तान्सवनीयानामिष्ठीनां प्रथमायामनीकवान् खपिः गतद्-</p>
+<p>भरखां रधन्वस्ती मरतः सान्तपनाः । तद्त्तरा खान्गभा-</p>
+<p>गप्रस्तोडात्ता रहिः। एइमेधेभो मरुद्धा देवताभा चासातयार्श्वचारहोखः। पुष्टिमतार्विराजयार्गिंगदरचित-संयाज्यलम्। ग्रहमेधीयादन्यत्रापि आवाहनरहिते खले अनिगदयाः सं-</p>
+<p>याच्ययाः सम्भवः। पिन्यायां प्रकी नेतीखिदये खावाइने सत्यपि खनिगद</p>
+<p>संयाच्यादयम्। समापितेष्टिकायां रात्री बद्धनां याचिकानात् खद्ररानन्। रात्रेः पचाद्वागे पैार्गदर्वनामबस्य श्वामकर्मयः कर्त्तव्यलम् ।&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-2">
+<p>रुषभरवे अयगागे उन्न-होमकाकक्षणनम्। मेघघ्वनी भूयमागे तडेामकचनम्।&#160;<a class="footnote-backref" href="#fnref:p40-2" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-3">
+<p>तस्योक्तत्याभावे ब्रह्मपुत्र शब्देनामी झं सम्बोध्य के खित् रवः प्रावर्त्तनम। मीडितेभी। मबज्ज उत्तरा इष्टिः।&#160;<a class="footnote-backref" href="#fnref:p40-3" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>जीडितानां मबतां परीच्चवाणज्ञावाच्यभात्री। रद अमीडितानां मबतां याच्यानुवासी।&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>माइन्द्री इषिः।&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-3">
+<p>माधेन्द्रासिष्टी खष्टी देवताः।&#160;<a class="footnote-backref" href="#fnref:p41-3" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-4">
+<p>माईन्द्रां यात्वाकचनम्।</p>
+<p>इति दितीये चछादगी वखिवा । ।</p>
+<p>भाष दितीये एकोनविंधतितमा कष्णिका।&#160;<a class="footnote-backref" href="#fnref:p41-4" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-5">
+<p>दच्चियामेरप्रिमन्यच स्यापयित्वा तच पिचाख्यवमेवरवन्।&#160;<a class="footnote-backref" href="#fnref:p41-5" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-6">
+<p>पित्रायाः शंखन्तलम् । इ पित्राया इत्हेर्नुप्तजपालक्षधनम् ।&#160;<a class="footnote-backref" href="#fnref:p41-6" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-7">
+<p>तरां पंत्रायानिये। प्राङ्मुखानां कर्मबा खत्रस्थानिये।</p>
+<p>दचिखासुखलम्।. ध इतरदिष्ठुखानि ममांचि प्रकृते। तथाम्मयं मरसीवानि। इ अनुष्कृतता उधनास्वेतस्या भ्रष्वि रनुवचनेन तासामेव सा-</p>
+<p>मिधेगीनां न पुनरभ्यासः । e तासां सामिधेगोगामुलमेन प्रबंधेन प्रतिपत्तिसमागम । &lt; आज्यपान्तदेवतावाहनानमारं प्राजनात् सिट्वतावाहनात्</p>
+<p>परं वयवाद्यगाखागिसमावाद्यमा।&#160;<a class="footnote-backref" href="#fnref:p41-7" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-8">
+<p>उश्वमे च प्रयाजे चाच्यपेभ्यः पूर्वे बचवाहनात्वाचिनित्रमनम्।&#160;<a class="footnote-backref" href="#fnref:p41-8" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-9">
+<p>सतावाबी विग्रेवेसिखः।&#160;<a class="footnote-backref" href="#fnref:p41-9" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>ईचिता सीद होतरिति वेाक्तस्थे। पवेधनम्।</p>
+<p>सचीात्तर्यपद्यानां प्राचोनावोतिनां इविभिजीवानुमचरयम्।&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-2">
+<p>पित्रायां खाग्रीअस दक्तिबलं खव्वयांबत्तरतं, खनुवाक्यादयं,</p>
+<p>चध्यर्डामनवानम्।&#160;<a class="footnote-backref" href="#fnref:p42-2" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-3">
+<p>चात्रावयप्रत्यास्रावयसमीषाः ।&#160;<a class="footnote-backref" href="#fnref:p42-3" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-4">
+<p>ॐ खधेवादीनां खधाग्रब्दानां दीर्धानानां प्रयोत्तवाखम्।</p>
+<p>ञुतीनां नित्वलयवस्यापनम्।</p>
+<p>पितूणां सेमिख च सेमिवना पिटमनादिगुणकचनम्।</p>
+<p>पद्यानां पितुवां तिखत्तिख ऋषः।</p>
+<p>वैवखतम्य चेद्देवतालं तदा उत्तमे त्रिवे मध्यमाया याज्यालं</p>
+<p>प्रथमेश्तरयोरनुवाक्यालं च।</p>
+<p>सिष्ट हते। याच्या त्र चनम्।&#160;<a class="footnote-backref" href="#fnref:p42-4" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-5">
+<p>सिएकते। प्रेः कथवाइनसंचा। रद सिटहात ऊर्ड प्रहातिभावः।&#160;<a class="footnote-backref" href="#fnref:p42-5" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-6">
+<p>सन्त्रकोपादिभिन्नानां सयोत्तर्य्यप्रधातादीनां सभावाय प्रज-</p>
+<p>तिभावविधानम्।</p>
+<p>प्रकातिभावादेवानुवाक्याया रजेवल्मम्।</p>
+<p>वषट्कारकियायामेव संयाज्याखयम्।</p>
+<p>विग्रेयनियमार्थं दचिगारता दचिगामेरपस्थानम्।</p>
+<p>पित्रायामिष्टे। खावर्त्तमविरहेब उपसानम्।</p>
+<p>दच्चियाप्रेषपद्यानमन्तः।</p>
+<p>गाईपत्याद्ववयीययोत्रपत्यानम्।&#160;<a class="footnote-backref" href="#fnref:p42-6" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>पश्चम्याः पार्थमास्या अवागपि वा मुनासीरीयासम्भवः ।&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-2">
+<p>नियत्त्वानिति वाये।गुंगक्षणनं, जुनासीरियः जनसेति इन्द्रस्य</p>
+<p>ग्राकथनस् ।&#160;<a class="footnote-backref" href="#fnref:p43-2" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-3">
+<p>रतत्रीकर यगतानां प्रास्तान्तरीया याच देवतानां रतत-</p>
+<p>प्रवर्गासाता एव याच्यान्वाक्याः।&#160;<a class="footnote-backref" href="#fnref:p43-3" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-4">
+<p>च्यातिष्ठामप्रज्ञतिका चातुर्माखाक्रभूता पश्रसामा ।</p>
+<p>चातुमास्यानां पुनरभ्यसितव्यत्वक्तधनम् ।</p>
+<p>इति दितीये विंग्रतितमा वयिडवा !​!!</p>
+<p>इति दितीयाध्यायः सत्पाप्तः ॥</p>
+<p>स्त्रम्ह्यां ४२०॥&#160;<a class="footnote-backref" href="#fnref:p43-4" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. प्रथम अध्याय प्रथमा कण्डिका">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. प्रथम अध्याय प्रथमा कण्डिका
+</div>
+</div>
+</a>
+<a href="chapter-4.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. तृतीय अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. तृतीय अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

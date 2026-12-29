@@ -1,0 +1,485 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-4/rare-darsana-4/lib-brhadaranyakavar00madh-text/chapter-4.html">
+<link rel="prev" href="chapter-3.html">
+<link rel="next" href="chapter-5.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b35f9611d5"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. प्रथमाध्याये सम्बन्धपरीक्षा - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. प्रथमाध्याये सम्बन्धपरीक्षा
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Brhadaranyakavartikasarah (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+बृहदारण्यकवार्तिकसारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+बृहदारण्यकवार्तिकसारप्रारम्भः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथमाध्याये ऽधिकारिपरीक्षा
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. प्रथमाध्याये सम्बन्धपरीक्षा
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-4.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. प्रथमाध्याये सम्बन्धपरीक्षा
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 प्रथमाध्याये सम्बन्धपरीक्षा
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. प्रथमाध्याये प्रामाण्यपरीक्षा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. प्रथमाध्याये प्रमेयपरीक्षा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. प्रथमाध्याये प्रथमब्राह्मणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. प्रथमाध्याये द्वितीयब्राह्मणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. प्रथमाध्याये तृतीयब्राह्मणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. प्रथमाध्याये चतुर्थब्राह्मणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. प्रथमाध्याये पञ्चमब्राह्मणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. प्रथमाध्याये षष्ठं ब्राह्मणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. द्वितीयाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. द्वितीयाध्याये प्रथमब्राह्मणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वितीयाध्याये द्वितीयब्राह्मणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. द्वितीयाध्याये तृतीयब्राह्मणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. द्वितीयाध्याये चतुर्थब्राह्मणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. द्वितीयाध्याये पञ्चमब्राह्मणम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 प्रथमाध्याये सम्बन्धपरीक्षा
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2">Chapter 2: प्रथमाध्याये सम्बन्धपरीक्षा<a class="headerlink" href="#chapter-2" title="Permanent link">&para;</a></h1>
+<h2 id="21">2.1 प्रथमाध्याये सम्बन्धपरीक्षा<a class="headerlink" href="#21" title="Permanent link">&para;</a></h2>
+<p>काम्यान्यपि विधीयन्ते विधिभिार्नत्यकमवत्॥ काम्यैश्वातोऽस्ति धीशुद्धिः फलासक्तिस्तु निन्चते॥७॥ कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ॥ इत्यादि कृष्णगीतायामुक्तमासक्तिवर्जनम् ॥ ८॥ आसकत्या दुष्टचित्तस्य कर्मजा शुद्धिरप्यसौ॥ भोगायैवोपयुक्ता स्यान्न विवेकाय कहिंचित् ॥ ९ ॥ विड्वराहादिदेहेन न हीन्द्रं सुज्यते पदम्॥ अतो भोगोऽपि तां शुर्हि स्वसिद्धर्थमपेक्षते ॥१०॥ अनासक्तौ तु ओगोऽयं प्राप्नोति न विरुध्यते ॥ नित्यकर्मस्विवैतेषु शुद्धिप्राधान्यसम्भवात् ॥ ११ ॥ नित्येषु शुद्धेः प्राधान्याद्वोगोऽप्यप्रातिबन्धकः ॥ भोगं भङ्गरमीक्षन्ते बुद्धिशुद्धनुरोधतः ॥ १२ ॥ कर्मणा पितृलोकः स्पादित्येवं नित्यकर्मणाम् ॥ फलं श्रुतं तथाप्येतैवेंद्वेच्छाऽपि जायते ॥ १३ ॥ यस्याकृतौ प्रत्यवायस्तत्नित्यं काम्यमन्यथा॥ न्दावचनस्य तर्हि का गतिः ? तत्राह अफलेति । ब्रह्मार्पणबुद्धा- ऽनुष्ठितानां काम्यानामपि कर्मणां विविदिषाहेतुत्वामित्यर्थः ॥ ७॥ ८॥ अथासक्तिपूर्वकृतानामपि कर्मणां विहितत्वाच्छु- दिजनकत्वमप्यस्तीत्याशङ्घ तथापि तज्जन्या शुद्धिरासत्वा मतिवद्धत्वाद्विवेकाय नालमित्याह * आसक्तघेति ॥ ९ ॥ वि- वेकाजनकत्वे सा शुद्धिर्धिति नेत्याह * विड्वराहेति ॥ १० ॥ अनासत्तवा तु कृतानां काम्यानां नान्तरीयकभोगहेतुत्वेऽपि<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">1</a></sup> इत्थं सकाम्यनित्यानां ज्ञानेच्छाहेतुता स्थिता॥१४॥ अभिचारादिकाम्यं तु विहितत्वेऽपि निन्दितम् ॥ फलदोषेण दुष्टत्वाज्ज्ञानार्थत्वं न तस्य हि॥ १५॥ काम्यं ससङ्गं ज्ञानाय यदि नालं तथापि च॥ पुंसां वैराग्यहेतुत्वादुपकार्वेव तन्मतम् ॥ १६ ॥ असह्यदुःखफलतः स्वकार्यविनिवृत्तिकृत् ॥ विरक्तिहेतुः कर्म स्पात्प्रतिषिद्धं यथा तथा ॥ १७ ॥ अपि काम्यं कृतं सर्वं दुःखात्मकफलत्वतः ॥ आविरिञ्च्यात्स्वकार्यभ्यः स्यादेव विनिवृत्तवे ॥१८॥ उपासनं तु यत्कित्रिविद्याप्रकरणे श्रुतम् ॥ मासाक्तिशून्यानां ज्ञानहेतुत्वेऽहि नित्यकाम्याविभागः कथम् ? इ- त्याशङ्घाह * यस्येति । अकृतौ अकरणे ॥१४॥ * फलदोषे- णेति। इयेनादीनां हिंसाफलकत्वाद्धिंसायाश्च निषिद्धत्वान्निषि- द्धफलकानां तादृशानां न ज्ञानहेतुत्वमित्यर्थः ॥ १५ ॥ तेषां ज्ञानहेतुत्वे कर्मकाण्डैकदेशस्य ज्ञानकाण्डसम्बन्धेऽपि न कृत्स्नस्य तेन सङ्गतिरित्याशङ्घ, तेषामपि परम्परयोपकारित्वमाह *का- म्यमिति । ससङ्गं दुष्टफलकम् ॥ १६ ॥ उक्तमर्थं दृष्टान्तेन स्पष्ट- यति अअसहोति। यथा निषिद्धं हननादिकर्म व्वश्कराद्याप्तिरूप- दुःसहफलत्वानिषेधशास्त्रार्थज्ञानवतस्ततो वैराग्यहेतुतया स्वयम- ननुष्टीयमानं स्वफलात्पुंसो निवर्त्तकं, तथा व्येनाद्यपि परम्प- रया दुःखहेतुत्वाद्वैराग्यहेतुरित्यर्थः ॥ १७॥ नित्यनौमित्तिकाना- मेव धीहेतुत्वपक्षे सर्वेषामपि काम्यकर्मणामेवमेवोपकारित्वमित्या- इ * अपीति । काम्यकर्मफछादेवत्वादरेपि विवेकिनो विरक्ति- र्घटते तस्यानित्यत्वादिबहुदोषदुष्टत्वादिति भावः ॥१८॥ अ एवं तद्प्यैकात्म्यविज्ञानयोग्यत्वायैव कल्प्यते ॥ १९ ॥ चित्तस्यैकाग्ञ्यजननाद् ब्रह्मलोकाप्तितोऽथवा॥ ज्ञानएवोपासनानि पर्यवस्यन्ति सर्वथा॥ २० ॥ एवं चाखिलवेदस्य वेदनार्थत्वकारणात् ॥ श्रतं विविदिषार्थत्वं यज्ञदानादिकर्भणाम् ॥ २१ ॥ यहा कर्माणि पुरुषं संस्कुर्वन्ति स्मृतेर्वलात् ॥ अष्टाचत्वारिं दादिति स्मृतिः संस्कारवादिनी ॥२२॥ यस्वैतदुक्तसंस्काराः सम्पचन्ते यथाविधि ॥ स ब्रह्मणः सलोकत्वं सायुज्यं वा समाप्नुयात् ॥२३॥ विशेषः को विविदिषौ संस्कृते वेति चेच्छणु॥ अवइयं भाविनी सिद्धिराचेऽन्यत्र तु पाक्षिकी॥२४॥ चेति । एवमुक्तप्रकारेण वेदोदितसकलकर्मणां ज्ञाने विनियोग- सम्भवाद्यज्ञादिकर्मणां विविदिषाद्वारा ज्ञाने हेतुत्वं विविदिषावा- क्ये श्रुतम्, उपपद्यत इति शेषः ॥१९॥२०॥२१॥ एवं विविदि- षाद्वारा कर्मणां ज्ञानहेतुत्वमुका तेषां संस्कारद्वारा तद्धेतुत्वमिति पक्षान्तरमाह *यद्वेति । “गर्भाधानाद्यः सहधर्मचारिणीसंयो- गान्ताश्चतुर्दश, पञ्चमहायज्ञाः, सप्तहोमसंस्थाः, सप्तहविःसंस्थाः, सप्तपाकसंस्थाः, एते मिळित्वा चत्वारिंशत्, अनश्रन्संहिता- ध्ययनं, पायणं, कर्मजपः, उक्रामणं, दैहिकं, भस्मसमूहनं, अ- स्थिसअयगं, आद्धानि, एतेऽष्टौ।यस्यैते चत्वारिं शत्संस्कारा अ- ष्टावात्मगुणाः स ब्रह्मणः सायुज्यं सलोकतामामोति' इति स्मृतिं तत्र प्रमाणयति * अष्टेति ॥ २२ ॥ २३ ॥ पक्षद्वयेऽपि कर्मणां ज्ञानार्थत्वेऽपि द्वारभेदाद्वान्तरफलभेदमाकाङ्घापूर्वकं दर्शयति *विशेष इत्यादिना ॥ २४ ॥ अखिलसाधनं अवणतत्साधन- जाता विविदिषाऽवइयं सम्पाचाखिलसाधनम् ॥ स्वफलं जनयेदाद्य बुमुक्षादिर्यथा तथा॥ २५॥ प्रतिबन्धकपाप्मानं नाद्यायेचित्तसंस्कृतिः ॥ साधनानि तु बोधस्य सम्पाद्यानि प्रयत्नतः ॥ २६ ॥ वर्णाश्रमादिशास्त्रेण प्रेरितो ऽकरणे भयम्॥ पइयन्करोति यत्कर्म तत्संस्कारकमुच्यते ॥ २७ ॥ तमतामाति वाक्येन प्रोरितो बोधवाञ्छया॥ अन्तर्यामिण्यर्पयेचत्त्स्याद्विविदिषाकरम् ॥ २८ ॥ यत्करोषि यद्इनासि यज्जुहोषि द्दासि यत्॥ यत्तपस्यसि कौन्तेय तत्कुरुष्व मद्र्पणम् ॥ २९ ॥ द्युभाद्युभफलैरेवं मोक्ष्यसे कर्मबन्धनैः इत्थं विविदिषाकारि कर्म कृष्णेन वर्णितम् ॥ ३० ॥ आश्रमार्थप्रयुक्तानां कर्मणामीइवरापेणम् ॥ कार्यं ष्टथक्त्रयोगस्तु नेति सूत्रकृदब्रवीत् ॥ ३१ ॥ वाक्याद्वेदनसौन्द्धवोधाद्विविदिषाजनिः॥ गुर्वादिकम् ॥ २५ ॥ २६ ॥ यावज्जीवादिविधिप्रयुक्त्या ऽकर- णे प्रत्यवायभिया ऽतुष्ठितकर्मणां संस्कारहेतुत्वं, विविदिषा- वाक्यप्रयुत्त्वा ब्रह्मार्पणबुद्ध्याऽनुष्ठितकर्मणां विविदिषाहेतुत्व- मिति मयुक्तिभेदमप्याह * वर्णेत्यादिना ॥२७॥२८॥२९॥३०॥ यावज्जीवादिवाक्यविहिताम्रिहोत्रादीनामाश्रमार्थत्वेन कृतानामे- वेश्वरार्पणं कार्यं न ज्ञानार्थत्वेनापि पृथकार्यमित्यत्र व्यास- सम्मतिमाह अआअमेति॥ ‘‘विहितत्वाचाअमकर्मापि’’ इति सूत्रे- णामुमुक्षूणामपि तत्तदाश्रमकर्माण्यनुष्टेयानीत्युक्त्वा ‘‘सहकारि- त्वेन च” इत्युत्तरसूत्रेण तेषामेव विद्याहेतुत्वमुक्तवानित्यर्थः॥३१॥ विषयसौन्दर्यमात्रलभ्यत्वादिच्छायाः कथं कर्मसाध्यत्वमित्याग्र- ययप्यथाप्यात्मबोधे सम्पाद्या कर्मणा रुचिः ॥ ३२ ॥ दुग्धे पित्तवतोऽस्तीच्छा रुचिर्नास्ति ततोऽनयोः ॥ रुचीच्छयोमहान्भेदो रुचिर्विविदिषाऽत्र हि ॥ ३३ ॥ महापापवतां नृणां ज्ञानयज्ञो न रोचते ॥ इति पौराणिकाः प्राहुः पुण्यसाध्या ततो रुचिः ॥३४॥ रुचिद्वारोपकुर्वन्ति कर्माण्यात्माविमुक्तये॥ अज्ञानस्याविरोधित्वान्न साक्षादात्मबोधवत् ॥ ३५॥ अविद्याया न चोच्छित्तौ ज्ञानादन्यद्वेक्ष्यते ॥ ज्ञानोत्पत्ती न चैवान्यच्छमादिभ्यो ह्यपेक्ष्यते ॥ १६॥ शमायुत्पत्तये नान्यद् बुद्धिशुद्धेरपेक्ष्यते ॥ बुद्धिद्युद्धौ च नित्यादिकर्भम्यो नान्यदिष्यते ॥ ३७ ॥ पारम्पर्येण कमैंव वेदनायोपयुज्यते ॥ साधनं कर्म तेनैतत्साध्यं ब्रह्मात्मवेद्नम् ॥ ३८ ॥ इत्येवमभिसम्बन्धः कर्मविज्ञानकाण्डयोः ॥ इतोऽन्यथाऽभिसम्बन्धे न किंश्चिन्मानमीक्ष्यते॥३९॥ क्त्व तस्यास्तद्साध्यत्वेऽपि ज्ञाने रुचिः कर्मभिः साध्यत इति तयोर्भेदमाह *वाक्यादित्यादिना । “तरति शोकमात्मवित्” इ- त्यादिवेदनसौन्दर्यवोधकवाक्यादित्यर्थः ॥ ३२ ॥ कर्मणां परम्परया मुक्तिहेतुत्वमुपपाद्य तेषां साक्षान्मुक्तिहेतुत्व- पक्षं दूषयति * अज्ञानस्येति । आत्मबोधवन्नोप कु- र्वन्तीत्यनुषङ्गः ॥ ३३ ॥ ३४ ॥ ३५ ॥ ३६ ॥ ३७ ॥ ३८ ॥ ये तु कामप्रविलयनेन वा प्रपञ्चविलयनेन वा सोपानमार्गगत्या वा ज्ञानकर्मसमुचयेन वा काण्डद्रयस्य सम्बन्धं वद्न्ति तेषां मतमप्रामाणिकत्वादनादेयमित्याह * इतोऽन्यथेति ॥ ३९ ॥ अन्ये त्वाहुने शकोोति कामसन्द्षिताशयः ॥ इष्टुं परममहैतं सर्वकामासमाप्तितः ॥ ४० ॥ कर्मभिविविधैर्धीमान् सविराडाद्यपासनैः॥ वैराजान्तं फलं सुक्तवा तदैकात्म्यं प्रपद्यते ॥ ४१ ॥ सर्वभोगोपभोगेन क्रत्लकामलयाध्वना ॥ यान्ति मुक्तेरानुगुण्यं कर्माणि निखिलान्यपि॥४२॥ ब्रह्मानन्दः अतोऽप्यत्र साक्षादविषयीकृतः ॥ दृष्टानन्दाभिलाषं स न मन्दीकर्त्तुमप्यलम् ॥ ४३ ॥ तद्पामाणिकत्वं स्पष्टायेतुं तत्राद्यपक्षमुत्थापयति * अन्ये त्विति । कामध्वस्तेर्ज्ञानाधिकारहेतुत्वं साधयति * नेत्या- दिना । अन्वयव्यतिरेकाभ्यां कामध्वस्तेरात्मधीहेतुत्वास- दिरित्यर्थः ॥ ४० ॥ ४१ ॥ अस्तु तर्हि प्रथममेव</p>
+<p>काम- ध्वस्त्या ज्ञानाधिकार इत्याशङ्घाह * सर्वभोगेति । सर्वे का- माः स्वर्गादयस्तद्रोगसमाप्तौ तेभ्यो रागपराष्टत्तिः नत्वा- दावेव तदपाप्तेस्तद्वोगस्य तेभ्यो रागध्वस्तिहेतोरसत्त्वादित्यर्थः। तर्हि स्वर्गादीनामादावेवाप्तिद्वारा कामध्वंसोऽपि स्यादत आह *कर्माणीति । दवींहोममारभ्य सत्रान्तानि कर्माणि विराट्मुत्रो- पासनासहितैर्मजुष्यत्वमारभ्य सूत्रान्तं फलं क्रमेण माप्य सौत्रान् भोगान् भुक्त्वा तद्देहमानी सन् तदन्यानुपभुक्तकामयितव्यकर्म- फलाभावात्सवतो निष्टत्तकाम आत्मरूपमनुभवति एवं कर्मणां कामलयमुखेन धीहेतुत्वे द्वारं प्राजापत्यपदमित्यर्थः ॥ ४२॥ ननु श्रुतो ब्रह्मानन्द एव रागं निरुन्ध्यात् किं तत्प्रविलयनेन ? अत आह * ब्रह्मेति । स श्रुतोऽप्यननुभूतः नानुभूतसजातीय- फलरागवसरं मन्दीकर्त्तुमपि पारयति ॥ ४३ ॥ भोगस्य राग- कामप्रविलयायातो विधयः कर्मकाण्डगाः ॥ प्रलीनकामो विज्ञानकाण्डे ऽधिकियते पुमान् ॥ ४४॥ नैवं न कामसम्प्राप्त्या तन्नाशोऽब्द्रातैरपि॥ तत्सेवातो विवृद्धिः स्यान्निवृत्तिर्दोषदर्शनात् ॥ ४५॥ न जातु कामः कामानामुपभोगेन ज्ञाम्यति॥ हविषा कृष्णवत्मेंव भूय एवाभिवर्द्धते ॥ ४६ ॥ गुणस्याद्र्यनाद्दोषदृष्टेवी क्षीणकामनः ॥ सर्वक्वेशोपशान्त्यर्थमात्मज्ञानं समाअयेत् ॥ ४७॥ कामाश्रितो विधिः कामं दोषवन्न विलापयेत् ॥ कामूकः सन् प्रवर्तेत नात्मज्ञाने कथञ्चन ॥ ४८ ॥ उद्विजेताथवा ज्ञानात्सवपुम्भोगघस्मरात् ॥ तथाच रागिगीतायां पठ्यते चचनं त्विदम् ॥ ४९ ॥ अपि बन्दावने शून्ये शूगालत्वं स इच्छति॥ न तु निर्विषयं मोक्षं कदाचिद्पि गौतम ॥ ५० ॥ द्वदिहेतोर्ने तन्निवर्तकत्वमिति दूवयति अ नैवमिति ॥ ४४ ॥ ४६॥ ४६ ॥ ४७ ॥ त्रिषपेषु गुणदोपदृष्टिदृष्टिमतः अव- णादौ प्रवृत्तिः सम्भाव्यत इत्युक्त्वा कामप्रविलयार्थं कर्मातु- ष्ठितंस्तत्मवृत्तिरेव न सम्भवतीत्याह * कामेति । “एवंकाम एतत्कु पी।” इति श्रूयमाणो गिधिर्विषयदोषदर्शनाभावे त- त्रैव पुनः पुना रागमुत्यादयतीत्यर्थः ॥ ४८ ॥ न केवलं ज्ञाने प्रटत्त्यभावः विषयवासनाःऽविष्टचित्तस्य वैषायेकसर्वभोग- नाशकादु ज्ञानाद्धीतश्र भवतीत्याह अउद्विजेतेति ॥४९॥ किञ्च माजापत्यपदस्य द्वारत्वं युक्तिबलात् श्रुतेर्वा ? नाद्य इत्याह *न वैराजान्तं फलं सुका सुच्येतेति यदीरितम् ॥ कममुक्ती तत्तयाऽस्तु न तु सचो विमोचने ॥ ५१ ॥ हारं न नियतं मुक्तेः प्राजापत्यं पदं भवेत् ॥ न खुपाधिषु तत्त्वस्य विशेषः कश्चिदीक्ष्यते ॥५२॥ नाकाशस्याविशेषोऽस्ति कुम्भद्रोण्याद्यपाधिषु ॥ दूरान्तिकादिभिन्नेषु कल्पिताकल्पितेष्वपि ॥ ५३ ॥ अतः प्रजापतौ तत्त्वं कुमौ वा न विशिष्यते ॥ तर्कादागमनआपि तचोय इति हीददात् ॥ ५४ ॥ प्रत्यबुध्यत देवानां मध्ये योऽयं स एव तत् ॥ अभवज्ञान्य इत्याह श्रुतिवेषम्यवारिणी ॥ ५५ ॥ एको देवः सर्वभूतोष्वति चाहापरा श्रुतिः ॥ अतश्चोपाधिवैशेष्यान्नात्मतत्त्वं विशिष्यते ॥ ५६ ॥ सचो मुक्तिं वाञ्छतोऽतो दोषदष्ट्या विलीयते॥ कामोऽतः कर्मकाण्डस्य तात्पर्यं नैव तछ्ये ॥ ५७ ॥ अन्ये तु मन्वते केचिहम्भीरन्यायवादिनः ॥ भेदस्य विलयो वेदे गम्यते कस्य चित्कचित् ॥ ५८ ॥ हीति तर्कादित्यन्तेन ॥ ५२ ॥ कल्पिताकल्पितेषु उत्पन्नो- त्पत्स्यमानेषु ॥ ५३ ॥ द्वितीयं प्रत्याह * आगमत इति । न विशिष्यत इत्यनुपङ्गः ॥ ५४ ॥ प्रपञ्चविलयद्वारा कर्मका- ण्डस्येतरशेषत्वमिति मतमुत्थापयति * अन्ये त्विति । पप- आभावपरत्वे जास्नस्य प्रपञ्चो नास्तीत्येतावता ऽछं किं बहु- वाक्येनात आह * भेदस्येति । निषेध्यबाहुल्यानिषेधकवेद- स्यापि युक्तं तथात्वमिति भावः ॥ ५८ ॥ कर्माविधयस्तत्कार्यतां देहात्मभावविलयः स्वर्गकामपदे खलु ॥ देहाड्रिज्ञोऽधिकार्यत्र स्वर्गभोग्यवगम्यते ॥ ५९ ॥ रागायुत्थप्रवत्तीनां निषधेषु लयोऽञ्चला ॥ विधिष्वांप लयस्तासां कार्यान्तरवियोगतः ॥ ६० ॥ लोकेऽपि चानभिप्रेतात्पथः साक्षान्निवारणम् ॥ मार्गान्तरोपदेशाद्वा वेदेऽप्येवं प्रतीयताम् ॥ ६१ ॥ एवं रागादिहेतूत्थप्रवृत्तिलयवत्मना॥ आत्मज्ञानाधिकारार्था निःशेषविधयः स्थिताः ॥६२॥ बोधयन्ति न प्रपञ्चाभावमत आह अदेहेति॥ ननु यागस्य स्वर्ग- साधनत्वपरमिदं न कस्यचिछ यपरमित्या शङ्घाह %देहादिति।अत्र कालान्तराधिगतस्वर्गभोगवक्तोऽधिकारी सिद्धः, स च देहाझि- त्रो, देहस्यात्रैव भस्मीभूतस्य तद्धोगायोगात्, अतो देहात्मलये ममातव्ये तत्रैव वाक्यतात्पर्यं, यागस्य स्वर्गसाधनन्वं तु देवताधि- करणन्यायेनान्यपरादपि वाक्याच्छक्यं प्रमात्मिति भावः॥५९॥ काम्यविधीनां लयपरत्वमुक्त्वा निषेधवाक्यानामपि तत्पर- त्वमाह * रागादीति ॥ नित्यनैभित्तिकविधीनां तात्पर्यमाह *विधिष्विति ॥ कथं तर्हि विधिनिषेधयोर्भेदः ? तत्राह *कार्ये- ति ॥ “सायं पातर्जुहूयात्” इत्यादिव्यापारान्तरोक्तिमुखेन त- त्काले कार्यान्तरं वारयन्तः तद्भावे नित्यादिविधयः पर्यव- स्यन्तीत्यर्थः ॥ ६० ॥ कल्पनालाघवात्ते ऽपि कस्मादभावमेव नाभिदधीरन्नित्याशङ्घ ईदृशाया अपि वाक्यप्रवृत्तेलेकिसि- द्धत्वान दोष इत्याह * लोकेऽपीति ॥ ६१ ॥ उक्तमर्थं निगम- यति *एवमिति । मट्टतिलय इति देहादिलयस्याप्युपलक्षणम् । अविकारो नियोगः । विधिकब्दो निषेधोपलक्षणमु ॥ ६२ ॥ मैवं किं भेदाविलगो विधानां फलकाङ्गणा ॥ तात्पर्यादात्मबोधस्य हेतुत्वाद्वाऽत्र कल्प्यते ॥ ६३ ॥ नावस्नावचतां ऽद्रागा न कर्मविधयः फलात्॥ स्रवाक्यावगतात्किञ्चिद्पेक्षन्ते फलान्तरम् ॥ ६४ ॥ तात्पर्यं च विधीनां स्यात्कर्मानुष्ठान एव हि ॥ अन्तरेण त्वनुष्ठानं स्वर्गपद्वाचसम्भवात् ॥ ६५ ॥ अतेर्विलयतात्पर्ये फलमाकस्मिकं भवेत्॥ फलार्थे चेछयो न स्वान्नोभयं वाक्वभेदतः ॥ ६६ ॥ अतेऽपि स्वर्गतात्पर्धे कल्पना चेछ्येऽर्थतः ॥ तन्न प्रत्यक्षवचनादेहादिलयसिद्धितः ॥ ६७ ॥ साक्षाद्धास्तिनि दृष्टेर्राप न हि हस्तिपदानुमा॥ अस्थूलादिवचः साक्षादेहादिप्रतिषेधकृत् ॥ ६८ ॥ नात्मबोधोऽपि भेद्स्य लयाद्भवति कुत्रचित्॥ किं भेदलयो विध्यपेक्षिताविनाशिफलसिद्ध्यर्थ विधिकाण्डार्थ- त्वेन कल्प्यते, विधेर्छयपरत्वाद्वा, लयस्यात्मधीहेतुत्वाद्वेति वि- कल्पयति * किमिति ॥ ६३ ॥ तत्राद्यं निरस्य द्वितीयं प्र- त्याइ । * तात्पर्यमिति ॥ अनुष्ठानतात्पर्यहेतुमाह * अन्तरे- णेति ॥ ६५॥ लयपरत्वे बाधकमप्याह * श्रुतेरिति ॥ फलार्थे फलस्वरूपे तात्पर्यामित्यनुषङ्गः॥६६॥ श्रुतेः फलपरत्वमतीतावपि देहादिलये तत्कल्पते अन्यथाऽऽमुण्मिके कर्मणि पुरुषं पवर्त्ताथ- तुमसामध्यादिति शङ्कित्वा परिहरति * श्रुतेऽपीति ॥६७॥ दे- हादिलयस्य शाब्दत्वे सम्भवत्यार्थिकं न कल्प्यमित्यत्र मा- कृतदृष्टान्तमाह * साझादिति ॥ ६८ ॥ तृतीयेऽपीदं वक्तव्यं, किं भेदलयः साक्षादात्मज्ञानहेतुर्भेदकारणनिवर्चनद्वारा वा ? अलयेऽप्यूपपन्नत्वालये सुप्तावनक्षिणान् ॥ ६९ ॥ गुरुशास्त्राद्यविलये बोधोऽयमुपपद्यते ॥ लयमात्रेण चेद्रोधः सुप्ती केन निवार्धते ॥ ७० ॥ सपीभासलयेऽपीयं रज्जुस्तमसि नेक्ष्यते ॥ प्रत्युनाभाससपोंऽयं लीयते रज्ज्ववेक्षणात् ॥ ७१ ॥ अथ प्रपञ्चनाहोन नाइयते भेदकारणम् ॥ नैवं न कार्यनः दोन कारणं नइयाति काचित् ॥ ७२ ॥ कारणं किमविद्या स्वाद्रस्तु वा तत्त्ववोधतः ॥ अविद्यानादानं तत्र प्रपञ्चविलयोऽफलः ॥ ७३ ॥ वास्तवोऽयं प्रपञ्चश्चेत्स विलाप्यो न केनचित्॥ अन्यथा म्वात्म नत्त्वस्य विलयो नैव वार्यते ॥ ७४॥ किञ्च कृत्स्तस्य विलयः कर्तुं राक्यो न जन्मभिः ॥ लयस्तु जायते स्वापे स्वत एव न शास्त्रतः ॥ ७५ ॥ किञ्च भावी न चोच्छेचो भूतोऽप्युपरतः स्वतः ॥ प्रपञ्चो वर्त्तमानस्तु कार्यत्वान्नइयाते स्वतः ॥ ७६ ॥ किञ्च भेदलयेनैव सर्वानर्थप्रहाणतः ॥ नाद्यः, अन्वयव्यतिरेकव्यभिचारादित्याह * नात्मेति ॥ ६९ ॥ उक्तमेव व्यनक्ति * गुर्विति ॥ ७० ॥ जाग्रत्यन्वयव्याभे- चारमाह * सपेंति । किश्व भेदलयस्य न वोधहेतुत्वं बो- धस्येव तद्धेतुत्वद्र्शनादित्याह * प्रत्युतेति ॥ ७१ ॥ द्वितीय- मनूच प्रत्याह * अथेति ॥ ७२ ॥ प्रपञ्चकारणमविद्येति पक्षं दूपयति * तत्त्वेति ॥ नाशनं, स्यादिति शेषः ॥ ७३ ॥ तस्य सत्यत्वे तत्कार्थवपश्चस्यापि सत्यत्वनियमात्तछय एव न स म्भवति कुतस्तेन कारणलय इत्याह * वास्तव इति ॥ ७४ ॥ पुरुषार्थस्य संसिद्धोर्वेद्यानैष्फल्यमापयेत् ॥ ७७ ॥ अत ऐकात्म्ययाथात्म्यज्ञानाद्ज्ञानहानतः ॥ सिद्धं पुमर्थे विलयकल्पना निष्प्रयोजना ॥ ७८ ॥ इष्टसाधनता बोध्या विधिभिः सकलैरपि ॥ अनिष्टसाधनत्वं तु निषेधैरिति हि स्थितिः ॥ ७१ ॥ सोपानपाङ्किगत्येव हम्धप्रष्ठाधिरोहणम् ॥ अद्योषकर्मकमतोऽधिकारं केचिद्चिरे ॥ ८० ॥ संध्यावन्दनमारभ्य कमानुष्ठितकर्मभिः ॥ सहस्रवर्षसत्रान्तेज्ञीनितामधिरोहति ॥ ८१ ॥ यथैव नगराध्वस्थग्रामगत्युपदेशनम् ॥ नगराध्वोपदेवास्य शेषत्वं प्रतिपद्यते ॥ ८२ ॥ तथैव मोक्षमार्गस्थस्वर्गादिगतिभाषणम् ॥ मोक्षमागौंपदेशस्य शेषत्वं किं न गच्छाति ॥ ८३ ॥ ॥ ७५ ॥ ७६ ॥ ७७ ॥ ७८ ॥ विधीनां भेदलयपरत्वाभावे कुत्र तात्पर्यम् ? अत आह * इष्टेति ॥ ७९ ॥ यथा मासा- दशिखरमारुरुञ्जः सोपानपूर्वक्रमेण तदारोहति, एवं मुमुञ्चरपि स्वर्गादिद्वारा मोक्षमारोक्ष्यति अतः स्वर्गादिहेतुसर्वकर्मानुष्ठा- नानन्तरं ज्ञानाधिकारितेति मतान्तरमाह * सोपानेति ॥८०॥ ॥ ८१ ॥ सोपानगमनस्य हर्म्यारोहणशेषत्वं प्रत्यक्षं, नैवं स्व- र्गादिकर्मणां ज्ञानशेषत्वं प्रामाणिकमित्यत आह * यथैवेति डाभ्यां ॥ विमताः ज्ञेयशेषाः तदर्थिनं प्रत्युपदिश्यमानत्वा- चदेवं तदेवं यथा नगरजिगमिषुं प्रति मार्गग्रामगत्युपदेशो नगरगतिश्रेष इति भावः ॥ ८२ ॥ ८३ ॥ तत्रैव पक्षान्तरमा- यद्रोपच्छन्दनार्थानि स्वर्गादीनि विमुक्तये ॥ नगराप्त्ये तदध्वस्थग्रामादिगुणगीरिव ॥ ८४ ॥ एवं च साति दृष्टेन द्वारेणैवोपकारिणः ॥ आत्मज्ञानाधिकारस्य विधयः सकला अपि ॥ ८६ ॥ मैवं ग्रामगतेः पुंसोऽनर्थ्वत्वादस्तु जोषता ॥ स्वयमेव पुमर्थत्वात्स्वगीदेः शेषता कथम् ॥ ८६ ॥ यदुपच्छन्दनार्थत्वं न्वाक्ये तत्समञ्जसम् ॥ वेदे तु वक्तृराहित्यादाभेप्रायाद्यसम्भवः ॥ ८७ ॥ यद्वा तत्रैव तात्पर्धे यत्रोपच्छन्च नीयते ॥ * यद्वेति । यथोपच्छन्दनेन वालं नगरं निनीषुः तं मार्ग- थग्रामेष्त्र त्रपानादिभोगोपकरणानि वर्णयति तथा सांसारि- फ्सुखविल्रक्षणमोक्षकामिनां मुत्त्वर्थप्रदत्तये परोचनाय कर्म- वेधयोऽपि स्वर्गादीन्यादिक्य तद्धोगेन तत्र वैराग्यभाजो ज्ञा- गाधिकरितामापाद्य मोक्षे पर्यवस्यन्तीत्यर्थः * दृष्टेनेति ॥ त- होगानन्तरं तत्कर्मप्रदात्तिनिरोधद्वारेत्यर्थः ॥ ८४ ॥ ८५ ॥ गगरमार्गस्थग्रामगतेर्नगरं जिगमिषोरनार्थंतत्वात्तदुक्तेः स्वार्थे वेफलत्वात्फलवन्नगरगत्युक्तिशेषता युक्ता, स्वर्गादेः पुमर्थ- वात्र मुक्तिशेषत्वं, तथा चोक्तानुमाने स्वार्थे फलविधुरत्वमु- ।।चिरित्यभिसन्धाय दूपयति 🗰 मैवमिति ॥ ८६ ॥ मुम्रुक्षु- ाहत्तये प्ररोचनार्था विधय इत्युक्तं तत्प्रत्याह * यदिति ॥८७॥ क्तुरभावेऽप्यभिमायमङ्गीकृत्य दृषयति * यद्वेति । यथा बालः ामादिगुणोक्तेस्तत्रैव तात्पर्यं प्रत्येति नगरप्राप्त्यभिप्रायस्या- ातत्वाञ ज्ञाताज्ञातयोः शेषशेषिता, तद्वद्विधीनामपि स्वर्ग- रत्वमेवेति भावः । तत्रैव तात्पर्यं, यतः प्रतिपत्ता प्रत्येतीति तत्र विधितात्पर्धं स्वर्ग एव न मोक्षणे ॥ ८८ ॥ इष्ठहारं च रागादिप्रवृत्तिप्रतिबन्धनम्॥ यदि तर्हि निषेधेषु द्वारं भवतु तत्तथा ॥ ८९ ॥ विधयस्तु निरुन्धन्ति न रागं रागहेतवः॥ वर्धयन्ते प्रत्युतामी रागं भोगप्रधानतः ॥ ९० ॥ अज्ञोषकर्मानुष्ठानमल्पायुषि न सम्भवेत्॥ सोपानपङ्किन्यायोऽतो मन्दव्दिप्रकल्पितः ॥ ९१ ॥ अपरे मन्वते मोक्षे ज्ञानकर्मसमुचयः ॥ प्रधानगुणभावेन जिाविधोऽसौ समुचयः ॥ ९२ ॥ ज्ञानं प्रधानं केषाश्चिद्न्येषां कर्ममुख्यता ॥ समप्राधान्यमुभयोरपरेषां मते स्थितम् ॥ ९३ ॥ अन्तरङ्गं यथा वस्तु नित्यवाप्तं महाफलम् ॥ एकरूपं च विज्ञानं कस्तस्यान्यसमुचयः ॥ ९४ ॥ अन्तरङ्गं हि विज्ञानं प्रत्यङ्मात्रैकसंश्रयात् ॥ बहिरङ्गं तु कर्म स्वाद्वाद्यद्रव्याश्रयत्वतः ॥ ९५ ॥ सत्यन्तरङ्गे विज्ञाने बहिरङ्गं न सिध्याति ॥ अके चेन्मधु विन्देत किमर्थं पर्वतं व्रजेत् ॥ ९६ ॥ शेषः ॥ ८८ ॥ यदुक्तं प्रष्टत्तिनिरोधद्वारा विधीनामुपकारकत्व- मिति तदन्द्य दूषयति * दृष्टेति ॥ ८९ ॥ ९० ॥ समुचयप- क्षं दूषायतुं तद्वान्तरभेदं दश्चर्यति ॥ अपर इति ॥ ९१ ॥ ॥ ९२ ॥ ९३ ॥ परस्परविरुद्धत्वात्र ज्ञानकर्षणोः सम्रुचय इति दर्शयितुं ज्ञानस्वरूपं तावदाह * अन्तरङ्गमिति ॥ ९४ ॥ अन्तरङ्गत्वयथावस्तुत्वनित्यमाप्तत्वमहाफलत्वैकरूपत्वाति क्रमे- णोपपादयन् तद्विरुद्धकर्मणां सम्रुवयं निरस्यति * अन्तरइं यथावस्त्वात्मविज्ञानं मोहमात्राश्रयाः क्रियाः ॥ सम्यग्ज्ञाने कुतः कर्म कर्महेतूपमर्दनात् ॥ ९७ ॥ नित्यप्राप्तं च विज्ञानं प्रतीचः सन्निधेः सदा॥ कर्मानित्यं पृथग्रूपं नित्यं चानित्यबाधकम् ॥ ९८ ॥ क्षयी कर्मार्जितो लोकः स्वराड् ब्रह्मावबोधतः ॥ लब्धे जैलोक्यराज्ये तु भिक्षामाद्रियते कथम् ॥ ९९॥ एकरूपं हि विज्ञानमेकरूपात्ममेयतः ॥ भिन्नरूपाणि कर्माणि बहुकारकसंश्रयात् ॥ १०० ॥ एकरूपस्य मोक्षस्य भिन्नरूपं न साधनम् ॥ एकरूपस्य मोक्षस्य त्वेकरूपं हि साधनम् ॥ १०१॥ ऐकात्म्यवस्तुयाथात्म्यवोधे जात्यादिबाधनात् ॥ न कर्म कुरुते किन्तु कृतं प्रत्युत ज्ञोचति ॥ १०२ ॥ अचथावस्तुसपीदिज्ञानं हेतुः पलायने ॥ रज्जुज्ञानेऽहिधीध्वस्तौ कृतमप्यनुशोचाति ॥ १०३॥ एवं च ज्ञानिनः कर्मासम्भवाउज्ञानकर्मणोः ॥ न सम्भवति मोक्षार्थस्त्रिविधोऽपि समुचयः १०४॥ तस्मात्कामलये भेदलये सोपानवत्मीनि ॥ समुचये च सम्बन्धो न युक्तः काण्डयोईयोः ॥१०५॥ परिशेषात्पुरा प्रोक्तः साध्यसाधनलक्षणः ॥ सम्बन्धोऽत्रावगन्तव्यो ज्ञानकर्माख्यकाण्डयोः॥१०६॥ इति वार्त्तिकसारे सम्बन्धपरीक्षाप्रकरणं समाप्तम् ॥ हीत्यादिना ॥ ९५ ॥ ९६ ॥ ९७ ॥ ९८ ॥ स्वराट् स्वान-<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">2</a></sup> सम्बन्धसिद्धौ वेदान्तप्रामाण्यं चिन्त्यतेऽधना ॥ अप्रामाण्ये तु सम्बन्धः पूर्वोक्तः प्रविलीयते ॥ १ ॥ केचित्कायेंकनिष्ठत्वं कृत्स्ववेदस्य मन्वते ॥ ततो ब्रह्मणि सिद्धार्थे वेदान्तानाममानता ॥ २ ॥ न प्रवृत्तिानिवृत्तिभ्यां शून्यस्य वचसो यतः ॥ कचिदर्थोंऽत्र दृष्टोऽते। वस्तुनि स्याद्मानता ॥ ३ ॥ उत्तमप्रोक्तराब्दार्थे मध्यमव्यवहारतः ॥ बालो व्युत्पचते तस्माद् व्युत्पत्तिरपि कार्यगा ॥४॥ शुक्तां गामानयेत्युक्ते कं चिहनेकार्मिकां कियाम् ॥ कुर्वाणमपि वीक्ष्याज्ञः कुरुते कारणानुमाम् ॥ ५॥ ज्ञातं धुवमनेनैतचद्गोकर्मकमीक्ष्यते ॥ प्रवृत्त्ययोगाच न समुचय इत्याह * ऐकात्म्येति ॥ १०० ॥ १०१ 11 १०२ 11 १०३ 11 १०४ 11 १०५ 11 १०६ 11</p>
+<p>इति वार्त्तिकसारटीकायां सम्बन्धपरीक्षा प्रकरणं समाप्तम् ।</p>
+<p>वेदान्तप्रामाण्यं सिद्धवत्कृत्य तस्य पूर्वकाण्डेन सम्बन्धो दर्शितः, इदानीं तदेव प्रामाण्यं दर्शयति असम्बन्धसिद्धाविति । उक्तसम्बन्धसिद्धिनिमित्तमित्यर्थः ॥ १ ॥ पूर्वपक्षमाह क के- चिदिति ॥ २ ॥ ३ ॥ पुपर्थहेतुप्रवृत्त्यजनकवस्तुबोधित्वेन निष्फलत्वाद्वेदान्तानामप्रामाण्यमुक्त्वा प्राथमिकव्युत्पत्तौ कार्या- न्विते पदानां शक्तिनिश्वयादपि तदमानत्वमाह * उत्तमेति॥४॥ घ्युत्पत्तिप्रकारमभिनयति अ शुक्ठामिति द्वाभ्याम् । अ कारणानु मामिति ॥ गोकर्मकानयनप्रदृत्तिः स्वविषयज्ञानसाध्या प्रेक्षावत्प्र- ष्टत्तित्वात् मत्प्रष्टत्तिवादित्यनुमाय, ज्ञानं च वाक्यजन्यं वाक्ये सति जातत्वात्पूर्वमभावादिति निश्चित्य वाक्यस्य गोकर्मकान-</p>
+<p><em>Scan pages 63–78 of the <a href="https://archive.org/details/brhadaranyakavar00madh">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p63-1">
+<p>शुद्धिहेतुत्वमाह * अनासक्ताविति ॥११॥ नित्यकर्मास्ववेत्युक्तं दृष्टान्तं प्रकटयति * नित्येध्विति ॥ १२ ॥ १३ ॥ सर्वकर्मणा-&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>न्दतुष्टो, भवतीति शेषः ॥ ९९ ॥ एवं विरुद्धत्वात्समुचयं निर- स्य ज्ञानानन्तरं कर्माधिकारहेतुब्राह्मण्याद्यभिमानाभावेन तत्र&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. प्रथमाध्याये ऽधिकारिपरीक्षा">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. प्रथमाध्याये ऽधिकारिपरीक्षा
+</div>
+</div>
+</a>
+<a href="chapter-5.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. प्रथमाध्याये प्रामाण्यपरीक्षा">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. प्रथमाध्याये प्रामाण्यपरीक्षा
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,720 @@
+
+<!doctype html>
+<html lang="ta" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-4/rare-darsana-4/lib-gc-sh1-0139-text/chapter-8.html">
+<link rel="prev" href="chapter-7.html">
+<link rel="next" href="chapter-9.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b35f9611d5"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. விவேகன் ஒற்றுக்கேள் விச் சருக்கம் - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. விவேகன் ஒற்றுக்கேள் விச் சருக்கம்
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Pirapōta cantirōtaya vacanam (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+முகவுரை
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+சருக்க அட்டவவண
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. உற்பத்திச் சஞ்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. மோகன் அரசாட்சீச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. அவித்தியாபுரச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. விவேகன் வனம்புத சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. வீவேல் மந்திரச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. விவேகன் ஒற்றுக்கேள் விச் சருக்கம்
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-8.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. விவேகன் ஒற்றுக்கேள் விச் சருக்கம்
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 விவேகன் ஒற்றுக்கேள் விச் சருக்கம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. விவேகன்சேனே கரந்துறை சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. சத்தவச்சிரத்தை தூதுச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. மோகஞற்றுக் கேள் பிச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. இடம்பனுக்கு ஒலேவிடு சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. இடம்பாக்காரச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. மோகன் காசிபுகு சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. சாருவாகச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. கலிச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. மித்தியா திடடிச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. சொத்தை போக்கிடையூற்றச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. சாந்தச்சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. சமணதையர் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. வைரவிவதைச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. சிரத்தை மீட்சிச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. விவேகன் போசகமை வரவழைத்த சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. உபரிடதை வேள்விச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. சக்கரதீர்த்தச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. காமனுதியர் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. கீயாயன் தாதுச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. காமனுதியர் வீராலாபச் சஞ்க்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. நீரூபகா தியர் வீராலாபச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. விவேகன் காசிபுத சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. படையெழுச்சிச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. காமனை தியர்வதைச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. உலகாயதன் வதைச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. புத்தரவதைச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. சமணர்வதைச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. மோகன்வதைச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. மானதன் புலம்புற சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. கூலமகள் தேற்றச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. விவேகன் முடி ஆடு சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. மாயைச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. மீமாஞ்சச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. ப்கக்றுக் சிக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. சமுச்சயன் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-44.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. சாங்கியமதச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-45.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. தார்க்கிகன் மதச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-46.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. வேதாந்தி மறத்தற் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-47.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. யோகம்தச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-48.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. பாஞ்சராத்திரச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-49.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. சைவசித்தாந்தச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-50.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. வேதாந்த சி. சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-51.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. பிரபோதன் முடி குடு சருக்கம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 விவேகன் ஒற்றுக்கேள் விச் சருக்கம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6">Chapter 6: விவேகன் ஒற்றுக்கேள் விச் சருக்கம்<a class="headerlink" href="#chapter-6" title="Permanent link">&para;</a></h1>
+<h2 id="61">6.1 விவேகன் ஒற்றுக்கேள் விச் சருக்கம்<a class="headerlink" href="#61" title="Permanent link">&para;</a></h2>
+<p>6. விவேகன் ஒற்றுக்கேள் விச் சருக்கம்.</p>
+<p>ுவ்வாறே விவேக வேந்தன், தருமன், விசாரன், சத் தியன், அமிர்த சிலன் என்னும் நால்வரையும் நோக்கி, இங்கு வாருங்கள் என்ன, அவர்களும் வக்து வணங்கி நீன் அ, எம் மை அழைத்த காரணம் இன்ன தெனத் திருவுளம் பற்றியரு ளதக வென்று வேண்ட, விவேகன் அவர்களேப் பார்த்து, கே கள் நால்வரும் உலகெங்கும் போய், ஐயமில்லாமல் ஆராய்க் து பார்த்து, பகலு மிரவும் இடை விடாமல் செல்ல வேண்டிய இடங்களுக்கெல்லாஞ் சென்ற, போர் செய்யுங் காலம் வரும் வதையும் நாம் மறைக்திருத்தற்கு ஏற்ற புகலிடம் பார்த்து ஸந்து எமக்குச் சொல்லக் கடவிர். தருமா! நீ அடர்ந்த கின் ணுலகத்துக்குப்.போகக் கடவாய். விசாமா! நீ பூலோகத் நீற் சென்று பார்க்கக் கடவாய். சத்தியா! நீ தென்புலஞ் சென்று பார்க்கக் கடவாய். அமிர்த சீலா! மீ பாதாளத்துக்குப் போ கக் கடவாய்’ என்று நால்வருக்கும் நியமிக்க, அவர்களும் விடைபெற்று விரைக்கு வேடமாறிச் சென்றனர். அங்ஙனம் சென்ற நால்வரும் தாம் தாம் போக வேண்டிய இடங்களுக் குச் சென்ற, எவ்வெவருடைய வலியையும் வாழ்வையும் தொழில் முதலியவைகளேயும் உள்ளங்கை கெல்லிக்களி போ லத் தெரிந்துகொண்டு மீண்டார்கள்.</p>
+<p>மீண்டவர்களில், விண்ணுலகள் சென்ற பார்த்தவளு பை தருமன் விவேகனிடஞ் சார்க்து அவன் பாதங்களே வன க்கின்று, ‘ஐயனே! வைகுர்த முதலிய வானிடங்களிலே கமது பகைவர்கள் செய்கின்ற தீமை என்னுல் எடுத்துச் சொல்லப்படுக் தாத்ததன் று. சொல்லின், நாவானது வெக் போம், மினேக்கின் மனமானது சுறுக்கொள்ளும், கேட டின் இக்கோலே யெடுத்துச் சொருகிக் கொள்வதுபோ லாகுமன் ரே? னைகுந்தத்தலே நம் பகைவருடைய கொடிய செய்கை பைச் சகியாத விஷ்ணு கண் சிவந்து அங்கங் கறுத்து வாய் துவர்த்து இடைச் சேரியிற் சென்று செய் வெண்ணெய் தயிர் பால் எல்லா முண்டும் ஆறப் பெருது ஈற்றிலே பாற் கடலும் சென்று பள்ளி கொள்வா ஞயினன். இனிச் சிவனே அப் பகைவருடைய கொடுமையால் தருமேனியி லொருபாத திப்போலச் சிவர்து ஒருபாதி கறுத்து அவ்வள வில் நில்லா மல் கெற்றியிலும் மீறகும்படி அக்கினி யதிகரிக்க அதற்கு மருந்தாகச் சந்திலாச் சூடினுலும் கங்கையைத் தரித்தா லும் ஆருததா யிருக்கிறது. அப்பால் பிரமன் தன்கோப் பற் றிய தீயால் முன்னே ஒருதலே போகப்பெற்றும் அந்தத் தீயா னது தன்னுள்ளே யிருந்து மேலும் விணேபை விளேத்ததனு லே எக்காலத்தும் குளிர்ந்த பரிசத்தை யுடையதாகித் தாம நைப் பூ விலே வாசஞ் செய்வாளு கியும் அம் மனஸ் தாபம் கீங் கப் பெற்றுனில்லே. இவை மாத்திரமோ, வேர்தனே! இன் ஹங் கேட்பாயாக, ரம் பகைவர்கள் விகாயக மூர்த்திபைப் பா தைவழி தோ அம் குடியாக்குவித்து, நாணமின் நித் தொடை யின் மீது ஒரு பெண்ணே வைத்துக் கொள் ும்படி செய்து, அவரை நிருவாணி யாகும்படி செய்துவிட்ட காசம் மகா மோச மாயிற்று. சுப்பிரமணியக் கடவுள் மோகவுடைய தீச் சரங்களால் மெய் கறுத்து, சூடு தணிப நிழலில்லாமல் ஆள் ளித் துடித்து ஒடாத திணப்புனங்க ளெல்லாம் ஓடி, குறப் பெண்கள் வாசஞ் செய்கின்ற மலேயில் ஒரு மலப்பக்க மாக வும் வேங்கை மாமாகவும் மாறி மறைக்தனர்.இக்தான் தனது டம்பெங்கும் துளேக்கப் பட்டவனுய்ச்சோர்ந்து மந்தாரகிழல் தேடியுட்கார்த்தும் தனது உடலேப் பற்றிய சோகர் தோப் பெற்றுனில்லே. சவ பக்தாாகிய மார்க்கண்டர் மீது கூசாமல் பாசம் விசி அவரைத் துன்பு றுத்திய காலினத் தாளா லுதை த்துத் தரையிலே வீழ்த்தும்படி சிவனத் தாண்டிய கொடி யன் நம் பகைவனுக்ய கோபனன்றே? கொடியோ சாகிய நம் பகைவாது தீய செய்கையினுல் தேவர்கள் யாவரும் மண் ணிலே மிதிக்கின் மிகச்சுடுமென்னும் அச்சத்தால் மிதியாமல் அந்தாத்தில் நின்றும், கண்ணுறக்க மின்றி இன்னும் யாது வருமோவென்று கண்ணிமையா திருந்தும், விண்ணுலகத்தை விட்டி றங்கினுல் வெப்பேறுமேயென்று திகைத்தும் கொர்து ை நவதறியாது துடிக்கிறுர்கள்’ என்ற சொல்லியபின் மீண் டும் வணக்கள் செய்து ஒரு பக்கள் சார்ந்தனன்.</p>
+<p>உடனே அமிர்த்சிலன் எழுந்து விவேகின வணங்கி, இறைவனே! பான் பாதலத்தைத் தாருவிச் சென்ற கண் டதைச் சொல்வேன், கேட்டருள்க. மோகனுடைய ஆக் கிணச் சக்காத்திலிருக் தாடுகன்ற கோபன், காமன் முதலி யவர்கள் பாதலத்தலே செல்கின்ற கொடுமையால் நாகமாஜன் கண் சிவக்து, கெடுமூச்செறிக்து, மிக்கபயம் பிடித்து, இனிப் பிழைக்க வழி யில்லுயென்று பூயியின் கீழாகச் சென்று, பூயி அவன் காசின் மீத றத்தப் பதுங்குவா ஒயினன். கொடிய விஷத்தினும் தீயவர்களுடைய செய்கை மிகக் கொடிது என அறிஞர் சொல்வது பொய்யாகுமா? அதுபற்றியன் ோ சவனும் விஷ்ணுவும் இர்தத் தீயவர்களினும் சர்ப்பங் கள் பிக நல்லவையென் றெண்ணி முறையே அவற்றை ஆப என மாகவும் சயனமாகவும் கொள்ளத் துணிர்தனர். கெட்ட பாதகர்களாகிய மோகளுதியர் விர்த்தி யடைந்து, பூடி கி கடென்று நிற்கும்படி துஷ்டபாவச் செய்கைகளேச் செய்த கொடுமைக்கு ஆற்றுமல் நாக லோகத்தாராகிய ஆதிசேஷன் முதலியவர்கள் பட்டபாட்டை அவர்களே சொன்னபோது என் உள்ளம் பதறியதை என்ன சொல்வேன்! அருள் தரி த்த துரியோத தையர்க்கு அன்புள்ள தந்தையாகிய திருத ராட்டிரக் குரூடணே யொத்த கொடிய மாநதனுக்குப் பிர கிர்த்தி வயிற்றிற் பிறந்த திருடாசிய மோகளு தியருக்கு காம் ஒளித்து வாழ்வதற்கேற்ற ஒரு தேசம் எங்கே யுள் ளது? நமதுகுலத்துக்குப் பகைவனுகிய கருடனுக்கும் அவன் கண்ணுக்கெ தர்ப்படா திருக்கின் தப்பலாம், அறியாமை என் னும் இருளே அதற்ற வல்ல சூரியன் போனும் நிரூபகனிருக் கவும் காமனுடைய வலிமை எவ்வுலகினும் மிகுர்தது என்ன கால விசேஷமோ என்பார்கள். கோபனுடைய திமையைப் பொறைபன் அடக்காதிருப்பதென்ன ஆச்சரிய மென்பார் கள். அகர்தை மாயகனுக்ப அகங்காபனேச் சார்தி கணவனு கிய சமன் வலியழிக்கத் தாமதித்ததென்ன என்பார்கள். மச்சான் உலகத்தை யூடுருவிச் சென்று வருத்துகின்ற செய் தியைச் சந்தோஷனுக்கு எடுத்துச் சொல்வாருமில் யோ என் பார்கள். சுடும் புலேத் தொழிலேச் செய்கின்ற டம்பனடைய அக்கிரமங்களே நிஸ்ஸர்தேஹனம் மெய்யனும் விசாரிக்கின்று ரில்லயே என்பார்கள். மௌட்டிகளுகிய வயிரன் நாசமாம் படி அவீரோதன் முயலாதிருப்பதென்ன விபரீத மென்பார் கள். ஆண்டகையாகிய விவேக வேர்தின மோகன் தனதா ணக்குட்பட்ட தாமதன் மகளாகிய நித்திரையை விடுத்து மயக்கிவிட்டானே, அன்றி அவ் வேந்தனுடைய புத்தினியா கிய சுமதியை வேற பிரித்து விட்டானே? குரிபன்போல அவனிருந்தும் பனிபோலும் இப் பகைவர்கள் செய்கை யைச் சிக்தியாதருப்பதன் காரண மென்னேயோ அறியோ மென்பார்கள். இன்னும் இவ்வாறு நாக லோக்க்தார் சொன் னவைகள் ஒருகோடி கோடியுள்ளன. அவர்கள் சொன்ன வண்ணம் யான் சொல்லும் வண்ணமன்று’ என்று சொல்லி முடித்தான். அங்ஙனம் சொன்ன அமிர்த சிலின, சுமதி சமே தனு பிய விவேகன் குறு முறு வலோடு உட்கா தெனச் சொல்ல, அவன் உட்கார்ந்தனன்.</p>
+<p>பிறகு யமலோகஞ்சென்ற வந்த சத்தியன் அஞ்சலியஸ் தனுய் விவேகன் முன் எழுந்து, 'ஐயனே! நான் யமலோகள் சென்று கண்ட விர்தைகளேக் கேட்டருள்க. காலனும் அவ னுடைய கோடி கோடி தாதர்களும் உலகமெங்கும் விஷம் போலப்படர்ந்து, மிகவுக் கொடியராகிக் கண்களில் தீப்பொறி கிக்தும்படி கோபித்து நீல மேகங்கள் போல உருக்கொண்டு, சரிய நெஞ்ச முடையவர்களாய், சுவர்க்க கோகத்தை யடை ந்து அச் சுவர்க்க வாயிலின் பொற் சுதலைப் பூட்டிட்டு, இடையிடையே வக்து சேருகின்ற புண்ணியர் கிலருக்கு மாத்தாம் திறக்து இடங்கொடுத்து விட்டு ஏலோயர் யாவரை யும் சிலரை இளமையிலும், சிலரை ஒடியாடும் பருவத்தி தும், சிலரைப் பாடசால்யிற் சென்று கற்கும் பருவத்தி லும், கிலரை பௌவனத்திலும், கிலரைப் பென்களே மன ந்து இன்ப மனுபவிக்கும் பருவத்தி ஆம், எனேய பருவத் திலும், அப்பால் எப்பருவத்திலும், எச்சமயத்திலும், நேற் றிருந்தான் இன்றைக்கலன் என்ன பாவம் என் றா உலகம் அதி சயிக்கம்படியாகப் பென்னென் அம் ஆனென் அம் பேதமி ன்றி உயிரை வாங்கி, வேறோருடலிற் செலுத்திக் கொடிய காகத்தல் தள்ளி, அவருள்ளே கொடிய பாவிகளேக் கூறு சுறுக வாள்கொண்டு அடிமுதல் முடியிறுக அரிந்தும், அக் களியி லிட்டு வாட்டியும், பாம்பு அட்டை செக்தேன் முத லியன நிறைந்த குழையிலே தள்ளியும், அக்கினி மயமாகக் காய்க்து சுவக்த இருப்புத் தூணுடு சேர்த்துக் கட்டியும், இவ்வாறு எண்ணில்லாது பேதப்பட்ட நரகவேதனேகளேச் செய்து வருத்துகின்ற தன்மையை எவ்வாறு சொல்வேன்! அங்கனம் வருத்தப்படுக்ற சவர்களின் தொகையைக் கண க்கிடவும் போமோ? கடற்கரை மனல்தானும் அவ்வளவாகா தே. ஐபனே! இன் னுடிவர்கள் சொல்வதைச் சிறிது கேட்ட ருள்க. பெண்டு பிள்ளே சுற்றம் பின் னுக்கு உதவியென நின் ந்து, தருமத்தைச் சிறிதும் நாடாமல், அவர் பொருட்டுக் கடன் பட்டு எம்பொருளே யெல்லாம் இறுத்தோமே யென்பார் கிலர். பெண்டு பிள்ளே சுற்றத்தவர்களே, உண்டா, உடுத்தீர், உற்றவோக்கு ஒருவரும் வக்து அண்டமாட்டீர், அக்தோ! உம்மை நம்பி அடைந்த கதியி துவோ என்பார் சிலர். கொடுஞ் சாருவாகப் பாவி மாறுபாடாய் மறங்கூறி வேறு லோக மில்லே பென்பதைக் கேட்டுக்கெட்டோம் என்பார் சிலர். திறு கோபி திருநாமம் ஆகிய இவைகளே நெற்றியி லிடாத சமணாநடைய நால்வழியிற் புகுக்து திகைத்தோமே யென்பார் கலர். உடம் புகளெல்லாம் ஒரு கணத்திற் பிறர்து ஒருகணத்தில் இறக்கு மீயல்பினவாகவும் அவைகளுக்குப் பாவமும் உண்டோவெ ன்று புத்தன் சொன்னதை நம்பிக் கெட்டோமே வென்பார் சிலர். பரிசுத்ததைய விவேகினயும் சும்மா வருத்தின மகா பாதகரிடம் எமக்குண்டாகிய கன்மக் கொடும்பாவம் சென் றடைக வென்பார் பலர். பொருளேத் தேடிச் சுற தொழிலிற் செலவிட்டதுமன்றி உணர்ச்சியற்றுப் பதகரைப்பாடிப்பிழை த்ததெல்லாம் இப்பொழுது நமக்குப் பலித்ததென்பார் சுலர். இப்படி எம்மைக் கேட்டுக்கு ஏதுவாக்கின பாவி இன்னு மொ ருமுறை எம்மைப் பிறக்கவிடின் நாம் அங்கே செல்லுவோ மா என்பார் சிலர். என்றும் இறக்கமாட்டோம் என்றிருந் தோம், இறப்பதையறிக்தால் அன்று படைத்த பொருள அன்றே மறையவர்க்குக் கொடுப்போமே யென்பார் கிலர். இப்போது எம்மை அங்கே போய்வரும்படி மனுப்பினல் புதைத்த தாவியத்தையெல்லாம் மனப் பூர்த்தியாய்த் தரு மஞ்செய்து இங்கு ஓடிவருவோடே பென்பார் சிலர். பிறந்த வுடனே துறர்து சுத்தப்பிரமத்தை யறிர்து பிறப்பை மற ந்து இந்த நாகத்தலே பொருந்தா திருக்கும் பாக்கியமும் ரம க்குக் கிடைக்குமோ என்பார் சிலர். இவ்வாறு நாகத்திலே யழுந்தித் துன்ப மடைவதை யறியாமல் சுறந்த விவேகனு டைய செயலே நிராகரித்தோமே என்பார் சிலர். இவ்வாறே கொடிய நாகத்தலே கடந்து வருந்துவார்கள் எடுத்துச் சொல் ஆகிற சொற்களேயும் அடையும் தன்பங்களேயும் எடுத் துச் சொல்ல வல்லவர் யார்?’ என்று தான் கேட்டவைகளேபெ ல்லாம் இயன்றவரையிற் சொன்னுன்.</p>
+<p>இப்படிச் சத்தியன் சொல்லித் தனது ஆசகத்தில் உட்கார, விசாபன் எழந்து விவேகின நோக்கி, ‘ஐயனே, நான் கண்டறிந் தவைகளேயுத் சொல்வேன்,கேட்டருள்வாயாக.சௌபரி ரிஷி யானவர் ஓடைக்குள்ளே பகுந்து மறைந்திருந்தும் அங்கும் மன்பதபாணம்போய் அவரையிழுத்துக் கரைக்குக்கொண்டுவ ந்து அவரை மாயையின்வசப்படும்படி செய்ததை என்னென் அ சொல்வேன்! ஓடமேறி நட்டாற்றிலே செல்லும்போது பரா சரபை மச்சகக்திமீது மோகங்கொள்ளுவித்து அவளுடன் சிறிதும் குற்சிதமின்றிச் சேருப்படி செப்த காமன் திறத் தைஎவ்வாறுரைப்பேன்! வேதங்களேச் செவ்வையாயுணர்ந்து அவைகளே வகுத்தவராகிய வியாசரைத் தனக்கின்ஞர் மீன கியுடன் கூடச் செய்த மன்மதனது கொடுமையைக்கண்டு கசாதவர் யாவர்? அச் காமனதியர் செய்கின்ற நீமையைச் சதிக்க முடியாமலன்றே பெரியோர்கள் உறவும் ம?னயும் ஊரும் வளநாடும் செல்வழும் பிறவும் கிட்டுத் துறவையடை ந்து ஊர்தோறுஞ் சென்று பிச்சையேற்றுண்டு திரிவாராயி னா? நம்மவரான கிலா, அத்தாக் கொடும்புல்லராகிய காமற தியருடைய கொடுஞ்செயலாகிய அக்கினியிலும் பஞ்சாக்கி னிபே குளிர்க்ததென்று அவற்றின் மக்தியி னின்று தலஞ் செய்யப் புறப்பட்டவரும், சிலர் கண்ணே மூடிக்கொண்டு பிர பஞ்ச பொஞ்ஞையற்று யோகஞ்செய்பவரும், சிலர் நீருக்குள் னே சென்று ஒளித்தவருமாயினான்றே? நிமையைச் செய்த லே தொழிலாக வுடையவர்களுடைய தீய தேணம் தம்மைப் பற்றிக்கொள்ளுமென்னும் அச்சத்தால் சில முனிவர்கள் கா ட்டுக்கு ஓடினர்கள். ஏனய கலர் மலச்சாமலே யடைந்து அம் மலேயின் கண்ணுள்ள குகைகளிலே ஒடி பொளிந்தார் கள். மிகுதியானவர்கள் ஒடாத திசையில்லே. வேதியருடைய கருமமெல்லாம் மாறி அவராற் செய்யவேண்டிய கருமங்களே மற்றைச் சாதியார் செய்வாராயினர். உயர்ந்தவர்க எெல்லாம் தாழ்ந்தவர்களிடஞ் சென்ற பிரயோஜனமடைய விருப்பி வணக்கஞ் செய்கிறாகள். மேலோர் சோதடங் சேட்கக் கீழோர் அதனே யுரைக்கிறுர்கள். ஆலயங்களும் அகாங்களு மழிந்தன. மடாலயங்கள் நந்தவனங்கள் பாழாயின. சற்கரு மங்கள் தாழ்ந்தன. சிலம் நல்லொழுக்கங்கள் குறைந்தன, செய்யத்தகாத கருமங்கள் ஒங்கின. மயக்கத்தைச் செய்கின்ற மாதருடைய முழக்கமே பெரிதாயிற்று. காரணமின்றிக்கடும் போர்களுண்டாயின. வீடுகள் தோறும் மேன்மை யென் பதற்றுக் கீழ்மையே செறிந்தது. வைதிக கெறிகள் மறைந் தன. அதற்கு மாறுன நெறிகளோ தழைத்தன. அப்படியே உலக வழக்க மெல்லாம் தலேதடுமாறிப்போயின. நல்வழி யலே செல்லுகின்ற சிலரும் தீயவழியிலே செல்வார் போன் றே திரிகின்றனர். இப்படித் திரியாகிடின் தீயவழியிற் செல்கி ன்றவரால் தீமை வீன்யுமென் றஞ்சியே அங்ஙனக் திகின்ற னர். அவரை அப்படிப்பட்டவரென் றறிவதற்கு என்னுலு மாகாமற் போயிற்றன்றே? ஆயினும், இம் மேர்கனு தியரால் ' கொரங்க முடியாத தெய்வ ஸ்தலங்களும் பரிசுத்தமான தீர்த் தங்களும் புண்ணிய பர்வதங்களும் திவ்விய வனங்களும் சில உண்டு' என்ற சொன்னுன்.சொல் ஹதலும் விவேக வேந்தன் முகமலர்ந்து, விசார! கீயன்றே சமர்த்தன் என அழைத்து ஆச் கூறி, நீ இப்போது அத்தீயவர்கள் அணுகக்கூடாத கல புண்ணியஸ் தலங்களும், எதிகளும், மலேகளும், வனங்களும் சில உண்டேன்று சொன்னவற்றை எனக்கு விரித்துக்கூறுவா யாக என்ற சொன்னுன். சொல்ல அவனும் சொல்வானு பி னன்: ‘ஐயனே! யான் கண்டுவர்த ஸ் தலங்களிவை. சுதம்பாம், தருவேட்களம், தருகைவ்வாயில், தருக்கழிப்பாலே, தருகல் லூர்ப் பெருமணம், திருமயேர்தாப்பள் வி, திருமுல்லே வாயில், தருக்கலிக்காமூர், திருச்சாய்க்காடு, திருப்பல்லவனீச்சாம், தருவெண்காம, தருக்காட்டுப்பள்ளி, தருக்குரூகாவூர், 'சி காழி, புள்ளிருக்கும் வேளூர், திருக்கோலக்கா, திருக்கண் ணூர் கோயில், தருக்கடைமுடி, தருப்புன்கார், தருகீமர், தருகின்றி யூர், அன்னியூர், வேள்விக்குடி, எதிர்கொள்பாடி, திருமனத் சேரி, திருக்கு அக்கை, திருப்பறிய ஆர், குரக்குக்கா, வாளொ ளிபுற்றார், மண்ணிப்படிக்கரை, ஒமாம்புலியூர், கானட்டுமுள ளூர், தருமாபையூர், கடம்பூர், பந்தன மல்லூர், கஞ்சனார், தருக்கோடிகா, தருமங்கலக்குடி, திருப்பனக்தான், தருவாப் பாடி, தருச்சேய் எதார், தருந்ததேவன் குடி, தருகிய லூர், கொட்டையூர், தருவின்னம்பர், தருப்புறம்பயம், தருவிசய மங்கை, தருவைகாவூர், வடகுரங்காடு துரை, தருப்பழனம், திருவையாற, திருகெய்த்தானம், பெரும்புலியூர், திருமழ பாடி, திருப்பழுவூர், திருக்கானார், அன்பிலாலக்குறை, திரு மாக்துறை, திருப்பாற்றுறை, திருவானேக்கா, திருப்பைஞ் நீலி, தருப்பாச்சிலாச் சொமம், ஈங்கோய்மலே, இவை காவே ரிக்கு வடகரையிலுள்ளவைகள்.வாட்போக்கி, கடம்பர்துறை, திருப்பாய்த்துறை, கற்குடி, மூக்கீச்சாம், திருச்சிராப்பள் ளி; எறும்பியூர், கெடுங்களம், மேலேக்காட்டுப்பள்ளி, ஆலம் பொழில், தருப்பூர்தருத்தி, திருக்கண்டியூர், சோற்றத் துறை, திருவேத்குடி, தென்குடித்திட்டை, திருப்புள்ள மங்கை, சக்காப்பள்ளி, திருக்கருகாவூர், திருப்பாலே த் துறை, தருகல்லூர், தருவாவூர், பசுபதீச்சுரம், தருச்சத்தமுற்றம், தருப்பட்டீச்சரம், தருகூறை வடதளி, தருவலஞ்சுழி, குட மூக்கு, திருக்குடந்தைக் கீழ்க்கோட்டம், திருக்குடந்தைக் காபோணம், தருநாகேச்சுரம், தருவிடைமருதார், தென் குரங்காடுதுறை, தருகலக்குடி, வைகன் மாடக்கோயில், தரு ால்லம், தருக்கோழம்பம், தருவாவடு தறை, தருத்தாருக்கி, தருவழுந்தார், தருமயிலாடு துறை, தருவிளாகர், தருப்பறிய லூர், தருச்செம்பொன்பள்ளி, தருகனிபள்ளி, இருவலம்புரம், , கலேச்செங்காடு, தருவாக்கூர் த்தான்றேன் றிமாடம், திருக்கட வூர், திருக்கடவூர் மயானம், திருவேட்டக்குடி, திருத்தெளிச் சேரி, தருமபுரம், தருகள்ளாற, கோட்டாற, தருவம்பரப் பெருந்திருக்கோயில், திருவம்பர்மாகாளம், பீபச்குர், இளங் கோயில், திலதைப்பதி, திரூப்பாம்புரம், சி அகுடி, திருவிழி மிழலே, வன்னியூர், கருவிலி, பேணுபெருந்துறை, நறையூர்ச் சுத்தச்சாம், அரிசிற்கரைப்புத்தார், சுவபுரம், கலேயால் தூர், கருக்குடி, தருவாஞ்சியம், தருகன்னிலத்துப் பெருங்கோயில், திருக்கொண்டீச்சாம், திருப்பண்யூர், திருவிற்குடி, திருப்புக அார், திருப்புக ஆர் வர்த்தமானீச்சரம், இராமாருச்சரம், திரு ப்பயற்றார், திருச்செங்காட்டங்குடி, திருமருகல், திருச்சாத் தமங்கை, மாகைக்காரோணம், சிக்கல், கீழ்வேளூர், தேவூர், பள்ளி முக்கூடல், தருவாரூர், தருவாரூராகொலி, தருவாரூர்ப் பாவையுண்மண்டளி, தருவிளமர், காவீரம், பெருவேளூர், தலேயாலங்காடு, சூடவாயில், தருச்சேறை, நாலார் மயானம், கடுவாய்க் கரைப்புக்தார், இரும்பூனே, அரதைப் பெரும்பாழி, அவளிவணல்லூர், பரிதியமம், வெண்ணியூர், பூவனூர், பாதாவீச்சாம், தருக்களர், செற்றோம், திருவுசாத்தானம், இப்பாவனம், சடிக்குளம், தன்டலேகீனெறி, கோட்டூர். வைண்டுறை, கொள்ளம்பூதார், போயில், கொள்ளிக்காடு, தெங்கார், நெல்லிக்கா, நாட்டியத்தான்குடி, காறுயில், கன்றப் பூர், வலிவலம், கச்சினம், கோளிலி, தருவாய்கூர், தருமறைக் காடு, அகத்தியான்பள்ளி, கோடிக் குழகர், இவை</p>
+<p>காவேரிக் . குத் தென்கமையிலுள்ளன. திருக்கோணமலே, திருக்கேரீச் சாம், இவை ஈழநாட்டிலுள்ளன. திருவாலவாப், திருவாப்ப னார், திருப்பாங்குன் அ, திருவேடகம், கொடுங்குன்றம், திரு ப்புத்தார், திருப்புனவாயில், இராமேச்சுவரம், திருவாடான, திருக்கானப்பேர், திருப்பூவணம், திருச்சுழியல், திருக்குற்றுல ம், தருரெக்வேலி, இவை பாண்டி நாட்டி லுள்ளன. திருவஞ்சை க்களம், இது மலாட்டி ஆள்ளது. அவிதை, திருமுருகன் பூண் டி, திருகணு, கொடிமாடச் செங்குன்றார், வெஞ்சமாக்கூடல், தருப்பாண்டிக் கொடுமூடி, கருஷரானிலே, இவை கொங்காட் டி அன்ளன. திருகெல்வாயில் அரத்துறை, திருப்பெண்ணு கடம், கடலேயாற்றார், தருவெறுக்கத்தம் புலியூர், தருத்தின ரகர், தருச்சோபுரம், தருவதிகை, தருமாவலூர், தருமுத குன்றம், திரு சொல்வெண்ணெய், திருக்கோவ லூர், அறையனி ால் லூர், இடையாற, திருவெண்ணெய் கல் லூர், துறையூர்,வட கா, தருமாணிகுழி, தருப்பாதிர்ப்புலியூர், முண்டீச்சாம், புறவார் பனங்காட்டூர், ஆமாத்தார், திருவண்ணுமலே, இவை ருடு நாட்டி இள்ளன. திருக்கச்சியேகம்பம், திருக்கச்சிமேற் றளி, தருவோணகாந்தன்றளி, கச்சியனேகதங்காவதம், கச்சி கெறிக்காரைக்காடு, குரங்கணின்முட்டம், தருமாகறல், தரு வோத்தார், பனங்காட்டூர், வல்லம், திருமாற்பேற, திருவூறல், இலம்பையங் கோட்டூர், தருவிற்கோலம், தருவாலங்காடு, தருப்பாசூர், தருவெண்பாக்கம், தருக்கள்ளில், தருக்காள த்தி, திருவொற்றியூர், வலிதாயம், திருமுல்லேவாயில், திரு வேற்காடு, திருமயிலாப்பூர், திருவான்மியூர், திருக்கச்சுராலக் கோயில், திருவிடைச்சுரம், திருக்கழுக்குன்றம், அச்சி அபாக் கம், திருவக்கரை, அரசுலி, இரும்பை மாகாளம், இவை</p>
+<p>இந்தா நீல தொண்டைநாட்டி லுள்ளன. திருப்பருப்பதம், பருப்பதம், அனேக தங்காவதம், தருக்கேதாரம், நொடித் தான் டீலே, இவை வடஙாட்டி லுள்ளவைகள். திருக்கோகா ணம், இது துளுவநாட்டி ஆள்ளது. என இவை இரு நூற்றெழ பத்து நான்கும் சிவஸ் தலங்களாம்.</p>
+<p>எழுமூர், கொல்லிக் குளிாறைப்பள்ளி, போவூர், ஏழூர், தோழூர், வீரட்டம், ஏமப்பேற, தக்களூர், அளப்பூர், கச்சுப். பழையார், பலதளி, காம்பீலி, ஏரிடவை, குறும்பலவு, வெக் கர், குழையூர், கொங்கணம், பேரம்பிலேமகூடம், தஞ்சை, கொடுங்கோளூர், கஞ்சா அ, குன் தியூர், முழையூர், கிராடபுரம், கண்ணே, காட்டூர், உஞ்சேன மாகாளம், ஏமால் லூர், பொதி யின் மலே, உருத்தாகோடி, பஞ்சாய்க்கை, நியமால் லூர், விளத் தொட்டி, அறப்பள்ளி, குமரி, பேரூர், கடைமுடி,</p>
+<p>களுகற குரனகாம், வெற்றியூர்,கொங்கசோகம், திிசோமீசம், மைண் டிச்சரம், மாகோணம், சூலமங்கை, கோட்டுக்காடு,மர்தானம், மந்தாரம், வாரணுக, ஊற்றத்தார், நாங்கூர், வாதவூர், பொய் கை கல் லூர், மாட்டூர், மற்குன்றம், கெற்குன்றம், அத்தியூர், இடைப்பன் வி, புலிவலம், உறையூர், இறையான் சேரி, படம் பக்கம், குணவாயில், பூழியூர், கூர்தலூர், பட்டிகுத்தம், குடி யத்தங் குடி, குருர்தங்குடி, திருவண்குடி, சாலேக்குடி, வேதி சம், பிடவை, கூரக்குத்தளி, தென்னிறைக்காட்டூர், கிறைக் காட்டூர், பிறைக்காட்டூர், இவை வைப்பு ஸ் தலங்கள்.</p>
+<p>விஷ் ணு ஸ் தலங்கள்.</p>
+<p>திருவரங்கம், உறையூர், திருமுட்டம், திருத்தஞ்சை, திருவன்பில், காம்பனூர், வெள்ளறை, புள்ளம் பூக்க்குடி, ஆதனூர், திருப்பேர், அழுக்தூர், சிறுபுலியூர், சேறை, கலேச் சங்க நாண் மதியம், திருவாலி, திருக்குடந்தை,கண்டியூர், விண் னகாம், கண்ணபுரம், திருநாகை, கண்ணங்குடி, நந்திபுரவிண் ணகாம், கறையூர், புருடோத்தமம், காழிச் சிராமவிண்ணக ரம், சித்ரகூடம், கவித்தலம், கண்ணமங்கை, ராங்கூர், மணி மாடக்கோயில், திருத்தெற்றியம்பலம், வெள்ளியங்குடி, செம் பொன் செய்கோயில், தருமனிக்கூடம், அரிமேயகின்னைக பம், திருவைகுக்த விண்ணகரம், திருத்தேவஞர் தொகை, காவளம்பாடி, வெள்ளக்குளம், பார்த்தன் பள்ளி, திருத்துவ ரை, தருப் பாவநாசம், இவை சோழநாட்டுத் தருப்பு தகள். தருமாலிருஞ்சோலமலே, தருக்கூடல், தருமெய்யம், தருக் கோட்டியூர், தருப்புல்லானி, தருத்தண்கா, மோகூர், வில்லி ் புத்தார், திருக்கு அங்குடி, திருக்குருகர், தொலேவில்லி மங்க லம், சிவரமங்கை, தென்பேரை, திருவைகுர்தம், திருட்புளிங் குடி, திருக்குளர்தை, வாகுணமங்கை, திருக்கோளூர், இவை பாண்டிநாட்டுத் திருப்பதிகள்.</p>
+<p>திருவாந்தபுரம், வண்பரிசாரம், காட்கரை, புலி பூர்,செங் குன்றார், மூழிக்களம், திருநாவாய், திருவல்லவாழ், திருவாட் டாற, தருவண் வண்டூர், தருவாறன் வீன, திருக்கடித்தானம், தருவிற்றவக்கோம, தருக்கச்சி, தருவூரகம், தருப்பாடகம், தருவெல்கா, அத்திகரி, பரமேச்சுர விண்ணகாம், அயிர்திர புசம், தருவேளுக்கை, தருக்காரகப், தருக்கள்வனூர், கார்வா னம், தருவெவ்வுளூர், அட்டபுயங்கம், தருரீர்மலே, தருரீச கம், திருகின்றதுர், திருக்கடன் மல்லே, திருவல்லிக்கேஸி, திருப்புட்குழி, தருக்கடிகை, திருவிடவெர்தை, திருவேங் கடம், இவை தொண்டை நாட்டுத் திருப்பதிகள்.</p>
+<p>திருச்செங்கவேள் குன்றம், அயோத்தி, கையிசாரணி யம், வடமதுரை, கங்கைக்கரைக்கண்டம், பதரிகாசுரமம், திருப்பிருதி, பிருந்தாவாம், சாளக்கொமம், திருவாய்ப்பாடி, திருவைகுந்தம், திருப்பாற்கடல், இவை வடநாட்டுத் திருப் பத்கள்.</p>
+<p>இப்படிப்பட்ட புண்ணிய ஸ்தலங்கள் இன்னும் அகேக மூண்டு. இவைகளில் சிவபெருமானும் திருமாலும் மன மகழ்ச்சுயோடு எழுந்தருளி யிருப்பார்கள். அன்றியும், புண்ணிய தீர்த்தங்கள் அரேகமூண்டு. இவை யாவும் மோக வேர்தனது கொடுங்கோன்மையால் கார்காலத்துச்</p>
+<p>கோரிய சந்திராகளும் உடுக்களும் ஒளி மழுங்கி யிருப்பதுபோல விள ங்கா திருக்கின்றன’ என்றிவ்வாறு விசாபன் சொல்லி புடிக் தான.</p>
+<p>இதைக் கேட்ட விவேகன் தலேயசைத்து, விசாமன போக்கி, ரமது படைவீபர்வன அவ்வவ் வடங்களுக்கு ஆறு</p>
+<p>வீவேகன் ஒற்றக்கேள்விச் சருக்கம். ப்புவோம்; அது நிற்க, மோகன் முதலான நமது பகைவாது படைஞர் எவ்வெத் தலங்களில் வாழ்கின் மூர்கள்? அந்தச் செய்தியை விரிவாயெடுத்துச் சொல்லக்கடவையென்று நிய மிக்க, விசாான் சொல்லுகின் மூன்: ‘நாம் அடையவொண் தை அவித்தியாபு சத்தில், நவத்துவாரங்களே புடைய வீட் டில், துன்மதியும் பாஷண்டவிஞ்சையும் ஆகிய மாதரிடத்தில், கொடுமையாகிய கலியன், சாருவாகன், அநாசாரன், காபாலி என்பவர் சூழ, மோகவேந்தன் விற்றிருந்து எல்லா வுலகங் களிலும் தன் கொடுங்கோல் செலுத்தி, அசுங்காரன் முதலா னேரை அங்கங்கே யமைத்துத் தத்தம் தொழில்களே நடத் தும்படி கட்டளே யிட்டான். அவன் சொற்படியே காமன் தன் தேவியோடும் புதல்வனேடும் காஞ்சிப்பதியில் பிரவே சத்து அவ்விடத்தி லிருந்துகொண்டே எல்லா உலகங்களே யும் தன் வலி மிகுதியால் அடக்கிவெற்றிகொண்டான். அகங் காபன் கவுட தேசத்திலும், அவன் மகனுகிய லோபன் கோளதேசத்திலும், அவன் தாயனுகிய இடம்பன் காசி கா ரத்திலும், மதன் என்பவன் கோதாவரி தோத்திலும் அதர்மன் என்பவன் கெய்தனிலத்தூர்கள் தோறும், கோபன் யவக தேசத்திலும், மச்சான் மாடத்திலும், சர்தேகன் கொங் கணதேசத்திலும், சங்கற்பன் ருச்சாதேசத்திலும், இராச தன் தாமதன் என்பவர்கள் பாண்டிநாட்டிலும் சோனுட்டி லும், மாகன் என்பவன் மேனுட்டிலும், வயிரன் எயின தேச த்திலும், அரர்த்தன் கன்னடதேசத்திலும், ஆக இவ்வாறு தத்தம் மணி மக்களோடிருந்து எல்லாவுலகங்களேயும் கைப் பற்றித் தத்தர் தொழில்களே நடத்தி, நம்மவர் ஒது ங்கும்படி. தாக்கி இனிது வாழ்கின் மூர்கள்'. இப்படி விசாரன் சொல்லக் கேட்ட வவேகன், விசாரன் முதலியோரை கோக்கிச் சொல் வானுயினன்:</p>
+<p>விவேகள் ஒற்றுக் கேள்விச்சருர்ரம் ழற்றிற்று. 7. விவேகன்சேனே கரந்துறை சருக்கம்</p>
+<p><em>Scan pages 53–65 of the <a href="https://archive.org/details/gc-sh1-0139">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-7.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. வீவேல் மந்திரச் சருக்கம்">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. வீவேல் மந்திரச் சருக்கம்
+</div>
+</div>
+</a>
+<a href="chapter-9.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. விவேகன்சேனே கரந்துறை சருக்கம்">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. விவேகன்சேனே கரந்துறை சருக்கம்
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

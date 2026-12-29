@@ -1,0 +1,591 @@
+
+<!doctype html>
+<html lang="gu" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-4/rare-darsana-4/lib-in-ernet-dli-2015-324818-text/chapter-11.html">
+<link rel="prev" href="chapter-10.html">
+<link rel="next" href="chapter-12.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b35f9611d5"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. અધ્યાય ૨૪ મા - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. અધ્યાય ૨૪ મા
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Yoga Tatv (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+અનુકમાંણેકા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. અધ્યાય ૧ લો-હઠયોગ પટલે હાં ૧
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. અધ્યાય ૩ જો
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. અધ્યાય ૫ મા-શરીરની રસાયનશાળા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. અધ્યાય ૭ મા-શરીરનું શ્મશાન
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. અધ્યાય ૧૦ મા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. અધ્યાય ૧૫ મા-શ્વસનક્રિયાવિષે સૂક્ષ્મ વિચારે
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. અધ્યાય ૧૮ મા-શ્વાસ લેવાની ચાર રીત
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. અધ્યાય ૧૯ મા-યાગીનો પૂર્ણશ્વાસ શી રીતે લેવો?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. અધ્યાય ૨૩ મા
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. અધ્યાય ૨૪ મા
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-11.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. અધ્યાય ૨૪ મા
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 અધ્યાય ૨૪ મા
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. અધ્યાય ૨૬ મા-શિથિલીકરણવિજ્ઞાન
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. અધ્યાય ૨૭ મા-શિથિલીકરણના નિયમો
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. અધ્યાય ૩૧ મા-સૌાર્યશક્તિ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. અધ્યાય ૩૨ મા-તાજી હવા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. અધ્યાય ૩૩ મા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. અધ્યાય ૩૪ મા-નવજીવનની પ્રાપ્તિ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. અધ્યાય ૩૫ મા–માનસિક સ્થિતિ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. ખંડ ૨ જો-સૂક્ષ્મ આંગ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. અધ્યાય ૨ જો-મન અને તેના પ્રકાર
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. અધ્યાય ૪ થો-મનુષ્યનું ઓજસ્
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. અધ્યાય ૫ મા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. અધ્યાય ૮ મા આત્મિક ઉન્નતિ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. ખંડ ૩ જો-સાધન અંગ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. અધ્યાય ૨ જો-માર્ગઉપર વધુ પ્રકાશ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. અધ્યાય ૩ જો-અંતર્યામીનો અવાજ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. અધ્યાય ૪ થો–સાર્ગઉપર વિશેષ પ્રકાશ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 અધ્યાય ૨૪ મા
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10">Chapter 10: અધ્યાય ૨૪ મા<a class="headerlink" href="#chapter-10" title="Permanent link">&para;</a></h1>
+<h2 id="101">10.1 અધ્યાય ૨૪ મા<a class="headerlink" href="#101" title="Permanent link">&para;</a></h2>
+<p>अध्याय २४ मो</p>
+<p>અસ્વાયત્ત અવયવાેપર અધિકાર</p>
+<p>માનવશરીર નાનાં નાનાં કરાેડા દેહ હું ગાેનું ગનેલું છે તે વિષે પાછલા અધ્યાયમા પૂરતું વિવેચન થઇ ગયું છે. તે વખને એમ પગુ કહેવામાં આવ્યુ હતું કે પ્રત્યેક દેહાણુને કામ કરવા પૂરતું દ્રવ્ય—શક્તિ મેળવવા માટે પ્ર ણુના ક્રિચિત અંશ—અને તેનું કામ કરવામાં ણું હેના પણું ખપ પડે છે, તે માટે ચાઢાક ખુદ્ધિના અશ-એ ત્રણે તત્ત્વા આપેલા છે. વળી પ્રત્યેક દેહાણુ તેના અમુક કુળની અથવા સમૂહની સાથે સંબંધ રાખે છે; અને તેની ચેતના એના એ સમ્હનાં બીજા દેહાણુઓની ચેતના સાથે પૂર્ણ સપર્કરાખે છે. એ સર્વની ચેતનાના સમન્વયવડે આખા સમૂહની ચેતનાનું સ્વરૂપ ઘડાય છે. એ સમૂહ પણ તેનાથી કાઇ માટા સમૂહનું અંગ હાય છે અને એમ પગલે પગલે આગળ વધતા આખા શરીરના ઉપર રાજ્ય કરનાર સાહજિક મન સુધી આપણે આવી પહેાચીએ છીએ. આ સમૂહેા ઉપર શાસન કરવાનું કામ સાહજિક મનનુ છે અને જો મનુષ્યની બુદ્ધિ તેના કામમાં હસ્તક્ષેપ ન કરે તાે તે પાતાનું કામ ઘણીજ સારી રીતે કચેડ જાય છે, પરંતુ સુદ્ધિ કાેઇ કાેઇવાર પાતાના ભય અને શંકાના ખાટા ખ્યાલ સાહજિક મન સુધી માકલી દે છે અને તેને અચારીને મૂઢ, વિકળ અનાવી દે છે. વળી કાેઈવાર મનુષ્યભુદ્ધિ સ્થૂળદેહને નિયમમા રાખવા માટે દેહાણુઓની ચેતનાને વિપરીત અને પ્ર- તિંકૂળ ટેવાે ગહણુ કરાવે છે,તેથી પણુ સાહેજિક મનના કાર્ય મા વિક્ષેપ આવે- છે. દાખલાતરીકે આપણે ખધકાશની ઉત્પત્તિના વિચાર કરીએ. મળાશય- ના દેહાણુએા મલાત્સર્ગ કરવાની જરૂરીઆતના પાકાર ઉઠાવી રહ્યાં હાય છે તે છતાં ખુર્દ્ધિ બીજા કામમા રાકાએલી હાવાથી તે શરીરને સાહજિક મનની મલત્યાંગ કરવાની આજ્ઞા પાળવા દેતી નથી,તેવીજ રીતે મન પાણીની માગણી કરી રહ્યું હાય છે તાેપણુ તે માગણી તરક લક્ષ આપવા દેતી નથી. આનું પરિણામ એ થાય છે કે સાહજિક મન તેને કરવામાં આવતી આજ્ઞાઓનું પા- લન કરી શકતું નથી. તેમજ તે પાતે તથા દેહાણુઓના કેટલાક સમૂહા બેઉ ગભરાઇ જાય છે અને શું કરવું તેની તેમને સમજ પડતી નથી. આથી કરીને સ્વાભાવિક ટેવાને ઠેકાણે ખાટી ટેવા ઉભી થાય છે. વળી કાંઇ કાંઇવાર કેટ- છે. તેમની સ્વાભાવિક કિયામા નડતર થઐલી હાેય છે અને કુદરતી ટેવાને ઠેકાણે તેથી વિપરીત ટેવા તેમના ઉપર ઠાેકી બેસાડવામાં આવેલી હાેય છે, તેને લીધેજ આ ખધી ગરબડ ઉભી ચએલી હાેય છે, એમાં કરોા સ દેહ નથી. કેટલીક વાર એવા પણુ દાખલા જોવામાં આવ્યા છે કે દેહાણુઓના નાના સમૂહામાંના કેટલાક એક જાતની હડતાલ પાડી બેઠા હાય છે અને કાઇવાર એ હડતાલમા નાના સમૃહની સાથે માટા સમૂહ પણ સામેલ થઇ જાય છે. लयारे तेमना ઉपर तहन अपरिचित अने अनुचित हरकी जेरकुशमधी લાદવામાં આવે છે, જ્યારે તેમની પાસેથી હદઉપરાત કામ લેવામાં આવે છે, જયારે તેમને પૂરતું પાષણુ આપવામાં નથી આવતું અથવા એવીજ જાતના જાૂલમ તેમના ઉપર ગુજારવામાં આવે છે, ત્યારે આ દેહાણુઓ છેવટે કટા- ળીને અળવા કરે છે.ઉપર કહ્યા તેવા સ નેગામાં આપણા મળ્યૂરા જેવાં પગલાં લે છે, અરાઅર તેવાંજ પગલાં શરીરની અંદરના મળ્યૂરા–ેદેહાણુએા પણ લેતાં જોવામા આવે છે. આ બેઉ હડતાલીઆઓના વર્તનનું સામ્ય જોનારને તેમજ તેમની પરિસ્થિતિની પરીક્ષા કરનારને બેઉને આશ્ચર્યમા ગરકાવ કરી દે એવું છે. સવેળાએ એના બ દાબસ્ત કરવામાં ન આવે તાે હડતાલ અગર બળવાના ચેપ બીજા સમૂહામાં પણુ ફેલાઇ જાય છે; વળી જો ખંદાબરત કરવામાં કચાશ રહી હાય છે તાે દેહાણુઓ કામે તાે વળગે છે પરતુ પાતાની ચાગ્યતાનુસાર ઉત્તમ કાર્ય કરવાને અદલે બેદિલીથી ચાડુંક કામ આપે છે અને તે પણુ તેમની મરજીમાં આવે તાજ. તેમને મળતા પાષણુમા વધારા કરવાથી, તેમના તરફ વિશેષ ધ્યાન દેવાથી તેઓ રફતે રફતે મૂળ હાલતપર આવવા લાગે છે; પણ સંકલ્પશક્તિ તરફથી મક્કમ હુકમ છૂટતાની માથે ગધા દેહાણુઓના સમૂહા પટાપટ ઠેકાણુ આવી જાય છે. આ રીતે તેમની અદરએટલી ત્વરાથી સુવ્યવસ્થા અને શાંતિ ફેલાઇ જાય છે કે તે જોઇને બહુ 4- વાઇ લાગે છે ચાગાલ્યાસમાં આગળ વધેલા યાગીઓએ અસ્વાયત્ત અવયવા ઉપર ઘણા અજાયબ જેવા કાબુ મેળવેલા હાય છે; તે એટલે સુધી કે તેએ પાતાના શરીરનાં પ્રત્યેક દેહાણુ ઉપર સીધી રીતે અમલ ચલાવી શકે છે અલબત્ત, હિંદરતાનના શહેરામાં રખડતા કેટલાક નામધારી યાગીઓ માત્ર પેસ્ પેદા કરવા માટેજ શરીરને લગતા પ્રચાગા કરી અતાવે છે. તેમણે તે હકયાગની કલ્યાપુકારી વિદ્યાની અધાગતિ કરી છે, એટલુંજ તેમને માટે ક હેવું ખસ થશે.</p>
+<p>અભ્યાસવડે બળવાન બનેલી સકલ્પશક્તિ આ દેહાણુઓ તથા તેમના સમૂહાે ઉપર સાધારણ ધારણાવડેજ અસર નીપજાવવાનું સામથ્ય ધરાવે છે, પણુ એવી જાતના પ્રચાગામાં સફળતા મેળવતા પૂવે વધારે અભ્યાસ અને સાધનની જરૂરીઆત રહે છે. એ સિવાય બીજી રીત એ છે કે સાધક અમુક શબ્દાનુ હચ્ચારણ કરી, તે વડે પાતાની સ કલ્પશક્તિને એકાગ્ર કરીને તેના વડે શરીરની અદર ધારેલી અસર પેદા કરી શકે છે પાશ્ચાત્ય લાેકા જેને સ્વતઃસૂચના અને પ્રતિજ્ઞા અથવા ધારણા કહે છે તે આ રીતેજ કુલવતી થાય છે અમુક શબ્દોના એકાગ્રતાપૂર્વક ઉચ્ચારણુથી ચિત્ત અને સંકલ્પશક્તિ શરીરના પીડાતા ચાક્કસ ભાગ ઉપર સ્થિર થઇ જાય છે અને એ રીતે હડતાલ પાડી બેઠેલા દેહાણુઓના ટાળાંમા ધીમે ધીમે વ્યવસ્થા અને શાંતિ આવવા લાગે છે. એ રીતે જરૂર પડે તાે પ્રાણુ પણુ માકલી શકાય છે કે જેથી કરીને દેહાણુઓને વધારે શક્તિ મળી જાય છે. સાથે સાથે પીડાવાળા સ્થાનનું રુ- ધિર પણુ વધારે વેગથી વહેવા માટે છે તેથી કરીને દેહાણુઓને રચના તથા પાેષણની ાવશેષ સામગ્રી પ્રાપ્ત થઇ જાય છે.</p>
+<p>.શરીરના કાેઇ પણુ વ્યાધિગ્રસ્ત અવયવના ઉપર સારી અસર ઉપજાવવા માટે દેહાણુઓને પ્રબળ આજ્ઞા આપવાના બહુજ સરળ વિધિ હઠચાેગીઓ પાતાના શિખ્યાને શીખવતા રહે છે, અને બીજા કાઇ પણુ સાધનવગર માત્ર ચિત્તની એકાગ્રતાવડેજ કાર્ય સિદ્ધ કરવાની શક્તિ પ્રાપ્ત ન થાય ત્યાંસુધી આ વિધિનુંજ પાલન કરવાની ભલામણુ કરે છે.એ વિધિમાં બીન્તું કાંઇજ નહિ પણુ જે અવયવે અથવા ઇન્દ્રિયે ખળવાે ઉઠાવ્યાે હાેય તેની સાથે ‘‘ વાત કરવી ’’ અને કવાયત કરતા છાકરાએાને અથવા સિપાઇએાની ટુકડીને જેવી રીતે કવાયતના હુકમ આપવામા આવે છે તેવીજ રીતે શરીરના અવચવાને પણ હુકમ આપવા.એ હુકમ ઘણાજ સ્પષ્ટ અને દઢતાચુકત હાેવા જોઇએ. એઅવયવા પાસે તમારે જે કામ લેવું હાેય તે તેને સાફ સાફ કહેતા જાઓ અને એકની એક વાત બેચાર વાર સ્પષ્ટરીતે અને હઢતાપૂર્વક સંભળાવા. જેમ કાેઇ રસ્તે જતા માણુસ સાથે આપણુ વાત કરવી હાેય તેા તેનું ધ્યાન ખેંચવા માટે આપણુ તેના ખલા ઉપર ધીરેથી હસ્તસ્પર્શ કરીએ છીએ કે તરત તેનુ લક્ષ આપણા તરફ ખે ચાય છે અને તે આપણી વાત સાલળવા ઉભાે રહે છે; તેવીજ રીતે પીડાતા અવયવ ઉપર ધીમેથી આંગળીના ટકારા મારવાથી અથવા થાઅડવાથી ત્યાંનાં દેહાણુઓનું લક્ષ આપણી આજ્ઞા તરફ આકર્ષાય છે. અમારા કથનના લાવાર્થ એવા નથી કે દેહાણુઓને માણુસની માકુક કાન હાેય છે અને તેઓ આપણી ભાષા પણ સમજી શકે છે, પરંતુ હકીકત- માં એવું અને છે કે હુકમની રીતે દઢતાપૂર્વક બાલવાથી તમારા બાલેલા શબ્દોના ભાવાર્થની માનસિક મૂર્તિ ઘડવામાં અહુ સહાયતા મળે છે અને એ ભાવાર્થની અસર સાહજિક મનની પ્રેરણાથી સહાનુભાવી નાડીઓદારા ધારેલી જગ્યાએ પહાંચી જાય છે તથા દેહાણુઓના સમૂહને તથા દેહાણુ- વ્યકિતને પણ તમારી આજ્ઞા મળી જાય છે. એમ થતાજ અમે હમણાં કહી ગયા તે પ્રમાણુ શરીરના પીડાતા અવયવ તરક પ્રાણુ અને રુધિરના પ્રવાહ આજ્ઞા કરનાર મનુષ્યના એકાચ મનદ્રારા પ્રેરિત થઇને વિશેષ પ્રમાણુમાં વહેવા માટે છે. મનેાબળદ્વારા વ્યાધિ મટાડવાના પ્રચાગમા પણ આજ પ્રમાણે આજ્ઞા અથવા સૂચન કરવામાં આવે છે અને તે સૂચનનાે ભાવાર્થ દરદીવું સાહજિક મન ગહણુ કરે છે તથા જે ઠેકાણુ દેહાણુઓએ અવ્યવસ્થા મચાવી હાય ત્યાં તેની અસર પહાંચાડી દે છે કઠાચ કેટલાક વાચકને આ વાત હસવા જેવી લાગતી હશે પણુ તેના સમર્થનમાં જોઇએ તેટલાં વૈજ્ઞાનિક પ્રમાણ આપી શકાય તેમ છે અને યાેગીઓના અભિપ્રાય પ્રમાણે દેહાણુઓને આપણી આજ્ઞા પહેાંચાડવાની આ એક સારામાં સારી પહલિ છે. તેથી કરીને વાચકને અમારી ભલામણુ છે કે આ પદ્ધતિની અજમાયશ કર્યા વગર તેની ઉપેક્ષ કરવી નહિ.સૈકાએા થયાં કેટલીએ પરીક્ષાઓદ્વારા તેનુ સત્ય પ્રમાગ્રિત થઇ ચૂકશું છે અને એના કરતાં બીજી વધારે સારી રીત હજી જાણુવામાં આવી નથી.</p>
+<p>તમારા શરીરના કાઇ અવયવ જે પાતાનું કર્તવ્ય સારી રીતે કરતા ન હાય તેના ઉપર જો તમારે તમારી માનસિક શકિતના પ્રભાવ અજમાવવા હાય અથવા તાે અન્યના શરીર ઉપર એવાજ પ્રકારનાે પ્રયાગ કરવા હાય તા તે અંગ ઉપર હાથ મૂકીને ધીરે ધીરે શાબડતા જવું અને તે આગની માથે વાત કરવા માંડવી. દાખલાતરીકે જો યકૃત અગડશું હાય તા તે જગ્યાએ હાય મૂકીને બાલવું કે “હે યકૃત ! સાંભળ. તારે તારૂં કર્તવ્ય આજ પગી સારી રીતે કરવુંજ પડશે. તું હમણા હમણા ઘણું સુસ્ત બની ગયું છે તે કવે તહિ ચાલે. આજથી તું તારૂં કામ કરવા લાગીશ એવી મને પક્કી આશા છે. ચાર, લાઇ! સાવધાન થા, મુસ્તી ઉડાવી દે અને તારૂં કામ કરવા મંડી જા. " ઉપર કહ્યા તેજ શબ્દા મહ્રની માફક બાલવા જોઇએ અને તેની જગ્યાએ આવે તે શખ્દોના ઉપયાગ કરવામાં કશી હરકત નથી. માત્ર જે કાંઇ બાલા તે આજ્ઞાના રૂપમા ૮ઢતાસહિત બાલાવું જોઇએ. આજ રીતે હુદયના વેગને પણ ઉત્તેજના આપી શકાય; પર તું એ કામ બહુ સંભાળપૂર્વક કરવા જેવું છે.એનું કારણ એ છે કે હુદયનાં દેહાણુઓ શરીરના બીજા ભાગના દેહાણુઓકરતાં વિશેષ ચેતનાશકિતવાળા છે અને તેથી તેની સાથે વધારે માનપૂર્વક વર્તન ચલાવવું ઘટે છે. હુદયને માત્ર યાદજ દેવરાવવું જોઇએ કે “ તારી પા- સેથી અમે વધારે સારા કામની આશા રાખીએ છીએ,” પરંતુ એ શબ્દા ઘણુા વિવેકપૂર્વક કહેવા જોઇએ. યકુતની માફક એના ઉપર કડક હુકમ ચલાવાયનહિ. એના દેહાણુઓ બીજા અવયવાના દેહાણુઓ કરતાં વધારે ચેતનસુકત છે. યકુતના દેહાણુઓ સ્વભાવે જડ છે. તેમનામાં ચેતન ઓછું છે. તેમના સ્વ- ભાવ કાઇક ખચ્ચરને મળતાે છે, એમ કહી શકાય. હુદયનાં દેહાણુઓ તેછ ઘાડાના જેવાં પાણીવાળાં અને ચાલાક છે. યકૃત પાતાનુ કામ અરાબર ન કરે તાે એને તેા ગધેડાની માફક ધમકાવવું જ. એના ગધેડાના સ્વાભાવ યાદ રાખવા. જઠરના દેહાણુઓ પણ ચૈતન્યવાળાં છે, પણ દ્રુદયથી તેના બીજો ન બર આવે. મળાશય બહુ નિમકહલાલ અવયવ છે. એ બિચારા ઉપર ઘણેાજીલમ ગુજારવામાં અ.વે છે તાેપણુ એ ધીરજથી બધુ સહન કરે છે. એને તમે એટલીજ આજ્ઞા આપશા કે મારે આવતી કાલથી રાજ આટલા વાગ્યે મળત્યાગ કરવાની મરજી છે. બસ, તમારે એને વખત બતાવી દેવા, અને પછી રાજ તેજ વખતે મળત્યાગ કરવા જવુંજ. એટલુ કરશા તા થાડાજ દિવસમા તમને ખબર પડી જશે કે મળાશય તમારી આજ્ઞા બરાબર નિયમ- સર ઉઠાવ્યેજ જાય છે,પર તુ એટલું યાદ રાખને કે એ ખિચારાની સાથે ઘણા વખત ચયા એવું ખરાખ વર્તન ચલાવવામા આવ્યું હાય છે કે જેથી એને તમારી આજ્ઞા ઉપર ભરાેેે આવતાં કેટલાક સમય જોઇએ છે. એજ રાતે સ્ત્રીએાના માસિક ઝતુસાવની અનિયમિતતા પણુ ટાળી શકાય છે અને તેને પુનઃ સ્વાભાવિક સ્થિતિમા મૂકી શકાય છે. નજરે જોઇ શકાય તેવા ફેરફાર થવા માટે કેટલાક મહિનાસુધી ધીરજ રાખવી જોઇએ. જે દિવસે ઝતુદર્શન ચવું જોઇએ તે તારીખને યાદ રાખીને દરરાજ ઉપર ખતાવેલી રીતે દેહાણ- ઐાને ચેતના આપ્યા કરવી અને તેમને કહેવું કે: ‘‘હવે માસિક ધર્મ’ને આટલા દિવસ ખાકી રહ્યા છે. તમારે તૈયાર રહેવું તમે હમણા તમારૂં કામ કધે જાઓ, કે જેથી કરીને વખત આવ્યે બધુ ઠીકઠાક થઇ રહ્યું હાેય.” જ્યારે વખત છેક નજીક આવી લાગે ત્યારે તેને કહેવું કે: “હવે ચાટાજ વખત બાકી રહ્યો છે. તમારૂં કામ ખરાખર કરતાં જાેગા.”જે કહેવું હાય તે દઢતાપૂર્વક, ગંભીરભાવ- થી અને ખરા અંતઃકરણથી કહેવું. ઠઠ્ઠામશ્કરીની હબે કહેલા શખ્દાની કશી અસર થતી નથી. સ્ત્રીધર્મની અનિયમિતતાના કેટલાએ દાખલા આ રીતથી એકથી ત્રણુ મહિનાની અંદર સારા થઇ જાય છે. કઠાચ કાેઇને આ હસવા જેવું લાગે, પરંતુ અમે તેમને એટલું જ કહીશું કે તમે જાતે પરીક્ષા કરી બુએા એટલે ખબર પડશે કે એમાં સત્ય છે કે નહિ. દરેક વ્યાધિને માટે જાૂદી જાૂદી ઉપચારપદ્ધતિએા અતાવવાના અહીં અવકાશ નથી; પરંતુ અત્યાર સુધી થએલા વર્ણન ઉપરથી પીડાના સ્થાનપર કયા અવયવના અથવા કયાંના દેહાણુસમૂહના અધિકાર ચાલે છે, તે શાધી કહાડીને તેમને આજ્ઞા આપવી, અથવા કયા અવયવમાં બગાડાે થયાે છે તેની તમારાથી બરાબર ચિકિત્સા ન થઇ શકે તાે કયા દુ:ખ થાય છે તેની તાે ખખર પડેજ. ખસ, તે જગ્યાએ હાથ મૂકીને આજ્ઞા કરતા જાએા. તમારે દરેક વ્યાધિગ્રસ્ત અવયવના નામ જાણવાની પણ જરૂર નથી.બસ,દુ:ખતી જગ્યા ઉપર હાથ મૂકીને તમારે માત્ર આજ્ઞાજ આપવી કે:‘‘ સાંભળજે. તારે આજથી......’’ (એ અવયવને પાતાનું કામ સારી રીતે બજાવવા માટે જે સૂચના–આજ્ઞા આપવી ઘટે તે દહતાપૂર્વક આપવી.) વ્યાધિને કેમ દ્વર કરવા તેનું વિસ્તારથી વર્ણુંન કરવા- નું આ સ્થાન નથી; માત્ર રાેગ કેમ ન થાય અને શી રીતે વર્તડવાથી સ્વાસ્2ય સચવાઇ રહે તે સમજાવવાનાજ અમારાે ઉદ્દેશ છે, તાેપણ અળવાખાેર થઇ એઠેલા અવયવાને કેવી રીતે ઠેકાણે લાવવા તે સંબંધી માહિતી આપવા માટે આટલું વિવેચન અપાઇ ગયું છે.</p>
+<p>ઉપર અતાવેલી રીત તથા તેમા જે ફેરફાર કરવા ઘટે તે પ્રમાગુે ફેરફાર કર્યાથી તમને તમારા શરીર ઉપર એટલાે બધા અધિકાર પ્રાપ્ત થશે કે જે જોઇને તમને પાતાને પણ નવાઇ લાગશેજ. દાખલાતરીકે તમારૂં માથું ૬ખતું હશે તેા તમે માથા ઉપર ચડી ગઐલા રુધિરને નીચે ઉતારીને માથા ના દુઆવા એાછા કરી શકશા. ઠંડા થઇ ગએલા હાથપગને તે તરફ લાેલુ. ના વિશેષ સચાર કરીને ગરમી આપી શકશે৷ અલબત્ત,લાેહીની સાથે થાેડા ક પ્રાણ પણ ત્યા જશેજ. લાહીના સંચારમાં સમતા લાવીને તમે ધારશા તેા આખા શરીરને ગરમી આપી શકશાે. એ રીતે થાકી ગએલા શરીરને પણ વિશ્રાતિ આપી શકશાે. સાચી વાત એ છે કે આ અધ્યાયમાં ખતાવેલી રીતની ધૈર્ય સહિત અજમાયશ કરશા અને સારી રીતે જીવન ગાળવાના અભ્યાસ પાડશા તાે તેને એટલુ સરસ પરિણામ લાવી શકશા કે કહેવાની વાતજ નહિ દુખતા અવયવને કયી જાતની આગ્રા આપવી, એની જો કદાચ તમને સમજ ન પડે તેા માત્ર એટલુ જ કહેવું કે ‘‘સાભળ,તું આજથી સારા થઇ જા. હું સ કલ્પ કરૂં છું કે આ પીડા ટળી જાએા. હું ઇચ્છુ છું કે તું તારૂં કામ પૂર્ણુ રીતે કરવા શક્તિમાન થા ” આવી ને આવી કેટલીક વાતા હખતા અવયવને કહેવી. અલખત્ત, એમા ધૈર્ય અને અભ્યાસની જરૂર તાે છેજ પણ તે વિના કયા કામમા સકળતા મળે છે ?</p>
+<p>अध्याय २५ मो-प्राणविषे विशेष विचार</p>
+<p>ર્મ્યા પુસ્તકના પૂર્વના અધ્યાયામા વાચકને અમે કહી ગયા છીએ કે પ્રાણ હવા, ખારાક અને પાણીમાંથી પ્રાપ્ત કરી શકાય છે. શ્વાસ લે- વાની, ખારાક ખાવાની તથા પાણીના ઉપયાગ કરવાની આઅતમાં સવિસ્તર માહિતી અમે આપી ચૂકયા છીએ. હવે એ વિષયમા તેા કશું વિશેષ કહેવા જેલું અવશિષ્ટ રહ્યું નથી; પર તુ આ વિષય સમાપ્ત કરતા પહેલાં હઠયાેગના કેટલાક ઉંચા સિદ્ધાતા તથા એ પ્રાણુશક્તિની કેવી રીતે પ્રાપ્તિ કરવી અને શરીરમા એની કેવી રીતે વહે ચણી કરવી, તેને લગતી કેટલીક કસરતા અતા- વવાનું અમે ઉચિત માનીએ છીએ. હઠયાંગના અભ્યાસની કુંચી જેને અમે “ તાલગુક્ત શ્વાસ ” એવું નામ આપીએ છીએ તેની પ્રક્રિયાનું અમે આ અધ્યાયમાં વર્ણુન કરવા માગીએ છીએ</p>
+<p>વસ્તુમાત્રમા સ્કુરણુ અથવા ક પશુકત સ્થિતિ પ્રવતી રહી છે નાનામા નાના પરમાણથી માડી માટામા માટા સૂર્ય સુધીના તમામ પદાર્થી કંપમય અવસ્થામા છે. કુદરતમા કાેઇપણુ પદાર્થ તદ્દન સ્થિર હાલતમાં તાે છેજ નહિ. જો એકજ પરમાણ ક'પહીન થઇ જાય તાે તે આખા જગતના વિનાશ કરી નાખે. જગતના સર્વ વ્યવહાર અનવરત સ્કુરણ અથવા ક પને આધારે ચાલી રહ્યો છે. જડદ્રવ્યના ઉપર શકિતનુ અળ લાગુ પડે છે, જેના પરિણામે નાના પ્રકારના રૂપ અને તેના અગણિત ભેદ ઉત્પન્ન થાય છે; પરંતુ એ અધાં રૂપા અને તેના લેદ કાઇ નિત્ય નથી. તેઓ બનવા માંડે છે તેજ પળે તેમ નામા પરિવર્તાન શરૂ થાય છે. તેમાથી નાના પ્રકારનાં અગણિત રૂપ બનતાં ક્તવ છે. એ પ્રમાણે એકમાંથી અનેક રૂપાે ઉત્પન્ન ચાય છે. આ કમ અનં- તતામુધી અખંડ, અવિરતપણે ચાલ્યા આવે છે. આ સંસારમાં નામરૂપવાળા ડેહ્યપ્લુ પદાર્થ નિત્ય નથી. એકમાગ પરમસત્ (પરબ્રદ્ધ) જ નિત્ય અને પરિવર્તનરહિત છે. નામ અને રૂપ એ તાે કેવળ આભાસમાગ છે અને ત્કીના પાક્શીની માધક આવે છે અને જાગ છે; પણ જે સત્ છે તે નિત્ય અને ાનેલિંકારો છે.</p>
+<p>મત્વવરારીરનાં પરમાણુઓ સદાકાળ ગતિમાન અર્થાત્ કપમય સ્થિતિમા રડે છે તેમનામા અનંત પરિવર્તન થયા કરે છે. એને પરિણામે જે ડળ્યોનુ - ા ! રારીર બનેલુ છે, તેમની સ્થિતિ થાડાજ દિવસમાં અઢલાઇ જાય છે. તમના શરીરમા અત્યારે જે જે પરમાણુઓ છે,તેમાંનુ એકપણ પરમાણગાડા મંદ્રિયા 1 : રહેરી નર્કિ. કંપ, સતત કર્ય! પરિવર્તન! અવિરત પરિવર્તન! ્રાગ્રેડ્સ છે.</p>
+<p>👾 ું મે કંપણી અંડર પણ એક પ્રકારના ‘લાલ’ જોવામાં આવે 🦉 ર મહાર ટેલ્સ. ગેમર એકજ પ્રકારના લાલ અમઅમી રહ્યો છે. ગહાેની ગઉદ ચુડ્ડ ચ્રાળા, દુરાના ચડલટ, ભારતી ઍાટ–સર્વમાં આ તાલના મહા • ... ૨૮૨. ૨ ઘર છે. આ મળા વરફ સૂધીના કિરણ આલ્યા આવે છે. · . · · · · ન્યાક વરગે છે-એ બધુ ઉપરાક્ત નિયમાનુસાજ થતું ્ર ્ર કરવેલી નાની વૃદ્ધિમાં આ નિયમનું દર્શન થાય છે. તનિયા માં</p>
+<p>- the Second S.</p>
+<p>. म ें अभुड नियम प्रमाणिक सूर्यनी आसपाय गरि ४२ ज, तेम<sup id="fnref:p168-1"><a class="footnote-ref" href="#fn:p168-1">1</a></sup> ઉતરે છે અને આપણા શરીર પણ એજ કપના તાલનો સાથે મેળ કરીને કં- પાયમાન થાય છે. સ્વાભાવિક અવસ્થામા આપણે જીવનના મહાસાગરના તાલ અને કંપને ઝીલીએ છીએ અને તદનુસાર વર્તન ચલાવીએ છીએ; પણ કાેઇ કાેઇવાર જેમ ખાડીના સુખ આગળ કાદવના ઢીમા જામી જઇ તેનુ મુખ બધ કરી દે છે અને સમુદ્રથી તેને અલગ કરી નાખે છે તેવાજ કેટલાંક કારણા ઉપસ્થિત થવાથી આપણા શરીરના તાલ પણ ખેતાલ થવા માંડે છે.</p>
+<p>વાયાેલિન નામના વાઘના એક સ્વરને અરાખર તાલયુક્ત રીતે વાર વાર વગાડવાથી તેના કંપમા એટલું બધુ બળ જમા થાય છે કે જેનાથી આખા પૂલ તૂટી પડે છે,એ વાત તમે કદાચ સાભળી હશે. વળી જ્યારે જ્યારે લશ્ક- રને ટુકડી પૂલ એાળ ગે છે ત્યારે “ કદમ તાેડા ” અર્થાત્ હમેશની માફક એક સરખા પગ ઉપાડવા નહિ, એવી આજ્ઞા આપવામા આવે છે. જો તેઓ એક સરખે પગલે કૂચ કરે તેા તેમના તાલચુક્ત ક પથી આખા પૂલને નીચે એસાડી દે. તાલસુક્ત ગતિના આ બે ઉદાહરણેાથી તાલસુક્ત શ્વસનક્રિયાની શરીરના ઉપર કેટલી પ્રભળ અસર થાય છે તે સાૈને સમજાઇ ગયું હશે. શ- રીર એ કંપને ઝીલે છે અને સકલ્પશક્તિની સાથે એકતાનતા મચાવે છે. તે- નાથી ફેફસામાં પણ તાલયુક્ત ગતિ ઉત્પન્ન થાય છે અને જ્યારે તેમનું સ્પ- ન્દન શરીરના ક પની સાથે એકતાનતા કરે છે, ત્યારે તેઓ સંકલ્પશકિતનું ત્વરાથી પાલન કરે છે. જ્યારે શરીરની જેવી જોઇએ તેવી એકતાનતા થઇ જાય છે, ત્યારે પાેતાના સકલ્પના અળથી શરીરના કાેઇપણુ ભાગમા રુધિરનું સચલન વધારવાઘટાડવામા ચાેગીને કશી અડચણુ નડતી નથી. એજ રીતે ચાેગી શરીરના અસુક ભાગમાં પાતાની ઇચ્છા પ્રમાણે વિશેષ પ્રાણુના સંચાર કરે છે અને તેમ કરીને શરીરને શકિત અને ઉત્તેજના આપતા રહે છે.</p>
+<p>ઉપર કહી ગયા તે પ્રમાણે તાલયુકત વ્યાસ લેવાથી ચાેગી જીવનમહાસા- ગરના કંપને ઝીલે છે અને તેથી પ્રાણુશકિત ઉપર વિશેષ પ્રમાણુમાં પાતાના સ્યધિકાર એસાડે છે તથા તેને પાતાની મરજીને તાબે કરી લે છે.પછી એ પ્રાણ- ને પાતાનુ સાધન બનાવીને તેની મારકતે પાતાના વિચાર બીજાના તરક પ્રેરી શકે છે તથા જેમના વિચારના આંદેાલન તેમની સાથે એક્તાનતા ધરા- વતા હાય તેમને પાતાના તરફ આકર્ષી શકે છે. દૂરથી વ્યાધિ મટાડવા, પા- તાના વિચાર અન્યને પ્રેરવા તથા તેના વિચાર ઝીલવા, માનસિક ક્રિયાઓથી વ્યાધિતું નિવારણુ કરલું,તેમજ મેસ્મેરિઝમ વગેરે પ્રયોગા જેમના તરફ આજ- કાલ પાર્શ્વાત્ય જગત ભારે કુતૃહુલસહિત જોઇ રહ્યું છે તે થધા પ્રયોગ કર नार जो तालयुक्त श्वास लीधा पछी ते ते प्रयोगने। आरंभ करे ते। वधारे સક્ળતા મેળવે. તાલયુક્ત શ્વાસ લીધાથી મનાેબળ તયા પ્રાણશક્તિથી વ્યાધિ ુર કરવાના કામમા વિધાયકની શક્તિમા ઘણી વૃદ્ધિ થાય છે.</p>
+<p>તાલયુક્ત શ્વાસ લેવામા ખાસ લક્ષ આપવા જેવી આખત તાલની સમજ પ્રાપ્ત કરી લેવાની છે. જેમને સગીતના કાઇક પણ પરિચય છે તેમને તાે તાલસહિત સા રી ગમ આલવાની ટેવ હાેવાથી વિશેષ સમજીતીની જરૂર નથી. બીજાઓને તાલના સ્વરૂપની સમજ પડે તે માટે માપેલે એક- સરખે પગલે કુરા કરતા સિપાઇઓના “ લેક્ટ, રાઇટ, લેક્ટ, રાઇટ, વન, કુ .ી, ટ્રાર એવા એડસર ખા ધ્વનિની કલ્પના કરવાની ભલામણ છે. આ રીતે તેમને તાલના ખ્યાલ આવી શકશે.</p>
+<p>માતાના શરીરના તાલનુ સ્વરૂપ સમજવા માટે ચાેગીઓ પાતાના હું ય તા ચાક તે આવારે કાળનુ માપ કહાડે છે. જૂદા જૂઠા માણસાનાં હુઢગતા ાકા વધારે આછી ત્વરાથી થતા હાય છે, પરતુ દરેક જણ પાતપાતાના ્રાત્સ ચડકાને ધારણે તાલનું ખરૂ માપ કહાડી તાલશુકત શાસ લઇ શકરો ેરવાની ન કી ઉપર હાય મૂકીને એકવાર હુદયના ચડકાના કાલ નહી કરી ર, 1, ગ, ૩, ૪, ૫, ૬, ૧, ૨, ૩, ૪, ૫, ૬, એ પ્રમાણુ નાડીના વળકા ર. ... સાથ ગણના જવાથી ૧ અને રની વચ્ચે અને એજ પ્રમાણે બે ધખડા .... તેમ્સ કેટલા કાલ વીતે છે,તેના તમને ચાડી વારમાં ગયાલ આવી ત્રી. ⊿. દી. ક દરાખા આવી છ માત્રા કરવાં વધારે સમય સુધી શાસ ગે‘ચી શ ક.-. હ્ય!, પરંતુ લાબા અભ્યાસ પછી એ સમયની અંદર ઘણે∣ વધારો 4b 133.</p>
+<p>(૧) સુખપૂર્વક બેસી શકાય એવું કાેઈ આસન વાળીને ટટાર બેસા. છાતી, ગરદન અને માશુ બરાબર સીધી લોટીમાં રાખા અને ખભાને થાડાક પાછળ જવા દર્ક હાથ જાંધા ઉપર ગાઠવી દેા. આ સ્થિતિમાં શરીરના ભાર પાસળીએા ઉપર આવે છે અને તેથી કરીને આ સ્થિતિમા લાખા વખત સુધી સુખપૂર્વક બેસી શકાય છે. જે છાતી અદરની બાજીએથી દબાએલી રહે અને પેટ આગળ નીકળી આવે તા તાલચુકત શ્વાસના પૂરેપૂરા લાભ નથી મળી શકતા,એ વાત યાગીઓ સારી રીતે જાણુતા હાય છે.</p>
+<p>(૨) ધીમે ધીમે પૂર્ણ બાસ અંદર ખેંચા અને હુદયના ધખકારાની સાથે છ માત્રા ગણતા જાઓ.</p>
+<p>( ૩ ) ત્રણ માત્રા થતા સુધી શ્વાસ રાષ્ઠી રાખે.</p>
+<p>(૪) છ માત્રા થતા સુધીમાં નાસિકાદ્વારા શ્વાસને બહાર કહાડા.</p>
+<p>(પ) બધા વ્યાસ કહાડી નાખ્યા પછી ત્રણુ માત્રાસુધી બહિકું ભક કરા; અર્થાત્ શ્વાસ લીધા વિના બેસી રહેા.</p>
+<p>( ૬ ) ઉપર ખતાવ્યા પ્રમાણુે કેટલીક વાર કરે જાઓ પણુ શરૂઆતમાં શ્રમિત ન થવાય તેની સંભાળ રાખને</p>
+<p>( ૭ ) જયારે આ કસરત સમાપ્ત થાય ત્યારે છેવટે એક શાેધકપ્રાણાયામ કરજો. એનાથી તમને આરામ મળશે અને ફેક્સાં સાક થઇ જશે.</p>
+<p>થાેડા મહાવરાે થયા પછી તમે શ્વાસ ખેં ચવાના તથાે મૂકવાના સમયમાં વધારાે કરી શકશાે અને એમ કરતાં કરતા તમે ૧૫ માત્રા સુધી વધી શકશાે. સમય વધારતી વખતે એટલું સ્મરણુમાં રાખશાે કે પૂરક અને રેચકના કરતાં કું લક અને અહિર્કુ લકની માત્રા અડધીજ હાેવી જોઇએ.</p>
+<p>વ્યાસનાે સમય વધારવામાં ખહુ શ્રમિત થવા કરતાં તાલગુક્ત વ્યાસ લેવા- સૂકવામાં વધારે પ્રયત્નશીલ રહેને, કારણુ કે વધારે સમય સુધી વગરતાલે શ્વાસ ખે ચવામૂકવા કરતાં થાેડા સમયના પણ તાલચુકત વ્યાસપ્રવ્યાસ વધારે લાલ આપે છે. આ રીતે અભ્યાસ વધારતાં જાઓ અને સાથે સાથે પ્રાણુની ગતિના તાલનેા અનુભવ કરતા જાએા કે જેથી કરીને તેનાથી ઉત્પન્ન થતી લાગણીનાે અનુભવ તમારા આખા શરીરમાં થવા લાગે. આમાં થાડાક અભ્યાસની અને ધૈર્યની જરૂર છે પશું આ ક્રિયા સિદ્ધ કરતાં જે આનંદના અનુભવ થાય છે તે ખધા પરિશ્રમને વિસરાવી દેશે અને કસરતને સુખરૂપ અનાવી દેશે. ચાેગી ઘણાજ ધૈર્યવાન અને સ તાેષી હાેય છે અને એ એ શુણના</p>
+<p>પ્રાણને ઉત્પન્ન કરવાનાે વિધિ</p>
+<p>જમીન ઉપર સાદડી અથવા શેતર છે પાથરીને અથવા ખાટલા ઉપર ચત્તા સૂઇ જાએા. શરીરનાં અંગેઅંગને શિથિલ-ઢીલાંઢસ ખનાવી દેા. સાૈર્થ કેન્દ્ર ઉપર અર્થાત્ જઠરના ખાડા આગળ, જ્યાં આગળથી પાંસળીએ! જાૂદી થવા લાગે છે ત્યાં આગળ તમારા હાથને ધીરેથી ગાેઠવા. પછી ઉપર ખતાવ્યા પ્રમાણે તાલચુકત વાસ લા. જયારે હુદયના ધડકારાના અને વ્યાસના સમયના અરાઅર મેળ મળી રહે, ત્યારે મનમાં એવી ભાવના કરા કે દરેક શ્વાસની સાથે પ્રાણુના ભંડારમાંથી ખે ચાઇને પુષ્કળ પ્રાણુ અથવા જીવન- શકિત તમારા શરીરમાં ખેંચાઇ આવે અને નાડીસ સ્થાનદારા તેનું શાેષણુ થઇને સાૈર્થં કેન્દ્રમાં તેના સંચય થતાે રહે. શ્વાસ મૂકતી વખતે દરેક પ્રસ ગે એવી ભાવના કરાે કે પ્રાણુ અથવા જીવનશકિત શરીરના અંગેઅ ગમાં, એકે એક માંસપેશીમાં, પ્રત્યેક શિર અને ધમનીમાં માથાથી પગના અંગુઠાસુધી આખા શરીરમાં વ્યાપી જાય; અંગેઅંગ નાડી એ નાડી અને કેન્દ્રકેન્દ્રની શકિતમાં વૃદ્ધિ કરે અને શરીરમાં સચ રાચર જીવનશકિતના સંચાર થઇ જાય. આ રીતે જ્યારે તમે તમારી સંકલ્પશકિતના ઉપયાગ કરતા હા, ત્યારે પ્રાણુશકિતના માજા તમારા દેક- સાંમારક્તે શરીરમાં દાખલ થતાં હાય અને સાયઉન્દ્ર આગળ જઇને સ્થિર થતાં હાેય એવી મનામય મૂર્તિની કલ્પના કરતા રહેજો અને જ્યારે તમે શ્વાસ મૂકા ત્યારે તે વખતે શકિતના પ્રવાહ સાય કેન્દ્રમાથી વહન કરી શરીરમાં અધે ચાલ્યા જતાે હાય એવી કલ્પના કરજો.સંકલ્પ કરતી વખતે અત્યંત મના- અળ કરવાની જરૂર નથી. માત્ર તમે જે પરિણામ લાવવા ઇ2છેા છેા તેમ થાય તેવી આજ્ઞા આપા અને તેમ થતું આવે છે એવી કલ્પના પણ સાથે સાથે કર- તા રહેા. અળપૂર્વક ઇચ્છા કરવા કરતાં માનસિક મૂર્તિની રચનાની સારો શાંતિપૂર્વક આજ્ઞા કરવાથી વિશેષ લાભ થાય છે. અળપૂર્વક સંકલ્પ કરવાથી ઉલટેા શકિતના ફાેકટ વ્યય થાય છે. ઉપર ખતાવેલી કેસરત અહુજ લાભ- દાયક છે. તેનાવડે નાડીસ સ્થાન સ્વસ્થ અને શકિતમાન અને છે અને આખા શરીરને એક જાતની વિશ્રાતિ મળે છે. મનુષ્ય શ્રમિત થઇ ગયા હાય અયવા જયારે તેની શકિત છેક ખૂટી જવા આવી હોય ત્યારે આ કસરત કરવાથી ખેહેદ લાભ થાય છે.</p>
+<p>રુધિર પ્રવાહમાં ફેરફાર કરવાના વિધિ</p>
+<p>સૂઇને અથવા બેસીને તાલશુકત શ્વાસ લેા અને શ્વાસ મૂકતી વખતે શરીરના જે ભાગમા તમારે રુધિરસંચાર કરવાે હાેય તે ભાગમા વધારે રુધિ- રનું વહન થાય એવા સંકલ્પ કરા.જે અવયવ અધૂરા રુધિરસ ચારથી પીડાતા હાય તેને ઉત્તેત્રિત કરવા માટે અથવા હાથપગ ઠ'ડા થઇ ગયા હાય તથા માથું દ્રખતું હાેય તે મટાડવા માટે આ કિયા ઘણી સહાય આપે છે. માથાના દ્રખા- વામાં તથા પગ ઠ'ડા થઇ ગયા હાય ત્યારે રુધિરન વહન ઉપરથી નીંચેની ખાજીની તરફ ચલાવવાથી પગમા ગરમી આવે છે અને માશું હલકું થઇ જાય છે. જેમ જેમ લાહી નીચે આવતું જશે તેમ તેમ તમને પગમા ગરમી લાગવા માડશે રુધિરસ ચાર તમારા સ કલ્પને અનુસરે છે અને તાલયુકત શ્વાસ લેવાશી એ કાર્ય વિશેષ સરળ થઇ જાય છે</p>
+<p>પ્રાણશાંકત સીણ થઈ હાેય ત્યારે શુ કરવું ?</p>
+<p>તમને મહ્યૂય પડે કે તમારી જીવનશકિત ક્ષીણુ થતી આવે છે, ત્યારે તમારે તરતજ નવી શકિત શરીરમાં ભરી દેવીજ જોઇએ.એના માટે સવીત્તમ વિધિ આ પ્રમાણે છેઃ— બેઉ પગ એકબીજાને અડકે એમ બેસા અને બેઉ હાથની આગળીએ એકબીજામાં ભેરવી દેા.આ રીતે એક પ્રકારની વિદ્યુતની ખેંટરી (મડલ) તૈયાર થાય છે અને શરીરને છેઉ આવેલાં આંગ-હાથ, પંગ વગેરે દ્વારા વહી જતાે પ્રાણુ રાકાય છે. આટલુ કર્યા પછી કેટલીએક વાર તાલચુકત શ્વાસ લેશા એટલે તમારા શરીરમા ક્રરીથી નવાે પ્રાણુ ભરાતાે હાેય એવા અનુભવ થવા માડશે.</p>
+<p>મસ્તિષ્કને ઉત્તેજિત કરવાના વિધિ</p>
+<p>નીચે ખતાવેલી કસરતથી ચાેગીઓ પાતાની મગજશકિતને ખૂબ સતેજ બનાવે છે અને તેમ કર્યાથી તેઓની ચિતનશકિત ઘણીજ પ્રાજ્જવલ બની જાય છે મળજ અને નાડીસ સ્થાનની શુદ્ધિ કરવા માટે એ સવેત્તિમ અને આશ્ચર્યકારક પ્રભાવવાળી માલૂમ પડી છે જેમનાે ધધા માનસિક પરિશ્રમ કરવાના છે, તેમને માટે તે ઘણીજ લાભદાયક છે. આ કસરતથી માનસિક<sup id="fnref:p173-1"><a class="footnote-ref" href="#fn:p173-1">2</a></sup></p>
+<p>મેરુદડ બરાબર સીધી લીટીમાં રહે એવી રીતે ટટાર બેસા દષ્ટિ બરાબર સામેજ રાખા. હાથને જા ઘની ઉપર ગાઠવી દેા.પછી તાલયુકત વાસ લા,પણ એઉ નસકાેરાદ્વારા વ્યાસ ન લેતા ડાબા નસકાેરાને અગુઠાથી બધ કરી જમણા નસકાેરાદ્વારા વ્યાસને અદર ખેચા. પછી અગુઠા ઉપાડી લઇને જમ- ણું નસકારૂ આગળીવડે બધ કરા અને ડાબા નસકારાદ્વારા ધાસ બહાર કહાડી નાખે. પછી જમણા નસ્કારાને તેમનું તેમ ખંધ રહેવા દઇ ડાખા નસકાેરાદ્વારા વાસને આંદર ખેંચા અને તેને બધ કરી જમણા નસકાેરા દ્વારા શ્વાસને બહાર કહાડા. આ પ્રમાણે વારાકરતી નસકારામારકતે લાસ લેતા જાએ અને મૂકતા જાએ. યાેગીઓમાં આ ક્રિયા ઘણા જૂના વખતથી ચાલી આવેલી છે અને વ્યસનવિદ્યાની બધી કસરતામાં તે સાથી મુખ્ય અને વિશેષ લાભદાયક છે. પાશ્ચાત્ય લાેકા આ ક્રિયામાં જાણે ચાેગવિદ્યાનુ ખધુંજ રહસ્ય સમાઇ જતું હાેય એમ માની બેસે છે. તેમના ખ્યાલ તાે ઘણે લાગે એવાે હાેય છે કે ચાંગી માત્ર પલાંડી વાળીને બેસે છે અને વારાક્રરતી નસકાેરા- મારફતે વ્યાસ લે–મૂક કર્યા કરે છે અને તે ઉપરાત તે કશું કરતા નથી. અમે આશા રાખીએ છીએ કે યાગવિષે પાશ્ચાત્ય પ્રજાની આવી ગેરસમ- જીતી દૂર થશે અને શ્વસનવિજ્ઞાનનું મહત્ત્વ સમજીને તેના પ્રયોગના લાભ તેઓ લેતા થશે.</p>
+<p>ચાેગીઓની સવ શ્રેષ્ઠ માનસિક શ્વસનકિયા</p>
+<p>આ ઉપરાંત ચાેગીઓને અતિપ્રિય એવી એક બીજી શ્વસનકિયા છે; તેના તેઓ કાઇ કાઇ વાર પ્રયાગ કરતા જોવામાં આવે છે. ઉપલા મથાળામાં જે નામ લખ્યું છે, તેના જેવા લાવાર્થનું સંસ્કૃત લાષામાં તેનું નામ આપેલુ છે. તેને સાથી છેલ્લી આપવાનું કારણુ એ છે કે તેના અભ્યાસ કરનાર તાલયુક્ત 2ધાસ લેવામાં તથા માનસિક કલ્પના અથવા ધારણા કરવામાં પાકેા થએલા હાવા જોઇએ અને એ બેઉ બાબતામા પૂર્વે બતાવાઇ ગએલી કસરતાવડે ત તૈયાર થયેલા હાવા જાઇએ. હિંદુયાગીઓમાં એક જૂની કહેવત ચાલી આવે છે કે: ‘‘ જે ચાેગીઓ પાતાનાં અસ્થિમા થઇને વ્યાસ લે છે તેને ધન્ય છે ” એ કહેવતવછે આ મહાપ્રાણાયામનુ મૂળ તત્ત્વ ટુંકામા સ્ર્ચિત થાય છે આ કિયાવડે આખું શરીર પાણથી ભરપૂર ખની જાય છે અને સાધક આ ક્રિયા પૂર્ણ કરી રહેશે ત્યારે તેના શરીરની માંસપેશીઓ, નાડીએ, ટેહાણુઓ, રેસા, તંતુઓ–સારાશમા શરીરના તમામ અવયવા રાકિતથી ભર- પર બની ગયા હશે અને પ્રાણ તથા શ્વાસના તાલના લયમા મગ્ન બની ગયા હેશે. એનાથી આખુ શરીરય ત્ર શુદ્ધ ખની જાય છે અને જેએા લક્ષપૂર્વક આ કિયા કરે છે તેમને જાણે પાતાનું શરીરનવેસરથી ઘડાતુ હાય અને માથાથી યગના અંગુઠા સુધીના તમામ અવયવા તાજા બની ગયા હાય એવા અનુસવ ચાય છે. તે કિયાના વિધિ આ પ્રમાશે છે:---</p>
+<p>૧-શરીરને શિથિલ કરીને તદ્દન આરામથી સૂઇ જાએા.</p>
+<p>ર–ખરાખર તાલ ઝીલાતા સુધી તાલયુકત શ્વાસ લેા.</p>
+<p>૩-શ્વાસ લેતી વખતે તેમજ છેાડતી વખતે એવી ધારણા કરા કે વાય પગના હાડકામાથી દાખલ થાય છે અને જતી વખતે તેમા થઇનેજ ખહાર ચાલ્યા જાય છે,પછી હાથના હાડકામાથી,જઠરમાથી,જનનેન્દ્રિયમાંથી આવે છે અને જાય છે,એવી ધારણા કરાે.પછી જાણે કરાેડના હાડકામાં થઇને વાયુ આવતાે- જતાે હાય એવી ધારણા કરા; પછી ચામડીના એક એક છિદ્રમાથી આવતા- જતાે હાેય અને આખુ શરીર પ્રાણુઅને જીવનથી ભરાઇ ગયુ હાેય એવી કલ્પના કરા.</p>
+<p>૪-પછી તાલયુક્ત વાસ લેતા લેતાંજ પ્રાથુના પ્રવાહ સાત મર્મસ્થાનામા વહેવડાવા. એ મર્મ સ્થાનાના નામ નીચે આપ્યા છે; પણ પ્રાણના પ્રવાહ માકલતી વખતે ઉપરની કસરતામાં અતાવ્યા પ્રમાણે કલ્પના અવસ્ય કરવીજ.</p>
+<p>(अ) કપાળમા, (व) માથાના પાછલા ભાગમા, (क) મગજના નીચલા ભાગમા, (ख) સાયે કેન્દ્રમા, (ग) પેટની નીચેના ખાડામા, એટલે કરાડની ની- ચૈના ભાગમા, (ઘ) નાભિપ્રદેશમા અને (च) જનનેન્દ્રિયના પ્રદેશમા.</p>
+<p>પ્રાણુના પ્રવાહ માથાથી પગ સુધી કેટલીક વાર ઉપર નીચે વહેવડાવી આ ક્રિયા સમાપ્ત કરા.</p>
+<p>પ-છેવટે એક શાધકપ્રાણાયામ કરીને ઉઠી જાઓ</p>
+<p><em>Scan pages 161–175 of the <a href="https://archive.org/details/in.ernet.dli.2015.324818">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p168-1">
+<p>----- ા નાવના નાવે મળ કરીને વાગીઓ તિગેય પાણનું બાગ ! the man the state and a date of the</p>
+<p>- ર્તાર, સ્વતી અસ્પુલી મામલી વયુર્તા માલી પર્ક / E - [Skt.] France with wan the Andrews of the&#160;<a class="footnote-backref" href="#fnref:p168-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-1">
+<p>વ્યાપાર કરવાની વિશેષ શકિત પ્રાપ્ત થશે એટલુંજનહિ, પણ ભારેમાં ભારે માનસિક શ્રમ કર્વા પછી પણુ આ ક્રિયાવડે તેમનું મગજ તાજું અને સ્વચ્છ ચએલ જણાશે.</p>
+<p>ચાેગ ૧૦&#160;<a class="footnote-backref" href="#fnref:p173-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-10.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. અધ્યાય ૨૩ મા">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. અધ્યાય ૨૩ મા
+</div>
+</div>
+</a>
+<a href="chapter-12.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. અધ્યાય ૨૬ મા-શિથિલીકરણવિજ્ઞાન">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. અધ્યાય ૨૬ મા-શિથિલીકરણવિજ્ઞાન
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,656 @@
+
+<!doctype html>
+<html lang="gu" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-4/rare-darsana-4/lib-in-ernet-dli-2015-324818-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b35f9611d5"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. અધ્યાય ૧૦ મા - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. અધ્યાય ૧૦ મા
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Yoga Tatv (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+અનુકમાંણેકા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. અધ્યાય ૧ લો-હઠયોગ પટલે હાં ૧
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. અધ્યાય ૩ જો
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. અધ્યાય ૫ મા-શરીરની રસાયનશાળા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. અધ્યાય ૭ મા-શરીરનું શ્મશાન
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. અધ્યાય ૧૦ મા
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. અધ્યાય ૧૦ મા
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 અધ્યાય ૧૦ મા
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. અધ્યાય ૧૫ મા-શ્વસનક્રિયાવિષે સૂક્ષ્મ વિચારે
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. અધ્યાય ૧૮ મા-શ્વાસ લેવાની ચાર રીત
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. અધ્યાય ૧૯ મા-યાગીનો પૂર્ણશ્વાસ શી રીતે લેવો?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. અધ્યાય ૨૩ મા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. અધ્યાય ૨૪ મા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. અધ્યાય ૨૬ મા-શિથિલીકરણવિજ્ઞાન
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. અધ્યાય ૨૭ મા-શિથિલીકરણના નિયમો
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. અધ્યાય ૩૧ મા-સૌાર્યશક્તિ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. અધ્યાય ૩૨ મા-તાજી હવા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. અધ્યાય ૩૩ મા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. અધ્યાય ૩૪ મા-નવજીવનની પ્રાપ્તિ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. અધ્યાય ૩૫ મા–માનસિક સ્થિતિ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. ખંડ ૨ જો-સૂક્ષ્મ આંગ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. અધ્યાય ૨ જો-મન અને તેના પ્રકાર
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. અધ્યાય ૪ થો-મનુષ્યનું ઓજસ્
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. અધ્યાય ૫ મા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. અધ્યાય ૮ મા આત્મિક ઉન્નતિ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. ખંડ ૩ જો-સાધન અંગ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. અધ્યાય ૨ જો-માર્ગઉપર વધુ પ્રકાશ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. અધ્યાય ૩ જો-અંતર્યામીનો અવાજ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. અધ્યાય ૪ થો–સાર્ગઉપર વિશેષ પ્રકાશ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 અધ્યાય ૧૦ મા
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5">Chapter 5: અધ્યાય ૧૦ મા<a class="headerlink" href="#chapter-5" title="Permanent link">&para;</a></h1>
+<h2 id="51">5.1 અધ્યાય ૧૦ મા<a class="headerlink" href="#51" title="Permanent link">&para;</a></h2>
+<p>ખારાકમાંથી પ્રાણશક્તિ મેળવવાની આખતમાં</p>
+<p>ચાેગીના વિચાર અને પ્રક્રિયાએા</p>
+<p>ઘણું કાર્ચેનિ એક કાર્યમાન્સમાવેશ કરી દેવાની તથા આવસ્યક કાર્યોને સુખરૂપ અનાવવાની ચતુરાઇનાં અનેક ઉદાહરણા જોવામાં આવે છે. આ અધ્યાયમાં એવી શક્તિનું એક જવલ તે દેણત નેવામાં આવશે. અનેક પ્રકાર નાં કામા એકસાસટા કેવી રીતે થાય છે અને શારીરિક સંગઠનના સાૈથી વિ શેષ જરૂરના કામા કેવી રીતે આનંદદાયક પણુ થઇ શકે છે, એ દર્શાવવાના આ અધ્યાયમાં ચત્ન કરવામાં આવશે.</p>
+<p>ખારાકમાથી પ્રાણુશક્તિનું આકર્ષણુ કરવાની બાબતમા ચાગીઓના જે અભિપ્રાય છે તેનાથી આપણે શરૂઆત કરીએ. તેમની માન્યતા એવી છેકે મનુષ્ય તેમજ પશુઓના ખારાકની ચીજેમાં પ્રાથુશક્તિનું એક સ્વરૂપ રહેલું છે. તે મનુષ્યનું ખળ અને તેજ ટકાવી રાખલ માટે બહુ જરૂરનું છે, અને મુખ, છભ તથા દાંતના મૂળગાગળ આવેલી નસાદ્વારા તેનું શાક્ષણ કરી શકાય છે. ચાવવાની ક્રિયાથી ખારાકના ખારીક ખારીક ટુકડાએા થઇ જાય છે, એટ લુંજ નન્દિ પણ તેમા રહેલા પ્રાણ છૂટા પઠે છે અને અની શકે તેટલાં તેનાં પરમાણુઓને જીલ,દાંત અને માંની આગળ રજાૂ કરી દે છે. ખારાકના પ્રત્યેક પરમાણમા ‘‘અન્નપ્રાણુ”અથવા અન્નશક્તિના અનેક પરમાણઓ હાય છે ચર્વ- ણકિયા વખતે તથા જયારે ચવાએલાે ખારાક શું કની સાથે મળી જાય છે તે વખતે ચાલતી રાસાયનિક ક્રિયાદારા તે અન્નમાથી છૂટા પડે છે. આધુનિક વૈજ્ઞાનિકોને આ અન્નશક્તિ અથવા પ્રાણના અસ્તિત્વની હજી ખભર પડી નથી, તેમ રસાયનશાસ્ત્રનાં આધુનિક સાધનાદ્વારા તેને પ્રકટરીતે ખતાવી શકાય એમ પણ નથી, તાેપણ વિજ્ઞાનના શાેધકા કદાચ ભવિષ્યમાં એના અસ્તિત્વ ના પ્રમાઘુ શાેધી કહાડશે એવી આશા રાખી શકાય. હવે ઉપરાેકત અન્નપ્રાણ લયારે અન્નથી છૂટાં પડે છે, ત્યારે તે જીભ, માે અને દાતના મૂગ આગળ આ- વેલી નાડીએા તરફ ગતિ કરે છે અને માંસ તથા અસ્થિમા થઇને જ્ઞાનત તુનાં અનેક કેન્દ્રો અચવા ચકા તરફ ચાલ્યા જાય છે. ત્યા આગળથી તેને શરીર- ને શકિત તથા છેવન પૂરૂં પાંડે છે. આની અંદર ચેાગશાસ્ત્રની કેટલીક મહ- ત્ત્વની બાળતા સમાએલી છે. તેનું સર્વનુ વિવરણ આગળ ઉપર યથાસમય કરવામા આવશે.</p>
+<p>વાચનાર આ દ્વર્ય સાથે પ્રશ્ન કરશે કે જ્યારે હવાની આંદર પ્રાણશક્તિ સચરાચર ભરેલી છે તેા પછી અન્નમાધી પ્રાણુ ખેચવાની શામાટે જરૂર પડે છે ! અને એવી જો જરૂરજ હાેય તાે છતે સાધને ખારાકમાથી પ્રાણનું આકર્ષણ કરવા સમચની બરબાદી કરવાની ફરજ પાડવા માટે આપણે કુદરતને દેાષપાત્ર ઠરાવીએ, પરતુ ખરૂં જેતા તેમ નથી. આ શકાનું સમાધાન આ રીતે કરી શકાય છે વિદ્યુન અનેક પ્રકારની ચાપ છે, તાેપણું બધીએ વિદ્યુત કહેવાય છે, અગર જો મનુષ્યના શરીરપર તેમની દરેકની અસર જાૂદી જુદી થાય છે, તેવી રીતે પ્રાણના પણ અનેક સ્વરૂપ જોવાસા આવે છે. પાર્થિવ શરીરની અદર દરેક જાતના પાણુ પાતાનું નિર્ણાત કાર્ય કરવા તત્પર રહે છે અને જાદા જાદા કાર્યોમાટે તેને જાદા જાદા પ્રકારના પ્રાણુની મદદ લેવી પડે છે હવામાં જે પ્રાણ રહે છે તે જળના પ્રાણુ કરતા જૂદાજ પ્રકારના છે અને અન્નમા રહેલા પ્રાણ એ એઉ કરતા તદ્દન વિલક્ષણ છે, તેમજ તેનું કાર્ય પણ એ બેઉથી જાૂદીજ જાતનું છે ચાગીઓની પ્રક્રિયાના સવિસ્તર વર્ણુનમા ઉ. તરલુ એ પુસ્તકની મર્યાદાઅહારની વાત છે. તેથી કરીને માત્ર સ્પમાન્ય વર્ષ નથીજ આપણે સતાષ માનવા પડશે. અમારૂ કહેવાનું તાત્પર્ય એ છે કે અન્નમા પ્રાણ્યાકત રહેલી છે. જેને ઉપરાકત પદ્ધતિએ એટલે એ ગકને દાત- વરે ખૂખ ચાલીને દાત, છભ તથા સુખ આગળના તાનત તુઓકારા શરીર- સા ખેચી શકાય છે</p>
+<p>ખારાક જ્યારે દાવતળે ખૂબ પીસાય છે અને શુક સાથે એકરમ અની ભાય છે ત્યારે આ એ r ક્રિયાગરા ગુદગ્ત એવડુ કામ કેવી રીને કનાવે છે, તેનું જરા અગ્લાાન કરીએ કુદરતના ખહેલા ઉદ્દેશ તા એ છે કે ખાનક ગળે Cતરતા પહેલા દતતળે ખૂબ પીસાઇ, શુક સાથે સળીને એકગ્સ ળની જાય. આ કામમાં જેટલ અધુનાપણ ગહેરો તેટલી~ પગ્રનકિયામાં ખામી મ્યાવશે ખાગાકને સારીપેઠે ચાવવા એ હરેક મનુષ્યની સ્વાસાવિક ટેવ છે; પહુ સભ્યતાની પાછળ ચાલી આવેલી છાવનની કુત્રિમત'ન પ્લાવને લીધે</p>
+<p>Disie y તારી શકાય તથા તેની સાથે મામાનું શુંક તેમજ જઠર તથા નાના ગાતર- ડામાના રસાે સારી રીતે મળી જાય તેટલા માટે તેને ખૂબ ચાવવા એ જરૂરતું છે. પચનક્રિયામાટે શુંક બહુ ઉપયોગી ચીજ છે અને ચાવવાની કિયાવડે તે સારી રીતે છુટી શકે છે. ખારાક અને શું કનુ સંમિશ્રણ એ પચન- કિયાનું એક અંગ છે. વળી શુ કદ્વારા કેટલાક એવાં અગત્યના કામ થાય છે, જે શરીરના બીજા રસામારકતે થઇ શકતા નથી. આયુર્વેદમાં એટલાજ માટે ચર્વ છુક્રિયા ઉપર તથા ખારાક અને શું કના સંમિશ્રણ ઉપર ખૂબ ભાર મૂંકેલાે છે, કેમકે કુદરલી પચનકિયામાટે એ બેઉ બહુ જરૂરના છે અને વા- સ્તવમા એ પચનક્રિયાના મુખ્ય અંગ છે. કેટલાક પાશ્ચાત્ય વિદ્વાનાએ તા આયુવે દના કરતા પણ આ બાળતને વધારે અગત્ય આપી છે.હેારેસ ફ્લેચર નામે એક અમેરિકન વિદ્વાન આને વિષે બહુ ભાર દઇને લખે છે અને એની અગત્યના ઘણાજ આશ્ચર્યજનક પૂરાવાં આપે છે. અલખત્ત ફલેચર અમુક વિશિષ્ટ રીતે ખારાકને ચાવવાનીજ સલાહ આપે છે. એણે બતાવેલી રીત ચાગીઓની ચાવવાની રીત સાથે કેટલીક રીતે મળતી છે; પણ એણે તા ચાવવાથી પચનકિયામાં થતાે અદ્ભુત સુધારા જોઇનેજ પાતાના અભિપ્રાય આધ્યાે છે. ચાેગીઓ એના કરતા એક પગલું આગળ જઇ અન્નમાંથી મળતા સ્યળ પાેષણ ઉપરાંત પ્રાણુશક્તિનું પણ આકર્ષણ કરવા માટે ચર્વણુક્રિયાને આટલી અગત્ય આપે છે. સાચી વાત એ છે કે એ ક્રિયાથી ઉપર જણાવેલા એઉ પરિણામ આવે છે; કેમકે ખારાકને ખૂબ ચાલીને આવેા એ કુદરતના એક ઉદ્દેશ છે અને તેની સાથે શું કનું સંમિશ્રણુ થવાથી પચનક્રિયાની સાથે સાથે પ્રાણુશક્તિની પણ પ્રાપ્તિ થઇ જાય છે.</p>
+<p>જે મનુષ્યાે હુછ પણુ કુદરતના નિયમાનુસાર જીવન ગાળે છે, તેમને ચાવીને 'માવાનું કાર્ય ઘણુંજ સુખપ્ર છે. પશુ તથા મનુષ્યનાં બાળકા તા હુછ એમજ કરતા આવ્યા છે જાનવર પાતાના ચારા ખૂબ આનંદપૂર્વક ચાવી, વાગાળીને ખાય છે માણુમના બાળકા પણ ખારાકને ખૂબ ચૂમે છે, આવે છે અને દાવવળ ખૂગ દળે છે માટી વયના સુસભ્ય મનુષ્યના કરતા ગાળકા ખારાકને પેપ્ત ના માંમા વધારે વખત સુધી રહેવા દે છે, પર તુ ધીમે ધીમે તે પાતા ન. તપારે હતા ( ! ) મખાપ પાસેથી ઝટ ઝટ ખાક ઉઠી જવાનાપાઠ શીખે છે અને તરે તેમના વાક્ક ખાગકને જરાક ચાલ્યા ન ચાલ્યા એટલામા ગળી કરે છે અને તેનાથી છુટા પડતાં તેઓ નાગજ થાય છે, કાગ્ણ કે તેમના હુદય- નેજ એ વાત નથી ગમતી. આ એક ઉદાહરણ થયું. હવે એક બીજું લઇએ. આપણને ઘણીજ પ્રિય હાેય એવી એકાદ વ્યકિતની પાસે બેસવાથી આપ- ણને કેવુ સુખ પ્રાપ્ત થાય છે ! પ્રેમીજના એકબીજાની પાસે બેસે છે ત્યારે તેમની વચ્ચે પ્રાણશકિતની આપલે થાય છે અને તેથીજ તેમને આનંદ થાય છે પ્રિયજનનું ચુ અને તેના આજસથી એટલું ભરપૂર હાેય છે કે આખું શરીર પુલ કિત શઇ જાય છે, પરંતુ જે આનંદનુ વર્ણુન અમે કરવા માગીએ છીએ તેને માટે ચ્યા ઉદાહરણે પણ અધૂરાં પડે છે. સાચી એટલે સ્વાભાવિક રીતે લેા- જન કરવાથી જે સુખ મળે છે તે એકલા સ્વાદનું જ સુખ નથી પણુ માટે લાગે તા પ્રાણશકિતના રાષણથી જાગૃત થતી ચાક્કસ લાગણીથી થતું સુખ છે, જે લાગણી ઉપર ટાકેલા દર્ષાતાે સાથે થાડી ઘણી મળતી આવે છે. અલગત, અમે જાણીએજ છીએ કે જ્યાં સુધી પાણુશકિતના એ બેઉ આવિર્લાવોના તમે જાતે અનુભાષ મેળવા નહિ ત્યાસુધી અમારા કથનનુ તાત્પર્ય તમારાથી મયજાશે નહિ.</p>
+<p>ખાેટી લાજનાતુરતા જેને આપણું ભૂલમાં ભૂખ માનતા આવ્યા છીએ, તેને એક વાર અંકુશમાં રાખશા તાે વગરચાળેલા અર્થાત શુલાવાળા લાેટતે નગે રાટલા પણ ખૂબ ચાવી ચાવીને ખાધાથી તેનામા રહેલા પાષણકારક તત્ત્રોને લીધે તમને ખૂળ મજ આપશે,એટલુંજ નહિ પણ જે લાગણીનુ વર્ણન કરવામા અમારે આટલી બધી જગ્યાં લેવી પડી તેના પણ તમે અનુભવ કરી શકરોા. ખાવાની ખાેટી લાલચ અથવા માહાના ભડભડાટને અ'કુશમા ગખવા માટે તથા કુદરનના રાહપર પાછા આવવા માટે ચાડાક મહાવગની જરૂર દે લાજન જેટલું પાષણુકારી હશે તેટલુંજ કુદરતી સ્વાદેન્દ્રિયવાળાને તે નૃપ્તિકારક થઇ પડશે, અને સાથે સાથે આ વાત પણ ચાદ ગાખને કે જં લાજનમા અન્નપ્રાણ વિશેષ તેમ તેનામાં પાષક તત્ત્વા વધારે હશે જીઓ, કુદરવના રહાપણનું આ એક બીજાુ ઉદાહરણ</p>
+<p>ચારી ઘણાજ ધીમેથી જમે છે અને જ્યાસુધી ગાન્નના પ્રત્યેક આર્ય. રવાદ માલમ પડે ત્યાસુધી તે ચાવે છે દાણી ખરીવાર તા જયામુધી ખાગ્ય तेना में भ हाय त्या मुधी तेने तृति मज्याक हरे छ अने हुहरतनी हेटली। અગ્નેચર કિયાવરે ખેતગક માંમાં ને મામા અંતગળતને આખર એની મેળે. કરે છે અને તેનાથી છુટા પડતા તેઓ નાગજ થાય છે; કાગ્ણુ કે તેમના હુદય- નેજ એ વાત નથી ગમતી. આ એક ઉદાહરણુ થયું. હવે એક ખીજુ લઇએ. આપણને ઘણીજ પ્રિય હાેય એવી એકાદ વ્યક્તિની પાસે બેસવાથી આપ ણને ઠેવુ સુંખ પ્રાપ્ત થાય છે ! પ્રેમીજના એકબીજાની પાસે બેસે છે ત્યારે તેમની વચ્ચે પ્રાણશકિતની આપલે થાય છે અને તેથીજ તેમને આનંદ થાય છે. પ્રિયજનનુ ચુબન તેના આજસથી એટલું ભરપૂર હાેય છે કે આખું શરીર પુલ કિત શઇ જાય છે, પરંતુ જે આનંદનું વર્ણુન અમે કરવા માગીએ છીએ તેને માટે આ ઉદાહરણે પણ અધૂરાં પડે છે. સાચી એટલે સ્વાભાવિક રીતે લેા- જન કરવાથી જે સુખ મળે છે તે એકલા સ્વાદનું જ સુખ નથી પણુ માટે લાગે તાે પ્રાણશકિતનાં શાેષણથી જાગૃત થતી ચાંકકસ લાગણીથી થતુ સુખછે, જે લાગણી ઉપર ટાકેલા દષ્ટાતા સાથે ચાડી ઘણી મળતી આવે છે. આલખત, અમે જાણીએજ છીએ કે જ્યાં સુધી પ્રાણ્યકિતના એ બેઉ આવિર્ભાવાના તમે જાતે અનુભાષ મેળવા નહિ ત્યાસુધી અમારા કથનનુ તાત્પર્થ તમારાથી સમજાશે નહિ.</p>
+<p>ખાટી લાજનાતુરતા જેને આપણે ભૂલમા ભૂખ માનતા આવ્યા છીએ, તેને એક વાર અંકુશમાં રાખશા તા વગરચાળેલા અર્થાત શુલાવાળા લાટતા સૂકેા રાટલાે પણુ ખૂબ ચાવી ચાવીને આધાથી તેનામા રહેલાં પાષણુકારક તત્ત્વાને લીધે તમને ખૂબ મજા આપશે,એટલુંજ નહિ પણ જે લાગણીનું વર્ણન કરવામા અમારે આટલી અધી જગ્યાં લેવી પડી તેના પણુ તમે અનુભવ કરી શકશા. ખાવાની ખાેટી લાલચ અથવા માહાના ભડભડાટને અંકુશમા રાખવા માટે તથા કુદરતના રાહપર પાછા આવવા માટે થાડાક મહાવરાની જરૂર છે. ભાેજન જેટલું પાષણુકારી હશે તેટલુંજ કુદરતી સ્વાદેન્દ્રિયવાળાને તે તૃપ્તિકારક થઇ પડશે, અને સાથે સાથે આ વાત પણુ યાદ રાખને કે તે ભાજનમા અન્નપ્રાણુ વિશેષ તેમ તેનામાં પાષક તત્ત્વાંવધારે હશે. જીએા, કુદરતના ડહાપણનું આ એક બીજીં ઉદાહરણ</p>
+<p>ચાગી ઘણાજ ધીમેથી જમે છે અને જ્યાસુધી અન્નના પ્રત્યેક અણમા સ્વાદ માલૂમ પડે ત્યાસુધી તે ચાવે છે. ઘણીખરીવાર તા જયાસુધી ખારાક તેના મામા હાય ત્યાંસુધી તેને તૃપ્તિ મળ્યાજ કરે છે અને કુદરતની કેટલીક અગાચર કિયાવડે ખારાક માંમાં ને મામાં આગળીને આખરે એની મે0 مر م ચાનાયાસે ગળે ઉતરી જાય છે. તે પાનાના જડબાને ધીરે ધીરે હલાવે છે, પા- તાની છહવાને ખારાકની અંદર રમવાના પૂરતા અવકાશ આપે છે અને પ્રેમ- પૂર્વક દાંતને અન્નરસમા ડ્રખવા દે છે તે સારી રીતે જાણતા હાય છે કે હું માં, છેલ અને દાંત આગળના જ્ઞાનતંતુઓ મારફતે અન્નપ્રાણ્નું ( અન્નમાં રહેલા પ્રાણતત્ત્વનું) આકર્ષણ કરી રહ્યો છું, દું ઉત્તેજિત અને શક્તિસ પન્ન બનતા જાઉ છું અને આ ખાગકથી મારા શક્તિના ભ ડાગ્મા વૃદ્ધિ છતી રહે છે, તેમજ આ ખારાક મારા જઠર તથા આતરડાની કિયાને ચાગ્ય બની વ્હી છે. વળી એનાવડે મારા ગરીરની રચનાને માટે ઉત્તમ રામથી તૈયાર ઘાય છે, એવી ભાવના પણુ તે સાચે સાથે કગ્તા ગઉ છે અને ધીમે ધીમે જઠરમા ઉતરતા જાય છે-એ ખુબી જયારે તમે જાતે અનુભવશા ત્યારે તમને આશ્ચર્ય થયા વિના નહિ રહે. અજમાયશકા અલ રાટલીના એક કટકા મામાં મૂકીને તે એની મેળે કેવી રીતે ગળે ઉતરે છે તેના વિચાર કરતા બએા અને ચાવતા જાઓ. તમને માલૂમ પડશે કે જો તમે તેને ઘણી વાર सुधी न्याव्या अरुशे। ते। तेने गणी जवाने। तसारे अयत्नज नहि अरवे। पडे. તે ટેક પાતળાે લાહી જેવાે બની ગયા પછી ઉપર કહી ગયા તેર આપાસાપજ ગળે ઉતરી જશે, અને એજ રાટલીના નાના કટકા તેના જેટલાજ કદના ક્રમ્કા કરતા બમણુ પાષણ અને ત્રણુગણી પ્રાણશક્તિ તમને આપશે, કેમકે પેલા બરાબર ચવાયા વિનાજ ગળે ઉતારી દેવામા આવ્યા હતા.</p>
+<p>ખીજી એક મનારંજક દર્ષાંત દ્રધનું લઇએ. દૂધ પ્રવાહી ચીજ છે, તેથી કરીને નક્કર પદાર્થની માફક તેને ચાવવાની જરૂર તે નથી,પણ અધી શેર દધ એકદમ ગટગટાવી જઇએ તાે તેનાથી જેટલું પાષણ મળે તે કરતાં ધીને ધીને ચૂસીને ચાડીવાર માંમાં જીલ અને ગાલની વચ્ચે તેને રમાડયા પઃબ ગળવામાં આવે તા તે વધારે પાષણુ અને પ્રાણુશક્તિ આપે, એ વાત તા નિ:મ દેહ છે અને ધ્યાનપૂર્વક વિચાર કરનાર સમજી શકે એવી છે. નાનું આળક જયારે માતાને ધાવે છે અથવા શીશીવડે દૂધ પીએ છે ત્યારે મા અને જીભવડે બચબચાવીને દ્વધ ચૂસે છે. પછી તેના મોની અંદરની રગામાથી જે ગસ ઝરે છે તે દ્વધની સાથે મળીને એક પ્રકારની રાસાયનિક કિયા ઉત્પત્ન કરે છે જેથી કરીને દ્વધમા પચવાની ચાગ્યતા આવે છે. આળક થચ अचाव्य विना इहि हध पीतुं नथी, એ वात भरी छे ते। पणु तेना भाभा होत આવત સુધી ખરેખરૂં શુંક પૈદા થતું નથી. અને ધીમે ધીમે જઠરમા ઉતરતા જાય છે-એ ખુબી જયારે તમે જાતે અનુભવશા ત્યારે તમને આશ્ચર્ય થયા વિના નહિ રહે. અજમાયશદાઅલ રાટલીના એક કટકાે મામાં મૂકીને તે એની મેળે કેવી રીતે ગળે ઉતરે છે તેના વિચાર કરતા ભાગે અને ચાવતા ભાગે. તમને માલૂમ પડશે કે જો તમે તેને ઘણી વાર સુધી ચાવ્યા કરશા તા તેને ગળી જવાના તમારે પ્રયત્નજ નહિ કરવા પડે. તે છેક પાતળા લાહી જેવા અની ગયા પછી ઉપર કહી ગયા તેમ આપાઓપજ ગળે ઉતરી જશે, અને એજ રાટલીના નાના કટકા તેના જેટલાજ કદના કટકા કરતા બમણુ પાષણ અને ત્રણુગણી પ્રાણશક્તિ તમને આપશે, કેમકે પેલાે બરાબર ચવાયા વિનાજ ગળે ઉતારી દેવામા આવ્યા હતા.</p>
+<p>ખીજી એક મનારંજક દર્ષાંત દ્રધનું લઇએ. દ્રધ પ્રવાહી ચીજ છે, તેથી કરીને નક્કર પદાર્થની માફક તેને ચાવવાની જરૂર તા નથી,પણ અધી શેર દ્ધ એકદમ ગટગટાવી જઇએ તાે તેનાથી જેટલુ પાષણુ મળે તે કરતાં ધીમે ધીમે ચૂસીને થાડીવાર મેાંમાં છભ અને ગાલની વચ્ચે તેને રમાડયા પછી ગળવામાં આવે તા તે વધારે પાષણુ અને પ્રાણશક્તિ આપે, એ વાત તા નિઃસ દેહ છે અને ધ્યાનપૂર્વક વિચાર કરનાર સમજી શકે એવી છે. નાનું આળક જ્યારે માતાને ધાવે છે અથવા શીશીવડે દૂધ પીએ છે ત્યારે માં અને જીભવડે ખચખગ્રાવીને દૂધ ચૂસે છે. પછી તેના માની અંદરની રગામાધી જે રસ ઝરે છે તે દૂધની સાથે મળીને એક પ્રકારની રાસાયનિક કિયા ઉત્પન્ન કરે છે જેશી કરીને દ્રધમા પચવાની ચાેગ્યતા આવે છે. આળક ણચ અચાવ્યાવિના કદિ દ્રધ પીતું નથી, એ વાત ખરી છે તાેપણ તેના માંમાં દાંત આવતાસુધી ખરેખરૂં શુંક પેદા થતું નથી.</p>
+<p>વાચટને અમારી સલાહ છે કે, તેઓ ઉપર ખતાવેલી રીતની ગજમાયળ કરી લ્લુએ. જયારે અવકાશ મળે ત્યારે ચાડા વખત આ કાર્ય ખાત કહાડવા માટામા કાઇક ખાવાનુ મૃકીને તેને ધીર ધીર રવાદ લઇ લઇને ગાવતા જવે અને રાવેલ ખારાકને પાતાની મેળે અનાયારે ગળે ઉત્રી જવા દેવે. તેરે राजनाने। यत्नलन हरवे। जयारे ते सवाधने तथा शुरु साथे राभिषित અર્ધને છેન્ મહાય જેવા થઇ જતા પહેલા ગળે સ્તરશેજ નહિ. રેવળતે તેની લગભગ અધી પાચિત દશા થઇ ગઇ હશે અને તેમા ગહેલા તમામ પ્રાવે છટે। પં! તમારા સરીરમા દાખલ થઇ ગૃક્યેા હશે. કે’ઈ વાર સક્રજન અથવા तमने पेट खरीने जम्या जेटदी। सतीष थई जशे अने तमारी शक्तिमां द- ધારા થયા હાય એવું પણ ભાન થવા લાગશે.</p>
+<p>પાતાના ખારાક પાછળ આટલા બધા સમય ગાળવાનુ ચાગીને પાલવે અને કામધ' ાવાળા ગૃહસ્થને તેટલાે સમય ગળવાનુ ન પરવડે તે અમે જા- ણીએ છીએજ વળી લાબા સમયથી ખાટી રીને ખાવાની જે ટેવ પડી હાય છે તે એકદમ સુધરી જાય એવી પણ અમે આશા નથી રાખતા, પણ એટલુ' તા અમે નિશ્ચયપૂર્વક સાનીએ છીએ કે આ રીતે ખાવાની થાડા દિવસ ટેવ પાડચાથી મનુષ્યના જીવનમા પરિર્વતન થવાનાે સભવ છે.વળી આ રીતે જરા જરા યત્ન કરી જોયાથી રાજની ખારાક ચાવવાની રીતમાં ચાખખા સુધારા થઈ જશે. આ ઉપરાત અમે સારી રીતે જાણીએ છીએ કે આવી રીતે ખાવાના અભ્યાસ પાડનારને એવા નવા પ્રકારના આનદ પ્રાપ્ત થશે અને તે ખરેખરા “પ્રેમથી’ જમતાે થશે. યછી તેનાથી એકઠમ કાેળીએા ગળે નહિ ઉતારી દેવાય. આ રીતે ખાવાના થાડા દિવસ મહાવરા રાખ્યાથી સ્વાદનુ એક નવું ક્ષેત્ર ઉઘડી જાય છે અને જમવામા પહેલાના કરતાં વિશેષ સુખ અને સંતાષ પ્રાપ્ત થાય છે.ખારાક તેથી બહુ સારી રીતે હજમ થાય છે અને શરીરના બળ અને જીવનમા ચાેખખાે વધારા થયેલા સાલૂમ પડે છે,કેમકે હવે ખાેરાકમાથી પાેષણ અને પ્રાણશકિતનું વધારે પ્રમાણમાં શાેષણુ થાય છે.</p>
+<p>જેમને અવકાશ હાય તેમનાથી તાે આ પહતિનું પૂરેપૂરં અનુસરણ કર- વાનુ ખની શકે તેવું છે. અમારી ખાત્રી છે કે તેઓ ચારાજ ખારાકથી વધારે અળ અને પાષણ મેળવી શકશે; કેમકે આ રીતે ખાવાથી એસનું ખાધેલું ભરભાદ નહિ જાય ખારાક પંચ્યા છે કે પચ્યા વગરજ મળદ્વારમારફતે નીકળી ગયા છે તેની પરીક્ષા મળના ર ગ, વાસ રુને ઘટતા ઉપરથી કરી શકાય છે જેમને અદહજમી અને નઅળાઇ લાગતી હાય તેમણે આ રીતિનું પાલન કરીને જરૂર કાયદા મેળવવા</p>
+<p>લાેકા એમ સમજતા હાેય છે કે ચાેગીઓ બહુજ અલ્પ આહાર કરે છે; પણ તેએાના આહાર સામાન્ય માણસાના આહારની અપેક્ષાએ અલ્પ હાેવા છતા તેઓ પાષણુના પ્રભાવ અને અગત્ય પારીપેઠે લક્ષમા રાખે છે અને તેથી તેઓ પાતાના શરીરને પાષ્ટિક અને શરીરની રચનામા કામ આવે એવાં તત્ત્વા હમેશા આપતાજ રહે છે આનું રહસ્ય એ છે કે તેઓ જે કાઇ ખાય તેએ ખે ચી લે છે. તેઓ પાતાના શરીરમાં નિરુપયાગી કચરાના ભાર નથી વધારતા; કારણુ કે તેવા કચરા ભરવાથી શરીરના ચ'ત્રેની ગતિમાં નડતર ચાય છે તેમજ તેને કહાડી નાખવામાં શકિતના ફેાગટ વ્યય થાય છે. તે થાડા- મા ચાેડા ખાેરાકમાંથી ઘણામાં ઘણું પાેષણુ અને પ્રાણુશકિત પ્રાપ્ત કરીલે છે.</p>
+<p>કદાચ ઉપર અતાવેલી રીતિનું કાેઈનાથી પૂરેપુરૂં પાલન ન થાય તાેપણ અની શકે તેટલી આચારમાં મૂક્યાથી ઘણા લાભ થાય છે. અમે તા અહીં સાધારણ અને માટી માટી બાબતા બતાવી છે-બાકીનું દરેક વ્યક્તિએ જ તેજ કરી લેવું-તમારે જાતેજ અમારા કથનના સત્યની પરીક્ષા કરવી.</p>
+<p>અમે આ પુસ્તકમાં કાેઇ કાેઇ ઠેકાણુ લખ્શું છે કે પ્રાણનું આકર્ષણ કરવામાં અમુક વિશિષ્ટ પ્રકારની માનસિક સ્થિતિની ભારે અસર પડે છે. આ વાત માત્ર હવામાથી પ્રાણુ ખેંચવાની ક્રિયાનેજ લાગુ પડે છે એમ નથી,પરંતુ ખારાકમાથી પણ પ્રાણુ ખે ચવા માટે તેવી માનસિક સ્થિતિ જરૂરની છે. જમતી વખતે હમેશા એવી ભાવના કરતા રહેવું કે આપણે ખારાકના પ્રત્યેક ડાગમાગી પ્રાણનું શાષણ કરીએ છીએ; અને તેની સાથે પાષણની ભાવના પણ ગાલ રાખવી. આમ કરવાથી વધારે લાભ થશે એવા અમને વિશ્વાસ છે.</p>
+<p>अध्याय ११ मो-भोजन જ્યારે સાધારણ માણસાની સાથે રહેવાના પ્રસ'ગ આવે છે, ત્યારે તેવા લાેકાનાં આનપાન જૂદા પ્રકારનાં હાેવાથી ચાેગી પહુ થાેડા વખતને માટે ઝાઝી ખટ-પટમા ન પડતાં જે વખતે જે મળી આવ્યું તેનાથી ચલાવી લે છે અને પાે- તાની ખાસિયતાે તથા જરૂરીઆતાેને સંતાષવાનાે બાજો બીજાના ઉપર ના- ખવા ઇચ્છતાે નથી. તેને ખાત્રી છે કે સારીપેઠે ચાવીને આધાથી ગમે તે ખારાક પણ પચી જશે. જો ગયા અધ્યાયમા ખતાવેલી રીતે આવામાં આવે તાે હાલ વપરાતી કેટલીક નહિ પચે એવી ખાદ્ય વસ્તુઓ પણુ કાેઇક વાર ખાઇ લેવાથી નુકસાન થતું નથી.</p>
+<p>અમે આ અધ્યાય સુસાકર ચાેગીની દષ્ટિથી લખીએ છીએ. અમારા પાઠકાે ઉપર ખાવાપીવાની બાબતમાં અમે ઝાઝું દબાણ કરવા ચાહતા નથી. માણુસ પાતાની સમજશકિત પ્રમાણુ વતે૬ તાે વધારે સારૂં.તેના ઉપર અહાર- નું દભાણુ જેમ એાછું હાય તેમ વધારે સારૂં કાઇ માણુસ નાનપણુથી અ- ત્યારસુધી અમુક પદાર્થ ખાતા આવ્યા હાય તેને તે પદાર્થ છાડી દેવામાં ચ્યડચણ તાે પડેજ; તેવી રીતે જે લાેકાને રાંધેલું ખાવાની ટેવ પડી છે તેમને કૂળ ઉપર નિર્વાહ કરવાનું પણ અઘરૂં પડે. અમે તા પાઠકને એટલુંજ કહીએ છીએ કે આ બાબત ઉપર તેઓ વિચાર કરતા થાય અને પછી પાતાનું અં- તઃકરણ કહે તે સુજબ વર્તન કરે, છતાં એટલું તેા કહેવું જ પડે છે કે ચાલુ ખારાકમાં અને તેને ખાવાની પહેતિમા ફેરફાર થાય તા વધારે સારૂં. જો તમે તમારા અ'તઃકરણની પ્રવૃત્તિ ઉપર વિશ્વાસ રાખશા અને તદનુસાર વર્તન ક- રશા તાે જે વસ્તુઓ તમારા શરીરને તે વખતે જરૂરની હશે તેના ઉપરજ તમારી પસ દર્ગા જશે. આઘાઆઘના કઠિન અને શુષ્ક નિયમાના પાલન કરતા ચાંત.કરણની વૃત્તિ ઉપર ભરાસા રાખીને ચાલવું વધારે હિતકર છે. ઇચ્છાતુસાર લાજન કરવુ તાેપણુ ધીમેથી સારી રીતે ચાવીનેજ ખાવુ.</p>
+<p>અમે આ અધ્યાયમાં કેટલીક એવી વાતાના ઉલ્લેખ કરવા માગીએ છીએ કે જે ખુદ્ધિમાન વાંચનારને બહુ જરૂરની નથી પણ સામાન્ય વાચકાેના લાભાચે તે લખવી પડે છે માસાહારની ખાંખતમાં અમારા દઢ વિશ્વાસ છે કે એ માણુસનાે સ્વાભાવિક ખાેરાક નથી, એવી માન્યતાનાે પ્રચાર ધીમે ધીમે વધતાે જશે, પણ માસાહાર કરવાે કે ન કરવાે એનાે નિર્ણય બીજાના કહેવા ઉપર અંધશ્રદ્ધા રાખીને થાય તેના કરતાં અ‘તઃકગ્ણુની સ્વાભાવિક તુલના-</p>
+<p>વાચકમાંથી જેમને અમુક ખાદ્ય પદાર્થના લાભગેરલાભની તુલના કર- વાની ઇચ્છા હાેય તેમણે એ વિષયમાં પ્રગટ થતા× નવીન પુસ્તકોના અભ્યાસ કરવા, પણ તેમને અમારી એટલી સૂચના છે કે અમુક લેખકના મત એકદમ ચ્યાં ધશ્રદ્ધાથી રવીકારતા પહેલાં તે વિષે બીજા લેખકાના અભિપ્રાય પણ જોઇ લેવા અને પછી અધાંની સારાસારતાની તુલના કરવી આપણે જે જે વસ્તુએા ના આહાર કરીએ છીએ તેના લાભગેરલાભનુ ગ્રાન ઉપર જણાવ્યાં તે પુસ્ત- કાેના વાચનથી થશે એટલુંજ નહિ પણુ ધીમે ધીમે લાેજનના પદાર્થા તેરફ- ની રુચિમા પરિવર્તન થવા લાગશે; પણ એ પરિવર્તન ડાઇ લેખકના મત- થી દાેરવાઇને નહિ, પર'તુ વિચાર અને તુલનાને પરિણામે થાય તા સાર. હાલ તેા એટલું જ કહેવું જરૂરનું છે કે પાતે જે જે ચીર્જો ખાતા હાય તેના શુણુદેાષ ઉપર વાચકાે વાર વાર વિચાર કરતા રહે કે આપણે જરૂરઉપરાંત ઘી વગેરે મેદવર્ધક પદાર્થી તાે નથી ખાતા ? આપણા ખારાકમા ક્ષળનું પ્ર- માણુ પૂરતું છે કે નહિ ? મેંદા કરતા આખા ઘઉંના લાેટની રાટલી ખાઇએ તાે કેમ ? અતિશય હસ્તકાેશલ્યથી તૈયાર કરેલી, સ્વાદમાં અગર રૂપરંગમાં આકર્ષક પણુ ખારાકતરીકે લગભગ નકામી જેવી ચીજો તરફ તા આપણ વલણ નથીને? આવા આવા પ્રશ્નો વાચકાે પાતાની જાતને વાર વાર પૂછતા રહે- શે તા તેના લાભ તેઓ પ્રત્યક્ષરીતે જોઇ શકશે.જો ખારાકની આખતમાં અમારા અભિપ્રાય કાેઇ પૂછવા આવે તેા અમે તાે એટલું કહીશું કે ભલે તમે અનેક પ્રકારની વસ્તુઓ ખાએા, પણુ રાધનારના અતિશય હસ્તકાૈશલ્યથી ગનેલી ચીને-તરેહ તરેહના હલવા, સુતરફેણી અને એવાં ગરિષ્ટ મિષ્ટાન્નાથી દૂર - હેજો; ઝાઝું ઘી ન ખાતા; તળવાની કઢાઇનાે અને તેટલાે ચાડાે ઉપચાેગ કરજો; માસ ખાતા હા તા ચાડુ ખાજો, ખાસકરીને ડુક્કર અને ગાયબળદ- ના માસના કૃદિ પણુ ઉપયોગ ન કરતા. ધીરે ધીરે સાદામા સાદા ખારાક તરક વૃત્તિને દારવતા લાઓ; કુલાવેલી રાટી અગર પાઉ રાટી જેમ ગતે તેમ ચાડીજ વાપરજો, જમતી વખતે બહુ ધીરથી આવી આવીને જમજો. જો તમે ચાગ્યરીતે જમશા તા તમારા આંગક કદિ હાનિ નહિ કરે, પર ી तेथी तमाने सालक थशे</p>
+<p>× આ મળવમા ટૅલૉગ, બિલ્ઝ, બર્નાર મૅકકેડન, ડૉ૦ પીબલ્મ ઇ૦ તા પુસ્તંકા અગ્રેજી જાણનારને ખહુ ઉપયોગી થઇ પડશે લેને, કેમકે સવારમા શરીરને સરામતની બહુ જરૂરીઆત નથી હાેતી. રાત્રિના આરામથી જે મરામત થવી જેમંગે તે થઇ ગઇ હશે. બની શકે તે નાસ્તાે લેતા પહેલાં ચાડી કસરત કરી લેજો.</p>
+<p>તમે સારી રીતે ચાવીને ખાવાની કુદરતી રીતનું પાલન કરતા થશા અને ચાેગ્ય આહારની મઝા મેળવતા થશા તેા અસ્વાસાવિક ભાજનાતરતાની ટેવ જો તમારામા હશે તાે તે પણ આપાઆપ છૂટી જશે અને સ્વાભાવિક ક્ષુધા ભाગૃત થશે સ્વાભાવિક ભૂખ પેદા થઇ એટલે મનની વૃત્તિ કેવળ પાષક પદાર્થી ઉપરજ જશે અને તમારા શરીરના પાષણમાટે જે વસ્તુની જે વખતે જરૂર હશે, ते वभते तेक वस्तु तरझ तमाइं खित्त कशे. सुंहर पहवान्ने।, के डेवण ભાજનાતુરતાજ પેદા કરે છે, તેમનાવડે મનુષ્યની સ્વાભાવિક રસવૃત્તિ જો અગડી ગઇ નહિ હેાય તાે ખારાકની પસ દગીનાે માર્ગ દર્શાવવામાં કદિ ભૂલ નથી કરતી</p>
+<p>જો તમારી પ્રકૃતિ સહેજ અગડી આવી હાેય તાે એકાદ ટંકનું લાેજન માકુક રાખવાથી ગલરાશા નહિ જઠરને અવકાશ આપશા તાે સાધારણ અગાડાને તેા એ પાતેજ દૂર કરી દેશે. આહારવિના કેટલાએ દિવસસુધી મનુષ્ય જીવી શકે છે, તાેપણુ લાંબી મુદતના ઉપવાસ કરવાની અમે સલાહ નથી આપતા.અમારા અભિપ્રાય એવા છે કે તભિયત સારી ન હાેય તાે જઠ- રને થાડા આરામ આપવા એમાં ડહાપણ રહેલ છે એમ કર્યાથી શરીરની દુરસ્તી કરનારી શક્તિને કાર્ય કરવાના અવકાશ મળે છે અને જે નકામા પદાર્થી શરીરને પીડાકારી હાય તેને તે બહાર ધકેલી મૂંકે છે. પશુપક્ષીઓ જ્યારે માદા પડે છે, ત્યારે સાર્જા થતા સુધી આહાર લેતાં નથી એ તે તમે જોશું હશે આપણું તેમની પાસેથી એ બાબતમા શિખામણુ લેવી જોઇએ.</p>
+<p>અમે વાચકને ખાવાની આખતમાં વહેમી અને ડરકુ અનાવળ માગતા નથી. અમે એમ નથી કહેતા કે સાંચ્યે તાળીને અગર ગણીનેજ ખાવું. અમે આ રીતને અસ્વાભાવિક કહીએ છીએ આવી રીતે જમ્યાથી અપચાના ભય પેદા થાય છે અને મનની અંદર ખાટા ભયની ભાવનાઓ ભરાઇ જાય છે. ખારાકની પસંદગીની આઅતમાં સાવધાની રાખીને તથા શરીરની સ્થિતિના વિચાર કરીને જેની ઈચ્છા થાય તે નિશ્વિંતપણે આવું, એ વધારે સારી રીત છે જમતી વખતે પાષણ અને શક્તિની ભાવના કરતા જવું ઉપર કહી ગયા તે રીતે ચાવીને ખાવું અને કુદરત પાતાનું કામ સારી રીતે કરતીજ રહેશે,એવાે વિશ્વાસ રાખવાં.આહારની ખાખતમાં આટલી સાવચેતી પૂરતી છે.</p>
+<p>અને ત્યાંસુધી કુદરતના રાહપરજ ચાલ્યા જજો. કુદરતથી દૂર ન જશા. શું ખાવું અને શું ન ખાવું તથા કેટલું ખાવું, એ આખતમાં કુદરતના ઉદ્દેશ ઉપર આધાર રાખેજો × ળળવાન માણુસ કદિ ખારાકથી ડરતા નથી.જે માણુ- સને તં દુરસ્ત થવું હાેય તેણું પણ પાતાના ખારાકથી ડરવુ નહિ. હંમેશાં આ- નંદી રહા, ઉડા વાસ લા, ચાગ્ય રીતે ભાજન કરા અને ખીજા વ્યવહાર ચાગ્ય રીતે કર્યા જાઐા તાે ખારાકની રાસાયનિક પરીક્ષા કરવાની તમને જરૂર- જ નહિ પડે. તમારા અંતઃકરણની પ્રવૃત્તિ ઉપર વિશ્વાસ મૂકતાં સંકાેચાશા -નહિ,કારણુ કે સ્વાભાવિક મનુષ્યની પ્રવૃત્તિ તાે હમેશાં શુભ માર્ગ જ બતાવે છે.</p>
+<p>अध्याय १२ मो-शरीरयंत्रमां जळनी जरूरीआत</p>
+<p>જળ એ જીવમાત્રને માટે કુદરતની એક મહાન બક્ષિસ છે, તેના વિચાર- પુર્વક ઉપયોગ કરવા એ હઠયાંગના એક સુખ્ય નિયમ છે. મનુષ્યની સ્વાભા- વિક ત દુરસ્તી જાળવી રાખવા માટે જળ અગત્યનું સાધન મનાય છે. આ વાત એટલી સહજગમ્ય છે કે એના તરક ધ્યાન ખે ચવાની કશી જરૂર પણ ન હતી, પરંતુ માણુસાે કૃત્રિમ વસ્તુએા, ટેવાે અને રિવાઝેના એવા દાસ અની ગયા છે કે કુદરતના નિયમા તેમને વિસાર પડી ગયા છે. તેઓ કુગથી પાછા કુદરતના માર્ગપર ચાલ્યા આવે તાજ તેમને માટે કાઇક સુખ અને સ્વાસ્થ્યની આશા રાખી શકાય,નાનાં બાળક તાે કુદરતીરીતેજ જળનાં ફાયદા જાણતાં હાેય છે અને પાણી પીવા માટે ઘણી આંતુરતા અતાવે છે, પણ તેઓ માટાં થતાં જાય છે તેમ તેમ કુદરતી ટેવાથી વિમુખ થતા જાય છે અને પાતા- ની આસપાસનાં માટાં માણુસાની ખાટી ટેવા શીખતાં જાય છે. આ બાબત ખાસ કરીને માટાં શહેરના રહેવાસીઓને વધારે લાગુ પડે છે; કેમકે ત્યાંનાં નળના પાણી કાંઇક ગરમ અને સ્વાદવગરનાં હાેય છે. આથી કરીને તેઓ</p>
+<p>× આ ઉપરથી કાેઇએ એમ ન સમજવું કે ગમે તેટહું અને ગમે તે ખાઈ શકાય પણ અતિ સાવચેતીનુ ધેલુ લાગ્યું હેાય એવું વર્તન ન કરવું</p>
+<p>ओल आ કથનના હેતુ છે ધીમે ધીમે પાણીના એાછેા ઉપયાગ કરવા ટેવાઇ જાય છે એવા લાેકા પાણીપીવાની (અથવા ખરૂં કહીએ તાે ન પીવાની ) તથા જળને માટેની કુદરતની માગણી મુલતવી રાખવાની નવી ટેવેા શીખે છે, તેથી લાંબો મુદત પછી કુદરતની માગણીના અવાજ તેમને સભળાતા સંરખાે નથી. અમે ઘણીવાર લાકોને બાલતા સાલળીએ છીએ કે: ‘‘ અમે શામાટે પાણી પીઇએ, અમને તરસ નથી લાગતી," પર'તુ જો તેઓ કુદરતના રાહપર ચાલતા આવ્યા હાત તાે તેમને તરસ લાંગતજ, પાણી માટેના કુદરતના પાકાર તેઓને સંભળાતા નથી તેતુ એકજ કારણું છે કે તેમણે આજસુધી કુદરતના અવાજ તરફ લક્ષજ નથી આપ્યું, તેથી કુદરત પણ નિરાશ થઇને પાતાની માગણી ઘણા- જ ધોમા અવાજે કરતી રહે છે. વળી તેમનું ધ્યાન બીજી કેટલીક બાબતામાં રાકાએલુ હાેવાથી કુદરતના અવાજ તેમના કાનપર નથી જતાે મનુષ્ય પા- તાના જીવનની. મુખ્ય પ્રવૃત્તિ લગભગ વિસરી ગયા છે,એ ભારે આશ્ચર્યની વાત છે. ઘણા લાેકાે પાણીને ઠેકાણે બીજા કાેઇ પ્રવાહી પદાર્થી ઉપયાગમાં લે છે અને પીતી વખતે કહે છે પણું ખરા કે: ‘‘કાણ જાણે આ વસ્તુથી અમને લાભ થતા હશે 'કે નહિ ! ' આ વાત એટલી હદસુંધી ગઇ છે કે કેટલાક કહે વાતા આરેાગ્યના જાહેર ઉપદેશ કરનારાઓ એવા અફ્લુત ઉપદેશ કરતા સાલબ્યા છે કે.“તરસ એક પ્રકારના બ્યાધિ છે.”× તેઓ લાકોને સલાહં આપે છે કે તમારે પ્રવાહી પદાર્થી પીવાજ નહિ, કેમકે પાણીના ઉપયાગ કરવા એ કુદરતની વિરુદ્ધ છે. એવા મહાનુભાવ ઉપદેશકા સાથે વિવાદમા ઉત્તરવાની ુઅમારી ઇચ્છા નથી, પણ જે કાેઇ પશુપક્ષીની દિનચર્ચા તરફ લક્ષ આપશે તેને આ લાકોની મૂર્ખતા સહેજેજ સમન્નઇ જશે સનુષ્ય એક વાર કુદરતના રાહપર આવીને જેશે તા નાના કુમળા છાડવાથી માડીને તમામ પ્રાણીઓ વગરચ્યવાદે પાણીના ઉપયોગ કરતા જણાશે</p>
+<p>ચાેગીએા પાણીના વિધિપૂર્વક ઉપયાેગને ઘણાજ અગત્યના માને છે, તે<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">1</a></sup> જળ, પૃથ્વી અને વાસુમાંથી ખારાક સૂપ્તવા પડે છે અને એ ત્રણુ પદાર્થી મળે તાજ તે સ્વસ્થ રહે છે, તેમ મંતુષ્યને પણ જોઇતા પ્રમાણમાં પ્રવાહી પદાર્થી લેવાની જરૂર પડે છે, કે જેથી કરીને તેના શરીરનું આરાગ્ય જળવાઇ રહે અને કદાચ તેમાં સહેજ બગાડા થયા હાય તા સુધરી જાય. છાડવાના મૂળમા પાણી सिंचवुं अनिष्ठ अवे। विचार डेाઇने आवे भरे। ? पाताना घाडाने पाणीय પાય નહિ, એવાે કાેઇ અક્કલબાજ માણુસ હાેય ખરાે ? પરંતુ ખુબી એ છેકે આપણે આપણા જાનવરને તેમજ છેાડવાને પાણી આપીએ છીએ.તેમને પાણી- ની જરૂર છે, એવુ આપણી સાધારણ અછલથી સમજાય છે; પરંતુ આપણી જાતનેજ જીવનદાયક પ્રવાહી વસ્તુથી વ'ન્યિત રાખીએ છીએ પરિણામ એજ આવે છે કે પાણીવિના જે દશા વનસ્પતિની અગર જાનવરની થાય તેજ આપ- છુા શરીરની પણ થાય. પાણીની અગત્યના પ્રશ્ન ઉપર વિચાર કરતી વખતે वनस्पति अगर जनवरनुं देष्टांत स्मरण्मां राभजे</p>
+<p>શરીરની અંદર પાણી શા શા કામમાં આવે છે, એના જો એક વાર પૂરા ખ્યાલ આવી જાય તા પછી આપણુ પાછુીની બાબતમાં સ્વાભાવિક જીવન ગાળી એ છીએ કે અસ્વાભાવિક તેની તુલના કરી શકાય પ્રથમ તાે આજ એક સુદ્દાની વાત છે કે આપણા શરીરમાં તેના કુલ વજનના ૭૦ ટકા જેટલુ તા પાણીજ છે.એ પાણીના અમુક અંશ આપણા શરીરના સંગઠનમાં કામ આવે છે અને જેમ જેમ તે નકામાં થતા જાય છે, તેમ તેમ રાતદિવસ શરીરમાંથી બહાર આવ્યાજ કરે છે.હવે જો આપણે શરીરને સ્વાભાવિક તંદુરસ્ત દશામાં રાખવું હાય તાે જેટલું પાણી વપરાઇ જાય તેની ખાટ પૂરી કરવાને નવું પાણી ઉમે- રતા રહેવું નેઇએ.</p>
+<p>આપણું શરીરયંત્ર તેની ચામડીમાંનાં અગણિત છિદ્રોદ્વારા દેહખાષ્પ અને પરસેવાના રૂપમાં નિર'તર પાણી બહાર કહાડયાજ કરે છે.પરસેવા એ શરીર- ના પ્રવાહી મેલ છે તે ચામડીનાં છિંદ્રોદ્રારા એટલી ત્વરાથી બહાર આવે છે કે તેનાં ટીપા ખંધાઇ જાય છે. તે ઉપરાત આપણી નજરે ન પડે એવી રીતે દેહખાષ્પના રૂપમાં પણુ શરીરમાંથી રાતદિવસ વહ્યાજ કરે છે. પ્રયોગવડે સિદ્ધ થઇ ચૂકર્યુ છે કે એ બાષ્પના ચામડીમાથી બહાર આવવાના માર્ગ જો પૂરી દેવામા આવે તાે પાણીનું મરણુ નિપજે છે. રામનગરમા પ્રાચીન કાળ- માં અસુક તહેવારને દહારે એક છેાકરાને આખે શરીરે સાનાના વરખ ચાપડી- ને અમુક દેવતાની મૃત્િને ઠેકાણું તેને બેસાડયા; પણ જયારે કેટલીક વાર પછી તેના શરીર ઉપરથી વરખ ઉખેડી લીધા ત્યારે તે મરી ગએલાે માલૂમ પડયા; કારણ કે વાર્નિસ અને વરખને લીધે તેની ચામડીનાં છિદ્રો પૂરાઇ ગયા હતા, તેથી કરીને તેના શરીરમાથી દેહખાબ્પ નીકળવા પામી નહિ અને જેમ ચીમની ઉપર ઢાકણુ સૂક્વાથી ધૂમાડાે બહાર નનોકળતા અંદર ઘેરાઇ તરતજ દીવાને હાેલવી નાખે છે, તેમ આ છાકરાના શરીરમાં કુદરતના કાર્યમાં હરકત व्यावी, तेना शरीरसानु जेरी तत्त्व अढार न नीडणता आंहर ने आहर घेराखुं અને તેથી તેના પ્રાણુ નીકળી ગયા.</p>
+<p>પરસેવેા તથા દેહબાષ્પનુ રાસાયનિક પૃથક્કરણુ કરી જોતા જણાય છે કે તે શરીરયંત્રના નકામા પદાર્થોથી ભરપૂર છે-મળ અને રદ થઇ ગઐલાં દેહાણુઓ તેની અંદર પુષ્કળ પ્રમાણુમાં હાેય છે.હવે જે શરીરમાં પૂરતું નવું પાણી સિંચ- વામા ન આવે તેા આ નકામી ચીજો શરીરમા ને શરીરમાંજ ભરાઇ રહે.તેમાથી વિષ પેદા થાય; જેને પરિણામે વ્યાધિ અને મૃત્યુને તેડું માકલવું પડે.શરીર- ની અદર મરામતનુ કામ રાતદિવસ ચાલ્યાજ કરે છે.નકામા રદ થઈ ગએલા દેહાણુએા, જીવનકાેશા અને રેસાએાને બહાર કે કી દેવામા આવે છે અને તેને ઠેકાણું ખારાકમાથી બનેલી નવી સામગ્રીએા રુધિરમાં દાખલ થઇને તે દ્વારા આખા શરીરમા જ્યા જરૂર હાેય ત્યા પહાંચાડવામાં આવે છે. શરીરમા ભેગા ચતા નકામા પદાર્થને બહાર કહાડી નાખવા કુદરત હંમેશાંજ સાવધાન રહે છે. શરીરય ત્રની અદર તે જરા પણુ કચરા એકઠા થવા દેવી નથી.જો નકામા પદા- ચીં બહાર કહાડવામા ન આવે અને તે શરીરમાં એકઠા થયા કરે તા તેમાંથી વિષ ઉત્પન્ન થાય અને તેમાંથી રાગ પેદા થાય તેમાં તરેહ તરેહનાં જંતુએા પાકે અને પછી એ જ તુઓના ખચ્ચાં, ઇંડાં વગેરે વસ્તીવાડી શરીરમાં સુખપૂર્વક વધતીજ જાય અને પેલા કચરામાંથી તેમને પૂરતું પાષણુ મળ્યા કરે, એટલે તેમની કુલવૃદ્ધિ ઘણી ત્વરાથી થતી ચાલે. જ તુઓ ત દુરસ્ત શરીરને કશી ઇજા કરી શકતા નથી. ઉલદુ તંદુરસ્ત મનુષ્યના રુધિરમાં રહેલા સફેદ આણુ- ઐા તેમનાે નાશ કરી નાખે છે, પણ પૂરતુ પાણી નહિ પીનાર મનુષ્યના દેહ- મા જામેલા કચરાના ઢગલા તેઓ જીએ છે, ત્યારે અહી આપણે માટે ઘણેા સારાે લક્ષ તૈયાર કરી મૂક્યો છે, એમ ધારીને ત્યા પડાવ નાખે છે અને પછી પાતાનુ કાર્ય શરૂ કરે છે આગળ ઉપર સ્નાનવિષે વિવેચન કરતાં જે કાંઇ કહેવાનું અવશિષ્ટ રહ્યુ હશે તે કહેવામા આવશે</p>
+<p>હઠચાેગીના રાજનાવ્યવહારમા પાણી ઘણુ મહત્ત્વનું કાર્ય કરે છે ચાેગી તેના ગહારથી તેમજ શરીરની અંદરના ભાગમા બેઉ રીતે ઉપયોગ કરે છે. તેમ કરીને તે પાતાનું આવાગ્ય જાળવી રાખે છે તેરાજ જ્યાં કાેઇ જાતની વિકૃતિ શકે હાેય અથવા શરીરની સ્વાભાવિક ક્રિયા નિર્ખળ થઇ હાેય ત્યા પદ્ જળનાે ઉપયોગ કરી આરાગ્ય પ્રાપ્ત કરે છે અને જળના ગુણનાે મહિમા કેવા છે તે પૂરવાર કરી દે છે. આ પુસ્તકમા આગળ ઉપર જળના ગુણતિયે विवेशन हरवाने। प्रसंग प्राप्त थशे आ आजतनी अपयेतिता अभे वाशहना મન ઉપર આગહપૂર્વક ઠસાવવા ઇચ્છીએ છીએ, અને સાને અમારી ભલામણ દે કે આ વાતને સાધારણ જેવી ગણી કહાડી કારે ન મૂટે દરેક દશમાંથી સાત व च इने ते। पाछीना विषयमां अभे के सूचना डरी के छी छै तेनी आस कहर છે. રોમ અમારૂં માનવુ છે,માટે પ્રિય વાચક! આ કથન,જાણે તમને ઉદ્દેશીનેજ વગ્યશ છે એમ તેણી ખૂબ ધ્યાનપૂર્વક સમજી અંતરમાં ઉતારજો.</p>
+<p>ેડળાપ્ય અને પર્શાનાવડે શરીરમાના કચરા બહાર નીકળી જાય છે,એટ ૮ - નરિ પગુ તેના પી બીજા પણુ કેટલાક હેતુ સિદ્ધ ચાય છે રારીરની વધારા ની 🕐 તા પયુ રાથે સાથે અહારની કળી જાય છે અને શરીગની ઉષ્ણતા જે પંતા ે • ાં આવી ચંદ્રે છે પરસેવા તથા દેહળાખ્યત્વારા શગેત્માનો કચરો ળહાય 🕂 🕐 🗇 રસ જોતા આપણી ચામડી એ ગુઠીને તેની મળશોષક દિયા ર - - - - - ગાંતનુ ગાકી રહેલુ કામ ઉપાડી લે છે આ ગધા કામ ્રુ ્રે ગગર નજ પની શકે</p>
+<p>બીજાં પણુ કેટલાંક કામાને લઇને શરીરમાં પાણીની જરૂર પડે છે. શરી- રમા નિર તર ઉષ્ણુતા પેદા થયા કરે છે, જેનુ કારણુ ફેફસાંની ક્રિયાના વર્ણુન- માં કહેવાઇ ગયું છે, તેની અધિકતા એાછી કરવાને તથા તેને મુકરર હદમાંજ રહેવા દેવા માટે પાણીની જરૂર છે. ફેક્સાદ્વારા ખે ચાએલા વાચુમાંના પ્રાણ્- તત્ત્વના શરીરમાંના કાર્ળનની જોડે ચાેગ થાય છે અને તે ચાેગના પરિણામે ઉષ્ણુતા પેદા થાય છે. જ્યારે પાણી શરીરય ત્રમાંથી પસાર થાય છે, તેનાવડે આ ઉષ્ણતાની સમતા સચવાઇ રહે છે અને તે જોઈએ તે કરતા વધી જતી નથી.</p>
+<p>શરીરમાં નેઇતા પદાર્થો લઇ જવા લાવવાના કામમા લાેહીની સાથે અધે કુરી વળવા માટે પાણી જરૂરનું છે. આપણુ પૂર્વના અધ્યાયમાં જોઇ ગયા કે રુધિર ધમનીઓ તથા શિરાઓમા થઇને વહન કરે છે, ત્યારે તેને બે જાતનાં કર્તવ્ય કરવાના હાેય છે.એક તાે શરીરમાં જયા જયા પાષણની અને નૃતન રુધિ- રાણુઓાની જરૂર હાય,શરીરની મરામતના કામ માટે જ્યાં જ્યાં જીવનકાશઅને રેસાંઐાનાે ખપ હાય ત્યા બધે તે ચીજો પહાચાડી આવવી,શરીરમાં પાણીની ન્યૂનતા થાય તેા લાહીમાં પણુ તેમજ થવાનું.વારૂ,જયારે ઉપર કહેલું કામ પૂર્ણુ કરીને લાહી હુદય તરફ પાછું આવે છે,ત્યારે તે ખાલી હાથે નથી આવતું,પરંતુ શરીરમાના કચરા, જીવનકાશના સુડદા વગેરે પદાર્થીને ઘસડતું આવે છે. આ પદાર્થી શરીરમાં પડયા રહે તા તેઓ સંડે અને તેમાથી વિષ ઉત્પન્ન થાય એ કચરાે શરીરના જે જે દ્વારમાથી નીકળી જવાનાે હાય તે તે દ્વારને રુધિર હવાલે કરી દે છે. કેટલાક કચરા ગુર્દામાં જાય છે, જ્યાથી , તે પિશાખવાટે નીકળી જાય છે, કેટલાક મળદ્રાર તરફ. કેટલાક ચાલ્ડીના છિદ્રો તરફ અને ફેક્સા તરક ચાલ્યા આવે છે, જ્યાથી તે મળ, પરસેવા, અને ઉચ્છાસ- દ્વારા નીકળી જાય છે. જે શરીરમાં પૂરતું પાણી ન હાય તા આ કાર્ય કુદરત- ના હેતુ પ્રમાણે સિદ્ધ થઇ શકે નહિ. વળી પુરતા પાણી વગર શરીરય ત્રની રાખ એટલે ખારાકમાથી અવશિષ્ટ રહેલાે મળે સખત થઇ જાય છે,તેથી કરીને મળાશયમાથી તે સહેલાઇથી બહાર આવી શકતાે નથી. એનું પરિણામ બંધ- કાેશ અને તજ્જનિત રાગાે પેદા થવામા આવે છે.જેને જેને જૂના બંધકાેશના બ્યાધિ હેાય છે, તેમાંના સે કડે નેવું ટકાને શરીરમા પાણીની તગીને લીધેજ એ રાગ પેદા થયેા હાય છે અને જો તેઓ પાછુ યાગ્ય પ્રમાણમા પાણી પીવા- નું શરૂ કરે તેા તેએા રાગમુક્ત થાય. આ બધું યાગીના જાણવામાં છે. આ આખતવિષે અલાયદું પ્રકરણુજ આ પુસ્તકમાં જોવામાં આવશે; પણ અમારા</p>
+<p>ચેાગ૦ પ મત પ્રમાણે આ વિષય ઘણાજ અગત્યના હાેવાથી અમે વાચકાેનુ ધ્યાન તે તરક વારંવાર ખેચવા માગીએ છીએ.</p>
+<p>રુધિરને ચાેગ્ય ઉત્તેજના આપવા માટે, તેને શરીરમા ઝપાટાબ ધ વહેવાને ચાેગ્ય અનાવવા માટે, તે ઝીણામા ઝીણી નસાેમાં પ્રવેશ કરી શકે એટલું પા તળું અનાવવા માટે, શરીરમાંના નકામા પદાર્થીને સહેલાર્પથી કહાડી નાખવા માટે, તેમજ શરીરમાં અન્નરસ પ્રવાહી રૂપમાંજ શાષાઇ શકે તે માટે- આટલા આટલા કામ માટે પૂરતા પાણીની જરૂર છે.</p>
+<p>પૂરતું પાણી પીધા વગર રેધિર શરીરમાં કરી શકતું નથી, તેથી કરીને શરીર- ના કેટલાક ભાગમા રુધિરની ન્યૂનતા ઉઘાડી દેખાઇ આવે છે.એવાં માણુસાના શરીર લાેહીવગરનાં સૂકાં તથા પ્રીક્કા વર્ણુનાં અને પાંડુરાગ થયા હાય તેવા દેખાય છે. તેમની ચામડી પણ તાવ આવી ગયા પછી થઇ જાય છે તેવી સૂકી દાય છે અને તેમના પરસેવા પણ બહુજ અલ્પ હાય છે. તેમની આખી આ કુતિ માંદા માણુસના જેવી હાય છે.તેમને જોતાજ મનમાં એમ થઇ આવે છે કે સૂકાઇને કેાટલું બની ગઐલા ફળ જેવાં તેમના શરીર દેખાય છે. સૂકા ફળની માફક તેમને પણ એકવાર પાણી મળે તાે તેમની આકૃતિ ગાળ અને લરા- વદાર ખને ખરી. એવા લાેકાને લગભગ કાયમનાજ ખંધકાશ લાગુ પડેલા હેાય છે અને હવે પછીના અધ્યાયમાં બતાવવામાં આવશે તે પ્રમાણે બ‘ધકેાશ· ની પાછળ પાછળ બીજા અગણિત રાગા ચાલ્યા આવે છે. એમના મલાશ- યમાં દુર્ગ ધ મારતા મળ ભર્ચી ને ભર્ચીજ હાય છે; અને એ મળના અર્ક રુધિરમા દાખલ થઇ આખા શરીરમાં કરી વળે છે. આ ઝેરને દુર્ગ ધયુક્ત શ્વાસ અથવા ગંધાતા પરસેવા અથવા અસ્વાભાવિક પિશાબ—એ ત્રણ રસ્તે શરીરબહાર કહાડવાનાે કુદરત પ્રયત્ન કરે છે. આવા પ્રકારતુ લખાલુ કંટાળાજનક તાે છેજ, પણ આવી હાલતનું ભયંકર સ્વરૂપ ખતાવ્યા વગર તે વાત વાચઠાના લક્ષમાં નહિ ઉતરે;માટે તેમને કદાચ સૂગ આવે તા આવે પણ સાફ શબ્દામાં હકીકત ઠહી દેવાની અમારી ફરજ છે. આ અધી ઉગધિ રકત પુરં પાણી ન પીવાથીજ પેઢા થાય છે. તમે પાતાના શરીરને બહારથી સાર્સુક રાખવાની ખૂબ કાળજી રાખાે છા, પણ અદરથી નશુ. મેલવી લરેલુ રહેવા દા છા, એ વાત તમારા ધ્યાનપગ લાવવાના અમારા હેતુ છે.</p>
+<p>રાગેસ્ય ત્રની અંદસ્ના તમામ અવયવાને પાણીની જરૂર પટે છે. તેમનામાં દ મલાગટ પાચીનું સિંચન થયા કરવું જોઇએ, નહિ તા વરસાદવિના જે દશા પૃથ્વીની થાય છે,તેજ દશા આપણા શરીરની પણ થાય. તંદુરસ્તીને માટે પ્રત્યેક દેહાણ, રેસા અને અવયવને પાણી મળવું જોઇએ. પાણીમા ઘણાખરા પદાર્થી આગળી જાય છે અને તેથી ખારાકમાંના તત્ત્વાને પાણી આગળી નાખે છે તાેજ તેના બનેલા રસ શરીરમા ખધે પાષણ આપી શકે અને શરીરમાની નિરુપચાેગી ચીંજો બહાર ચાલી આવે ‘‘ લાેહી એ જીવન છે ” એવું આપણે વાર વાર સાલળીએ છીએ, ત્યારે જે પાણીવગર લાહી નકામા જેવું ખની જાય છે તે પાણીવિષે આપણે શું કહેવું ?</p>
+<p>શુદીને તેમના ધર્મ ખેજાવવા માટે પાણીની જરૂર પડે છે. તેને પૂરતું પાણી મળે તાેજ તે મૂત્ર પેદા કરી શકે અને મૂત્રદ્વારા ચૂરિયા, ચૂરેટા વગેરે ઝેરી તત્ત્વા શરીરઅહાર નીકળી જવા પામે. મામાનું શુક, પિત્ત, પાચકરસ, પેન્કિચેટિક રસ તથા શરીરના બીજા રસાેની બનાવટમાટે પાણી આવસ્યક છે. પાણી પીવાનુ બંધ કરાે એટલે આ બધી ઉપયાગી ચીજોની પૈદાશ એક- દમ અંધ થઇ જવાની. થાેડું પાણી પીવાના જોખમના ખ્યાલ હવે તમને આવે છે ?</p>
+<p>અત્ર જણાવેલી અધી હકીકતા ચાેગીઓની કલ્પનાનું જ પરિણામ છે અને તે વાસ્તવમા સત્ય નથી એવા જો તમને સ દેહ રહેતા હાય તા અમારી સલાહ છે કે કેાઇ પણુ માનનીય પાશ્ચાત્ય વિદ્વાનને હાથે લખાયલુ શારીરવિજ્ઞાનનું પ્રમાણુભૂત ગણાતું પુસ્તક તમારે વાચી જોવું. એમ કર્યાથી તમને માલુમ પડશે કે અમે જે હંકીકતા લખી છે તે સઘળી એના એજ સ્વરૂપમાં તેમાં પણ અતાવેલો છે. એક જાણીતા શારીરવિજ્ઞાનશાસ્ત્રીએ કહ્યું છે કે:‘‘શરીરની સ્વા- ભાવિક દશામા શરીરના રેસાએાની અ‘દર એટલું પાણી જેવામા આવે છે કે: ‘પ્રાણીમાત્ર પાણીમાંજ રહે છે’ એમ કહીએ તાેપણુ ચાલે;” માટે પાણીવિના જીવન અને ત'દુરસ્તી, એમાનુ કાંઇ સ'ભવેજ નહિ.</p>
+<p>દર ચાવીસ કલાકમા થઇને માત્ર ગુર્દામાથીજ આશરે ગા શેર પાણી મૂત્રરૂપે વહી જાય છે. તેની અદર શરીરય ત્રમાથી શુર્દીએ એ ગી લીધેલા મેલ તથા ઝેરી પદાર્થીના અર્ક એકત્રિત થએલાે હાય છે એ ઉપરાત ચામડીનાં છિદ્રો- દારા રાેજનું અઢીથી ત્રણુ શેર પસીના અને દેહખાષ્પના રૂપમા પાણી નીકળી લ્તય છે. ફેફસામારફતે પ્રશ્વાસની સાથે આશરે ગાા શેરથી એક શેર પાણી નીકળી જાય છે.મળની સાથે પણ થાેડુંક પાણી ચાલ્યું જતું હશે. એ ઉપરાત આંસ, ખલગમ વગેરેમારકતે પાણી નીકળી જાય તે જૂદું. હવે તમે વિચાર કરાે કે આ બધા પાણીની ખાેટ પૂરી કરવા માટે આપણા શરીરમાં કેટલા પાણીની જરૂર ઉભી થાય ? ઘાંડું પાણી તાે ખારાકની સાથે જઠરમાં જાય છે; પરંતુ તે પણુ અસુક પ્રકારની પ્રવાહી રસવાળી ભાજનસામગ્રી હાય તાજ; પણ જે પાણી શરીરના મળને બહાર ખેંચી કહાડી શરીરને સાક રાખવામાં વપરાઇ જાય છે, તેને મુકાબલે આ પાણી ઘણુજ એાછું કહેવાય. આરોગ્યના વિષયમા જાણીતા વિદ્વાનાના એવા અભિપ્રાય છે કે રાજનું પાચથી છ શેર પાણી ત'દુરસ્તી જાળવી રાખવા® ચાહનાર પુરુષ યા સીએ પીવું જોઇએ, કે જેથી કરીને શરીરમાથી નીકળી જતા પાછીની ખાટ પૂરી થઇ જાય જે આ- ટલું પાછ્રી દરરાજ શરીરને પૂરૂં પાડવામા ન આવે તા શરીર પાતાના કામને માટે પાતાના યંત્રામાનું પાણી ખેંચવા લાગે છે અને તેથી આ અધ્યાયના આર’ભમાં આપણે કહી ગયા તેવા સુકાે,પ્રીકકાે અને માદા જેવા મનુષ્ય બની જાય છે. તેના શરીરની તમામ કિયાએા નિર્ખળ થઇ જાય છે. મનુષ્ય અદરથી તેમજ અહારથી એઉ તરફથી શુષ્ક અનવા લાગે છે. શરીરના ય ત્રામાં સ્વ- ચ્છતા અને સુંવાળાપણું અહુજ કમી થઇ લય છે.</p>
+<p>અસ ! રાજનુ છે શેર પાણી ! જરા વિચાર તાે કરા. કદાચ તમે રાતદિવસ થયંને પૂરૂં ખશેર પણ નહિ પીતા હાે. છતાં તમે શરીરે અસ્વસ્થ અને દુ:ખી રહાે દાે તેનુ કારણ તમને સમજાતું નથી તમે અજાણું, બધકાેશ, લાહીના અભાવ, લાહીવિકાર,નિર્ખળતા વગેરે વ્યાધિઓથી પીડાતા હા તેમા નવાઇ પણ શી ? તમારૂં શરીર અનેક પ્રકારનાં ઝેરના સ'ગ્રહસ્થાન જેવું બની રહ્યું હાેય છે અને પાણીના અભાવને લીધે એ ઝેર ગુર્દા તથા ચામડીનાં છિદ્ર! દારા નીકળી શકતું નથી. આપણા મલાશય જૂના, ઘટ્ટ કાંકરા જેવા મળશી ભરેલાે હાય, તેમાં કશું આશ્વર્ય પામવા જેવું નથી. એ ગદકીથી આપ્લુ આખું શરીર વિષમય બની ગશું છે. કુદરત તા મલદ્વારમારકતે એ ઝેરને અહાર કહાડી નાખવા ઘણે ગે પ્રયત્ન કરે છે પણ તમે તેના માર્ગ સરળ કરી આપવા પૂરતું પાછી આપા ત્યારે ને ! બિચારી એકલી કુદરત શું કરે? તમારા જઠરમાં પાચકરસની અને સુખમા શુંકની પણ તબી હાય તા તેમાં પણ શી નવાઇ ? પાણીવગર કુદરત તેમને કેવી રીતે તૈયાર કરી શકે ! તમાર લે હી અગડી ગએલું છે એનું કારણ પણ કાઇ દૂર શાધવા જવું પડે તેમ નથી. તમે કુદરતને નેઈતું પાણી પૂરં પાડ્યું હાત તા તેણે લાહીને સ્વચ્છ રાખ્યું દાત. તમારા જ્ઞાનત તુઓ પણ નિખંળ અને અબ્યવસ્થિત થઇ ગયા છે, કાર- ણું કે એ સિવાય બીન્તું થાય પણુ શું ໃ તમારા શરીરના તમામ યંત્રા બગડી ગયાં છે,તેમાં નવાઇ જેવું કાઇ નથી.તમારી આટઆટલી બેદરકારી છતાં બિચા- રી કુદરત તમારા લલામાટે પાતાથી અનતાં ફાકા મારે છે. તમે તેને પાણી નઘી આપતા તાે તમારા શરીરમાંથી તે થાડુક પાણી ખેંચીને કામ ગળડાવે છે. તેમ ન કરે તાે શરીરયંત્ર એકદમ બંધ પડી જાય; પરંતુ વધારે પાણી ખે ચી લેવાને તેના છવ ચાલતા નથી તેથી તે વચલા રસ્તા પકડે છે. તમારા ગામના કુવામાં પાણી ખૂટયાં હાેય ત્યારે જેમ તમે ચાડા પાણીથી તમારા વ્યવહાર નિભાવા છેા અથવા છેક ન ચાલે તેટલા કામમા પાણીને વાપરી ખાકીના કેટલાક કામ રહી જાય તાે ભલે એમ તમે મન વાળા છા; તેમ કુદ- રત પશુ બિચારી નાછુટકે શરીરમાંથી જરા જરા પાણી એ ચીને જેમ તેમ કરી શરીરય ત્રને નિભાવી રાખે છે.</p>
+<p>ચાેગી લાેકા પૂરતું પાણી પીતા ડરતા નથી. થાેડું પાણી પીને શુષ્ક થઇ ગએલા માણુસાેની માકુક તેમને લાેઢી પાતળું થઇ જવાની ભીતિ હાેતી નથી. કદાચ જરૂર પડી અને નેઇએ તે કરતાં વધારે પાસી પીવાઇ ગયું તા તેમાં કશું ડરવા જેવુ નથી. કુદરત તેને તરતજ સહેલાઇથી ખહાર કહાડી નાખે છે. અર્ફમિશ્રિત પાણી જે°આધુનિક સભ્યતાની એક અસ્વાભાવિક સામગ્રી છે, તેને ચાેગી કદિ વાપરતાે નથી, પણુ ૮૦ અંશ જેટલા ઉષ્મમાનવાળું પાણીજ પસ દ કરે છે પાતાને જ્યારે પણ તરસ લાગે ત્યારે તે પાણી પી લે છે. તેની તરસ પણ સ્વાભાવિકજ હેાય છે સૂકાં બની ગઐલાં માણુસાેની માફક તેની તરસને જાગૃત કરવી પડતી નથી. તે વારવાર પાણી તેા પીએ છે પણ એક- સામટુ ઘણુ પાણી કદિ પીતાે નથી.તે એકદમ પાતાના પેટને પાણીથી ભરો દેતા નથી, કેમકે એ પણુ કુદરતના નિયમવિરુદ્ધ, અસ્વાભાવિક અને હાનિ- કારક છે તે થાડુ થાડુ દિવસમા ઘણીવાર પીએ છે પાતે કામમા રાકાએલા હાય તે વખતે પાણીનું એક પાત્ર પાસે મૂકી રાખે છે અને તેમાથી ચાડી ચાેડી વારે ઘુટડા બે ઘુંટડા પીધા કરે છે</p>
+<p>જેમણે ઘણા વરસથી પાતાના શરીરની પ્રવૃત્તિએા તરફ દુર્લક્ષ કર્યુ હાય છે અને તેથી જેઓ કુદરતી ટેવાને વિસરી ગયા હાય છે તેમને કુદરત- ના રાહપર કરીથી આવલું હાય તાે તેમણે થાઢા વખત કાળજીપૂર્વક મહા- વરાે રાખવાની જરૂર છે ચાેડા વખત તેમ કર્યાથી શરીરની અદરથો પાણીની માગણી થવા લાગશે અને સ્વાબાવિક તરસ જાગૃત થશે. સારામા સારી રીત એ છે કે એક માટેા પ્યાલા પાણીથી ભરીને સામે રાખી મૂકવા અને તેમા- થી થાેડી થાેડી વારે ઘુંટડે ઘુટડે પીતા જવુ અને શામાટે આ પાણી પીવા- મા આવે છે, તેનું સ્મરણ પણ કરતા રહેવું. પાણી પીતી વખતે મનમાં ભાવ- ના કરવી કે: “ મારા શરીરને પાતાનું કામ બજાવવા માટે પાણીની જરૂર છે તેથી હું તેને પાણી આપી રહ્યો છું.એનાવડે મારૂં શરીર સ્વાભાવિક દશામાં આવી જશે--- મને તેનાવડે તંદુરસ્તી અને અળ પ્રાપ્ત થશે-હું અળવાન, તંદુરસ્ત અને સ્વાભાવિક મનુષ્ય અની જઇશ. ”</p>
+<p>ચાેગી લાેઠા ×સૂતી વખતે દરરાજ એક પ્યાલાે ભરીને પાણી પી લે છે. આ પાણી શરીરમાં દાખલ થઇને રાતમા શરીરની શુદ્ધિનું કામ ઘણી સારી રીતે કરે છે. શરીરમાંના કેટલાક કચરાને પિશાબને માગે૯ બહાર કહાડી નાખે છે. સવારમાં ઉઠીને તરતજ પાછેા બીજો એક પ્યાલાે પી જાય છે. સવારમાં ઉઠીને તરત પાણી પીવાના હેતુ એ છે કે લાેજન લેતા પહેલાં પીધેલું પાણી જઠરને ધાઇને સાક કરી નાખે છે અને રાતમાં એકઠાે થએલાે કચરા વગેરે જે કાંઇ હાેચ તેને બહાર કાઢી નાખવામાં ઘણી મદદ કરે છે. દિવસમાં પ્રત્યેક ભાજનની પહેલાં ચાડીવાર આગમચ એક પ્યાલા†પાણી પીવાનુ અને હલકી કસરત કરવાનું ચાેગી ભૂલતાે નથી. તેની માન્યતા એવી છે કે એમ કર્યાથી પાચનક્રિયા કરનારા અવયવા ખારાકને માટે તૈયાર થઇ જાય છે અને સ્વા- ભાવિક ભૂખ પેદા થાય છે. જમતી વખતે પણુ તે જરા જરા પાણી પીતાં ડરતા નથી. કદાચ આ વાંચીને આરાગ્યના વિદ્વાન આચાર્યો ચમકી ઉઠશે; પરંતુ પીધેલા પાણીથી આધેલાે ખારાક તથા પાચક રસ ધાવાઇ ન જાય તેટલી કાળજી તા તે રાખતાજ હાય છે. ભાજનવખતે એકસામટું ઘણું પાણી પીવાથી શું કની પાચકશકિત નરમ થઇ જાય છે અને ખારાક ચવાઇને શું કની સાથે સં મિશ્રિત થતા પહેલાંજ પાણીના ધક્કાથી ગળે ઉતરી જાય છે. તેથી કરીને तेना ઉપર જે જે કુદરતી કિંગાઓ થવી જોઇએ તે પહેલાજ તે જઠરમા ચાલ્યાે જાય છે. વળી ગયા અધ્યાયમા ચચે લી ખારાક ચાવવાની ચાેગીની ચાકકસ રીતમા પણુ આથી ઘણું નડતર થાય છે. ચાેગીની માન્યતા ઐવી હાેય છે કે જમતીવેળા એક સામટું અને ઘણું પાણી પીવાથી નુકસાન થાય છે.<sup id="fnref:p99-1"><a class="footnote-ref" href="#fn:p99-1">2</a></sup> તેટલાજ માટે જમતીવેળા તે થાડું થાડુંજ પાણી પીએ છે. તેમ કર્યાથી જ- ઠરની અદર ખાેરાક સારી રીતે પલળીને નરમ થાય છે અને એટલા થાડા પાણીથી પાચકરસની શકિત નબળી પડતી નથી.</p>
+<p>દ્રષિત થઇ ગએલા જઠરને સાક કરવામા ગરમ પાણી કેટલું ઉપયાગી છે તે તાે વાચકાેમાના ઘણાક સમજતાજ હશે. આવે પ્રસ ગે ગરમ પાણી પી- વાથી ફાયદાે થાય છે એમ અમે માનીએ છીએ તાેપણુ એટલું કહેવું ઉચિત છે કે આ પુસ્તકમા બતાવ્યા પ્રમાણુ જો કાેઇ પણ વાચક ચાેગીની રહેણી- કરણી સુજઅ પાતાનું જીવન ગાળવાના પ્રયત્ન કરશે તા તેમના જઠરને એવી રીતે સાક્ કરવાની જરૂરજ નહિ પડે. વિચારપૂર્વક લાેજન લેવાની ટેવ પડી જાય તે પહેલા શરૂઆતમા દ્વષિત થએલા જઠેરને સાફ કરવા સાર ગરમ પાણીનાે ઉપયાગ કર્યાથી જરૂર લાલ થશે. ગરમ પાણીનાે પૂરા ફાયદા મેળવવાની સારામા સારી રીત એ છે કે સવારમા નાસ્તાે લેતાં પહેલા અથવા બપારનુ લાજન લેતા પહેલાં એક કલાક આગમચ શેર એકને આશરે ગરમ પાણી ધીરે ધીરે ચૂસતા હાેઇએ તેવી રીતે પીવું. તેનાથી પચનક્રિયા કરનારી માંસ-પેશીઓને ઉત્તેજન મળે છે અને શરીરય ત્રમાં જામી ગએલા કચરા ગરમ પાણીથી નરમ થતાંજ અહાર નીકળી જવા તૈયાર થાય છે; પણ આ પ્રચાેગ માત્ર ચાડા દિવસને માટેજ છે. કુદરતના ક્રમમા હમેશાં ગરમ પાણી પીવાનું છેજ નહિ. તંદુરસ્ત હાલતમાં તાે તે ઠંડા પાણીનીજ માગણી કરે છે; અને તંદુરસ્તી જાળવી રાખવાને માટે પણ ઠડું પાણીજ જરૂરનું છે; પણુ જ્યારે કુદરતના નિયમાનુ ઉલ્લ'ધન કર્યાથી સ્વાસ્થ્યમાં ખગાડા થઇ ગયા હાય ત્યારે કુદરતના રાહપર આવતાં પહેલાં જે શુદ્ધિ કરવાની જરૂર છે તે ગરમ પાણીથી થઈ શકે છે,માટે તેટલાે વખત તે ઉપયાગી છે.</p>
+<p>આ પુસ્તકના આગળ ઉપરના અધ્યાચામા સ્નાન આદિ પાણીના બાહ્ય પ્રયોગવિષે વિસ્તારથી વિવેચન કરવાના અમારા ઉદ્દેશ છે આ અધ્યાય માત્ર શરીરની અંદર પાણીના જે ઉપયાગ થાય છે તેને લગતાજ છે.</p>
+<p>પાણીના ઉપર વર્ણ્વેલા ગુણુ, કાર્ચી અને પ્રચાગા ઉપરાત અમે એમ પણ સૂચવીએ છીએ કે પાણીની સ્પદર પ્રાણશક્તિ પુષ્કળ પ્રમાણુમાં રહેલી છે. શરીરને પ્રાહ્યની જરૂરીઆત હાય તાે તૃષા ઉત્પન્ન કરીને શરીર પાણી માગી લે છે અને તેમાથી જોઇતા પ્રાણુ ખેંચી લે છે. કાેઇ કાેઇ વાર માત્ર ઉત્તેજનાને માટેજ એકાદ પ્યાલા પાણી પીવાની જરૂર જણાય છે; એનું કારણ એ છે કે શરીરમાં પ્રાણના સંચય એકાએક ખૂટી જવાથી કુદરત પાણી- ની માંગણી કરે છે, કેમકે પાણીમાંથી પ્રાણુ સહેલાઇથી ખેંચી શકાય છે એ વાત કુદરતને જાણીતીજ હાેય છે. ઘણીવાર તમે ચાકી ગયા હાે છે। પણ એક પ્યાલા પાણી પીતાંજ તમારામાં નવું ચેતન આવી જાય છે અને તમે નવા અળથી તમારે કામે મંડી જાઓ છેા. એવા પ્રસંગ તમને યાદ હાેવાજ જોઇએ. જ્યારે જ્યારે તમને સુસ્તી કે નખળાઇ માલૂમ પઉ ત્યારે પાણીને ચાદ કરજો. ચાેગીઓની શ્વસનક્રિયાની સાથે જો પાણીના ઉપયાગ કરવામાં આવે તેા તેનાથી બીજા ઉપાયા કરતાં વધારે ત્વરાથી શરીરમાં શક્તિના સંગાર થઇ જાય છે.</p>
+<p>પાણો ચૂસતી વખતે થાહા વખત તેને માંમાં રહેવા દેવુ' અને પછી ગળી જવું. છલ અને માંના જ્ઞાનતંતુઓ સાથી પહેલા અને શીઘતાથી પ્રાથુનું રોાયણ કરી શકે છે. થાક લાગ્યા હાય ત્યારે નવું બળ મેળવવા માટે આ રેાથી લાભદાયક ઉપાય છે. આ વાત સાએ યાદ રાખી મૂકવા જેવી છે.</p>
+<p>C8 9 85</p>
+<p>अध्याय १३ मो-- शरीरयंत्रनी राख</p>
+<p>હ છ પણ એવાં ઘણા માણુસા છે કે જેઓ માનવશરીરના અથવા તેના કાઇ અ ગના વર્ણુન અથવા હકીકતાથી સુગાઇ જાય છે અને એવા વર્ણુનને અશ્વીલ ગરે છે. અમારા વાચકા પૈકી જો કાઇ તેવા હશે તેા તેમને આ અધ્યાયનું વાચન ઘગુંજ અણુરુચતું થઇ પડશે. જેએા માનવશરીરની ઘણીજ અગત્યની દિયાઓના અસ્તિત્વ તરફ લક્ષ આપવા ગાહતા નથી અને એવી શા- રીવ્કિ ક્રિયાએા રાજના જીવનનું એક અંગ છે એવા વિચાર આવતા જેમને કરમ ઉપજે છે તેઓને આ અધ્યાય વાચવા કટાળા ઉપજશે અને આ અધ્યા ચને આપ્યા પુસ્તકના કલ કરૂપ ગણશે; તેમજ મનમા કહેશે કે આવી વાતો તગક દુર્દાસ કરીને અમે તેને છાડી ઢીધી હાત તા સારૂ' થાત. એવાઓને અમારા રે કજ ઉત્તર છે કે એવી શાહમૂગની મૂર્ખાઇલરેલી નીતિના અનુસરખુથી કારદા નથી પગુ તુકગાન છે. શાહમગની પાછળ જયારે શિકારીઓ પડે છે \~.રે પે તાને લય આપનાગ વ્યક્તિઓને ન જોવાની પ્રગ્છાથી તે સ્તીની માર કે સત્ત દીને પડી શેક છે; પણુ શાહમુગ ગિકારીઓને ભલે ન ભુએ, રીતે આપણા શરીરમાંની ગંદકી તરક સૂગ આણીને આપણે આંખ મી'ચીશુ પણુ તે આપણી સામે આંખ મીંચનાર નથી. વળી અમારા અભિપ્રાય પ્રમાણે આંખા માનવદેહ, તેના તમામ અવયવા અને તેમના ધર્મી એટલા તા પવિત્ર છે કે અમને તાે તેમાં કશું અશ્લીલ કે અનાગરિક જેવું દેખાતું નથી. ' આવી અગત્યની ક્રિયાવિષે વિચાર કરવામાં કે ચર્ચા કરવામાં જેમને ઘૃણુા ઉપજે છે, તેમનામાં મૂર્ખતાસિવાય બીજી કશું અમે જોઈ શકતા નથી. જે આખતની સૂગ આવે તેના તરફ બેદરકારી અતાવવાની ટેવનુ' પરિણામ એ ચ્યાવ્યું છે કે મનુષ્યજાતિના માટા ભાગ એ ટેવમાથી પેઠા થતા વ્યાધિએા- ના ભાગ થઇ પડચા છે.જેઓ આ પ્રકરણ કાળજીપૂર્વક વાચરો તેમાંના ઘણા- ખરાના હુદયમાં અમારા કથનથી નવીન પ્રકારના જ્ઞાનના ઉદય થશે. બીજા ંકેટલાક લેંાકાે જેએા આ બાબતવિષે પહેલેથી જાણતા હશે તેઓ આ પુસ્તક- મા લખેલી સાચેસાચી હકીકતને આવકાર આપશે અને કહેશે કે આ ભાભત તરફ લાેકાેનુ ધ્યાન ખેચાયાથી ઘણાને લાભ થશે. આ પ્રકરણમાં શરીરરૂપી એન્જીનની રાખ એટલે શરીરના મળ-ઝાઢા-તેને વિષે અમે ચાેખ્ખેચાેખ્ખી વાતાે કહેવા માગીએ છીએ.</p>
+<p>આજકાલ માનવજાતિના પાેણાે ભાગ, થાેડા યા વધુ પ્રમાણુમા અ ધકાેશ અને તેના દુ:ખદાયક પરિણામ ભાગવી રહ્યો છે, એજ સાબિત કરી દે છે કે આવી વાતા ચાખખે ચાખખી રીતે કરવાની પરમ આવશ્યકતા છે. ગંધકાશ એ કુદરતથી વિરુદ્ધ છે અને એની ઉત્પત્તિનું કારણુ ઘણુજ સહેલાઇથી દૂર કરી શકાય છે તે જાણીને સાને આશ્વર્ય થાય છે કે શામાટે લાેકા તેમના શરીર- ની આવી માઠી હાલત કાયમ રહેવા દેતા હશે 1 આના એકજ જવાબ છે કે આ આપત્તિના કારણવિષે તથા તેના નિવારણવિષે લાેકાેનું અજ્ઞાનજ દાેષ- પાત્ર છે જો અમે કાેઇ પણ મનુષ્યને આ આક્તમાથી સુક્ત થવામા મદદગાર શતા હાેઇએ, તેને કુદરતના રાહપર પાછે લાવી પુન સ્વાભાવિક સ્થિતિમાં મૂકી શકતા હાઇએ તાે ભલેને આ પ્રકગ્ણુપ્રતિ ઘૃણુા કરનારાઓ મે બગાડે કે નાક ચડાવે તેની અમાને લેશમાત્ર પરવા નથી અમે જાણીએ છીએ કે ન્ઞા પ્રક્રણના સાૈથી વિશેષ અધિકારીએા તાે એની નિંદા અને ધૃણા કર- नाराः भाव छे</p>
+<p>આ પુસ્તકના પચનક્રિયાને લગતા અધ્યાય જેમણે વાચ્યાે હશે તેમને ની માંગણી કરે છે; કેમકે પાણીમાંથી પ્રાણુ સહેલાઇથી ખેંચી શકાય છે એ વાત કુદરતને જાણીતીજ હાેય છે. ઘણીવાર તમે ચાકી ગયા હાે છે। પણ એક પ્યાલા પાંઘી પીતાંજ તમારામાં નવું ચેતન આવી જાય છે અને તમે નવા અળથી તમારે કામે મંડી જાએા છેા. એવા પ્રસ'ગ તમને યાદ હેાવાજ જોઇએ. જયારે જયારે તમને સુસ્તી કે નઅળાઇ માલૂમ પડે ત્યારે પાણીને ચાદ કરજો. ચાેગીઓની શ્વસનક્રિયાની સાથે જો પાણીનાે ઉપયાેગ કરવામાં આવે તેા તેનાથી બીજા ઉપાયા કરતાં વધારે ત્વરાથી શરીરમાં શક્તિના સંચાર થઇ જાય છે.</p>
+<p>પાંશુો ચૂસલી વખતે થાડા વખત તેને માંમાં રહેવા દેવુ' અને પછી ગળી જવું. છલ અને માંના જ્ઞાનતંતુઓ સાથી પહેલા અને શીવ્રતાથી પ્રાણતું શાષણુ કરી શકે છે. થાક લાગ્યા હાય ત્યારે નવું બળ મેળવવા માટે આ સાથી લાભદાયક ઉપાય છે. આ વાત સાએ યાદ રાખી મૂકવા જેવી છે.</p>
+<p>68-9-8J</p>
+<p>अध्याय १३ मो- इारीरयंत्रनी राख</p>
+<p>હજી પણ એવાં ઘણાં માણસાે છે કે જેઓ માનવશરીરના અથવા તેના કાેઇ . ગના વર્ણન અથવા હકીકતાથી સુગાઇ જાય છે અને એવા વર્ણનને અ8લીલ ગણે છે. અમારા વાચકાે પૈકી જો કાઇ તેવા હશે તેા તેમને આ અધ્યાયનું વાચન ઘણુંજ અણુરુચતું થઇ પડશે. જેએા માનવશરીરની ઘણીજ અગત્યની ક્રિયાએાના અસ્તિત્વ તરફ લક્ષ આપવા ચાહતા નથી અને એવી શા- રીરિક ક્રિયાએા રાજના જીવનનું એક અંગ છે એવા વિચાર આવતા જેમને શરમ ઉપજે છે તેઓને આ અધ્યાય વાચતા કટાળાે ઉપજશે અને આ અધ્યા- ચને આખા પુસ્તકના કલ કરૂપ ગણુરો; તેમજ મનમા કહેરો કે આવી વાતા તરક દુર્લક્ષ કરીને અમે તેને છેાડી દીધી હાેત તાે સારૂં થાત. એવાઓને અમારા એકજ ઉત્તર છે કે એવી શાહમૃગની મૂર્ખાઇલરેલી નીતિના અનુસરણથી ફાયદાે નથી પણુ નુકશાન છે. શાહમુગની પાછળ જ્યારે શિકારીઓ પડે છે ત્યારે પાતાને લય આપનાર વ્યક્તિઓને ન જોવાની ઇચ્છાથી તે રેતીની અંદર માં સંતાડીને પડી રહે છે, પણુ શાહમૃગ શિકારીઓને ભલે ન જીએ, રીતે આપણા શરીરમાંની ગદકી તરક સૂગ આણીને આપણે આંખ મી'ચીશું પણુ તે આપણી સામે આંખ મીંચનાર નથી. વળી અમારા અભિપ્રાય પ્રમાણે આંખા માનવદેહ, તેના તમામ અવયવા અને તેમના ધર્મા એટલા તા પવિત્ર છે કે અમને તાે તેમાં કશું અશ્લીલ કે અનાગરિક જેવું દેખાતું નથી. ' આવી અગત્યની કિયાવિષે વિચાર કરવામાં કે ચર્ચા કરવામાં જેમને ઘૃણા ઉપજે છે, તેમનામાં મૂર્ખતાસિવાય બીજી કશું અમે જોઈ શકતા નથી. જે આખતની સૂગ આવે તેના તરક એકરકારી અતાવવાની ટેવનું પરિણામ એ આવ્યું છે કે મનુષ્યજાતિના માટા ભાગ એ ટેવમાથી પૈદા થતા વ્યાધિએા- ના ભાગ થઇ પડચા છે જેઓ આ પ્રકરણ કાળજીપૂર્વક વાંચશે તેમાંના ઘણા- ખરાના હુદયમાં અમારા કચનથી નવીન પ્રકારના જ્ઞાનના ઉદય થશે. બીજા કેટલાક લાકો જેએા આ બાબતવિષે પહેલેથી જાણતા હશે તેએા આ પુસ્તક- માં લખેલી સાચેસાચી હકીકતને આવકાર આપશે અને કહેશે કે આ આખત તરફ લાેકાનું ધ્યાન ખેચાયાથી ઘણાને લાભ થશે. આ પ્રકરણમાં શરીરરૂપી એન્જીનની રાખ એટલે શરીરના મળ-ઝાઢા-તેને વિષે અમે ચાેખ્ખેચાેખ્ખી વાતાે કહેવા માગીએ છીએ.</p>
+<p>આજકાલ માનવજાતિના પાેઘુા ભાગ, થાડા યા વધુ પ્રમાણુમા અ ધકાેશ અને તેના દુ:ખદાયક પરિણામ લાગવી રહ્યો છે, એજ સાબિત કરી દે છે કે આવી વાતા ચાખખે ચાખખી રીતે કરવાની પરમ આવશ્યકતા છે.બંધકાેશ એ કુદરતથી વિરુદ્ધ છે અને એની ઉત્પત્તિનું કારણુ ઘણુંજ સહેલાઇથી દૂર કરી શકાય છે તે જાણીને સાને આશ્ચર્ય થાય છે કે શામાટે લોકા તેમના શરીર- ની આવી માઠી હાલત કાયમ રહેવા દેતા હશે ? આના એકજ જવાબ છે કે આ આપત્તિના કારણવિષે તથા તેના નિવારણવિષે લાેકાેનું અજ્ઞાનજ દાેષ- પાત્ર છે. જો અમે કાેઇ પણુ મનુષ્યને આ આક્તમાથી સુક્ત થવામાં મદદગાર થતા હાેઇએ, તેને કુદરતના રાહપર પાછેા લાવી પુન: સ્વાભાવિક સ્થિતિમાં મૂકી શકતા હાેઇએ તાે ભલેને આ પ્રકરણુપ્રતિ ઘૃણા કરનારાએા માે બગાડે કે નાક ચડાવે તેની અમાને લેશમાત્ર પરવા નથી અમે જાણીએ છીએ કે આ પ્રકરણના સાથી વિશેષ અધિકારીઓ તો એની નિંદા અને ધૃણા કર. નારાઓજ છે</p>
+<p>આ પુસ્તકના પચનક્રિયાને લગતા અધ્યાય જેમણે વાચ્યાે હશે તેમને ત્રમાં શાષણ થાય છે, ત્યાં આગળથી અમે વાત ખધ રાખી હતી. હવે જયારે ખારાકમાથી જેટલું પાષણ ચૂસી શકાય તેટલુ દેહયંત્રે એકવાર ચૂસી લીધા પછી જે કાંઇ અવશાષ્ટ રહે છે અને જેના શરીરમા કશા ઉપયાગ રહ્યો નથી, તેનું શું થાય છે તે હવે આપણું જોવાનું છે.</p>
+<p>ખરાખર આજ સ્થળેકહેવાની જરૂર છે કે જે લાકા પાછલા પ્રકરણમા બ તાવ્યા મુજબ,ચાેગીઓની રીતે ખારાક ખાય છે તેમના મળ,બીજાં સાધારણ માણુસા જેમના ખારાકના ઘણાજ થાઢાભાગ પચે છે અને શરીરમાં શાષાય છે, તેમના મળ કરતા વજનમાં ઘણે ા આછે હાય છે.સાધારણુ માણુસના ખારાક- ના એાછામા આછા અડધા ભાગ મળરૂપે નીકળી જાય છે, પણ જેઓ આવાપીવામા ચાગીની રીતનું અનુસરણ કરે છે,તેમના ઝાડા બીજા માણુસા- ના કરતા વજનમાં એાઠા અને તેમની અપેક્ષાએ એાછી દુર્ગ ધવાળા હાય છે.</p>
+<p>શરીરના જે અવયવાદ્ધારા મલાત્સર્ગની ક્રિયા થાય છે તેની રચના અને ધર્મોવિષે માહિતી મેળવવાની જરૂર છે; કેમકે આ વિષયને પૂરો સમજવામાં તેના બહુ ખપ પડે છે. આ પ્રસંગે જેને માટું આતરડુ અથવા મલાશય કહે છે, તેના તરફ ધ્યાન આપવાનું છે. તે આશરે પાંચ ફૂટ લાંબા, પાલા નળ છે અને પેટની જમણી ખાજી આગળના નીચલા ભાગ આગળથી ઉપર તરફ વ્તય છે. એ પ્રમાણે ચાંડેક ઉચે ગયા પછી તે ડાખી બાજીના ઉપલા ભાગતરક વળે. છે અને ત્યાથી એજ બાજીના એટલે ડાબી બાજીના નીચલા ભાગ તરફ નમે છે. અહી આગળ તે એક વાંક લે છે અને પાતળા થાય છે તથા છેવટે રાદાના છિદ્ર આગળ જેને મળદાર કહે છે, ત્યા આગળ તે પૂરા થાય છે.</p>
+<p>નાના આંતરડામાંથી શરીરની જમણી તરફ નીચેના ભાગમાં એક ઉઘાડળ ધ ચાવ એવા પડદો છે. તેમા થઈને ખારાકના લાચા નાના આતરડામાથી માટા આ લગ્હામાં અચવા મલાશયમાં ધકેલાય છે. એ પડદાની રચના એવા પ્રકાર- ની દે કે એસા થઈને વસ્તુઓ નીકળી શકે પણ પાછી પેસી ન શકે એક કીડાના આકારના માંસના ટેરવા જેવા અવયવ જયાં x એપે ડિસિટિસ નામના વ્યાધિ ચાવ છે તે આ પડદાની નીચે આવેલા છે. પેટની જમણી બાજીએ મળાશય સીધા નીચેથી ઉપર જાય છે ત્યાથી ઉપરના ઉપર વળીને ડાળી</p>
+<p>×મ્દ્રાત્મ ગાકી છતે છેારા મમયપર થયે દતા તે એજ લાધ એ અવયવમા કે કું કું ગણમુખ્ય મળ ભગાઇ ગયા પછી તે નીકળતા નથી અને આદય તે આદય મડે છે છે. ત્યા આગળ તે એક ચાક્કસ પ્રકારના વાક લે છે અને ત્યાંથી પાતળા થાય છે. એ ભાગને અ ગ્રેજી ભાષામા રૅકટમ કહે છે. રેફ્ટમનાે બહારનાે છેડા તે મળદ્વાર છે કે જ્યાંથી મળ બહાર નીકળી જાય છે.</p>
+<p>આ ઉપરથી આપણે જોઇ શકીએ છીએ કે મળાશય મળને પસાર થવા- ના એક માટા નળ છે, જેમા થઇને શરીરમાના ગંદામાં ગંદા પદાર્થ બહાર નીકળી જવાે જોઇએ. પશુપક્ષીઓ પાતાના ુમળ જેમ સંહેલાઇથી, શીઘ્રતાથી અને હાજત થતાંની સાથેજ કહાડી નાખે છે તેમ માણુસના શરીરમાથી તે નીકળી જવેા જોઇએ. એવા કુદરતના હેતુ છે,પણુ કમનસીબે મનુષ્ય જેમ વધારે સભ્ય થતા જાય છે તેમ સાંસારિક રિવાંજોને લીધે તેના આ કામમા વધારે વિલંખ થતા જાય છે.જ્યા અને જ્યારેહાજત થઇ ત્યા અને ત્યારે મનુષ્યથી મલાત્સગ થઇ શકતાે નથી તેથી કરીને તેને કુદરતી હાજતને સુલતવી રાખવી પડે છે. એમ વારંવાર કરવાથી કુદરત કંટાળે છે અને મનુષ્યનુ ધ્યાન ખે ચવામાં બેદ- રકાર અને છે તથા તે પશુ પાતાના ખીજા કામામા રાકાઇ જાય છે.તેમા વળી પાણી પીવાનું એાછું કરીને માણુસ આ આફતમાં વધારા કરે છે.મળને નરમ, સુવાળા અને જરાક ઢીલા રાખવાને જરૂરનું પાણી શરીરમાં પહેાંચતું નથી, એટલુંજ નહિ પણ શરીરના બીજા અવયવામાં પાણીની તાણુ પડવાથી કુદરત આખરે નિરાશ થઇને એ મળમાં રહેલું પાણી મળાશયની ચામડીદ્વારા ખેચે છે. જેમ કાઇ નગર ઘેરાઇ ગયું હાેય અને તેના કૂવાઓનું પાણી ખૂટી પડશું હાેય ત્યારે તૃષાની વેદનાથી વિહવલ અની ગએલાં માણુસા લાચારી- થી આળકૃવાના ગંદા પાણીવડે જેમ તરસ છીપાવે છે, તેમ શરીરમાં પાણી- ની છેક તાણ પડે છે ત્યારે કુદરત લાચાર અનીને મળાશયનું ગદું, ગધાતું પાણી ખેચીને શરીરના બીજા અવયવાની જરૂરીઆત પૂરી કરે છે.હવે આના પરિણામના તમે વિચાર કરી જુઓ. બેઇએ તે કરતા ઓછું પાણી પીવાથી મળાશયમાના મળ નીકળવા પામતા નથી. તેને પરિણામે ખ ઘંકાશ અને તેમાથી નીપજતા અનેક પ્રકારના વ્યાધિએાના ભાેગ થવું પડે છે, છતાં એ તરફ કાેઇનુ ધ્યાન જતું નથી ! જેઓ રાજ એક વાર હાજતે જાય છે તેઓમા ના પણ ઘણાને બ ધકાશ તાે હાય છેજ, પણ તેમને આ વાતની ખબર હાતી નથી. મળાશયની દિવાલાે ઉપર જાૂના, સૂકા મળના સખત પાપડા આઝી જાય છે. એ પાેપડા ઘણા દિવસના જૂના થઇ ત્યાં ને ત્યાં જામી જાય છે. તેની ઐમ માની લે છે કે અમને દસ્ત ખુલાસાથી આવે છે; પણુ હકીકતમાં તેમ નથી.મળાશયમાં જરાક પણ મળ ન રહ્યો હાય અને રાજના રાજ મળ સહે- લાઇથી પસાર થઇજ જાય-આવી સ્થિતિ જેમની ન હાેય તે ખધાને ખંધકાેશ છે, એમ માનીજ લેવું.</p>
+<p>જૂના મળના પાયડાથી મળાશય ભરાઇ જાય અથવા તેની અંદર લેશ- માત્ર પણ મળ રહી જવા પામે તાે તેમાંથી આખા શરીરની સ્વસ્થતા બગાડી નાખે એવું ઝેર ઉત્પન્ન થાય છે. મળાશયની દિવાલાે તેની અંદર જે કાંઇ રહ્યું હાેચ તેના રસ ખે ચી લે છે અને તે હારા એ રસ આખા શરીરમાં કેલાઇ જાય છે. ડાકટરા કેટલીએ વાર મળાશયમાં દવાની પીચકારી મારે છે અને દરદી માેવાટે દવા અથવા ખાેરાક ન લઇ શકે ત્યારે એ રસ્તે થઇને આવધ તેમજ પાેવણ પહેાંચાડે છે. આ ઉપરથી સાૈને સમજાશે કે મળાશયમાં જે કાઇ હાય તેનુ સત્ત્વ આખા શરીરમા પ્રસરી જાય છે. હમણાંજ કહી ગયા તે રીતે મળમાં રહેલું પાણી આ રીતે શાષાય છે;અર્થાત્ શરીરને શુદ્ધ પાણીની તાનુ પડવાથી મારીમાંના ગંદા પાણીવડે કુદરત પાતાનું ગાડું ગખડાવે છે. અ ધંકેારાવાળા મળાશયમાં કેટલાએ દિવસના જૂના મળ ભરાઇ બેઠેલાે હાય છે તે વાત કાઇથી એકાએક માની શકાતી નથી. જ્યારે મળાશયને પ્રેપ્રે સાફ કરવામા આવે છે,ત્યારે મહિનાઓ અગાઉ ખાધેલાં ફળના બીજ મળની રાવે નીકળેલાં જોવામાં આવ્યાં છે. ૨ગક આૈષધિઓથી આવા જાના જામી રાએલા મળના પાેપડા કદિ નીકળતા નથી. જીલાળવડે તાે માત્ર જઠર અને નાન. આવગ્યામાં જે કાઇ ભરાઇ રહ્યું હાય તે ઢીલું થઇને મળાશયમાં જામી ર એલ્ટ મળના પટની વચ્ચે થઇને અંદાર નીકળી જાય છે કેટલાકના મળાગ- રવા તે જેવા મળ શંકરા જેવા કઠળુ અને કાલસા જેવા કાળા થઇ ગએવા હેલ ઇ તેવી કરીને તેમનુ પેટ પણ ફૂલીને પથ્થર જેવું સખત થઇ જાય છે.એ મેલ સડી સડીને ગધાઇ ઉઠે છે એની અદર કીડા ખદબદતા હેાય છે. રે. દીરાએ એમાજ પાતાનાં ઇડ મૂકે છે અને ત્યા ને ત્યા તેમની વસ્તી લ ડી વધ્યેજ જાય છે જયારે મળ નાના આતરડામાથી માટા આવરડામાં એટ- દે મળા શ્વયમાં આવે છે, ત્યારે તે લાહી જેવા હાય છે. જો મળા ગય ચાખ્ય ર ને નરમ હાેવ અને દસ્તની હાજત સ્વાભાવિક હાેય તાે એ ઝાડા પ્રથમ- ના તરતા અહજ એછા નગમ અને આછા રગના બનીને સહેલાકથી શરીઓ દેવી અને પાછી ત્રીજી રાતે ચારશેરને આશરે લેવું. પછી બે રાત ખાલી જવા દેવી. પછી પાંચશેર પાણી લેવું. એમ કરતાં કરતાં તમને મળાશયમાં વધારે સમય સુધી પાણી રાકી રાખવાના અભ્યાસ પડશે અને વધારે પાણી અ દર રહેવાથી તેખરાખર ચાખ્ખાચટ થઇ જશે.પહેલા દિવસના થાડા પાણીથી હીલાે મળ ધાવાઇ જરા અને કઠણ મળના પાેપડા કાઇક પલળીને નરમ થઇ ડુકડેડુકડા થઇ જશે,તથા એમ કરતાં કરતા ખધુ આતરડુ સાફ થઇ જશે. પાંચ શેર પાણીથી ભડકશા નહિ તમારા આતરડામા એથીએ વધારે પાણી સમાવવાની જગ્યા છે. કેટલાક તા એક વખતે દશ શેર પાણી ચડાવે છે; પણ અમે એને જોઇએ તે કરતા વધારે માનીએ છીએ. પાણી લેતા પહેલા અને પછી પેટને હલકે હાથે માલીસ કરજો અને ક્રિયા પૂર્ણ કરી રહ્યા પછી આગળ બતાવ્યા મુજબ ચાેગીના પૂર્ણ શ્વાસ લેજો કે જેથી તમને નવી સ્કૂર્તિ આવે અને રુ- ધિરસંચારમા પણ સમતા આવી જાય.</p>
+<p>આ પ્રયોગથી જે મળ આતરડામાથી છુટેા થઇ બહાર નીકળશે તેનાથી નાજીક ઘ્રાણેન્દ્રિયવાળાને જરૂર ત્રાસ થશે, પણુ આપણે તેા ગમે તેમ કરીને એ મળને હમેશને માટે શરીરની બહાર કહાડી નાખવાના છે.આવા પ્રચાગા- થી શરુઆતમાં જે મળ બહાર આવે છે, તેની દુર્ગન્ધ ખરેખર ત્રાસદાયક હાેય છે, પણ એવી ચીજને પેટમા સંઘરી રાખવા કરતા બહાર કાઢી નાખવી એ હજાર દરજ એ ખહેતર નથી ? એ અદર જેટલાે દુર્ગ ધમય છે તેટલાજ બહાર છે. મળાવરાધના એવા એવા લયંકર દાખલા અમારા જોવામા આવ્યા છે કે જ્યારે તેમના મળને આ રીતે બહાર કહાડવામાં આવ્યા ત્યારે તે કાકરા જેવાે કઠણુ અને કટાઇ ગએલા ત્રાખા જેવા લીલા રંગનાે હતા; અને એને લીધે આખા આરડામાં જે દુર્ગ ધ ફેલાઇ ગઇ હતી તેની તાે વાતંજ ન પૂછવી. આવી આવી ચીંજો પેટમાં રહે તાે ભારે નુકસાન થાય એની વધારે સ્પષ્ટ સાખિતી આથી બીજી શી હાેઇ શકે ? અમે જાણીએ છીએ કે આ પ્રકરણના વાચનથી ઘણા કટાળા ખાતા હશે પણ અદરની શુદ્ધિનું મહત્ત્વ તેમને સમજાવવા માટે આ કટાળાભરેલું પ્રકરણ જરૂરનું છે. તમે જ્યારે ઉપર ખતાવેલી રીતે એકાદ અઠવાડીઆ સુધી મળાશયને સાક્ષ કરી રહ્યા હશા તે દરમ્યાન તમને ઝાડે જવાની કુદરતી હાજત કદાચ નહિ થાય; પણ તેથી તમે ગભરાશા નહિ. પાણીવડે મળ ધાવાઇ જતા હાય ત્યારે હાજત ન થાય એ સ્વાભાવિક છે.આતરડું પૂરેપૂરું સાફ થઇ ગયા પછી એકાદ બે દિવ-</p>
+<p>ચાેગ૦ દ</p>
+<p>અમે કાયમને માટે બસ્તી અઘવા પિચકારીના ઉપયોગ કરવાની સલાહ નથી આપતા,એ વાત તરફ પણુ તમારું ખાસ ધ્યાન ખેચવા માગીએ છીએ. ચ્ચાટેવને અમે સ્વાભાવિક ગણતા નથી. વળી અમને એવા વિધાસ છે કે જો સ્વાભાવિક ટેવાનું અનુસરશ કરવામાં આવે તે સ્વાભાવિકરીતે મળના ઉ- ≺સર્ગ થયાજ કરે અને પિચકારીની જરૂર રહેજ નહિ. અમે પિચકારીનેા ઉપયોગ કરવાની સલાહ આપીએ છીએ તે માત્ર ભૂતકાળની ભૂલાને પરિ- હ્યુામે આતરડામા જામી ગએલા મળને કહાડવાપૂરતીજ; છતા મહિનામાં એકાદવાર એનાે ઉપયાગ કરવામાં આવશે તાે મળ જરાતરા એકઠા થયે હશે તે નીકળી જશે અને નુકશાન નહિથાય. અમેરિકાના કેટલાક તંદુરસ્તીના ઉપદેશકા હંમેશા પિચકારીના ઉપયાગ કરવાની સલાહ આપે છે. અમે તેમ- ની સાથે એકમત થતા નથી; કારણ કે ‘‘કુદરતના રાહપર ચાલ્યા જવું” એ અમારા સિદ્ધાત છે અને કુદરતને રાજ પીચકારીની જરૂર નથી પડતી એવે અમારા વિશ્વાસ છે. ચાેગીઓની માન્યતા એવી છે કે રાજ પૂરતું પાણી પીવાયી, વખતસર હાજતે જવાથી તથા મળાશયની સાથે “ વાત કરવાથી ” બંધકારાના ભય દૂર કરવાને જે કાઈ જરૂરી છે તે અધું એ ચર્ઇજ જાય છે</p>
+<p>પિચકારીવડે એક વાર આંતરડાં પૂરેપૂરાં સાફ કરી રહ્યા પછી ( અને તે પહેલાં પણુ ) ગયા અધ્યાયમાં અતાવ્યા પ્રમાણે પુરતું પાણી પીવા માંડા. રાજ પાચથી છ શેર પાછી પીવાનું ચાલુ રાખજો. તમને એથી થાડા વખતમા તબિયતમા સુધારા થતા જણાશે. રાજ સુકરર વખતે નિયમિત રીતે હાજતે જલ્તે. હાજત થઇ હાય કે ન થઇ હાય તાપણ રાજના વખત થયા એટલે જલુંજ. એમ કરતાં કરતાં શરીરને ઠરાવેલે વખતે મલાત્સગ૬ કરવાની ટેવ પડી જરી. ટેવને ચઢલુ કરવા કુદરત હમેશાં ઘણી ઉત્સુક હાય છે. ઘણીવાર હાજતે જવાની તમને જરૂર હાેવા છતા તમને તેની ખળર પડતી નથી, કારહા કે તમે એ બ બતમા વણીવાર બેપરવાઇ કરીને મલદાર આગળના જ્ઞાનત તુને બહેરા બનાવી દીધા છે; તેથી કરીને તમારે ક્રીથી એકડે એકથી શરૂઆત કરવી ય ડરે આ વાલ ઘડી સાધારણ દેખાય છે પણ બહુજ ઉપયોગની છે, માટે તેને રદિ મુલના નહિ.</p>
+<p>ારી પીતી વખતે ×‘ સ્વત સૂચન ' કર્યાથી બહુ લાલ થશે. પાતાના≺ત દ્વિત્તિત દવ્ત કર્ય નેખા વિધાયક પાતાના વિધયતે જે આહાઓ ખાવે / ત્રમાં જરૂરના પ્રવાહી પદાર્થ તૈયાર થાએા. એના વડે મારાં આતરડાને કુદ-- તના ઉદ્દેશ મુજબ, સ્વત ત્રપણે ( પચિકારી ઇ૦ સાધનાની મદદસિવાય ) નિયમિત પણ ગતિ મળા. " જે કાર્ય આપણુ શરીરય ગતારા લેવા ચાહતા હાઇએ તે કાર્ય થાય છે, એવી કલ્પનાના તાદશ ચિતાર મન આગળ રચવાથી જલદી કાર્ય સિદ્ધિ થાય છે.</p>
+<p>હવે તમને એક એવી વાત કહેવી છે કે જ્યાંસુધી તમે તેની અંદરનું ર- હસ્ય નહિ સમજો ત્યાસુધી તમને તે તદ્દન અસંભવિતજ લાગશે. હમણાં તેા અમે તમને એ કિયાજ અતાવીશું અને રહસ્ય હવે પછીના કાેઇ અધ્યાયમા સમજાવીશું. એ ક્રિયા મલાશયની સાથે ‘‘ વાત કરવાની ’’ છે. પેટ ઉપર જ્ય આગળ મલાશય આવેલાે હાય ત્યા આગળ હળવેથી થાખડતા જઇને જાહે કાેઇ જીવતા માણુસ સાથે વાત કરતા હાેઇએ તેમ મલાશય સાથે આ પ્રમાણું ્વાત કરા:---</p>
+<p>“ સાલળ, મારા મલાશય ! મેં તને પૂરેપૂરા ચાખખાચટ બનાવી દીધા - અને તને સ્વચ્છ તેમજ તાજો કરી નાખ્યા, ખેરૂં ને ? વળી તું તારૂં કામ અ- જાવે તેટલા માટે મેં તને પૂરતું પાણી પણ આપવા માડશું છે. તને તારૂં કામ કરવાના પૂરતા અવકાશ અને સગવડ મળે તેટલા માટે મે નિયમિત વખતે હાજતે જવાની ટેવ પણુ પાડી છે—હવે, તું તારૂં કામ કરવા મંડી જજે હેાં કે.” આ પ્રમાણે મનમાં બાલતા જાએા અને મલાશયના ઉપર થાબડતા જાએા. વળી તેને વારેવારે આજ્ઞા કરતા બાએા કે:“ તારે હવે તારૂં કામ કરલુંજ પડશે. ” આટલું કરાેતા ખરા અને પછી જીઓ તમારાે મલાશય એક તાબેદાર નાેકરની માફક તમારી આજ્ઞાનુ પાલન કરે છે કે નહિ! તમને આ વાત નાનાં છેાકરાં- ની રમત જેવી લાગતી હુશે. તમે જ્યારે અસ્વાયત્ત અવયવા ઉપર અધિ- કાર કેમ બેસાડવા એ વિષેના અધ્યાય વાચશા ત્યારે તમને આ કથનનું રહસ્ય સમજાશે. વૈજ્ઞાનિક સત્યને વ્યવહારમા મૂકવાના આ સરળ ઉપાય છે- શરીરમા રહેલી એક અળવાન શક્તિ જાગૃત કરવાની આ તદ્દખીર છે.<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">3</a></sup> ગાલ ઉપર લાલી અને ચામડીમાં તેજી આવી જશે. ચામડીનું સુકાપણ, છલ ઉપરની છારી, દુર્ગ ધ મારતાે ધાસ તથા અગડી ગએલું યકૃત, એ ઉ પરાંત અ‘ધકેાશજનિત તમામ નાનામાટા વ્યાધિએાની પરંપરા–જેનું મૂળ ડેરરા પેલાે મળથી લરાઈ ગએલાે નળ છે,તે બધાં અદસ્ય થઇજરો. તમે અ ક્રિયાની અજમાયશ કરશા તાે જીવનનું ખરૂં સુખ ભાેગવતા થશા. તેમજ સ્વાભાવિક, સ્વચ્છ અને સ્વસ્થ નરતનુ પ્રાપ્ત કરશા. ચાલા ત્યારે આ અધ્યાય પુરા થાય તે પહેલાં એક ઠંડા પાણીના પ્યાલા તમારી સામે મૂકી દા અને આરોગ્યમાટેની પ્રાર્થના કરવામાં અમારી સાથે સામેલ થાએા. પાણીને કુંટડા ભરતા જાએ અને શ્રદ્ધાપૂર્વક બાેલા કે: “એ તંદુરસ્તીને માટે-બે- હુદ ત દુરસ્તીને માટે છે. ” જેમ જેમ આ અમૃત જેવું પાણી ગળે ઉતરતું જાય તેમ તેમ અંતરમાં ભાવના ઉતારા કે. “આ જળ મને અળ અને તંદુર- સ્તી પ્રાપ્ત કરાવશે-એ મારે માટે સવેત્તિમ પાષ્ટિક ઔષધિ છે. '×</p>
+<p>अध्याय १४ मो-श्वास ए जीवन छे.</p>
+<p>જીવનના આધાર સર્વાંશે શ્વાસ ઉપર રહેલા છે; માટે 2વાસ એજ જીવન છે અને પાદ્ધાત્ય તથા પાર્વાત્ય વિદ્વાનાની વિચારશ્રેણી ગમે તેટલી ભિન્ન હાેવા છતાં આ મૂળસિદ્ધાન્તમાં તેેઓ બેઉ એકમત છે.</p>
+<p>વ્યાસ એ જીવનની નિશાની છે; અને વ્યાસવિનાનું જીવન હાઇ શકતુંજ નથી. એકલાં ઉચ્ચ શ્રેણીનાં પ્રાણીઓજ નહિ પણ નીચી શ્રેણીનાં નાના નાના જંતુએા પણ જીવવાને માટે વ્યસનક્રિયા કરે છે. વનસ્પતિ પણ જીવન ટકાવી રાખવાને માટે હવાના આશ્રય લે છે.</p>
+<p>નવજાત બાળક એક દીર્ઘ વ્યાસ ખેચે છે; હવાની જીવનદાયિની શક્તિ ખેંચી લેવા માટે ચાડી વાર તેને છાતીમાં રાકી રાખે છે અને તેને લાખા પ્ર ત્યાસની સાથે ફેફસાની અહાર કહાડી નાખે છે. ખસ, આ ક્રિયાની સા2જ</p>
+<p>×લ્યવનાનું રહરય ઝાધિમુનિઓના વારમાને સમજ્યવવું પડે નહિ.સ ધ્યા તથા બીભ રાનાગે માં અખેટ આમ વાએા, અમુક તેમ યાએા, એ બધી ભાવનાનીજ મિઢિ છે. આ તેમજ લગ્નમાથી બાવનાએ ક્લાડી નાખીએ તા પછી શુ રહે ‘ ડચકિયું લઈ શ્વાસ છેાડી દે છે, એટલે તેના જીવનની કાર્યવાહી ખતમ થઈ જાય છે. આ પ્રમાણે નવજાત શિશુના લાંખા શ્વાસથી આર'ભીને મરતા મનુ- પ્યના છેલ્લા ડચકિયાસુધીનું જીવન એ શ્વાસાચ્છવાસની પર પરા છે.</p>
+<p>તમામ શારિરીક ક્રિયાએામા શ્વસનકિયા મુખ્ય છે; કારણુ કે ખરૂં જેતાં બીજી કિયાએા એને આધારેજ ચાલે છે. મનુષ્ય આહારવિના થાડા સમય નિભાવી લે છે, જળવિના એથી એાછે। સમય ચલાવાય,પણુ વ્ધાસ વિના ચાડી લણમાજ જીવન ખતમ થઇ જાય છે.</p>
+<p>જવનને માટે કેવળ શ્વસનક્રિયાનીજ જરૂર છે, એમ કહીએ તાે તે ખરા- અર નથી; પરંતુ જીવવા માટે તેમજ વ્યાધિમાથી મુક્ત રહેવા માટે તથા મળ અને આરોગ્ય પ્રાપ્ત કરવા ખરી રીતે શ્વસનક્રિયા કરવાની ઘણી જરૂર છે. શ્વસનક્રિયાને ખુદ્ધિ અને વિચારપૂર્વક કાણમાં લાવ્યાથી મનુષ્ય વિશેષ અળ અને જીવનની પ્રાપ્તિ કરે છે અને તેથી વ્યાધિના આક્રમણની સામે ટ- કાવ કરીને પાતાનું આયુષ્ય લ‘બાવી શકે છે. એથી ઉલટું ખેપરવાઇથી તથા અનુચિત રીતે શ્વાસ લેવાથી બળ અને છવનશક્તિના ક્ષય થાય છે, શરીર વ્યાધિનું ઘર ખને છે અને આયુષ્યનાે નાશ થાય છે.</p>
+<p>પ્રાચીન કાળમા જ્યારે માણસાે કુદરતી જીવન ગાળતા હતાં, ત્યારે શ્વાસ કેમ લેવાે એ તેમને શીખવવાની જરૂર ન હતી.કુદરતના ઉદ્દેશ સુજબ અત્યારે પણ જેમ પશુઓ અને નાના ખાળકા શ્વાસ લે છે તેમ તેઓ પણ લેતાં; પણ સભ્યતાના પ્રચાર થતા બીજી અનેક બાબતામાં જેમ બગાઉા પેસી ગયા છે, ઝેનેવિષે મળાવરાધવાળા અધ્યાયમાં સૂચન કરેલું છે, તેમ શ્વાસ લેવા- મૂકવાની રીતમા પણુ અગાડા પેઠા. મનુષ્યમાં ચાલવાની, બેસવાની, ઉભા ચવાની અનુચિત રીતાે દાખલ થવા લાગી અને તેથી કરીને શ્વાસ લેવાની કુદરતી અને સાચી રીતનું વિસ્મરણુ થતું ગયું. એનું પરિણામ જે આવ્યું છે તે જોતા આપણુને આપણી સભ્યતા ઘણી માઘી પડી ગઇ છે. જ્યાં સભ્ય જાતિઓના સમાગમમા આવીને જંગલી માણુસાે બગડયાં નથી, ત્યાં હુછ તેઓ ચાેગ્યરીતેજ શ્વાસ લેવા મૂકવાની ક્રિયા કરે છે.</p>
+<p>સુધરેલી પ્રજાઓમાં ખરી રીતે શ્વાસ લેનારાઓની સંખ્યા બહુજ અલ્પ છે. એનું પરિણામ શું આવે છે ? સાંકડી છાતી, વળી ગએલી ખાંધ અને શ્વાસ લેવાના અવયવાની ભયંકર બિમારી-જેનું મહા ભયાનક સ્વરૂપ, ક્ષય માણુસાનુ એવું કહેવું છે કે જો એકજ પેઢી સુધી સાચી રીતે વ્યાસ લેવાનું ચાલુ રહે તેા તેથી માનવજાતિને એવું નવજીવન મળે અને રાગ એવા વિરલ ચઇ જાય કે રાગથી પીડાતા કાઇ મનુષ્યને જોઇ ભવિષ્યની પ્રજાને તેા નવા- ઇજ લાગે કે વળી આ શું ? પાૈવીત્ય તેમજ પાશ્ચાત્ય ગમે તે દષ્ટિબિન્દુથી વિચાર કરી જોતાં શાસની સાથે તંદુરસ્તીના ગાઢ સંખંધ છે, એટલું તા તર- તજ સમજાઇ જાય છે.</p>
+<p>પાશ્ચાત્યવિદ્યા શીખવે છે કે વ્યાસ લેવાની રીત ઉપર તદુરસ્તીને ઘણા આધાર રહે છે. પાર્વાત્ય પડિતા તેમના પાટ્યાત્ય ખધુઓના મતને યુષ્ટિ આપે છે,એટલુંજ નહિ પણુ તેમનાથી આગળ વધીને એમ પણ કહે છે કે શાસના ઉપર શારીરિક લાભ ઉપરાંત મનુષ્યની માનસિક શક્તિઓના વિ- કાસ, સુખ, મનાનિગ્રહ, બુદ્ધિની નિર્મળતા, સદાચાર અને આધ્યાત્મિક ઉન્નતિ તથા કલ્યાથુના આધાર પણુ શ્વસનવિજ્ઞાનના અભ્યાસ અને તેના સુ- વ્યવહાર ઉપર છે. કિંબહુના' એના અભ્યાસથી મનુષ્ય આશ્ચર્યકારક ઉન્નતિ સાધી શકે છે. હિંદુસ્તાનનાં ધર્મશાસ્ત્રીમાં, ત્યાંની પ્રજાની તમામ ધાર્મિક ક્રિયાએામાં શ્વસનવિજ્ઞાન અથવા પ્રાણાયામ એક મુખ્ય વસ્તુ ગણાય છે. આ જ્ઞાન જો પશ્ચિમની વ્યવહારદક્ષ પ્રજાએ એકવાર પ્રાપ્ત કરી લે અને વ્યવહારદક્ષતા એ પાશ્ચાત્ય પ્રજાઓનું વિશિષ્ટ લક્ષણ છે, તે પૂર્વનું રાજ અને પશ્ચિમના પ્રચાેગનું પરિણામ બહુજ ઉત્તમ આવે એમાં કશા સંદેહ નથી.</p>
+<p>આ પુસ્તકમાં ચાગશાસ્ત્રમાં અંતગ6ત ચએલા શ્વસનવિજ્ઞાન અથવા ગાણાયામના સમાવેશ કરવામાં આવશે. એની અંદર શારીરવિજ્ઞાન અને આરોગ્યવિજ્ઞાનના સઅંધમા પશ્ચિમના વિદ્વાના જે કાંઇ શીખવે છે તે ઉપ ગંત કેટલીક આધિભૌતિક બાબતાે પણુ સમાવેલી છે.જેને પશ્ચિમના વિદ્રાના “ દીર્ઘ શ્વિસન ” કહે છે અને જેની અસર કેવળ આરાગ્યના ઉપરજ છે, તેજ માત્ર આ પુસ્તકના વિષય નથી; પરંતુ કેટલીક ગઢ આખતા જેમનાથી એ ભાઇએા કેવળ અજાણ છે, તે પણ અત્ર જોવામા આવશે.વળી હિંદુયાગી- એા પ્રાહ્યાયામદ્વારા પાતાની માનસિક શક્તિઓના વિકાસ કરી શરીરને કાણુમા લાવે છે તથા સાથે સાથે પાતાની આધ્યાત્મિક ઉન્નતિ પણુ સિદ્ધ કરે છે તેના પણુ કેટલાક પ્રચાેગા અત્ર અતાવવામા આવશે</p>
+<p>ચાગી લાેકા એવા એવા પ્રયોગા કરે છે કે જેથી તેમનું આખું શરીર</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0076.jpg" alt="Page 76 of the scan: a picture, a plate or a page with little text." loading="lazy" width="634" height="963">
+<figcaption><strong>Scan page 76.</strong> Page 76 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0078.jpg" alt="Page 78 of the scan: a picture, a plate or a page with little text." loading="lazy" width="634" height="963">
+<figcaption><strong>Scan page 78.</strong> Page 78 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0082.jpg" alt="Page 82 of the scan: a picture, a plate or a page with little text." loading="lazy" width="635" height="964">
+<figcaption><strong>Scan page 82.</strong> Page 82 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0108.jpg" alt="Page 108 of the scan: a picture, a plate or a page with little text." loading="lazy" width="648" height="972">
+<figcaption><strong>Scan page 108.</strong> Page 108 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 73–114 of the <a href="https://archive.org/details/in.ernet.dli.2015.324818">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p90-1">
+<p>એટલે સુધી કે આરાગ્યના પ્રથમ પંકિતના નિયસામાં તેને સ્થાન આપ્યું છે. ચાેગીઓની માન્યતા એવી છે કે માદા માણુસામાંના ઘણુખરા માત્ર પ્રવાહી પદાર્થના અભાવને લીધેજ માદગી વેઠે છે,કેમકે તેમના શરીરને જળની જરૂર હતી અને તેમણે તે પૂરી ન કરી તેથીજ વ્યાધિ પેદા થયા.જેમ એક છેાડવાને</p>
+<p>×ચ્યા હકીકત અમેગ્કાિતે લાનુ પડે છે એમ સમજવુ આ દેશમાં એવેા ઉપદેશ આપનાર દાઈ જાણ્યામાં નથી&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-1">
+<p>×સૃતી વખતે પાણી પીવાથી અહિ બતાવેલા લાભ થાય છે, પણ એક તુકસાતજે ખાસ કરીને તરુણુ બ્રહ્મચારીઓને થવાના સભવ છે તે એ છે કે મૂત્રાશ્ય- ઉપર પાણીનું દબાણું થવાથી વીર્યસ્તાવ થઇ જાય છે. સવારમાં પાણી પીવાથીતા લાભજ છે&#160;<a class="footnote-backref" href="#fnref:p99-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>ત્યારે હે મારા મિત્રા ! તમે ખ ધકાેશના રાેગી હાે યા ન હાે,તાેપણ ઉપર તેને એ વિદ્યાની પરિભાષામાં “ સૂચન ” કહે છે જેવી રીતે બીજો આપણને અમુક “ સ- ચન '' આપે છે તેવી રીતે આપણે પાતે પશુ ચિત્તની સ્થિરતાપૂર્વક પાતાની જાતને '' સ- -ચન ‘’ આપીને લાભ ઉઠાવી શકીએ. એને માટે ‘‘ સ્વત સૂચન ” એવું નામ યાજ્યુ છે.&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. અધ્યાય ૭ મા-શરીરનું શ્મશાન">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. અધ્યાય ૭ મા-શરીરનું શ્મશાન
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. અધ્યાય ૧૫ મા-શ્વસનક્રિયાવિષે સૂક્ષ્મ વિચારે">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. અધ્યાય ૧૫ મા-શ્વસનક્રિયાવિષે સૂક્ષ્મ વિચારે
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

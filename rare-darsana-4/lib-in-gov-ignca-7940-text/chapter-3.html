@@ -1,0 +1,833 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-4/rare-darsana-4/lib-in-gov-ignca-7940-text/chapter-3.html">
+<link rel="prev" href="chapter-2.html">
+<link rel="next" href="chapter-4.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b35f9611d5"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>विषयसूचिका - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+विषयसूचिका
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vaishnava-Upanishads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="government-of-india-department-of-archaeology.html" class="md-nav__link">
+<span class="md-ellipsis">
+GOVERNMENT OF INDIA / DEPARTMENT OF ARCHAEOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+वैष्णव–उपनिषदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-editor-s-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE EDITOR'S NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+अस्मिन् सम्पुटे अन्तर्गतानामुपनिषदां सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+विषयसूचिका
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+विषयसूचिका
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+विषयसूचिका
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अव्यक्तोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. कलिसंतरणोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. कृष्णोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. गरुडोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. गोपालतापिन्युपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. गोपालोत्तरतापिनी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. तारसारोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. त्रिपाद्विभूतिमहानारायणोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. दत्तात्रेयोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नारायणोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. नृसिंहतापिन्युपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. रामतापिन्युपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. रामरहस्योपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. वासुदेवोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. हयग्रीवोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+नामधेयपदसूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+विशेषपदसूची
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+विषयसूचिका
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">विषयसूचिका<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">विषयसूचिका<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>विषयसूचिका</p>
+<p>१. अव्यक्तोपनिषत् प्रथमः खण्डः सृष्टेः पुरा निर्विशेषब्रह्मस्तुतिः परमेष्ठिप्रादुर्भावः परमेष्ठिनः स्वकृत्यजिज्ञासा. द्वितीयः खण्डः परमेष्ठिनः आनुष्ठभीविद्यादर्शनम् आनुष्टुभीविद्यया नृसिंहदर्शनम् नृसिंहस्तुतिः. तृतीयः खण्डः व्यक्तस्वरूपम् जगत्सृष्ट्युपायो ध्यानयज्ञः ध्यानयज्ञमहिमा चतुर्थः खण्डः ध्यानयज्ञेन परमेष्ठिन: सर्वज्ञत्वादिलाभ: अन्यस्यापि ध्यानयज्ञेन सर्वज्ञत्वादिलाभः पश्चमः खण्डः ल्लोकत्रयादिसृष्टिः वसुरुद्रादित्यसृष्टिः चातुर्वण्यंसृष्टिः अहोरात्रसृष्टिः वेदछन्दस्सृष्टिः षष्ठ: खण्ड: स्त्रीपुरुषमिथुनसृष्टिः इन्द्राख्यायिका परमात्मप्रतिष्ठासाधनम् सप्तमः खण्डः एतद्विद्याऽध्ययनफल्लम् एतद्विद्यासम्प्रदानविधिः</p>
+<p>२. कलिसन्तरणोपनिषत् भगवन्नामस्मरणमात्रेण कलिसन्तरणम् प्रब्रह्मावरणविनाशकषोडशनामानि नामजपमहिमा</p>
+<p>३. कृष्णोपनिषत् रामचन्द्रस्य कृष्णावतारप्रतिज्ञा भगवतः सार्वातम्यवर्णनम्</p>
+<p>४. गरुडोपनिषत्</p>
+<p>2001-68 गारुडविद्यासम्प्रदायः गारुडविद्यायाः ऋष्यादि. गरुडमारुामन्त्रादि</p>
+<p>ર્વ</p>
+<p>५. गोपालपूर्वतापिन्युपनिषत् प्रथमोपनिषत् मङ्गळाचरणम् गोपालकृष्णस्य परमदेवत्वम् गोपालकृष्णस्वरूपनिरूपणम् गोपालकृष्णरूपविशेषध्यानम् गोपालकृष्णमन्त्रजपः गोपालकृष्णभजनम् द्वितीयोपनिषत् गोविन्दपूजाप्रकारः तृतीयोपनिषत् सृष्टिसाधनभूतोऽष्टादशार्णमन्त्रः चतुर्थोपनिषत् स एव आत्मज्ञानसाधनभूतः पश्वमोपनिषत् मन्त्रगतपञ्चपदेश्व्यो जगत्सृष्टिः पञ्चमदात्मकगोविन्दस्तुतिः. षष्ठोपनिषत् गोपालकृष्णध्यानजपभजनविधिः</p>
+<p>गोपालोत्तरतापिन्युपनिषत् दुर्वाससो बजस्त्रीभैक्षाईत्वम् कृष्णस्य अस्खलितन्नहाचारित्वस्मरणेन तासां यमुनातरणम् दुर्वाससो निराहारत्वस्मरणेन तासां यमुनातरणम्. कृष्णदूर्वाससोर्विषये गान्धर्वांशङ्का ब्ह्यज्ञानिनः अभोक्तृत्वम्. कृष्णस्य अभोक्तृत्वम् गोपालकृष्णजन्मादीन्यधिकृत्य गान्धर्वीप्रश्नाः नारायणं प्रति अवतारविषये ब्रह्मप्रश्नः</p>
+<p>દ્દ ૪ भूचक्रस्थसप्तपुरीमध्ये मधुरा नाम गोपालपुरी मधुराऽऽवरणवनेषु देवादीनां वास: रुद्रादिपूज्याः मथुरास्थाः कृष्णमूर्तयः. मुमुक्षुभिः गोपालात्मत्वं स्मरणीयम्. मथुरावासिगोपालकृष्णभवनमहिमा एकस्य भगवतः चतुर्विधत्वोपपादनम्. हृदि ध्येयभगवद्रपवर्णनम् देवादिभिः भजनीयाः मूर्तयः विद्यासम्प्रदायः</p>
+<p>६. तारसारोपनिषत् प्रथमः खण्डः अविमुक्तोपासनोपदेशः नारायणस्थूळाष्टाक्षरतारकम्</p>
+<p>غ لو दितीयः खण्डः नारायणसूक्ष्माष्टाक्षरतारकम् प्रणवावयवदेवताः श्रीरामस्य सर्वात्मकत्वम्. स्तीयः खण्डः. जाम्बवदाद्यष्टतनुमन्त्राः. विद्यापठनमन्त्रार्थज्ञानयोः फल्टम् ज्ञानिप्राप्यपरमपदम्</p>
+<p>७. त्रिपाद्विभूतिमहानारायणोपनिषत् प्रथमोऽध्यायः परमेष्ठिनः परमरहस्यजिज्ञासा सर्वरहस्यबोधको गुरुशिष्यसंवादः शिष्यप्रश्नः. गुरुणा ब्रह्मस्वरूपप्रतिपादनम् पादचतुष्टयात्मकं ब्रह्म पादचतुष्टयभेदः विद्याऽऽनन्दतुरीयाणां भेदः एतद्वेदनफल्म् द्वितीयोऽध्यायः साकारनारायणस्य नित्यत्वविरोधशङ्का साकारस्य सोपाधिकनिरुपाधिकभेदः. सोपाधिकसाकारनिरूपणम् निरुपाधिकसाकारनिरूपणम् मुक्तसाकारस्य शाश्वतत्वनिरूपणम् विद्याऽऽनन्दतुरीयसाकाराणां भेदः परब्रह्मणः साकारनिराकारभेदविरोधपरिहारः आदिनारायणादविद्योदय:.</p>
+<p>808 अविद्याऽण्डस्थनारायणमहिमा</p>
+<p>808 एतद्वेदनफल्रम्</p>
+<p>803 तृतीयोऽध्यायः अविद्याप्रपञ्चो महामायाविलास:</p>
+<p>१०४ परब्रह्मण: अण्डपरिपालकमहाविष्णौ लय:</p>
+<p>१०५ महाविष्णोः आदिविराट्पुरुषे लयः</p>
+<p>१०६ आदिविराट्पुरुषस्य आदिनारायणे लयः</p>
+<p>१०६ मायाविलये जीवेशयोः खरूपभजनम्.</p>
+<p>800 चतुर्थोऽध्यायः त्रैपदचैतन्यखरूपम्</p>
+<p>300 पादभेदादिकथनं ब्रह्मखरूपकथनमेव.</p>
+<p>१०९ उक्तार्थे शाखांऽन्तरसंवादः</p>
+<p>880 आदिनारायणस्य कीदृशावुन्मेषनिमेषौ</p>
+<p>११२ महामायाखरूपं तत्तरणोपायश्च</p>
+<p>११२ जीवस्य कार्योपाधित्वम्.</p>
+<p>११३ पश्चमोऽध्यायः नष्टाविद्यायाः पुनरुदयः</p>
+<p>११४ संसारमोक्षोपायजिज्ञासा</p>
+<p>११९ संसारस्वरूपतत्कारणनिरूपणम्</p>
+<p>229 सत्सङ्गादन्तःकरणञ्जुद्धिः</p>
+<p>298 सद्भुरुकटाक्षात्तत्त्वज्ञानलाभः</p>
+<p>११७ भगवत्कथाश्रवणध्यानादिभिः हृदये परमात्माऽऽविभावः</p>
+<p>280 भक्तिवैराग्याभ्यां ज्ञानपरिपाकः</p>
+<p>890 जीवन्मुक्तदशा</p>
+<p>390 देहत्यागानन्तरं उपर्युपरि गमनेन परमानन्दप्राप्ति:.</p>
+<p>386 षष्ठोऽध्यायः ब्रह्माण्डस्वरूपावबोध:</p>
+<p>199 अनन्तकोटिब्रह्माण्डखरूपाववोधः</p>
+<p>१२२ महाविराद्पदप्राप्तिः</p>
+<p>१२३ महाविराट्खरूपं तज्ज्ञानफलं च</p>
+<p>१२३ महायोगमायाविलासावलोकनम्</p>
+<p>१२४ पादविभूतिवैकुण्ठं नारायणाराधनम्</p>
+<p>१२५ विष्वक्सेनप्रसादेन विद्यामयवैकुण्ठावलोकनम्</p>
+<p>१२५ ब्रह्मविद्यांवैकुण्ठद्वारा वोधानन्दविमानप्राप्ति:</p>
+<p>१२६ तुलसीवैकुण्ठप्राप्तिः</p>
+<p>820 शुद्धबोधानन्दवैकुण्ठप्राप्तिः</p>
+<p>190 अखण्डबोधविमाने समस्तमोक्षसाम्राज्यपद्टाभिषेकः.</p>
+<p>१२९ सन्नमोऽध्यायः नित्यगरुडारूढस्य ब्रह्मानन्दविभूतिप्राप्तिः</p>
+<p>१३० सुदर्शनपुरवर्णनम्</p>
+<p>१३० सुदर्शनमहाचऋवर्णनम्.</p>
+<p>१३१ चक्राभ्यन्तरस्थसुदर्शनपुरुषाराधनम्.</p>
+<p>१३३ क्रमेणाद्वैतसंस्थानप्राप्तिः.</p>
+<p>१३४</p>
+<p>१३७ आनन्दव्यूहमध्यस्थं प्रणवविमानम् अनन्तासनोपरिस्थं समष्टिमहायन्त्रम् •</p>
+<p>१३८</p>
+<p>836 व्यष्टियन्त्रस्वरूपम् महायन्त्रमहिमा</p>
+<p>880 महायन्त्रोपरिस्थस्य आदिनारायणस्य खरूपम्</p>
+<p>889 अष्टमोऽध्यायः अंद्वैते ब्रह्मणि वैकुण्ठादिभेदसत्त्वोपपादनम्</p>
+<p>188 अनन्तवैकुण्ठसत्त्वोपपादनम्</p>
+<p>890 परमतत्त्वावबोधेन ब्रह्ममात्रावशेषः</p>
+<p>398 सालम्बनिरालम्बयोगभेदः</p>
+<p>१९३ निरालम्बयोगाधिकारिलक्षणम्</p>
+<p>१९३ सर्वाधिकारिको भक्तियोगः</p>
+<p>193 भक्तियोगादनायासेन नारायणभावप्राप्तिः</p>
+<p>398 परमरहस्यस्मरणादेर्महिमा.</p>
+<p>899 आदिनारायणैकनिष्ठाविधिः</p>
+<p>299 महाविष्ग्र्यभक्तितः सकल्श्रेयःप्राप्तिः</p>
+<p>१९६ एतदु,पनिषदध्ययनादेर्महिमा</p>
+<p>890</p>
+<p>८. दत्तात्रेयोपनिषत् प्रथम: खण्ड: दत्तात्रेयध्यानम्</p>
+<p>899 दत्तात्रेयतारकैकाक्षरमन्त्रः.</p>
+<p>१६० दत्तांत्रेयषडक्षरमन्त्रः</p>
+<p>१६१</p>
+<p>१६१ दत्तात्रेयाष्टाक्षरमन्त्रः दत्तन्त्रियद्वादशाक्षरमन्त्रः</p>
+<p>१६२ दत्तात्रेयषोडशाक्षरमन्त्रः.</p>
+<p>. ૧૬૨ दत्तात्रेयानुष्टुभमन्त्रः.</p>
+<p>. ૧૧૨ द्वितीयः खण्डः दत्तात्रेयमालामन्त्र:</p>
+<p>. १६४ तृतीयः खण्डः दत्तात्रेयविद्याफल्स्</p>
+<p>. १६५</p>
+<p>९. नारायणोपनिषत् प्रथम: खण्ड: नारायणात् सर्वचेतनाचेतनजन्म. द्वितीयः खण्डः नारायणस्य सर्वात्मत्वम्.</p>
+<p>. १६९ तृतीयः खण्डः</p>
+<p>800 नारायणाष्टाक्षरमन्त्रः. चतुर्थः खण्डः</p>
+<p>808 नारायणप्रणवः</p>
+<p>. ૧૭ર विद्याऽध्ययनफल्म्</p>
+<p>१०. रृसिंहपूर्वतापिन्युपनिषत् प्रथमोपनिषन् शान्तिपाठः.</p>
+<p>१७४ जगत्सृष्टेः प्रजापतिकाममूलत्वम् 🕠</p>
+<p>809 सर्वजगतः आनुष्टुभत्वम्.</p>
+<p>१७६</p>
+<p>१७७ मन्त्रराजस्य पादचतुष्टयम्. ऋषिच्छन्दोदेवताऽऽदिप्रश्नः</p>
+<p>800 सपादसाङ्गमन्त्रविद्याफलम्</p>
+<p>908 साङ्गसामविद्यायां स्त्रीशूद्रयोरनधिकारः</p>
+<p>120 लोकवेदब्रह्मादिरूपेण सामध्यानम्</p>
+<p>220 सप्तस्वरसामोद्धारः</p>
+<p>929 क्षीरोदार्णवसामोद्धारः</p>
+<p>१८२ परार्धान्त्यादिज्ञानफलम्</p>
+<p>१८२ यजुर्वेदवाच्यनृसिंहज्ञानफलम्</p>
+<p>१८३ सामतृतीयावयववेदनफल्म्</p>
+<p>828</p>
+<p>829 मन्त्रराजसाममाहात्म्यम्. पादचतुष्टयान्त्यस्वरद्वयं तज्ज्ञानफलं च</p>
+<p>829 एतद्विद्यामहिमा</p>
+<p>१८६ द्वितीयोपनिषत् नारसिंहमन्त्रराजस्य संसारतारकत्वम्.</p>
+<p>१८७ प्रणवपादानां सामपादतादातम्यम्</p>
+<p>326</p>
+<p>829 साम्नः अनुष्टुप्त्वम् साम्नः पञ्चाङ्गानि</p>
+<p>100 ओंकारस्य उभयतो न्यासविधिः</p>
+<p>199 मन्त्रराजस्य पदशोSक्षरन्यासः</p>
+<p>199 मन्त्रराजस्य अनुष्टुम्वोपपत्ति:</p>
+<p>199 उग्रपदार्थनिर्वचनम्</p>
+<p>199 वीरपदार्थनिर्वचनम्</p>
+<p>१९३ विष्णुपदार्थनिर्वचनम्</p>
+<p>१९४ ज्वलत्पदार्थनिर्वचनम्</p>
+<p>189 सर्वतोमुखपदार्थनिर्वचनम्</p>
+<p>१९६ नृसिंहपदार्थनिर्वचनम्</p>
+<p>190 भीषणपदार्थनिवंचनम्</p>
+<p>192 भद्रपदार्थनिर्वचनम्</p>
+<p>192 मृत्युमृत्युपदार्थनिर्वचनम्.</p>
+<p>1998 नमामिपदार्थनिर्वचनम्</p>
+<p>२०० अहंपदार्थनिर्वचनम्</p>
+<p>200 तृतीयोपनिषत् मन्त्रराजस्य शक्तित्रीजजिज्ञासा</p>
+<p>208 शक्तिस्वरूपनिरूपणम्</p>
+<p>२०२ वीजस्वरूपनिरूपणम्</p>
+<p>२०३ चतुर्थोपनिषत् अङ्गमन्त्रोपदेशः</p>
+<p>209 प्रणवस्य ब्रह्मात्मत्वम्</p>
+<p>209 प्रणवप्रथमपादनिरूपणम् •</p>
+<p>२०६ प्रणवद्वितीयपादनिरूपणम्</p>
+<p>200 प्रणवतृतीयपादनिरूपणम्</p>
+<p>200 प्रणवचतुर्थपादनिरूपणम्.</p>
+<p>206 सावित्रीगायत्रीमन्त्रखरूपम्</p>
+<p>206 यजुर्लक्ष्मीमन्त्रखरूपम् 🕠</p>
+<p>280 नृसिंहगायत्रीमन्त्रखरूपम्.</p>
+<p>220</p>
+<p>222 प्रसङ्गमन्त्रखरूपम् पञ्चमोपनिषत् देवानां महाचक्रजिज्ञासा.</p>
+<p>283 षडरचऋदर्शनम्</p>
+<p>283 अष्टारचऋदर्शनम्</p>
+<p>283 द्वादशारचक्रदर्शनम्<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">1</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">2</a></sup><sup id="fnref:p25-3"><a class="footnote-ref" href="#fn:p25-3">3</a></sup> द्वितीयः खण्डः उत्तमाधिकार्यवगतं तुर्यतुर्यम्</p>
+<p>२३५ तुर्यतुर्यस्य करणप्राह्यवैलक्षण्यम्</p>
+<p>२३६ तुर्यतुर्यस्य सर्वसाक्षित्वादविक्रियत्वम्.</p>
+<p>२३७ मध्यमाधिकारिणां ओंकारात्मनोः एकीकरणविधिः.</p>
+<p>२३८ अकारप्रथमपादयोरभेदः.</p>
+<p>२३८ उकारद्वितीयपादयोरभेद:.</p>
+<p>280 मकारतृतीयपादयोरभेदः.</p>
+<p>280 चतुर्थपादप्रपश्चनम्</p>
+<p>288 तुरीयतुर्यप्रपञ्चनम्</p>
+<p>२४३ तुर्यतुर्यादेशः.</p>
+<p>288 मन्दाधिकारिणां मन्त्रराजद्वारा तुरीयावगतिः</p>
+<p>289 तृतीयः खण्डः प्रणवमन्त्रराजपादानां तुरीयात्मना ध्यानम्</p>
+<p>२४६ प्रथमपादध्यानम्</p>
+<p>280 द्वितीयपादध्यानम्</p>
+<p>285 तृतीयपादध्यानम्</p>
+<p>२४८ चतुर्थपादध्यानम्</p>
+<p>286 तुर्यतुर्ये सर्वोपसंहारः</p>
+<p>२४९ तुर्यतुर्यावगतिः</p>
+<p>290 सकळब्रह्मस्वरूपम्</p>
+<p>290 सकळब्रह्मध्यानम्</p>
+<p>298 सकळध्यानेन तुर्यतुर्यप्राप्तिः</p>
+<p>292 चतुर्थः खण्डः तुर्यतुर्यस्य स्वमात्रताऽनुसंधानम्</p>
+<p>298 ओमितिशब्दबृत्तिप्रत्ययापह्नवविधिः</p>
+<p>२९५ निविशेषब्रह्मानुसंधानम् 🔒</p>
+<p>२९९ मन्त्रराजस्य ब्रह्मात्मैक्यहेतुत्वम्</p>
+<p>२९६ अनुवादकमन्त्रोदाहरणम्.</p>
+<p>290 पञ्चम: खण्ड: अकारानुष्टुभोस्तादात्म्यम्.</p>
+<p>298 उकारानुष्टुभोस्तादात्म्यम्.</p>
+<p>२६१ मकारानुष्ठुभोस्तादात्म्यम्.</p>
+<p>२६२ ষষ্ঠ: অण्ड: देवानामनुष्टुमा आसुरजयः</p>
+<p>२६४ अपककषायस्य अनुष्टुभा आत्मज्ञानप्राप्तिः</p>
+<p>२६५ प्रणवेन अद्वितीयावगतिः.</p>
+<p>२६६ संन्यासस्य ब्रह्मावगतिसाधनत्वम्</p>
+<p>२६७ अनुवादकमन्त्रोदाहरणम्.</p>
+<p>२६९ सप्तमः खण्डः तुर्यतुर्यज्ञानांय देवानां प्रश्नः</p>
+<p>200 आत्मनः तुर्यतुर्येण एकीकरणोपदेशः.</p>
+<p>200 एकीकरणफलम्</p>
+<p>२७२ स्वात्मनः स्वराड्भावः.</p>
+<p>२७३ आत्मातिरेकेण ब्रह्मासत्त्वम्</p>
+<p>२७४ सचिदानन्दानुभवप्रकाशः.</p>
+<p>२७४ ब्रह्मयाथात्म्यनिरूपणम्.</p>
+<p>२७९ ब्रह्मात्मैक्यज्ञानविधानम्.</p>
+<p>२७७ अष्टमः खण्डः तुरीयमात्राया ओतत्वम् 🕠</p>
+<p>908 तुर्यमात्राया अनुज्ञातृत्वम्.</p>
+<p>२८१ तुर्यमात्राया अनुज्ञैकरसत्वम्</p>
+<p>225 तुर्यमात्राया अविकल्पत्वम्</p>
+<p>२८३ नवमः खण्डः अद्रयात्मजिज्ञासा</p>
+<p>२८४ अद्वयात्मस्वरूपम्</p>
+<p>२८९ ब्रह्माभिन्ना माया</p>
+<p>२८९ मायास्वरूपम्</p>
+<p>२८६ मायाकार्यम्.</p>
+<p>२८८ आत्मत्रैविध्यम्</p>
+<p>322 जीवेशभेदः.</p>
+<p>२८९ आत्मनः सृष्टौ प्रवेशः</p>
+<p>२९० सत्तामात्रं ब्रह्म</p>
+<p>२९२ सर्वस्य आत्ममात्रत्वम्</p>
+<p>२९४ आत्मतः सर्वसिद्धिः</p>
+<p>२९९ देवानां आत्मदर्शनम्</p>
+<p>२९६ आत्मनः अनल्पत्वनिरूपणम्</p>
+<p>२९६ द्वितीयाभावोपदेश:</p>
+<p>299 देवानां संविद्रूपत्वज्ञानम् -</p>
+<p>२९८ देवानां आत्मतत्त्वज्ञानख्यापनम्</p>
+<p>२९८ ब्रह्मात्मैक्योपदेशः</p>
+<p>३०० आविद्यकविशेषनिषेधः</p>
+<p>३०१ देवानां अद्वयात्मानुभवनिर्धारणम्</p>
+<p>३०२ उक्तार्थानुवादकमन्त्र:</p>
+<p>३०४</p>
+<p>११. रामपूर्वतापिन्युपनिषत् प्रथमोपनिषत् रामनामार्थप्रकाशनम्</p>
+<p>309 उपासकार्थे निर्विशेषस्य रूपकल्पना.</p>
+<p>३०७ मन्त्रजपयन्त्रपूजयोः रामप्रसादकरत्वम्</p>
+<p>३०८ द्वितीयोपनिषत् रामबीजस्य सर्वात्मकत्वम्</p>
+<p>३०९ रुतीयोपनिषत् सीतारामयोः मन्त्रयन्त्रादिपूज्यत्वम्.</p>
+<p>३१० चतुर्थोपनिषत् रामषडक्षरार्थः</p>
+<p>३११ देवकृतरामस्तुतिः<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">4</a></sup> भगवद्भ्यानपुरस्सरमावरणपूजा</p>
+<p>३२३ भगवत्प्रसादद्वारा मोक्षप्राप्तिः</p>
+<p>३२५</p>
+<p>रामोत्तरतापिन्युपनिषत् प्रथमः खण्डः अविमुक्तोपासनम्</p>
+<p>३२६ द्वितीयः खण्डः</p>
+<p>३२७ रामघडक्षरस्य तारकत्वम्.</p>
+<p>. ૨૨૮ तारकजपफल्टम् रामस्य प्रणवार्थत्वम् 🔹</p>
+<p>. ૨૧૬ प्रणवतदर्थयाथातम्यम्.</p>
+<p>. ३३० प्रत्यग्ब्रह्मणोरेकीकरणम् 🕠</p>
+<p>३३१ रामज्ञानान्मुक्तिः तृतीयः खण्डः</p>
+<p>३३१ वाह्यान्तराविमुक्तयाधात्म्यम्</p>
+<p>३३३ मुमूर्षूणां शिवकृतरामतारकोपदेशः चतुर्थः खण्डः</p>
+<p>રરવ रामसाक्षात्कारप्रदाः मन्त्राः पश्चमः खण्डः</p>
+<p>३३८ रामषडक्षरमाहात्म्यम्</p>
+<p>३३९ मन्त्रराजमाहात्म्यप्रतिपादकश्लोकाः</p>
+<p>ર્રટ</p>
+<p>१२. रामरहस्योपनिषत् प्रथमोऽध्यायः रामस्य ब्रह्मतारकत्वम्</p>
+<p>३४४ रामस्य अङ्गानि वायुपुत्रादीनि</p>
+<p>રુષ્ઠ गृहस्थानां रामाङ्गप्रणवाधिकारः</p>
+<p>રુષ્ઠદ્ रामनामजपेन सर्वपापनिवृत्तिः</p>
+<p>३४७ रामोपनिषदादिभिरपि सर्वपापशान्तिः.</p>
+<p>३४८ द्वितीयोऽध्यायः एकाक्षरराममन्त्रः</p>
+<p>રૂ ૪૬ द्वित्रिचतुरक्षरमन्त्राः</p>
+<p>390 पञ्चाक्षरमन्त्रः</p>
+<p>३५० षडक्षरमन्त्र:.</p>
+<p>३५१ सप्त-अष्ट-नवाक्षरमन्त्राः</p>
+<p>३५० दश-एकादशाक्षरमन्त्राः</p>
+<p>રૂલ્લ द्वादशाक्षरमन्त्र:</p>
+<p>३९७ त्रयोदश-चतुर्दश-पञ्चदशाक्षरमन्त्राः</p>
+<p>ર્લ૭ षोडञ-सप्तदशाक्षरमन्त्राः</p>
+<p>३९८ अष्टादश-एकोनविंशार्णमन्त्राः</p>
+<p>३९८ विंशार्णमन्त्र:</p>
+<p>३९८ एकविंशार्णमन्त्र:</p>
+<p>399 द्वाविंशार्णमन्त्रः</p>
+<p>३५९ त्रयोविंशार्णमन्त्रः</p>
+<p>399 चतुर्विशार्णमन्त्र:</p>
+<p>३६० पञ्चविंश-षड्विंश-सप्तविंशार्णमन्त्रा:</p>
+<p>३६० अष्टाविंश-एकोनत्रिंश-त्रिंश-एकत्रिंशार्णमन्त्रा:</p>
+<p>३६० रामानुष्टुप्.</p>
+<p>३६१ रामगायत्री.</p>
+<p>३६१ राममालामन्त्र:</p>
+<p>३६२ सीतामन्त्रः.</p>
+<p>३६३ लक्ष्मणमन्त्र:</p>
+<p>३६३ भरतमन्त्र:.</p>
+<p>३६४ शत्रुन्नमन्त्रः.</p>
+<p>३६४ हनूमन्मन्त्रः</p>
+<p>३६४ तृतीयोऽध्यायः पूजार्पाठजिज्ञासा</p>
+<p>રૂદ્દલ एकाक्षरादिनवाक्षरान्तमन्त्रपूजायन्त्रम्</p>
+<p>રૂદ્દલ आवरणपूजापूर्वकमनुजपः</p>
+<p>३६६ दशाक्षरादिद्वात्रिंशाक्षरान्तमन्त्रपूजायन्त्रम्</p>
+<p>३६७ यन्त्राराधनपूर्वकमनुजपः.</p>
+<p>રૂદ્દહ चतुर्थोऽध्यायः राममन्त्रपुरश्वरणविधि:</p>
+<p>३६८ ऐहिके राममन्त्रविनियोगनिषेधः</p>
+<p>३६९ ऐहिके हनूमत्स्मरणविधिः</p>
+<p>३६९ पञ्चमोऽध्यायः रामषडक्षरस्य मन्त्रराजत्वम्</p>
+<p>३७० श्रीरामबीजार्थः</p>
+<p>१७६ द्वक्षरार्थः</p>
+<p>३७२</p>
+<p>২৩২ षडक्षरार्थः</p>
+<p>३७३ राममन्त्रमाहात्म्यम्</p>
+<p>રહિ विद्याऽध्ययनफल्टम्</p>
+<p>१३. वासुदेवोपनिषत् ऊर्ध्वपुण्ड्विधिजिज्ञासा</p>
+<p>३७५ गोपीचन्दनस्वरूपम्</p>
+<p>३७५ गोपीचन्दनोद्धार-धारणयोर्विधानम्</p>
+<p>રૂહદ્</p>
+<p>રૂહદ્ ब्रह्मचार्यादीनां धारणप्रकारः त्रिपुण्ड्रस्य त्रिमूत्त्र्यादिरूपत्वम्</p>
+<p>২৩৩ ऊर्ध्वपुण्ड्रस्य प्रणवाधिकारिणैव धार्यत्वम्</p>
+<p>3.02. तस्य परमहंसेनापि धार्यत्वम्</p>
+<p>૨૭૮ वासुदेवध्यानप्रकारः</p>
+<p>રૂ ૭૮ वासुदेवस्य सर्वात्मत्वम्.</p>
+<p>રહિ वासुदेवध्यानस्थानेषु गोपीचन्दनधारणम्</p>
+<p>३८० गोपीचन्दनभस्मनोर्धारणविधिः</p>
+<p>३८०</p>
+<p>३८१ विद्याफलम् 🕠</p>
+<p>३८२ केवलाध्ययनफलम्</p>
+<p>१४. हयग्रीवोपनिषत्</p>
+<p>३८३ हयग्रीवमन्त्रमहिमा</p>
+<p>३८४ हयग्रीवमन्त्रत्रयम् मन्त्रत्रयस्य ऋष्यादिध्यानान्तम्</p>
+<p>३८४</p>
+<p>३८९ हयग्रीवतुरीयमनुः</p>
+<p>३८९ हयग्रीवपञ्चममनुः हयग्रीवैकाक्षरमनुः</p>
+<p>३८९ वागादिसिद्धिकरः प्रयोगः.</p>
+<p>३८७ सप्तदशाक्षरमनुः</p>
+<p>३८७ मन्त्रज्ञानफलम्</p>
+<p>३८७ हयग्रीवमन्त्राणां महावाक्यार्थप्रतिपादकत्वम्</p>
+<p>২৫৩ स्वरव्यञ्जनमेदेन मन्त्रस्य द्विविधत्वम्</p>
+<p>३८८ अनुमन्त्रा:.</p>
+<p>३८८ विद्याफलम् 🕠</p>
+<p>३८९ विद्यां प्रति प्रार्थना</p>
+<p>३८९ नामघेयपदसूची</p>
+<p>३९१ विशेषपदसूची</p>
+<p>390</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0035.jpg" alt="Page 35 of the scan: a picture, a plate or a page with little text." loading="lazy" width="539" height="888">
+<figcaption><strong>Scan page 35.</strong> Page 35 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 14–35 of the <a href="https://archive.org/details/in.gov.ignca.7940">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p25-1">
+<p>४ षोडशारचक्रदर्शनम्</p>
+<p>२१९ द्वात्रिंशदरचक्रदर्शनम्</p>
+<p>285 अवयवदर्शनम्</p>
+<p>280 महाचक्रदर्शनम्&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>६ महाचऋवेदनमहिमा</p>
+<p>280 मन्त्रराजाध्ययनफलम्</p>
+<p>285 मन्त्रराजजापकस्य सर्वोत्कृष्टत्वम्</p>
+<p>220 मन्त्रराजजापकस्य ब्रह्ममात्रपर्यवसानम्.&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-3">
+<p>3</p>
+<p>न्टसिंहोत्तरतापिन्युपनिषत् प्रथमः खण्डः देवानां निर्विशेषब्रह्मजिज्ञासा</p>
+<p>223 ब्रह्मात्मैक्योपदेशः</p>
+<p>223 ब्रह्मात्मैक्यावगमोपायोपदेशः</p>
+<p>228 ब्रह्मात्मनः चतुष्पात्त्वम्.</p>
+<p>225 विश्वस्य चतुरात्मत्वम्.</p>
+<p>२२६ तैजसस्य चतुरात्मत्वम्.</p>
+<p>220 प्राज्ञस्य चतुरात्मत्वम्</p>
+<p>225 अवस्थात्रयस्य मायामात्रत्वम्</p>
+<p>225 तुरीयस्य चतुरात्मत्वम् 🕠</p>
+<p>२३० तुरीयतुर्यादेशः</p>
+<p>२३३&#160;<a class="footnote-backref" href="#fnref:p25-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>ऋषिकृतरामस्तुतिः</p>
+<p>३१४ पद्टाभिषिक्तरामचन्द्रविभूतिः</p>
+<p>३१९ यन्त्रलेखनप्रकारः</p>
+<p>३१७ मालामन्त्रोद्धार:</p>
+<p>३२० यन्त्रस्तुतिः.</p>
+<p>३२१ पञ्चमोपनिषत् भूतशुद्धयादिपीठार्चनान्तपूजा</p>
+<p>३२१&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: अस्मिन् सम्पुटे अन्तर्गतानामुपनिषदां सूची">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+अस्मिन् सम्पुटे अन्तर्गतानामुपनिषदां सूची
+</div>
+</div>
+</a>
+<a href="chapter-4.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. अव्यक्तोपनिषत्">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. अव्यक्तोपनिषत्
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

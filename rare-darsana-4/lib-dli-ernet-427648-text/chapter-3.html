@@ -1,0 +1,458 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-4/rare-darsana-4/lib-dli-ernet-427648-text/chapter-3.html">
+<link rel="prev" href="chapter-2.html">
+<link rel="next" href="chapter-4.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b35f9611d5"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>निवेदन - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+निवेदन
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Nyaya Kund Chandra (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+न्यायकुमुदचन्द्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+न्यायकुमुदचन्द्र-प्रथमभाग की विषयसूची
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+निवेदन
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+निवेदन
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+निवेदन
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+सम्पादकीयं किञ्चित
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना में उपयुक्त पुस्तक-पत्रों की सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+मूल-टिप्पएयुपयुक्तग्रन्थसङ्केतविवरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+न्यायकुमुदचन्द्रस्य विषयानुकमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. स्वविवृतिकं लघीयस्त्रयम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. लघीयस्त्रयालंकारे न्यायकुमुदचन्द्रे
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+निवेदन
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">निवेदन<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">निवेदन<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>निवेदन</p>
+<p>माग्रिक्यचन्द्र जैन प्रन्थमाला का यह ३० वाँ प्रन्थ पाठकों के सामने उपस्थित किया जा रहा है। इस माला को प्रारंभ इए लगभग २२ वर्ष हो चके। शरू से ही में इसकी यथाशक्य सेवा कर रहा हूँ। इसके लिए समाज से अब तक लगभग १५- १६ हजार रुपये मिले होंगे जो स्टॉक के रूप में अब भी सुरक्षित हैं; मूलधन में कोई घाटा नहीं है: यदि स्टॉक के मूल्य को मूल्धन समझा जाय तो ।</p>
+<p>जिस समय प्रन्थ माला का आरंभ हुआ उस समय प्रन्थों की हस्तलिखित प्रतियाँ प्राप्त करना बहुत कठिन था और उससे मी अधिक कठिन था सम्पादन संशोधन करने वाले योग्य विद्वानों को पा लेना। आधुनिक सम्पादन पद्धति के जानकार परिश्रमी और बहुअत विद्वानों का तो एक तरह से अभाव ही या। इस कारण अब तक प्रकाशन का कार्य बहुत मन्द गति से हुआ और जो कुछ हुआ उससे केवल इतना ही सन्तोष किया जा सकता है कि किसी तरह इतने प्रन्थ प्रकाश में आ गये, एक समय जो दर्रूभ थे वे सुलभ हो गये. भले ही उनके संस्करण विशेष उत्तम और उपयोगी न हों।</p>
+<p>परन्त अब हस्तलिखित प्रतियाँ प्रयत्न करने से उपलब्ध होने लगी 🖡 और सहदर प्रो० हीरालाल जी जैन, प्रो० ए० एन० उपाध्ये, डॉ० पी० एल० वैद्य, पं० जगदीश- चन्द्र जी शास्त्री, पं० महेन्द्रकुमार शास्त्री, पं० कैलाशचन्द्र शास्त्री, आदि प्रन्थ-सम्पा- दन-कार्यदत्त विद्वानों का भी सहयोग मिलने लगा है, जिससे ग्रन्थ प्रकाशन कार्य खूब तेजी से किया जा सकता है, करने 🛲 उत्साह मी है। परन्तु इधर बीच में ही आर्थिक प्रश्न आकर खड़ा हो गया है, "द्राक्षाप्रपाकसमये मुखपाको भवति" वाली बात हो गई है, प्रन्थ माला का फरड समासप्राय है और जो कुछ रुपया शेष है, उससे मुश्किल से न्यायकुमुद चन्द्र का द्वितीय खण्ड ही प्रकाशित हो सकेगा महापुराण के उत्तर खरड ( उत्तर पुराण ) का काम तो बन्द ही कर देना पड़ा है। यद्यपि मागधी और अपभ्रंश भाषाओं के दिग्गज विद्वान डॉ० पी० एल० वैद्य महोदय ने अतिशय परि- श्रम से उसकी प्रेस-कापी तैयार कर रक्खी है।</p>
+<p>पिछले २२ वर्षों में मैंने कभी यह महसूस ही नहीं किया था कि कमी रुपयों के अभाव में प्रकाशन-कार्य को रोक देना पड़ेगा । क्योंकि-वर्ष में जितना रुपया खर्च होता था. लगभग उतनी बिक्री हो जाती थीं और सौ दो सौ रुपया ऊपर से सहायता मी मिल जाती थी। परन्त इधर हरिवंदापुराण, पद्मचरिन, महापुराण, न्यायकुमुदचन्द्र आदि बड़े-बड़े प्रन्थों में अनुमान से अधिक रुपया लग गया, बिक्ती कुछ बढ़ी नहीं और सहायता भी इस समय जितनी मिलना चाहिए थी उतनी नहीं मिली। ऐसी दशा में तब तक के लिए कार्य स्थगित कर देने के अतिरिक्त और कोई चारा ही नहीं है जब तक कि प्रन्थों की बिक्री से अथवा धनियों की सहायता से काम चलाऊ धन एकत्र न हो जाय।</p>
+<p>(viii)</p>
+<p>इस प्रन्थ को प्रकाशित करने की मंजूरी प्रन्थमाला की प्रबन्धकारिग्री कमेटी से श्रव से लगभग । ६ वर्ष पहले ली जा चुकी थी और उसी समय कुछ प्रेस-कापी मी करा ली गई थी; प्रवल इच्छा थी कि यह महान् अन्य प्रकाशित हो जाय; परन्तु यथेष्ट मूल प्रतियों के प्राप्त न हो सकने और सुयोग्य सम्पादक के न मिलने से काम रुक गया और अब इतने लम्बे समय के बाद वह इच्छा पूर्ण हो रही है और जिस रूप में हो रही है उसे देखकर कम से कम मुमे तो यथेष्ट सन्तोष है। श्रद्धेय पं० सुखलाल जी के शब्दों में सचमुच ही इस प्रन्य के द्वारा दिगम्बरीय साहित्य में प्रकाशन कार्य का एक नया युग प्रारम्भ होता है। अब तक हमारा एक मी ग्रन्थ इस ढंग से सुसम्पादित होकर प्रकाशित नहीं हुआ है।</p>
+<p>जैनसमाज के असाधारण विद्वान् प्रज्ञाचत्तु पं० सुखलाल जी के हम व्यत्यन्त कृतज्ञ हैं जिन्होंने इस प्रन्थ को इस रूपमें सम्पादित करने के लिए सम्पादकद्वय को उत्साहित किया, अमूल्य सूचनायें दीं, साधन-सामग्री जुटाने में हर तरह से सहायता दी और इस प्रन्थ के लिए प्राक्कयन के रूप में हमारे सम्प्रदाय और उसके साहित्य के सम्बन्ध में अपने बहुमूल्य विचार उपस्थित किये ।</p>
+<p>इस प्रन्थ के द्वितीय खण्ड के सम्पादन का कार्य प्रारम्भ कर दिया गया है और प्रयत किया जा रहा है कि वह यथासम्भव शीघ्र ही प्रकाशित हो जाय ।</p>
+<p>प्रन्थों के मूल्य के सम्बन्ध में कुछ शुभचिन्तकों ने शिकायत की है कि वह पहले की अपेक्ता ज्यादा रक्खा गया है। इसे हम स्वीकार करते हैं; परन्तु इसका कारण एक तो यह 📜 कि पिछले प्रन्थों के सम्पादन संशोधन और साधन-सामग्री जुटाने में पहले की अपेका बहुत अधिक खर्च हुआ है, दूसरे संख्या में भी ये पांच-छह सौ से अधिक नहीं छपाये गये हैं, तीसरे अब सौ रुपया या इससे अधिक देने वाले सहायकों को प्रत्येक प्रन्थ की एक एक प्रति बिना मूल्य देने का नियम बन गया है जिससे प्रत्येक प्रन्य की लगभग सौ प्रतियाँ यों ही चली जाती हैं। इसके सिवाय दूकानदारों को कमीशन मी देना पड़ता है। ऐसी दशा में लागत बढ़ जाना अनिवार्य है और इससे मूल्य अधिक रखना पड़ता है।</p>
+<p>पाठकों को विश्वास रखना चाहिए कि प्रन्यमाला का उद्देख प्राचीन साहित्य का उद्धार करना है, कमाई करना नहीं; फिर मी यदि प्रन्थमाला के फण्ड में इस बढे हुए मूल्य से कुछ अधिक धन आ जायगा तो वह अन्योद्धार के कार्य में ही लगेगा। हीरावाग, वम्बई )३-७-३८</p>
+<p>निवेदक-</p>
+<p>नाथूराम प्रेमी</p>
+<p>माह्यन</p>
+<p>यदि श्रीमान् प्रेमीजी का अनुरोध न होता जिन्हें कि मैं अपने इन गिने दिगम्बर मिन्नों में सबसे अधिक उदार विचार वाले, साम्प्रदायिक होते हुए भी असाम्प्रदायिक दृष्टिवाले तथा सवी लगन से दिगम्बरीय साहित्य का उत्कर्प चाहने वाले समझता हूँ, और यदि न्यायकुमुद्चन्द्र के प्रकाशन के साथ थोड़ा भी मेरा सम्बन्ध न होता, तो मैं इस वक्त शायद ही कुछ छिखता।</p>
+<p>दिगम्बर-परम्परा के साथ मेरा तीस वर्ष पहले अध्ययन के समय से ही, सम्बन्ध शुरू हआ, जा बाह्य-आभ्यन्तर दोनों दृष्टि से उत्तरोत्तर विस्तृत एवं घनिष्ठ होता गया है। इतने लंबे परिचय में साहित्यिक तथा ऐतिहासिक दृष्टि से दिगम्बर परम्परा के सम्बन्ध में आदर एवं अति तटस्थता के साथ जहाँ तक हो सका मैंने कुछ अवलोकन एवं चिंतन किया है। मझको दिगम्बरीय परम्परा की मध्यकाळीन तथा उत्तरकाळीन साहित्यिक प्रष्टति में एक विरोध सा नजर आया । नमस्करणीय स्वामी समंतभद्र से छेकर वादिराज तक की साहित्य प्रवृत्ति देखिये और इसके बाद की साहित्यिक प्रवृत्ति देखिये। दोनों का मिलान करने से अनेक विचार आते हैं। समंतभद्र, अकल्ल आदि बिद्धद्रप आचार्यं चाहं बनवासी रहे हो, या नगरवासी; फिर भी उन सबां के साहित्य को देखकर एक बात निर्विवाट रूप से माननी पड़ती है कि उन सबों की साहित्यिक मनोयुत्ति बहुत हो उदार एवं संयाहिणी रही। एसा न होता तो वे बौद्ध और त्राह्मण परम्परा की सब दार्शनिक झाखाओं के सुलभ टुर्लभ साहित्य का न तो अध्ययन ही करते और न उसके तत्त्वों पर अनुकूछ प्रतिकृछ समाछोचना-योग्य गंभोर चिंतन करके अपना साहित्य समृद्धतर बना पाते । यह कल्पना करना निराधार नहीं कि डन समर्थ आचर्यों ने अपने त्याग व दिगम्बरत्व को कायम रखने की चेष्टा करते हुए भो अपने आस पास ऐसे पुस्तक संग्रह किये, कराये कि जिनमें अपने सम्प्रदाय के समय साहित्य के अलावा बौद्ध और ब्राह्मण परंपरा के महत्त्वपूर्ण छोटे बड़े सभा प्रन्थां का संचय करने का भरसक प्रयत्न हुआ । वे ऐसे संचय मात्र से भी संतुष्ट न रहते थे, पर उनके अध्ययन अध्यापन कार्य को अपना जीवन- क्रम बनाये हुए थे। इसके बिना उनके उपलभ्य प्रन्थों में देखा जाने वाला विचार-वैशय 🛛 दार्शनिक प्रथकरण संभव नहीं हो सकता । वे उस विशाल-राशि तत्कालीन भारतीय-साहित्य के चिंतन. मनन रूप दांहन में से नवनीत जैसी अपनी छतियों को विना बनाये भी संतुष्ट न होते थे। यह स्थिति मध्यकाल की रही। इसके वाद के समय में हम दूसरी ही मनोवूत्ति पाते हैं। करीब बारहवीं शताब्दी से उकर २० वीं शताब्दी तक के दिगम्बरीय साहित्य की प्रवृत्ति देखने से जान पड़ता है कि इस युग में वह मनोवृत्ति वदल गई । अगर ऐसा न होता तो कोई कारण न था कि बारहवीं शताब्दा से लेकर अब तक जहाँ न्याय, बेदान्त, मीमांसा, अलंकार, व्याकरण आदि विषयक साहित्य का भारतवर्ष में इतना अधिक, इतना व्यापक और इतना सूक्ष्म विचार व विकास हुआ, वहाँ दिगम्वर पम्परा इससे विळकुळ अछूत-सी रहती। श्रीहर्ष, गंगेश, पक्षधर, मधुसूदन, अप्पयदीक्षित, जगन्नाथ आदि जैसे नवयुग प्रस्थापक ब्राह्मण विद्वानों के साहित्य से भरे हुए इस युग में दिगम्बर साहित्य का उससे विलक्तुल अछत रहना अपने पूर्वाचार्यों की मनोर्हात्त के विरुद्ध मनोष्टत्ति का सुवूत है। अगर वादिराज के बाद भी दिगम्बरपरम्परा की साहित्यिक मनावृत्ति पर्ववत्त रहती तो उसका साहित्य कुछ और ही होता।</p>
+<p>PRINTER PRINTER कारण इक्ष भी हो पर इसमें तनिक भी संदेह नहीं है कि पिछछे भट्टारकों और पंडितों की मनोधत्ति ही बदल गई और उसका प्रभाव सारी परंपरा पर पडा जो अब तक स्पष्ट देखा जाता है और जिसके चिह्न उपलभ्य प्राय: सभी भाण्हारों, वर्तमान पाठशालाओं की अध्ययन अध्या- पत प्रणाली और पंडित-संडली की विचार व कार्यशैली में देखे जाते हैं।</p>
+<p>अभी तक मेरे देखने सुनने में ऐसा एक भी पुराना दिगम्बर-भाण्डार या आधुनिक पुस्त- कालय नहीं आया जिसमें बौद्ध. जाडाण और श्वेताम्बर परम्परा का समग्र साहित्य या अधिक महत्त्व का मुख्य साहित्य संग्रहीत हो। मैंने दिगम्बर परम्परा की एक भी ऐसी संस्था नहीं देखी या सनी कि जिसमें समम दर्शनां का आमूल अध्ययन चिंतन होता हो ! या उसके प्रकाशित किये हए बहमूल्य प्राचीन प्रन्थां का संस्करण या अनुवाद ऐसा कोई नहीं देखा जिसमें यह विदित हो कि उसके सम्पादकों या अनुवादकों ने उतनी विशालता व तटस्थता से उन मल प्रन्थों के छेखकों की भाँति नहीं तो उनके शतांश या सहस्रांश भी श्रम किया हो।</p>
+<p>एक तरफ से परम्परा में पाई जानवाळी उदात्त शास्त्रभक्ति, आर्थिक सहलियत और वुद्धि- शाली पंडितों की बडी तादाद ने साथ जब आधनिक यग के सभीते का विचार करता है, तथा दुसरी भारतवर्षीय परंपराओं की साहित्यिक उपासना को देखता हूँ और दूसरी तरफ दिगम्ब- रीय साहत्य चेत्र का विचार करता हूँ तब कम से कम मुझको तो कोई संदेह ही नहीं रहता कि यह सब कुछ बदली हई संकुचित या एकदेशीय मनोयूचि का ही परिणाम है।</p>
+<p>मेरा यह भी चिरकाल से मनोरथ रहा है कि हो सके उतनी त्वरा से दिगम्बर परम्परा की यह मनोवूचि बदल जानो चाहिए । इसके विना वह न तो अपना ऐतिहासिक व साहित्यिक पुराना अनुपम स्थान संभाल सकेगी और न वर्तमान युग में सबके साथ बराबरी का स्थान पा सकेगी । यह भी मेरा विश्वास है कि अगर यह मनोवृत्ति बदल जाय तो उस मध्यकालीन थोड़े, पर असाधारण महत्व के, ऐसे प्रन्थ उसे विरासत उभ्य है जिनके बल पर और जिनकी भूमिका के ऊपर उत्तरकालीन और वर्तमान युगीन सारा मानसिक विकास इस वक्त भी बड़ी खुबी से समन्वित व संगृहीत किया जा सकता है।</p>
+<p>इसो विश्वास ने मुझ को दिगम्बरीय साहित्य के उपादेय उस्कर्ष के वास्ते कर्तव्य रूप से मुख्यतया तीन बातों की ओर विचार करने को बाधित किया है।</p>
+<p>(१) समंतभद्र, अकलंक, विद्यानंद आदि के मन्थ इस ढंग से प्रकाशित किये जायेँ जिससे उन्हें पढ़ने वाछे व्यापक दृष्टि पा सकें और जिनका अवलोकन तथा संप्रह दूसरी पर- म्परा के विद्वानों के वास्ते अनिवार्यसा हो जाय।</p>
+<p>(२) आप्तमीमांसा, युक्त्यतुशासन, अष्टशती, न्यायविनिश्चय आदि प्रन्थों के अनुवाद ऐसी मौलिकता के साथ तुलनात्मक व ऐतिहासिक पद्धति से किये जायँ, जिससे यह विदित हो कि उन प्रन्थकारों ने अपने समय तक की कितनी विद्याओं का परिशोलन किया था और किन किन उपादानों के आधारपर उन्होंने अपनी कृतियाँ रचीं थीं तथा उनकी कृतियों में सशिविष्ट विचार-परंपराओं का आज तक कितना और किस तरह विकास हुआ है।</p>
+<p>(३) उक्त दोनों बातों की पूर्ति का एक मात्र साधन जो सर्वसंप्राही पुस्तकालयों का निर्माण, प्राचीन भाण्डारों की पूर्ण व व्यवस्थित खोज तथा आधुनिक पठन प्रणाली में आमूल परिवर्तन है, वह जल्दी से जल्दी करना।</p>
+<p>प्राक्त धारा</p>
+<p>मैंने यह पहले ही सोच रक्ला या कि अपनी ओर से बिना कुछ किये औरों को कहते का कोई विशेष अर्थ नहीं । इस दृष्टि से किसी समय आप्तमीमांसा का अनुवाद मैंने प्रारम्भ भी किया, जो पीछे रह गया। इस बीच में सन्मतितर्क के संपादन काल में कुछ अपूर्व दिगम्ब- रीय प्रन्थरत समे मिले, जिनमें से सिद्धिविनिश्चय टीका एक है। न्यायकुमुद्चन्द्र की लिखित प्रति जो 'आ०' संकेत से प्रस्तुत संस्करण में उपयुक्त हुई है वह भी श्रीयत प्रेमीजी के द्वारा मिली। जब मैंने उसे देखा तभी उसका विशिष्ट संस्करण निकालने की वृत्ति बलवत्तर हो गई। डधर प्रेमीजी का तकाजा कि मदद मैं यथा संभव करूँ गा पर इसका सन्मति जैसा तो संस्करण निकालो ही । इधर एक साथ अनेक बढ़े काम जिम्मे न छेने की निजी मनोवत्ति । इस द्वंद्र में दश वर्ष बीत गये। मैंने इस बीच दो बार प्रयत्न भी किये पर वे सफल न हए। एक उद्देश्य मेरा यह रहा कि कुमुदचन्द्र जैसे दिगम्बरीय प्रन्थों के संस्करण के समय योग्य दिगम्बर पंडितों को ही सहचारी बनाऊँ जिससे फिर उस परम्परा में भी स्वावलंबी चक्र चलता रहे। इस धारणा से अहमदाबाद में दो बार अलग अलग से. दो दिगंबर पंडितों को भी. झायद सन् १९२६-२७ के आसपास, मैंने बुछाया पर कामयाबी नहीं हई, वह प्रयत्न उस समय वहीं रहा. पर प्रेमीजी के तकाजे और निजी संकल्प के बझा उसका परिपाक उत्तरोत्तर बढ़ता हो गया. जिसे मुर्त करने का अवसर १९३३ की जुलाई में काशी पहुँचते ही मुझे दिखाई दिया।</p>
+<p>पं० कैलाशचन्द्रजी तो प्रथम से ही मेरे परीचित थे, पं० महेन्द्रकुमारजी का परिचय नया हआ। मैंने देखा कि ये दोनों विद्वान कुमद ना कार्य करें तो उपयक्त समय और सामन्नी है। दोनों ने बड़े उत्साह से काम को अपनाया और उधर से प्रेमीजी ने कार्य साथक आयोजन भी कर दिया, जिसके फल स्वरूप यह प्रथम माग सबके सामने उपस्थित है।</p>
+<p>इसे तैयार करने में पंडित महाशयों ने कितना और किस प्रकार का श्रम किया 🖡 उसे सभी अभिज्ञ अभ्यासी आप ही आप जान सकेंगे। अतएव मैं उस पर कुछ न कह कर सिर्फ प्रस्तन भाग गत टिप्पणियों के विषय में कुछ कहना उपयुक्त समझता हूँ।</p>
+<p>मेरी समझ में प्रस्तत टिप्पणियाँ दो दृष्टि से की गई 🖥 । एक तो यह कि प्रन्थकार ने जिस जिस मुख्य और गौण मुद्दे पर जैनमत दर्शाते हुए अनुकूछ या प्रतिकूछ रूप से जैनेतर बौद्ध बाह्यण परम्पराओं के मतों का निर्देश व संग्रह किया है वे मत और उन मनों की पोषक परम्पराएँ उन्हों के मूलभूत प्रन्थों से वतलाई जायें ताकि अभ्यासी प्रन्थकार की प्रामाणिकता जानने के अलावा यह भी सविस्तर जान सके कि अमुक मत वा उसको पोषक परम्पर। किन मूलप्रन्थों पर अवलंबित है और उसका असली भाव क्या है ? इस जानकारी से अभ्यासशील विद्यार्थी या पंडित प्रभाचन्द्रवर्णित दर्शनान्तरीय समस्त संक्षिप्त मुद्दों को अत्यन्त स्पष्टता पूर्वक समझ सकेंगे और अपना स्वतन्त्र मत भी बाँध सकेंगे। दूसरी दृष्टि टिप्पणिओं के विषय में यह रही है कि प्रत्येक मन्तव्य के तारिवक और साहित्यिक इतिहास की सामगी उपस्थित की जाय जो तत्त्वज्ञ और ऐतिहासिक दोनों के संशोधन कार्य में आवश्यक है।</p>
+<p>अगर प्रस्तुत भाग के अभ्यासी उक्त दोनों दृष्टियों से टिप्पणियों का उपयोग करेंगे तो वे दिप्पणियाँ सभी दिगम्बर खेताम्बर न्याय प्रमाण भन्धों के वास्ते एक सी कार्य साधक सिद्ध होंगी। इतना ही नहीं ; बल्कि बौद्ध प्राझण परम्परा के दार्शनिक साहित्य को अनेक ऐतिहासिक गुस्थियों को सुलझाने में भी काम देंगी । उदाहरणार्थ-</p>
+<p>न्यायकुमुदचन्द्र Xii</p>
+<p>‘धर्म’ पर की टिप्पणियों को लीजिये। इससे यह विदित हो जायगा कि अन्थकार ने जो जैन सम्मत धर्म के विविध स्वरूप बतलाय हैं उन सबके मूळ आधार क्या क्या हैं। इसके साथ साथ यह भी माऌम पड़ जायगा कि प्रन्थकार ने धर्म के स्वरूप विषयक जिन अनेक मतान्तरों का निर्देश व खण्डन किया है वे हर एक मतान्तर किस किस परम्परा के हैं और वे उस पर- म्परा के किन किन प्रन्थों में किस तरह प्रतिपादित हैं। यह सारी जानकारो एक संशोधक को भारतवर्षीय धर्म विपयक मन्तव्यों का आनखशिख इतिहास छिखने तथा उनकी पारस्परिक तुलना करने की महत्त्व पर्ण प्रेरणा कर सकती है। यही बात अनेक छोटे बड़े टिप्पणों के विषय में कही जा सकती है।</p>
+<p>प्रस्तुत संस्करण से दिगम्बरीय साहित्य में नव प्रकाशन का जो मार्ग खुला होता है, वह आगे के साहत्य-प्रकाशन में पथ प्रदर्शक भी हो सकता है। राजवार्तिक, तत्त्वार्थ स्रोकवार्तिक, अष्टसहस्री आदि अनेक उत्कृष्टतर प्रन्थों का जो अपकृष्टतर प्रकाशन हुआ है उसके स्थान में आगे अब कैसा होना चाहिए, इसका तह नमुना है जो माणिकचन्द्र जैन प्रन्थमाला में दिगम्बर पण्डितों के द्वारा ही तैयार होकर प्रसिद्ध हो रहा है।</p>
+<p>ऐसे टिप्पणीपूर्ण वन्थों के समुचित अध्ययन अध्यापन के साथ ही अनेक इष्ट परिवर्तन शुरू होंगे । अनेक विद्यार्थी व पण्डित विविध साहित्य के परिचय के द्वारा सर्वसंमाही पुस्त- कालय निर्माण की प्रेरणा पा सकेंगे, अनेक विषयों के, अनेक प्रन्थों को देखने की रुचि पैदा कर सकेंगे। अंत में महत्त्वपूर्ण प्राचीन प्रन्थों के असाधारण-योग्यतावाले अनुवादों की कमी भी उसी प्रेरणा से दूर होगी। संत्तेप में यों कहना चाहिए कि दिगम्बरीय साहित्य की विशिष्ट और महती आन्तरिक विभूति सर्वोपादेय बनाने का युग शुरू होगा।</p>
+<p>टिप्पणियाँ और उन्हें जमाने का क्रम ठोक है फिर भी कहां कहां ऐसी बात आ गई है जो तटम्थ विद्वानों को अखर सकती है। उदाहरणार्थ ‘प्रमाण ' पर के अवतरण-संग्रह को लीजिये इसके ग्रुफ में लिख तो यह दिया गया है कि कम-विकसित प्रमाण-लक्षण इस प्रकार हैं। पर फिर उन प्रमाण-लक्षणों का कम जमाते समय कम विकास और ऐतिहासिकता अला दी गई है। तटस्थ विचारक को ऐसा देख कर यह कल्पना हा जाने का संभव है कि जब अव- तरणों का संग्रह सम्प्रदायबार जमाना इष्ट्र था तब वहाँ कम-विकास शब्द के प्रयोग की जकरत क्या थी ?</p>
+<p>ऊपर की सूचना में इसलिए करता हूँ कि आयंदा अगर ऐतिहासिक दृष्टि से और कम विकास दृष्टि से कुछ भी निरूपण करना हो तो उसके महत्त्व की और विशेष ख्याछ रहे। परंतु ऐसी मामुली और अगण्य कमी के कारण प्रस्तुत टिप्पणियों का महत्त्व कम नहीं होता।</p>
+<p>अंत में दिगम्बर परम्परा के सभी निष्णात और उदार पंडितों से मेरा नम्र निवेदन है कि वे अब विशिष्ट शास्त्रीय अध्यवसाय में लग कर सर्व संग्राह्य हिंदी अनुवादों की बड़ी भारो कमी को जल्दी से जल्दी दृर करने में लग जायें और प्रस्तुत कुमुद्चन्द्र के संस्करण को भी भुला देने वाले अन्य महत्त्वपूर्ण मन्थां का संस्करण तैयार करें।</p>
+<p>विद्याप्रिय और शास्त्रभक्त दिमम्बर धनिकों से मेरा अनुरोध है कि वे ऐसे कार्यों में पंडित-मंडली को अधिक से अधिक सहयोग हें।</p>
+<p>Xiii</p>
+<p>माइ धन</p>
+<p>न्यायकुमुदचन्द्र के छपे ४०२ पेज, अर्थात् मूळ मात्र पहला भाग मेरे सामने है। केवल उसी को देखकर मैंने अपने विचार यहाँ छिखे । यद्यपि जैन-परम्परा के स्थानक वासी और श्वेताम्बर फिरकों के साहित्य तथा तद्विषयक मनोवृत्ति के चढ़ाव उतार के सम्बन्ध में भो बहुत कुछ कहने योग्य है। इसी तरह बाह्मण-परम्परा की साहित्य विषयक मनोष्टत्ति के जुदे जुदे रूप भी जानने योग्य हैं। फिर भी मैंने यहाँ सिर्फ दिगम्बर-परम्परा को ही छक्ष्य में रख कर लिखा है। क्योंकि यहाँ वही प्रस्तुत है और ऐसे संक्षिप्त प्राकथन में अधिक चर्चा की गुंजाइश भी नहीं।</p>
+<p>— सुखलाल संघवी हिन्द्व विश्वविद्यालय.२६-४-३८</p>
+<p>[ जैनदर्शनाष्यापक हिन्दू विश्वविद्यालय काशी ।</p>
+<p>भूतपूर्वाचार्य गुजरात विद्यापीठ अहमदाबाद । ]</p>
+<p><em>Scan pages 14–20 of the <a href="https://archive.org/details/dli.ernet.427648">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: न्यायकुमुदचन्द्र-प्रथमभाग की विषयसूची">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+न्यायकुमुदचन्द्र-प्रथमभाग की विषयसूची
+</div>
+</div>
+</a>
+<a href="chapter-4.html" class="md-footer__link md-footer__link--next" aria-label="Next: सम्पादकीयं किञ्चित">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+सम्पादकीयं किञ्चित
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,1051 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-4/rare-darsana-4/lib-dli-ernet-496145-text/chapter-15.html">
+<link rel="prev" href="chapter-14.html">
+<link rel="next" href="chapter-16.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b35f9611d5"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>14. प्रवर्तकत्वनिर्धारणम् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#141" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+14. प्रवर्तकत्वनिर्धारणम्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Nyaya Makaranda (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-chowkhamba-sanskrit-series.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE CHOWKHAMBÂ SANSKRIT SERIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+न्यायमकरन्दुः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. क्षेत्रज्ञमेदानिरासः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ज्ञेयमेदानिरासः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. अख्यातिवादोत्थापनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. अन्यथाख्यातिवादोत्थापनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. आत्मख्यात्युत्थापनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. असत्ख्यात्युत्थापनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अनिर्वचनीयताख्यात्युत्थापनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. प्रपञ्चमिथ्यात्वानुमाने वाधकविघूननम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. आत्मनः स्वप्रकाशत्वस्थापनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. आत्मनः संविद्रूपत्वस्थापनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. संविदः स्वप्रकाशत्वस्थापनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. प्रत्यक्षादीनां सांव्यवहारिकप्रामाण्यनिरूपणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. सिद्धे सङ्गतिग्रहसत्त्वस्थापनात्थापनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+14. प्रवर्तकत्वनिर्धारणम्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-15.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+14. प्रवर्तकत्वनिर्धारणम्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 प्रवर्तकत्वनिर्धारणम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. अखण्डार्थत्वसमर्थनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. मोक्षनिरूपणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. अविद्याश्रयत्वालोचनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. मोक्षस्य ज्ञानैकफलत्वप्रतिपादनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. हैतपरासनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. जैनपरासनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. अनिर्वाच्यताप्रतिपाटनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. अद्वैतसर्वस्वनिरूपणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रमाणमाला
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+न्यायदीपावलिः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 प्रवर्तकत्वनिर्धारणम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-14">Chapter 14: प्रवर्तकत्वनिर्धारणम्<a class="headerlink" href="#chapter-14" title="Permanent link">&para;</a></h1>
+<h2 id="141">14.1 प्रवर्तकत्वनिर्धारणम्<a class="headerlink" href="#141" title="Permanent link">&para;</a></h2>
+<p>म्॰-सत्त्यं, तत्र शब्दतद्यापारयोः प्रवर्तकत्वपक्षस्तावद्- तिस्थवीयानेव, तथापि यदि कश्चित्तथा प्रत्यवत्तिष्ठते तं प्रत्येतावदेव तावदभिधातव्यं, सर्वत्र दृष्टानुसारि- णी कल्पना प्रसरीसरीति नत्त्वन्यथा कापि. तथाच य- दन्यदा प्रमाणान्तरनिवंधने व्यवहारे प्रेक्षावत्प्रवृत्ति- हेतुतया स्वात्मन्युपलब्धं तदेव शब्दनिबन्धनेपि व्यव- हारे चेतनप्रवृत्तिहेतुतया बालाः कल्पयितुमलम्, न चैतैर्मानान्तरानबन्धने व्यवहारे शब्दतद्यापारयोः प्रवृत्ति- हेतुभावः कचिन्निश्चित इति कथं तयोरिह प्रवृत्तिहे- तुभावंकल्पयेयुर्, अर्थभेदाववोधादेव हि प्रेक्षापूर्वका- रिणस्तत तप्त प्रवर्त्तन्ते न शब्दतद्व्यापारावसा- यमातात्, । गै॰-न्तराणि निराकर्तुमाइ—“ सत्त्यम् ” इति, । सूचीकटाइन्या- येन शब्दतद्यापारयोः प्रवर्त्तकत्वं निराकरोति—“ तत्र ” इति,। सवीयान् स्थूलतरः, सूक्ष्मतरन्यायदर्शनरहित इति यावत्, ता-, बता कथं निराकरणमिति, तत्राइ— “तथाच ” इति, । ततः किमित्यत आह—‘‘ नच ” इति, । खप्रवृत्तौ तयोः प्रवर्त्तकत्वा- मावान्न शाब्दे व्यवहारे तयोः प्रवर्त्तकताध्यवसाय इत्यर्थः, । कर्यं तयोः स्वव्यापारे प्रवर्त्तकत्वाभाव इति तत्र हु-“ अर्थ- मेदावबोधाद् ” इति,। 822</p>
+<p>न्यायमकरन्द्रे म्०-शङ्खादिध्वनेरपि समयवशादनुविधेयपुरुषाभिप्रा- यविशेषरूपार्थाववोधादेव प्रवर्तन्ते, समयसंवेदनशून्या- नां तदवसायेंपि प्रवृत्त्यदर्शनात्, ।</p>
+<p>किंच लिङ्ङादिशब्दानां प्रवर्त्तकत्त्वॆ सर्व एव श्राविणो नियमेन प्रवर्त्तेरन् नचैवं दृश्यते, सम्बन्धग्रहणापेक्षाया- स्त दत्त एवजलाझालिः, तस्माच्छब्दरूपमात्रमेव प्रव- त्तेकमिति स्वसाहसप्रकटनमातं, ।</p>
+<p>तद्व्यापारस्य चानभिधेयस्य प्रवर्त्तकतायां समानैव संबन्धग्रहणानपेक्षा, । टी०-नतु शब्दमात्रादपि कचित्प्रवृत्तिर्देष्टेति तत्राह— “शङ्खादि” इति, । राङ्खादिध्वनिरपि अभिप्रायविशेषानुमापकतया प्रवृतिहेतुर्क स्वरूपेग,संख्यानुमापकोध्वीकृततर्ज्ञनीवदित्यर्थः, कस्माद्त्यत आ- ह-“ समय ” इति,।</p>
+<p>पक्षद्वयसाधारणं दूषणमभिधाय शब्दे विशेषतो दूपगामाह-<sup id="fnref:p185-1"><a class="footnote-ref" href="#fn:p185-1">1</a></sup></p>
+<p>823 म्॰--नचाभिधेयस्य प्रवर्त्तकताध्यवसानं, समधिगतप्रवर्त- कभावस्यैव शाब्दव्यवहारे शब्दाभिंधेयतया प्रवर्तक- तोपपत्तेः ।</p>
+<p>एतेनाभिधाव्यापार एवाभिधेयतया प्रवर्तक इत्यपि पराकृतं ।</p>
+<p>किंच स्वव्यापारं बुवन्तो लिङ्ङादयो व्यापारान्तरेण वुवन्त्याहोस्वित् तेनैव व्यापारेण, न तावद् व्यापारान्तरेणा नवस्थापातात्, नांपि तेनैव विषयविषयिणोरैक्यानुपपत्तेः नो खल्वङ्गुल्यैवाङ्गुली स्पृश्यते, यथोक्तम् ‘ अङ्गु- ल्यग्रं स्वमात्मानं नात्मना स्प्रष्टुमईति, इति, नचाभि- धाव्यापारो नाम प्रमाणिकः, ।</p>
+<p>नन्वर्थधीप्रसवान्यथानुपपत्त्यैवायं कल्प्यमानः कथ- मप्रामाणिकः, तदयुक्तं, तथासत्यन्यलम्यतया शब्दगो- री॰-ति-“ नच ” इति, । स्वप्रवृत्ती तस्यापि प्रवर्त्तकतानवग- मालरप्रवृत्तावपि तस्याभिधेयतया न प्रवृत्तिहेतुत्वमित्यर्थः, । उक्तं दूषणमभिधाय लिङ्ङादिराब्दाभिधेयपक्षेष्यतिदिराति—<sup id="fnref:p186-1"><a class="footnote-ref" href="#fn:p186-1">2</a></sup> 8:58</p>
+<p>न्यायमकरन्दे मू०-चरभावानुपपत्तेः, अनन्यलभ्यस्तु शाब्द इति हि त्रैविद्यवृद्धाः, ।</p>
+<p>किञ्चायमभिधाव्यापारश्चेदन्तरेणाभिधाव्यापारान्तर- मभिधेयः किमर्थ एव तथा न स्याद्, अभिधाव्यापारा- न्तरकल्पने त्वभिहितैवानवस्था, ।</p>
+<p>कश्चायमभिधाव्यापारः, नतावत् प्रस्पन्दः, तस्य मर्त्यनुविधायितया विभौ विभुगुणे वा शब्दे मूर्त्यभावे- नासंभवाद्, असर्वगतद्रव्यपरिमाणं मृर्तिरिति च प्रामा- णिकाः, । री०-ह-“ अनन्य ” इति.। न व्यापारान्तरेण नापि तेन किन्तु राव्देरेवमेवाभिधीयत क् खाराङ्काह—“ किञ्च ” इति, । व्यापारान्तरेणाभिधेयत्वस्वी- कारेऽभिहितामनवस्थां स्मार्रयति-“ अभिधा ” इति, । स्वरू- षतो दुर्निरूपत्वादपि नामिश्राव्यापार इत्याह—“ कश्च ” इति,। किं परिस्पन्दः किं वा प्रयत्न इति विकल्प्याद्यं दूषयति—<sup id="fnref:p187-1"><a class="footnote-ref" href="#fn:p187-1">3</a></sup></p>
+<p>824 मू०-नाप्यस्पन्दात्मा प्रयन्नरूपः, चेतनैकाधारतया तस्या-</p>
+<p>चेतने शब्दे ऽनुपपत्तेः, नचान्यो व्यापारः प्रसिद्धो लोके,</p>
+<p>यदि कश्चिद व्र्याद् अजनकावस्थातो जनकावस्था- यामतिशयमात्रामिह व्यापारो न पुनः प्रस्पन्दप्रयत्न- योरन्यतर इति, स इत्थं शिक्षणीयो—हन्तोभयवाद्यविवा- दास्पद एव विज्ञानगोचरभावलक्षणस्ताहशोऽतिशयोस्तु किमतिशयान्तरपरिकल्पनदुर्व्यसनेनेति, तस्मादभिधा- व्यापार एव प्रवर्त्तक इत्यप्ययुक्ता कल्पना,</p>
+<p>तथैव भावार्थफलबोधयोरपि प्रवर्तकभावः पराकर- णीयः, तयोरपि कापि प्रवर्तकताद्र्रानाद्, वर्तमानापद्- शादौ च व्यभिचाराद, । री०-किं न स्यादित्यत आह-“ नच ” इति,।</p>
+<p>न्यूनतापारिहाराय व्यापारान्तरं शङ्कते-“ यदि ” इति, । तजन्यसज्जन्यजनको व्यापारः स चात्र जनकावस्थायामतिशय इ- सर्थः, ।</p>
+<p>शानविषयत्वस्यैवातिशयतया स्वविषयशानस्य चार्थप्रतिपत्ति- जनने नितरां व्यापारत्वादार्तारकव्यापारो न कल्पनीय इति परिद्व- रति-“ स इत्थम् ” इति,।</p>
+<p>भावार्थफलज्ञानयोः प्रवर्त्तकत्वं निराकरोति- “ तथा ” इति, । भावार्थपक्षे दूषणांतरमाह-“ वर्त्तमान ” इति, । प- क्षराधीदित्यत्र भावार्थवोधेपि प्रवृतेरभावाद्, नच लिङ्ङादिप- रवोध्यो धात्वर्धः प्रवर्त्तको, अनिष्टधात्वर्धवोधे व्यभिचारादित्यर्थः,।</p>
+<p>न्यायमकरन्दे</p>
+<p>828 मू०--नापि फलसाधनताप्रतीतिः प्रवर्तिका, सूतादौ व्य-</p>
+<p>भिचारार्, नो खल्वधिगतेपि तृप्तिसाधने भोजनादा-</p>
+<p>वतीते वर्तमाने वा प्रवृत्तिः, नापि भविष्यति, सामुद्र- विदाख्याते प्रवृत्त्यनुपलम्भाद्, ।</p>
+<p>रागस्तु यद्यपि प्रवर्तकस्तथापि न शब्दार्थः, स ख- लूत्पन्नः प्रवर्तको न प्रतीतः, केवलव्यतिरेकानुपपत्तेः, ।</p>
+<p>प्रतीलपेक्षायामपि तस्य मानसावसेयत्वेनान्यल- भ्यत्वान्न शब्दगोचरता, ।</p>
+<p>तस्माच् छन्दार्थीभूतप्रवर्तकनिरूपणे कार्ट्यमेव न्य- रूरूपन्निरूपकाः, प्रैषादिष्वपि कार्य्यमेवानुवर्तमानं प्रवृ- टी०-इष्टसाधनतापक्षं निराकरोति-“ नापि ’’ इति । भूतादावि- त्यादिशब्देन वर्त्तमानमभिवेतम, अस्तु तर्ह्यनागतमिष्टसाधनं प्रव- र्त्तकमित्याह— ‘‘ नापि ’’ इति, । सामुद्रविदाख्याते≔भावि- नि राज्यादौ ।</p>
+<p>रागपक्षं निराकरोति—“ रागस्तु ” इति, । कुत इत्यत आह—“ सखलु ” इति, । सति रागे तत्प्रतीखभावेनाऽप्रवृत्य- नुपलम्भादित्यर्थः, ।</p>
+<p>अङ्गीकत्यापि दूषयति-“ प्रतीत्यपेक्षायाम् ” इति, । प्र- भाषरः परिवेवादिवं सिद्धमुपसंहरति-“ तस्माद् ” इति, ।</p>
+<p>8&lt;19 मू॰-त्तिहेतुतां भजते, ।</p>
+<p>तथाहि प्रवर्त्यपुरुषापेक्षया ज्यायसा वक्त्रा प्रतिपा- बमानं कार्य्य प्रैष इति व्यपदिश्यते, संमेनामन्त्रणं, ही- नेनाऽध्येषणम्, इति कार्य्यमेव तत्तदुपाधिभेदेन प्रैषा- दिव्यपदेशगोचरीभावमाचरति. ।</p>
+<p>तदाहुः ‘‘ कार्य्यमेव च वक्तुणां ज्यायःसमकनी- यसाम्, प्रवर्त्यापेक्षया भेदात्प्रैषादिव्यपदेशभाग् ” इति, तरमात कार्यमेव प्रैषाद्युपाधिमेदेन प्रवर्त्तकं ।</p>
+<p>कार्यं च कृतिसाध्यप्रधानं, तदेव च कृतेः प्रधानं री॰-ननु कार्यमेवेति कथं लोके प्रैपादीनामपि प्रवर्त्तकत्वादित्यत बाह-“ प्रेष ” इति,।</p>
+<p>प्रैवादी कार्यस्यानुवृतिमेव दर्शयति,-“ तथाहि ” इति, ।</p>
+<p>उक्तेर्ये शालिकामुदाहरति—“ तदाहुर् ” इति । प्रवर्त्त्य- पुरुवापेक्षया ज्यायस्तमकनीयसां पुरुवाग्गां भेदात प्रतिपाद्यमानं कार्यमेव प्रैपादिव्यपदेशभागित्यन्वयः, ।</p>
+<p>कार्यस्य लक्षणमाह—“ कार्येच ” इति, । फलतत्साधनयो- र्णवछेदार्थ कमेगा विशेषणद्वयं, प्रधानशबार्थमाह-“तदेवच” रति, । ननु द्र्रापूर्णमासयोरस्ति भन्नत्पक्षे प्राधान्यं न च कार्यत्व- मिति शङ्कां बाऽपाकरोति—“ तदेवच ” इति, । फलमधिकल्यैव इतिः प्रवर्श्तते न तुःखरूपं धारवर्थमतो न व्यभिचार इति भावः, ।</p>
+<p>822</p>
+<p>न्यायमकरन्दे</p>
+<p>नुविधायितया कृतिसाध्यता तावदनुमानसमधिगमनीया.</p>
+<p>प्रधानता च मानसावसेया, कृतिप्रयोजनता हि सा.</p>
+<p>प्रयत्नश्च कृतिः, स च मानसावसेय इति विशिष्टप्रयो-</p>
+<p>जन भावोपि तस्य तदवसेय इति युक्तं, तेन प्रत्यक्षा नुमानाभ्यां कार्यमवसीयते, यथोक्तं ‘कृतिसाध्यं प्रधानं यत् तत्कार्थ्यमभिधीयते, तच मानान्तरेणापि वेद्यमोद- नपाकवद्’इति, ।</p>
+<p>तथा चाभिलंषितसाधनतैव कार्यतेत्यपि प्रत्युक्तं का- र्यता हि कृतिसाध्यतारूपा, साधनता तु फलोपायता, टी०-विशेषणद्वयविशिष्टे तस्मिन् किं प्रमाणमित्यत आह-“तत्र” इति, । मानसावसेयत्वं दर्शियितुं प्रधानशब्दार्थमाह—“ कृतिप्र- योजनता " इति, । ततः किमित्यत आइ— " प्रयत्नश्च " इति, । नच मानद्वयस्य परस्परवार्तानभिक्षत्वान्मिथो घटनाऽयोगः, अनुमितिजन्यसंस्कारसचिवे मनसि सोर्हामति प्रत्यभिक्वानवन्मि- थः संकलनोपपत्तिरिति भावः,-“ ओदनपाकवद् ” इति, ओदनः प्रत्यक्षेणावसीयते पाकस्य तत्साधनत्वनन्वयव्यतिरेका- भ्यामित्यर्थः, ।</p>
+<p>ननुकार्यं प्रवर्त्तकामिति वदता इष्टसाधनमेवोक्तं तयोरभेदादि- त्याराङ्मा विरुद्धधर्माध्यासेन भेदं साधयति- “ तथा ” इति, । जन्यत्वेन जनकत्वेन च तयोर्भेदादित्यर्थः ।</p>
+<p>प्रवर्तकत्वनिर्धारणम् ।</p>
+<p>820 मू०-तदेवं दहनतुहिनवद विविक्ताकारयोः कथमेकता- शङ्का युक्तिमती, ।</p>
+<p>किंच-अतीतस्य वर्तमानस्य चाभिलषितसाधनता समस्ति, न च तत्कार्यतयाध्यवसीयते, साधनातिरेकिण श्व सुखस्यास्ति कार्यता, सर्वश्च निदाघशर्वरीषु सुरतार- म्भपरिश्रान्तशरीरः सुधामरीचिमण्डलं मन्यत एव समी- हितोंपायं न पुनः कार्य्याकारं, तदन्या च कार्यताऽन्या च साधनतेति जानीमः, तदेवाह ‘फलसोधनता नाम या सा नैव च कार्य्यता, कार्य्यता कृतिसाध्यत्वं फल- साधनता पुनः, करणत्वं फलोल्पादे ते भिद्येते परस्पर- म' इति, ।</p>
+<p>तस्मात्फलसाधनतातिरोकेणः कार्य्यस्यैव प्रवर्तक- लोपपत्तेः तस्यैव परत्रापि प्रवर्तकत्वाध्यवसायः, तच टी०−सत्यपीष्टमाधने कार्य्यत्वाभावादपि न तयोरभेद इत्याह— “ किञ्च ’’ इति, । सति कार्यन्वे साधनत्वाभावादाप नाभेद इ- लाह-“ साधन ” ,इति, । अनागतेषु साधनकार्ययोरभेदस्तर्हि र्षादित्यत आह—“ सर्वश्च ” इति, । कस्मादित्यत आह— “कार्य्यता” इति, । ततः किमिखत आह—“ तस्माद् ” इति, भवतु कार्यं प्रवर्त्तकं तथापि शब्दस्य तद्वोधकत्वं कथमित्यत आह—“ तच ” इति, । प्रागुन्नीतन्यायः=शब्दान्वयव्यतिरका- मू ० - कार्थ्य प्रागुन्नीतया नीत्या शब्देनैव बोधितमित्युपपन्न एव कार्य्ये शब्दशक्तवध्यवसायः, ।</p>
+<p>तत्राप्यावापोद्धाराभ्यां लिङ्ङादेः कार्य्याऽभिधायि- त्वमितरपदानां च तदन्वितस्वार्थाभिधायित्वं व्युत्पित्स- भिरध्यवसीयते. ।</p>
+<p>तदेवं लोके स्वव्यवहारसमधिगतप्रवृत्तिहेतुभा- वे कार्य्यात्मनि व्युत्पत्तिसम्भवाद् वेदोपे लिङ्ङा- दियक्तवाक्यप्रतिपाद्यं कार्य्यमेव प्रतिपद्यन्ते, तच का- र्यमन्वितमभिधेयमिति स्थितौ सत्याम् ‘ अग्निहोत्रं जु- ह्यात्स्वर्गकाम ’ इत्यादिवाक्येषुं षष्ठाद्यराद्धान्तानुसा- रेण स्वर्गकामपदेन नियोज्यतया स्वर्गकामः समर्पणीय इति स्थितम्, । री०-नुविधायितया इति यावत्,।</p>
+<p>तथापि कस्य पदस्य कुत्रार्थे विरोषतः ग्रक्तिपरिक्षानमित्यत आह—“ तत्र ” इति,।</p>
+<p>भवतु लोके वेदवाक्येषु तु कथं कार्यामत्यतअ।ह—‘‘तदेवम्” इति, । तथापि कियातिरिक्तकार्योभिधायकत्वं कथामत्यत आह-<sup id="fnref:p193-1"><a class="footnote-ref" href="#fn:p193-1">4</a></sup></p>
+<p>प्रवर्तकत्वावधारणम् ।</p>
+<p>89.8 मू॰-यश्च कार्य बुध्यते स नियोज्यः, यथाह “ नियो- ज्यः स च कार्यं यः स्वकीयत्वेन बुध्यते '' इति, ।</p>
+<p>स च कमिसंबन्धात्साध्यस्वर्गविशिष्टस्तस्मिन्नेव कार्ये नियोज्यतयाऽन्वेति यदेव तस्य काम्यमानोपाय- तामनुभवितुमुत्सहते,</p>
+<p>न च किया क्षणभङ्गिनी कालान्तरभाविफलानुकू- लतां गन्तुमलमिति क्रियातो भिन्नमपूर्वमेव मानान्तरा- वेद्यं लिङ्ङादयः कार्यमवगमयन्ति, ।</p>
+<p>तच मानान्तरापूर्वतया अपूर्वमिति गीयते, तदाह स्म'कियादिभिन्नं यत्कार्यं वेद्यं मानान्तरैर्न तत, अतो मानान्तरापूर्वमपूर्वमभिधीयते' इति, । टी०-तत किमायातमित्यतआह-“यश्च ” इति.। तथापि किमित्यत आह-“ सच ” इति, । खर्गे कामा य- स्येति शब्दात, खर्गस्य कामनासम्बन्धारिसद्धे च कामनासम्भवा- त्साध्यस्वर्गविशिष्ठां नियोज्यः कार्य्यान्वितः प्रतीयत इत्यर्थः, । करिमनित्यत आह-“ यदेव ” इति.। यागादिकियैव तथा कि न स्पादित्यत आहू- “ नच ” रतिः । भवतु कियाता भिन्नं तथाप्यपूर्वत्वे कि निमित्तमित्यत आह—“ तच ’’ इति, । मानान्तरापूर्वतया≕मानान्तराऽविषयत- येति याचत,।</p>
+<p>न्यायमकरन्दे 802 मू०-तदेव च कार्यतया गम्यमानं स्वात्मानि पुरुषं निय- ञजानं नियोग इति व्यपदिश्यते यथाह ‘कार्यत्वेन नियो- ज्यं च स्वात्मनि प्रेरयन्नसौ, नियोग इति मीमांसा- निष्णातैरभिधीयते' इति, न च फलजनकतया गुणभा- बादपूर्वस्य प्राधान्यप्रच्युतिः, स्वानुकूलनियोज्यलामा- यैव फलानुकूलतावलम्बनात स्वामिवत्, ।</p>
+<p>यथा खल्वात्मन एव संविदधानः (१) स्वामी गर्भ- दासस्योपकरोति तथैतदपि. ।</p>
+<p>एवं च लोकव्युत्पत्तिरेव वेदवाक्यानुसारेणापूर्वप-<sup id="fnref:p195-1"><a class="footnote-ref" href="#fn:p195-1">5</a></sup><sup id="fnref:p195-2"><a class="footnote-ref" href="#fn:p195-2">6</a></sup></p>
+<p>प्रवर्तकत्वावधारणम् ।</p>
+<p>893 म् •--तद्यथा वैदिकवाक्यरोषानुसारेण दीर्घश्वकाद्यर्थमेव यववराहादिपदं निर्णीयते तथैव वैदिकनियोज्याभिधायि- स्वर्गकामपदसमभिव्याहारानुसरणेन लिङ्ङादीनामपूर्व- कार्यामिधायकत्त्वनिर्णयो नानुपपन्नः,</p>
+<p>तदेवं सङ्गतिग्रहणसम्भवादुपपन्नमपूर्वकार्य्यात्मनि प्रामाण्यमाम्नायस्येति सिद्धम्, ।</p>
+<p>अत्राभिदध्महे-यत् तावत् ‘कथमिह कार्यात्मनि’इत्या- रम्य ‘बालाः समाकल्यन्ति’ इत्यन्तमभिहितं, तद्य- झ्येत यदि कार्यवोधस्य स्वात्मनिप्रवर्तकभावः प्रसिद्धः, री०-वेद्वाक्यविमर्शनेन प्रसिद्धातिरिक्तविशेषनिर्णये इष्टान्तमाह- तद्यथा " इति, । ' यवमयश्चरूः' 'वाराही उपानही ' ' वै- तसे कटे प्राजापत्यान् सश्चिनाति ' इत्यत्र यव-वराह-वेतसाः कि- मार्थ्यासदाः कि वा मळेच्छ्र्यासदाः प्रियङ्गुकृष्णराकुनिजङ्घाः स्वीक- तेव्या इति सन्देहे ‘ अथान्या औषधयों म्लायन्तेऽथैते मोदमाना- सिष्ठन्ति ' 'वराहं गावोनुधावन्ति ' 'अप्सु जो वेतस ' इति वाक्यशेषत्रयानुसारेण यववराहवेतसपदानि दीर्घश्चक-श्रूकरवानी- रपरतया यथा निर्णीयन्ते तथा स्वर्गवाक्यगतस्वर्गकामपदानुसारे- ग लिङ्ङादिपदं कियातिरिक्तकार्थ्यविषयतया निर्णीयत इत्यर्थः, । लोकं वृद्धव्यवहारानुसारेगा शब्दानां कार्यपरत्वमुक्तं विघट- गति “ यत् तावद् ” रति,। परमतनिराकरणेन परिशेषात्कार्यपरत्वमुक्तं परिशेषाभावन 898</p>
+<p>न्यायमकरन्द्रे मू०--यदपि तत्सिन्धये वहुविधवादिविवादानुपन्यस्य नि- राकृतं तत फलवोधपर्यन्तानां प्रवर्तकतानिराकरण- मस्मदिष्टमेव चेष्टितं, कः खल्वनुकूलमाचरति प्रतिकू- लमाचरेत् । फलसाधनताप्रतीतिरपि न प्रवर्तिका, इति तु न क्षम्यते तस्याः स्वात्मन्यन्वयव्यतिरेकावासितप्रवृत्तिहेतु- खात, नो खल्वयं कदाचिदप्यनवसितश्रेयःसाधनभा- वन्यापारे प्रवृत्तः, प्रैषादयोपि हि समीहितोपायभावानु- रोधेनैव प्रवर्तकाः, अननुविधेयप्रैषादिषु प्रवृत्यभावात्,।</p>
+<p>यत्तु ‘भूतादौ व्यभिचार’इति तन्न हृदयंगमं, ये- नापि हि फलसाधनताधियः प्रवर्तकता नास्ति किन्तु कार्य्यस्यैव सेत्यभ्युपगतं तेनाप्यभ्युपगतैव तावत्प्रवर्त- .टी०-तद्दूषयति-‘‘यद्पि’’ इति । श्रेयःसाधनस्य प्रबक्तेकत्वाक्ष प रिरेषसिद्धिरित्यर्थः, । व्यतिरेकंदर्शयति-“ नोखलु<sup id="fnref:p197-1"><a class="footnote-ref" href="#fn:p197-1">7</a></sup><sup id="fnref:p197-2"><a class="footnote-ref" href="#fn:p197-2">8</a></sup></p>
+<p>प्रवर्तकत्वावभारणम् ।</p>
+<p>894 म्॰-कीभूतकर्तव्यधीजनने फलसाधनताप्रतीतेरुपकारिता,।</p>
+<p>यत आह रम 'किन्तु स्वयं क्वेशरूपं कर्म यत्का- र्यतां वजेत, फलसाधनता तत्र कारणं तेन कार्य्य- ता' इति, ।</p>
+<p>तथा ‘स्वभावेन हि कर्माणि दुःखोत्पादनहेतुभूतानि तेषु कार्यत्वावगमः फलसाधनतावगमनिबन्धन’इति च।</p>
+<p>अन्योप्याह रम ‘इष्टोपायताधिया हि ममेदं कार्यमि- ति बुद्धा स्वतन्तः प्रवर्त्तत इति, ‘इष्टोपायताधीत एव क्वेशरूपस्य कार्यता'इति च, तत्रेष्टोपायताधियः का- र्यंताधीजननेपि तुल्य एवायं भूतादिपर्यनुयोगः, ।</p>
+<p>यदपि मतं ऋत्युदेश्यतैवेष्टोपायस्य भूताद्याकारस्य री०-तद्रप्यसङ्गतमित्याशङ्ख तत्साधनत्वेन शालिकावचनमुदाह- रति- “ यत ” इति, । स्वयं क्लंशरूपं कर्म कार्यतां व्रजेदिति य- त्तत्र फलसाधनताकारणं तेन तस्य दुःखरूपकार्यस्यापि कार्यतेत्यर्थः। तदीयमेव बचनान्तरमुदाहरति—“ तथा ” इति,।</p>
+<p>भवनाथवचनमुदाहरति- “अन्योपि ” इति, । तसेव ग्र- न्यान्तरमाह- “ इष्ट ” इति, । ततः किमित्यत आह- “तत्र ” इति,। कार्यवुद्धिजनकेष्टसाधने व्यभिचारपरिहारमाशङ्कते-“यद्पि”</p>
+<p>न्यायमकरन्दे 198 म् ०--व्यावर्त्तिका, दिविधा खल्विष्टोपायधीर्भूताद्याकारा कार्याकारा च, तत्र कार्याकारायाः प्रवृत्तेः कार्यधीतः प्रवृत्तिरिति गीयते,</p>
+<p>नचैवमिष्टोपायधीवेद्यमेव कार्यं नत्विष्टोपायताज्ञा- प्यमिति सांप्रतम्, इप्टोपायताकारोछोखादेव हि कार्यता- पर्यन्तं वेद्यतेति तज्ज्ञाप्यत्वमुक्तम्, । ..</p>
+<p>यथा खल्वेकधीवेद्यत्वेप्याकृतितो व्यक्तिधीरुक्तेति. तत्रैतावदेव वक्तव्यं हन्ताऽस्मन्मतेपि दिविधैवाभिलषित साधनता भूताद्याकारा कृतिसाध्यतैकार्थसमवायिनी चे- ति, तत्र कृतिसाध्यतैकार्थसमवायिनी प्रवृत्तिहेतुरु- पेयते न पुनः समीहितसाधनतामातं, सिद्धे स्वतोऽन्यतो टी०-इति,। कृत्युद्देइयताया भूताद्याकारच्यावर्क्तकत्वं दर्शायेतुमिष्टसा धनबुद्धेद्वैविध्यमाह—“ द्विविधा ” इति, । कार्याकाराया हित साधनबुद्धेईतोः पुरुषप्रवृत्तेः कार्यधीतः प्रवृतिरित्यर्थः, ।</p>
+<p>नतु तहींष्टसाधनकार्ययोरेकज्ञानवेद्यत्वादिष्टसाधनकानेन का- र्यकान जायते इति परिभाषा परित्यक्तेत्यत आह—‘‘ नचैवम् ” इति, । विशिष्टज्ञानस्य विशेषणाकारां छेखपुरस्सरं विशेष्याकारो- छेखादुपचारेण तत्र श्राप्यत्वमुक्तमित्यर्थः, ।</p>
+<p>पवंविधोपचारोऽन्यत्रापि इदयत इत्याह—‘‘ यथा ’’ इति,। आकृतितः=जातितः, 'जातिमाकृति प्राह'इति वचनाद्, ।</p>
+<p>अयं परिहारोऽस्मन्मतेषि तुल्य इत्याह-“ तत्र ” इति, । कुत इत्यत आइ-“ सिद्ध ” इति, । मा प्रसांक्षीत-प्रवृतिर्शित</p>
+<p>प्रधर्तकत्वनिर्धारगम्।</p>
+<p>280 म०-वा तस्मिन्ननपेक्षितव्यापारे मा प्रसाङ्क्षीत,।</p>
+<p>अन्यथा हि यजमानसमापिता कारीरी भवत्यवग्र- हविशोषिशस्यानां ऋषीवलानामभिमतोपाय इति प्रस- ज्यते ततापि प्रवृत्तिः, ।</p>
+<p>नापि कृतिसाध्यतामात्रं फले व्यभिचाराद् ।</p>
+<p>अतएवोक्तमाचार्यवाचस्पतिना ‘कर्तव्यतैकार्थसम- वायिनी समीहितसाधनताविधिर् ’ इति, ।</p>
+<p>नच कृतिसाध्यतामात्रातिरोकेणी कृत्युद्देश्यता ना- म प्रमाणपथमवतरतीति निरूपयिष्यामः, । ननु हितसाधनताया अपि प्रवर्तकरागोत्पादहेतु- भावेनान्यथासिद्धत्त्वान्न प्रवर्त्तकताध्यवसानं, मैवं, वि- कल्पासहत्वात्,</p>
+<p>तथाहि रागमात्रं वा प्रवृत्तिहेतुः, टी०-रोपः, स्वतोऽन्यतो चा सिद्धे हि साधने प्रवृत्तिर्माभूदित्येतदर्थ इतिसाध्यविशेषगामङ्गीकरणीयमित्यर्थः,।</p>
+<p>कतिसाध्यतातिरिक्तकृत्युद्देश्यत्वमङ्गीकृत्येष्टसाधनस्य भूतादौ व्यभिचारः परिद्वतस्तदेव तु नास्तीत्याह-“ नच ” इति, । य- द्रेष्टसाधनकार्यपक्षयोर्न परिहारसाम्यं कार्यपक्षेतिरिक्तकृत्युद्देश्यत्वाऽ ङ्गीकारादित्यत आह— ‘‘ नच ’’ इति, । अन्यथासिद्धत्वादिष्ट- साधनस्यापि न प्रवृत्तिहेतुनति गङ्कते- " ननु " इति, । न फ- RQE</p>
+<p>न्यायमकरन्द्रे मू०-हितसाधनतावच्छिन्नो वा रागः, न तावत् प्रथमः पक्षः, फलरागे व्यभिचारात् 1</p>
+<p>यस्तु फलराग एव साधने प्रवृत्तिहेतुरिति मन्यत तस्यान्यरागोऽपि चेदन्यत्र प्रवर्तकः स्यादातिप्रसङ्गः, तत् साधन एवेति नियमान्नाति प्रसङ्ग इति चेद्, न,तताप्य- नवसिते फलसाधने सत्यपि फलरागे प्रवृत्त्यनुपलंभात्.।</p>
+<p>सत्येव तदधिगमे फलरागः प्रवर्त्तक इति चेत् तर्हि प्राप्ताप्राप्तविवेकेन हितसाधनताधिगम प्रवृतिहेतुः, ।</p>
+<p>अथ साधनगोचर एव रागस्तदवच्छिन्नः प्रवृतिहेतुः, तथापि तदवछिन्नस्य प्रवृत्तिहेतुतायां सिद्धा तावत् त- स्यापि प्रवृत्तिहेतुता, । दी०-छरागे व्यभिचारः तस्यापि तत्साधने प्रवृत्तिहेतुत्वादित्याह-<sup id="fnref:p201-1"><a class="footnote-ref" href="#fn:p201-1">9</a></sup></p>
+<p>प्रवर्तकत्यावधारणम् ।</p>
+<p>888 मू०-सत्त्यं नतु तन्मातं प्रवृत्तिहेतुः, सम्भवति हि क- हाचिज् जानन्नपि फलसांधनतां जान्हवीजलाम्नवनस्य रागवैधुर्य्यान्न प्रवर्त्तत इति, । स्यान्मतं न तत्र फलसाधनतैव विज्ञाता, फलं हि नाम तदेवाभिधीयते यदभिलाषगोचरीभूतं यदा पुनर्जा- न्हवीजलाष्ठवनादौ नायं प्रवर्त्तते तदा नास्त्येव तत्फलेप्यमिलाषः, नचान्तरेणामिलाषगेचरीभावं फल- तैवेति कथं तत्साधनस्य फलसाधनता कथन्तरां च फ- लसाधनज्ञानेप्यप्रवृत्तिरभिधीयते कथंतमांच रागाव- च्छेदेन प्रवृत्तिहेतुभावः कऌप्येत, । री०-शङ्कते प्रववादी-“सन्तम् ” इति,। फलसेच्छाचिपयत्वलक्षणत्वादिछानुत्पादेन तत्र तत्साधनस्ये ष्टसाधनत्वाभावाम्न व्यभिचार इति सिद्धान्तिनः राङ्कामुत्पादयति- “ स्यान्मतम् ” इति, । फलसाधनत्वाभावं दर्शियितुं फललक्ष- णमाह— “ फलंहि ” इति, । ततः किमित्यतभाह—“ यदा पुनर् ” इति, मा भूदभिलापस्तयापि कथमिष्टसाधनत्वाभाव इति तताह- “ नचान्तरेण ” इति, । फलसाधनत्वाभावादेव न म्हत्तिव्यभिचार इत्याह- "कथंतरां च " इति, । व्यभिचा- रामावादेव न तत्परिहाराय रागावच्छिन्नत्वमपि वचनीयमित्याह---- " कथन्तमाञ्च " रति,।</p>
+<p>न्यायमकरन्द्रे 200 मू०-यदा पुनरुन्नीतफलसाधनताध्यवसीयेत रागोऽपि तन्नान्तरीयकस्तदा जायत एवेति तत्नाप्रवृत्तौ रागप- क्षेपि समानो व्यभिचारः, विरोधिरागप्रतिबन्धाद् रा- गपक्षेपि प्रवृत्तिविच्छेदे समीहितसाधनपक्षेपि न प्रति- बन्धकल्पना दण्डवारिता, सत्त्यं तथापि समीहितसाध- नताध्यवसायसमनन्तरं तद्गोचररागोत्पादस्तदनन्तरं प्र- वृत्तिरिति स्वानुभवसिद्धत्त्वात् सर्वप्राणिनां रागप्रवृत्त्यो- य्यौंगयद्यानुपलम्भात् , समीहितसाधनताज्ञानं रागमुलाय तत्सहकारिप्रवर्तकमिति समाश्रयणीयम् अन्यथा सति कारणपौष्कल्पे कार्य्यक्षेपानुपपत्ते रागप्रवृत्त्योर्युगपदुत्पादा- पाताद्, अतः सत्यपि समीहितसाधनतावसाये रागोल- टी०-यदि पुनरिच्छाविषय एव फलं तत्साधनमेवेष्टसाधनं तदा प्र- वृत्तिव्यभिचारशङ्कापि नावतरतीत्याह—" यदापुनर् " इति,। रागपक्षे व्यभिचारो विराधिरागप्रतिबन्धादित्यात्यासङ्घ सोऽस्मन्म- तेषि तुल्य इत्याह—‘‘ विरोधि ’’ इति, । तथापीष्टसाधनज्ञानस रागादिजनकतयाऽन्यथासिद्धत्वाक्ष प्रवृत्तिहेतुतेति दूषयति सत्त्यवा- दी- सत्यम् इति, । एकस्य युगपदनेककार्थ्यजनकत्वद्रांना- द् रागप्रवृत्त्योर्थुगपदुत्पाद पव किं न स्यादित्यत आह-“ राग इति, । कस्मादित्यत आह-" अन्यथा " इति, । क्षेपः=वि- लम्बः, तनः किमित्यत आह-“ अत् “ इति, । नचु रागस्य प्र-</p>
+<p>909 म्॰-त्युत्तरकालं प्रवृत्तिसंदर्शनात् प्राक्चाद्र्शनाद्, अ-</p>
+<p>न्वयब्यतिरेकसिद्धा रागस्यापि प्रवर्तकता, तन्मालस्य प्र- वर्तकता चेत् फलादौ व्यभिचरति, मा भूत्, फलसाधन- तावछिन्नस्य प्रवर्तकतायां न किञ्चिदवद्यम्पश्याम इति। सत्त्यं. न वयमपि रागस्य प्रवर्तकतां पराकुर्मः किंपुन- खरयाश्रयणीया श्रेयःसाधनतायाः प्रवर्तकतेत्येतावदु- पपादयामः, तत्र भवानपि चेच्छुद्धरागस्य प्रवर्तकताम- पहाय समीहितसाधनताया अपि रागावच्छेदेन प्रवर्त- ककोटिनिवेशमङ्गीकुरुते नैवास्ति विवादः, तरमात् कृतिसाध्यतैकार्थसमवायिनी श्रेयःसाधनता री०-इसिहेतुवा फलब्यभिचरतीत्युक्तमिति तत्राह-“तन्मात्रस्य” इति, । ननु रागस्य प्रहतिहेतुनास्तीति उच्यते किंवा हितसाधनस्य सानासीति, आद्योऽङ्की क्रियत इत्याह-''स-त्यम्'' इति, । द्विती यस्वनुपपन्न इत्याह-‘‘किं पुनर्’’इति, । ननु रागस्य प्रवर्त्तकत्वे कथं मचद्रभिमतसिद्धिरिष्टसाधनक्कानस्य रागजननेनान्यथासिद्धे वक्त- कत्वादिस्यत आह-“ततभवान्” इति, । भवतापि फलरागे व्यभिचारपरिहारायाभिमतसाधनावछेदेन रागस प्रवर्श्तकता वच- ग्रेया, तथा च प्रवर्त्तकविशंषणतवेष्ठसाधनस्यापि प्रवृत्तिहेतुत्वसिद्धिः, नच कारणकारणतयान्यथासिकिः, हेतुत्वसिद्धौ स्वाङ्गं स्वस्याव्यव- धायकमिति न्यायेन ब्यवधानस्य तद्विधातकत्वादू, यागस्य स्वर्गजन- नेऽपूर्ववदभिलापस्याऽवाम्तरब्यापारतया उपपत्तेरिति भावः, । समीहयैवभूतादेव्यावृत्तिसिद्धौ कृतिसाध्यत्वविशेषणमनुपयो-</p>
+<p>मू॰-रागावच्छेरेन प्रवृत्तिहेतुतामवलम्बतइति सिद्धम्</p>
+<p>नन्वेवमपि किं कृतिसाध्यतैकार्थसमवायिताविशेष-</p>
+<p>णेन, श्रेयःसाधनतैव चेतनसमीहास्पदत्त्वेन प्रवृत्तिहेतु-</p>
+<p>रस्तु, चेतनसमीहा च नातीतादाविति सिन्दा समीहयैव</p>
+<p>तद्यावृत्तिरपीति. ।</p>
+<p>मैवं, अस्तिहि निदाघनिशीथिनीसुरतारम्भपरि</p>
+<p>श्रान्तसुन्दरीसमीहारपदस्य समीहितसाधनस्यापि सुधा-</p>
+<p>मरीचिमण्डलोदयस्य प्रवर्तकताब्यभिचारः, तस्माद् वि-</p>
+<p>षयस्य कृतिसाधनताईतापि कर्तृसामर्थ्यादिवत् समी- हितसाधनतासहकारिभावेन प्रवृत्तावुपयुज्यत एवेति र- मणीयम्, ।</p>
+<p>यदपि कैश्चित—ऋतिसाध्यतायाः कालोपबन्धाधिगत- टी०-गीति राङ्कते-“नन्वेवम्” इति । तावता कथमतिप्रसङ्गनिद्- चिरिति तत्राह-“ चेतनसमीहाच ” इति ।</p>
+<p>खसमीहामात्राविषयत्वेनावगतेष्टसाधनस्याप्यप्रवर्त्तकत्वात्कृति- साध्यत्वविरेषणमुपयोगीति परिहरति “ मैत्रम् ” इति।</p>
+<p>इतिसाध्यत्वविशेषग्रास्योपयांगप्रकारमुपसंहारव्याजेनाह-“त- रमाद् '' इति, कृतिसाध्यत्वस्य प्रतिबन्धनिरामद्वारेणान्यधासिद्वौ कथमुपयोग इति मतान्तरमुत्थापयति-“ यद्पि</p>
+<p>” इति, ।</p>
+<p>प्रवर्तकत्वावधारणम् ।</p>
+<p>203 म्॰-- लक्षणप्रतिबन्धव्युदासद्दारेण कथं चिद् अन्यथासि- द्वपपत्तिर् 'इति वर्णितम्,</p>
+<p>अस्तु नामायमपि पन्थाः सर्वथापि तावत्साक्षात्पर- मरया वा कृतिसाध्यताया अप्यस्त्येव प्रवृत्त्युपयोगः, किन्तु न तन्मावस्य, व्यभिचारात् फलादावित्युक्तम्, तन्मात्रस्य प्रवर्त्तकताभ्युपगमेपि न पराभिमतसिद्धिः, पराभिमतं हि प्रधानतापरपर्यायऋत्युद्देश्यतोपहितमर्या- रमेतत्कार्यमिति, यतआह—‘ कृतिसाध्यं प्रधानं य- त्तकार्यमभिधीयते ' इति ।</p>
+<p>यदपि रागस्य प्रवर्त्तकतायामपि न तस्य शब्दार्थ- तेत्युपपादितं तत्राविवाद एव । ग्रे॰-अतीतवर्तमानकालविशिष्टवस्तुनि न भवति प्रवृत्तिर् अनामनेऽपि- बाध्याक्या तदेतत्प्रतियन्धनिरासद्वारेण छतिसाध्यत्वमुपयोगि न पुनः साक्षात्प्रवृत्तिहेतुतयेत्यर्थः, सामर्थ्ययत्सहकारितया प्रतिबंधनिरा- सहारेण परम्परया वा छतिसाध्यत्वं तावत् प्रवृत्त्युपयोगीति दूपयति- “अस्तु ’’ इति । तर्हि छतिसाध्यत्वमेव प्रवृत्तिहेतुरस्तु छतमि- तरेणेति तत्राह—‘‘ किन्तु ’’ इति, आदिशब्देन दुःखतत्साधने संगृहीते । भङ्ग्रीकत्यापि दूपयति—‘‘ तन्मात्रस्य ’’ इति, । मधानातप- एर्थ्यांयो यस्याः कृत्युद्देइयतायाः सा तथा, उपहिता मर्थ्या- ा=सीमा यस्य तत्तया तदिशिष्टमिति यावत्। रागस न शब्दाधत्वमित्युक्तमनूच दूपयति-‘‘यद्पिरागस्य’’ 806</p>
+<p>न्यायमकरन्द मू०-यत्तु शब्दार्थीभूतप्रवर्तकनिरूपणे कार्य्यनिरूपण. मिति, तन्न मनोहरम्, उन्नीतन्यायेन श्रेयःसाधन- स्यैव तद्भावाद, ।</p>
+<p>यच प्रैषादिष्वपि कार्य्यमेवानुवर्तमानं प्रवृत्तिहेतु- रिति प्रतिपादितं तदपि प्रागुक्तन्यायेन परास्तम्, ।</p>
+<p>यत्त्विदं कार्य्यलक्षणमवादि—‘ कृतिसाध्यं प्रधानम् ’ इति, तत्र कृतिसाध्यतायामविगानं, प्राधान्यं तु न जानीमः, ।</p>
+<p>स्यान्मतं—तदेव कृतेः प्रधानं यद्धिकृत्य कृतिः प्रवर्तते, तत्तु प्राधान्यं मानसवेद्यं, कृतिर्हि प्रयत्न एव स च मा- नसावसेय इति विशिष्टप्रयोजनभावोपि तस्य तदवसेयः, कृतिप्रयोजनतालक्षणं च प्राधान्यमिति निवेदितम् ।</p>
+<p>अद्धा, नतु तद् युक्तिमत् --कृतिर्हि फलं तत्साधनं टी०-इति। प्रैषादिष्वनुवर्त्तमानं कार्यमेव प्रवर्त्तकमिति यदुक्तं तद्विष- टयति-“ यच ” इति, । कि प्राधान्यानिरुक्तिरुत प्रमाणाभाव इति विकल्प्याद्ये दूषणमाह-“ तदेव ” इति, । द्वितीयं दूष यति-“ तत्तु ” इति, । तदुपपादयति-“ कृतिर्हि ” इति. साधनकलयोरतिव्यापकत्वेन प्राधान्यं दूपयति-“ अद्धा” इति,।</p>
+<p>प्रवर्तकत्वनिर्धारगाम।</p>
+<p>204 म॰—वाऽधिकरोति, तथा च फलता तत्साधनता वा प्रधा- नतेत्यभिहितं स्याचतु तदीतरेकिणी सा मनसाऽप्यनुभूयते।</p>
+<p>यदि मतम्-एकैकव्यभिचारेपि फले तत्साधने चा- नुवर्तमानः प्रयोजनीभाव एव कृतिं प्रति प्राधान्यमिति ।</p>
+<p>हन्ताभिलाषगोचरीभाव एव प्रयोजनीभावो न पु- नस्तदतिरेकीति विधान्तरेणाभिलाष एव प्रवर्तक इत्यभिहितं स्यात, स च न फलमात्रगोचरो वि- शिष्टप्रवृत्तिहेतुरिति तत्साधनगोचर एवाभिलाषस्तद्- गोचरो वा साधनविशेषः प्रवृत्तिहेतुरित्यायातमर्थात,</p>
+<p>सचायमस्मत्पक्ष एवायुष्मताप्यतिनिरूपणेन समर्थितः स्यात, । री०-प्रमाणं दूपयति-“ नतुतदतिरेकिणी ” इति, । फलतत्साश्वनयारनुवर्त्तमानं प्रयोजनत्वमवातिरिक्तमस्तीति श- इते—“ यदिमतम् ” इति,। उभयसंमतेच्छाविषयतातिरिक्तं प्रयोजनत्वमपि तत्र नासि तेन व्यभिचारस्तद्वस्य इति परिहरति-“ हन्ते ” इति, । नजु ना- मिलाषस्य प्रवर्त्तकत्वं फले व्यभिचारादित्युक्तमत आह—‘‘ सच ’’ रति, । अर्थाद्=अनुपपत्त्या, ततः किमायातमित्यत आह—‘‘ सच ’’ रति, । अतिरिक्तं कार्य्य सिसाधयिषुस्तद्विषयं तावत्साधयति-</p>
+<p>न्यायमकरन्द्र 305 मू०-स्यादेतद्-अस्ति तावन् ममदं कार्यमिति धीः, नचेयं कृतियोग्यतामात्रमवलम्बत इति साम्प्रतम् ।</p>
+<p>सत्यामपि तस्यामनिष्टतत्साधनयोरस्याः कदाचिद- ष्यनुपलम्भाद् , नचास्याः श्रेयःसाधनतैव मोचर इति साम्प्रतं. नह्यस्ति सम्भवों यदेव समीहितं प्रति साधन- न्तदेव कार्यबुद्धिगोचर इति, भूतवर्तमानयोः सत्यामपि समीहितसाधनतायां कार्यधीगोचरभावाऽभावात, त- थाच फलस्याऽपि सुखस्य साधनतां विनापि कार्यता- ऽवगतिरस्ति, शिशिरमरीचिमण्डलादी च सत्यामपि समीहितसाधनतायां नास्ति कार्य्यताधीरिति निवेदितम्. टी०-"स्यादेतद्" इति, । एवं विधा बुझिरनुभवस्ति केलाभिशायः, तथापि कृतियोग्यतामात्रविपयतायां सत्यां नातिरिक्तसाधनत्वमि- खत आह-“ नचेयम् ” इति, । अयःसाधनत्वमव तर्हि विषय इत्यत आह-“ न च ” इति, । किमतीतवर्समानेष्टसा- धनं तद्बुद्धेविषयः किं वाऽनागतमिति विकल्पाद्यं दूपणमाह- “ न हास्ति ” इति, । साधनत्वाभावपि कार्य्यवुद्धिसद्- भावादपि न तस्य विषयत्वमित्याह—“ तथाच ” इति, । द्वितीयं द्रपयति-“ शिशिर ” इति,। तर्हि फलमेव विषय इत्यत आह-</p>
+<p>2019 म॰-अतः समीहितसाधनतारिक्तमेव कार्य्यबुद्धचालम्बनं, नापि फलमेवाऽस्या आलम्बनमिति युक्तं, तत्साधनेऽप्य- स्या श्रन्दनपङ्करपर्शादौ वहुलमुपलम्भात, नाप्याभिलाष- गोचरताकार्यधीपदं, सुधाकरमण्डले व्यभिचारात्,</p>
+<p>तस्मादेकैकव्यभिचारेपि फलतत्साधनयोरनुवर्त्तमा- नं तदतिरेकिणमेव कञ्चनाकारं गोचरयति गोबुद्धिरिव कालाक्ष्यादिष्वनुगता तदतिरोकणं गोत्वाकारमिति यु- क्तमत्परयामः, ।</p>
+<p>सचायमाकारः कार्यपदवेदनीयः कृतिप्रधानता कृत्यु- द्रेश्यता चेति गीयते, तदगोचरा चेयं बुद्धिर्मनोमाल- प्रभवा स्तनपानादिस्वप्रवृत्तिसंतताविति मानसवेदनीयं प्राधान्यं प्रवृतिहेतुरितिगीयत इति, । ग्रे॰-‘‘नापि’’ इति, । फलसाधनयोरनुगताभिलाषगोचरत्वमेव कार्यवुद्धिविषयः स्पादित्यत आह-“ नाप्यामिलाष ” इति. ।</p>
+<p>उपसंहरति-“ तस्माद्, ” इति,। भवतु नाम तथापि कार्यसिक्तिः कथमित्यत आह-“ सचा- यम् " इति, । प्रमाणमपि न तत्र दुर्वचनमित्याइ-" तहो- चरा ” इति, । ममेदं कार्थ्यमितीच्छाया पवमनुभूयमानत्वाद्तिरि- क्तुबिसद्भावे मानाभावात्र तद्विषयतया कार्य्यसिदिरिति दू- मू॰-तदेतदखिलमप्याकाशरोमन्थनमिवाभाति, न ख- विवयं ममेदं कार्यमितिधीः किन्त्वभिलाष एवायं चिकी- र्षालक्षणः सकलजनमानसप्रत्यक्षप्रवेदनीयतया साक्षि- मात्रनिर्भास्यतया वा प्रथत, इति नैषा कञ्चनार्थं व्यव- स्थापयितुमलं प्रमाणभावाभावाद् , इन्दुमण्डलोदयादौ चाभिलाषभावेपि न तत्र चिकीर्पालक्षणः कृतियोग्य- तानुविधानात् तस्य, तव च कृतियोग्यताभावात्, अ- तोभिलाषरूपाविशेषेप्यसाधारणाकारभेदाद् निर्भासभेदो पपत्तिः ।</p>
+<p>यत्पुनरिहैके वर्णयांवभूवुः, यावदियं सङ्कल्परूप- री०-पयति-“न खलु ” इति, । मानमप्रत्यक्षइत्यादिना मतभेदेन साधनद्वयोपन्यासः, तथाप्यभिलापस्य संविषयतया विषयग्यवसा- पकता किन्न स्यादित्यत आह-" नेपा रात, । तस्याऽमानत्वा- द्, आजानन एव सविषयत्वे विज्ञानत्वप्रसङ्घाद्, एतजनकविज्ञानस सविषयतया सविषयत्वापचाराच न विषययसाधनत्वमित्यर्थः। न- स्वभिलाप एव यदि ममेदं कार्यमिति प्रधते अभिलापत्वाषिशे- षादिन्दुमण्डलाभिलापोंपि तथाप्रधामनुभवदित्वत आह— "इन्दु- मण्डल " इति । भवान्तरभेदादेव तथा न प्रथत इल्यथः, इ- तियोग्यतापि तत्र स्यादित्सतआह- ‘‘ तत्र च ’’ इति । अशक्य- विषयत्वादित्यर्थः ।</p>
+<p>चिकी वैवानुपपद्यमाना स्वकारणतया कार्यधियमुपस्थापयतीच्या ज्ञानयोजन्यजनकभावादिति शङ्कते-“ यत्पुनर् ” इति ।</p>
+<p>205 म•--चिकीर्षातिरेकिणी कार्यधीनोंदेति तावद् बुद्धिपूर्व- कारिणश्चिकी मेव न सम्भविनी, समीहितोपायधीमात्रा- चिकीर्षानुत्पत्तेः, सङ्कल्पधियोस्तु तुल्याभिलापत्वाद्भे- दाभिमान इति ।</p>
+<p>तदतिमन्दं, यादृशस्याभिलंषितसाधनस्य कृत्युदेश्य- तानिरूपकताभिमता भवतां ताहरास्यैव चिकीर्षालक्ष- णाभिलाषकारणतोापपत्तेः, तत्र यदि कृतिसाध्येष्टसा-</p>
+<p>कृत्युदेश्यतानुद्ध्युत्पादादिष्टसाधनताधि- धनताधियः यःकार्यधीरिति गीयते, हन्त तादृश्या एवेष्टसाधनताधिय- श्विकीर्षाकारणतोपपत्तिः,असति च भेदावगाहिनि प्रमाणे तुल्याभिलापनिमित्तः सङ्कल्पधियोरमेदाभिमान इत्यपि ग्रे॰-इष्टसाधनकानमेव विकीर्पाया हेतुरित्वत्राह-‘‘ समीहित ’’ रति, । इन्दुमण्डलोदयादी व्यभिचारादित्यर्थः, । यदि संकल्पाति- रिका कार्यधास्तदा किमिति भेदो न प्रथत इत्वत आह------------------------------------ हति, । वाचकग्रव्याभेदादभदाभिमानो, गौरिति राव्दो गौरित्यथां गौ- रितिज्ञानसित्यभिश्रानाभिश्वयज्ञानेषु परीक्षकाणामभेदभ्रमवदित्यर्थः,।</p>
+<p>कृतियांग्यश्रेयःसाधनविज्ञानस्यैव चिकीर्षाहेतुत्वाद्तिरिक्त- कार्यसद्भावे न प्रमाणमस्तीति परि हरति-“तदातिमन्दम्” इति, । त्वेव स्पष्टयति-“ तत्रयदि ” इति, । संकल्पधियोस्तुल्याभि- लापत्वाद्मेदाभिमान इति यदुक्तं तद्दूवयति-“ असति च ”</p>
+<p>न्यायमकरन्दे 220 मू०-को बूयादन्तरेण स्वदृष्टिपक्षपातम् ।</p>
+<p>चिकीर्षातिरेकिणश्च प्रधानभावस्य मानसवेदनीय- ताभिधानमनुपलम्भपराहतं नरविषाणभानाभिधानवत्, नच वादिविप्रतिपत्तौ प्रत्यक्षवाचोयुक्त्यैवार्थसंप्रति- पत्तिसम्भवः, सम्प्रतिपन्नेनैव हि प्रमाणेन विप्रतिपन्नो वोधनीयः, नच प्रकृते सम्प्रतिपन्नं मानसं प्रत्यक्षमिति कथं तेन तदापादनम्, ।</p>
+<p>अस्तु वा पराभिमता कार्यता, तथापि नासौ प्रवृ- . त्तिहेतुः फले व्यभिचाराद्, ।</p>
+<p>नच फलसमवायिन्येव कत्त्रेव्यता साधने प्रवृतिहेतु- रिति साम्रतं, नो खल्वन्यकर्त्तव्यताऽन्यत्र प्रवर्त्तयत्यति टी०-इति, । ननु चिकीर्पातरिक्तं प्राधान्यं मानमवेदनीयमित्यक्तं त- त्राह—‘‘चिकीर्षों’ इति, । नरविपाणसत्त्वाभिधानवदित्यर्थः, ततु सति प्रत्यक्षे कथं नरविषाणसमत्वाभिधानमित्यत आह-“नच ” इति, । कस्मादित्यत आह-“ सम्प्रतिपन्न ” इति, । ततः कि- मित्यत आह-“न च” इति, । अङ्गीकत्यापि दूषयति-<sup id="fnref:p213-1"><a class="footnote-ref" href="#fn:p213-1">10</a></sup></p>
+<p>999 म्॰-प्रसङ्गात् , तत्साधने नियमान्नातिप्रसङ्ग इति चेन् मैवं, तताप्यनधिगते तत्साधने फलकार्यताधिगमेपि प्रवृत्य- नपलम्भात, सत्येव तदधिगमे फलकार्य्यताधिगमः प्र- बत्तिहेत्रिति चेदेवं तर्हि प्राप्ताऽप्राप्तविवेकेन तत्साधना- धिगम एव प्रवृत्तिहेतुरित्यलमति वाचालतया, ।</p>
+<p>कृतिसाध्यतामातस्य च ममीहितसाधनतातिरेकित्व- मम्युपेयत एव नतु तन्मातात्पराभिमतसिद्धिः, नच कृतिसाध्यतामात्रं प्रवर्त्तकम् ,अनिष्टादौ व्यभिचाराद्, उ- न्नीतरीत्या च कार्यस्य प्रवर्त्तकत्वाभावे तत्र पदसङ्गतिग्र- होपि परास्तावकाश एव, सङ्गतिग्रहेपि न सर्वपदानां तदन्वितस्वार्थाभिधायित्वमध्यवसातुं शक्यत इति प्रा- गेवाभिहितम्, । री०-अनवगते तत्साधने व्यभिचारस्तदवस्य इति परिहरति-- “मै- वम ” इति। विश्वद्रधर्माध्यासादिष्टसाधनातिरिक्तं कार्यमस्तीति यदुक्तं त- र्विधटयति—“ कृतिसाध्यता ” इति, । तर्हि पर्रााभमतकार्थ- सिदिरित्यत आह-“ न तु तद् ” इति, रुतिसाध्यतातिरि- क्तप्राधान्यस्यार्धनरूपणादिस्ययः, तर्हि तन्मात्रमंच प्रचत्तेकमस्त्वित तत्राऽऽ ह—“ न च ” इति, । साभूद्स प्रवर्त्तकत्वं तनः किमित्यत बाह-“उन्नीत” इति, । सम्बन्धप्रहणमङ्गीकृत्याह-“ संगति ” रति, । कार्यपदे कार्यान्वितस्वार्थाभिधायित्वाभावादित्यर्थः । म् ॰ —यद्यपि च लोके लिङ्ङादीनां कार्य्याभिधायिता समधि-</p>
+<p>गता तथापि कथमपूर्वाभिधानसम्भवो वेद इति विवेचनीयं,</p>
+<p>नन्क्तमेव स्वर्गकामपदसम्बन्धाडेदेऽपूर्वविशेषाभिधान- सिद्धिर्, नो खलु साध्यस्वर्गविशिष्टो नियोज्यः कियामेव कर्त्तव्यां प्रतिपत्तुमुत्सहते तस्या आशुतरविनाशशील- तया फलानुकूलताऽसम्भवात, तन्दि तदुत्पादनानुकूलं यस्मिन्सति यदुरपद्यते नासति, नचामुष्मिकं स्वर्गादि सति कर्मणि भवति, चिरविनष्टे तस्मिस्तदृत्पत्तेरिति,</p>
+<p>कथं तर्हि ‘दर्शपूर्णमासाभ्यां स्वर्गकामो यजेत’इस- टी०-लोक लिङ्डादीनां कियाकार्याभिधायित्वमङ्गीकृत्य वेदे तदति- रिक्तकार्याभिधायित्वं न सम्भवतीति दूपयति-“ यद्यपि ” इति।</p>
+<p>उक्तमनुस्मारयति पूर्ववादी-“ नजु ” इति, । तावता क- थमतिरिक्ताभिधानसिद्धिरित्यत आह-“ नोखलु ”</p>
+<p>इति,। फलानुकूलत्वासम्भवन्द्र्शयितुमनुकूललक्षणं तावद्वर्शयति—- “तिदि ” इति । अधुना क्रियायां तदसम्भवमाह- “नच” इति,।</p>
+<p>मतिवन्दी प्रहणेन परिहरति-‘‘ कथं तर्हि ’’ इति, आग्ने- यो, अग्निषोमीय, उपांशुयाज, आग्नेय, पेन्द्रं दधि, पेन्द्रं पय, इलाग्ने- यादयः षड्यागा, यजेतेत्यत्र प्रकृत्या यागानां प्रत्ययेन तद्रवीच्छन्ना- धिकारनियोगस्य च प्रतातेः, तस्यैव प्रतीत्यजुर्वान्धतया विषयभूता-</p>
+<p>895 म्॰-त्राग्नेयादीनामाशुतरविनाशशीलानामसहभुवां चा- धिकारापूर्वं प्रति साधनीभावसम्भवः ।</p>
+<p>स्यान्मतम्—अधिकारापूर्वोत्पात्तिसमसमयमाम्रेयादीना- मसतामपि प्रमाणसिद्धसाधनीभावानामुत्पत्त्यपूर्वावान्त- ख्यापाराः कल्प्यन्त इति।</p>
+<p>हन्तैवं स्वर्गादिकमपि प्रत्यवगतसाधनआवायाः क्रि- याया अवान्तरच्यापारोऽपूर्वं भवतु । ही०-नामेव तेणां सिद्यनुवग्धत्वेन साधनत्वमपि खीकियते, क्षणिक- खेन यदि यागादिकिया न कालाग्तरभाविखगसाधनं तदा नैपामपि नियोगसाधनता स्यात्क्षाणिकत्वाविरोषादिस्यर्थः, असहभावित्वे हे- st—“ आशुतरविनाशशीलानाम् ” इति ।</p>
+<p>अयवाशुतरविनाशशीलानामपि नियंतपूर्वमात्रवर्त्तितया युग- परवस्थाने पि हेतुन्धं स्थादत उक्तम-‘‘असहभुवाम्’’ इति, । लिङ्ङाद्प्रित्ययेन इतिसाध्यतया नियोगः प्रतीयमानः साक्षा- कृतिसाध्यत्वानुपपत्तेः इतिमाध्याग्नेयादिसाध्यतामात्मनः कल्प- गति, ततश्चोपादानेन प्रमाणनाग्नंयादीनामवगते साधनत्वे खरसभ- ङ्गुराणां तदनुन्पत्तरपूर्वाण्यवान्तरव्यापाराः कल्प्यन्त इति राङ्कते---<sup id="fnref:p216-1"><a class="footnote-ref" href="#fn:p216-1">11</a></sup><sup id="fnref:p216-2"><a class="footnote-ref" href="#fn:p216-2">12</a></sup></p>
+<p>न्यायमकरन्दे 288 म् ० – कथमसति व्यापारवत्यवान्तरव्यापार इति चेद् आन्नेयाद्यवान्तरव्यापाररूपापूर्वेपि समानः पर्यनुयोगः ।</p>
+<p>अथानपेक्षागमावगतसाधनभावानामामयादीनामस- हमुवामसमानकालान्यप्युत्यत्त्यपूर्वाणि व्यापार इत्यभिः धीयेत, तुल्यमिदमन्यत्रापि, अभिनिवेश एवायुष्मतः परिशिष्यते ।</p>
+<p>नचैवं न फलसाधनभावः कियायाः किन्तु साध- नसाधनतैवेति सांप्रतं, फलप्रवृत्ताया एव तस्यास्ता- टी०-भावयेद' इति वाक्यार्थः सम्पद्यते, तत्रापि क्षणिकस तर्तुप- पत्तेरपूर्वमवान्तरव्यापार इत्यवगन्तव्यम् ।</p>
+<p>असत्याधारे कथं तद्यापार इति शङ्गते—“ कथम् ” इति, गुहमतेपि तुल्यमेतदिति परिहरति—“ आमयादि ” रति,।</p>
+<p>ननु तज्जन्यसज्जन्यजनको व्यापार इति न पुनसन्दाधारस्तेना- ग्रेयादीनां प्रमाणांसजसाधनीभावेन ततुपपादकानामवान्तरापूर्वा णामसमानकालत्वं न विरुध्यत इति बाङ्कते “ अथानपेक्ष ” इति, । समानमतदस्मन्मतेपीति परिहरति-“ तुल्यम् ” इति,।</p>
+<p>इदमपि प्रौढवादेन, अस्मन्मते यागजन्यापूर्वस्य चेतनाधारत्या कियाजन्येश्वरप्रसादस्य तन्निष्ठनथा वावस्थानमवान्तरच्यापारस्य स- म्भवति, न पुनः परमते, तथाऽनङ्गीकाराद्,अपरतन्त्रस्याहष्टत्वानु- पपत्तेरित्यवगन्तव्यम् ।</p>
+<p>ब्यापारस्य तर्हि साधनत्वमन्यवहितपूर्वमावित्वान्न पुनः क्रि- यायास्तेन व्यवहितत्वादित्यत आह-" नच " रति, 1 न व्यापाः</p>
+<p>296 म•-दर्श्येनापूर्वसाधनत्वाद्, अन्यथा परमापूर्वसाधनाभि- मतेष्वाम्नेयादिष्वपि समानः प्रसङ्गः, ।</p>
+<p>नच परमापूर्वं प्रत्युत्पत्त्यपूर्वाणामेव साधनत्वं ना- ग्नेयादीनामिति साम्प्रतं, तेषां दर्शपूर्णमासशब्दानभि- धेयत्वात. ।</p>
+<p>नचोत्पत्तिवाक्यान्येव यथास्वमुत्पत्त्यपूर्वाणि प्रत्या- ग्नेयादीनां करणभावमवगमयितुमीशते येन तेषामे- बोत्पत्तिवाक्यावगतानां परमापूर्वसाधनभावोऽधिगम्येत, री॰-रस व्यापारिव्यवधायकत्वं स्वाङ्गमव्यवधायकमिति न्यायादिख- थे, विपक्षे दोपमाह-" अन्यथा " रति. । उत्परयपूर्वाणामेव परमापूर्वसाधनत्वं नाग्नेयादीनामतो विषमो रहान्त स्याशद्य किमुन्वत्त्यपूर्वाणां परमापूर्वसाधनत्वं दर्शपूर्ण- मासवाक्वेनावगतं किंवाग्नेयां धकपाल इत्याद्युत्पत्तिचाक्यैरिति वि- कल्याचे दोपमाह—“ नचपरमापूर्वप्रति ” इति, । दर्शपूर्ण- ग्रासशब्दस्य कर्मनामध्रेयत्वाद्यजेतेत्यस्य परमापूर्वाभिधायकत्वेनो- लस्यपूर्वानभिश्रायकत्वाक्ष तेपामधिकारापूर्वमाधनतायामेतत्प्रमाण- मियथेः, द्वितीयं दापमाह-" नच " इति, । तत्तत्प्रत्ययेन स्व- सप्रकृत्यर्थावच्छित्रोम्पत्त्यपूर्वाणामवगमे प्रछत्यर्थानां प्रत्ययार्थं प्र- तिकरणता प्रतीयत इत्यर्थः, । ततः को लाभ इत्यत आह-“ येन ” इति, । तेषां परमापू- र्वसाधकत्वाऽभावादिदमवगम्येत तन्नासीत्यन्वयः, कुत इत्यत आह— मू •—अधिकारवाक्यसंनिधिसमाम्नातानां</p>
+<p>तदुत्पत्तिवा- क्यानामधिकारापूर्वानुवादकताशङ्काकुण्ठितशक्तीनां द्रा- गित्येवापूर्वावान्तरप्रत्ययाजनकताश्रयणाद्, ।</p>
+<p>आग्नेयादीनामेव त्वधिकारापूर्व प्रत्यधिगतविषय- करणभावानां तदनुपपत्तेस्तत्सिद्धर्थभेवावान्तरव्यापार- तयोत्पत्त्यपूर्वाङ्गीकरणात् ।</p>
+<p>तस्माद् यथा तवानेयारीनामुत्पत्त्यपूर्वीवान्तरव्यापा- टी०-"अधिकार" इति, । अधिकारवाक्यगतलिङ्ङाद्मिसयौः प्र- करणी नियोगः प्रतीययानः खोपसर्जनञ्तूतप्रकरणपठितपदार्थः प्रती- यते, तथासति अयोजनप्रयोजनीक्षायंनाम्बिताकिधानमबकत्पते, यदि पुनरुत्पत्तिवाक्यगतलिङ्ङादिप्रस्पयेः प्रथमं स्वतन्त्रं नियोगाल- रमवगम्यते तथासति तेनैव न्यायेन समिदादिवाक्वलिङ्ङादिम- त्ययैः खतन्त्रकार्य्यावममे प्रधानानां परस्परसङ्गतिआवाभाषादन्वि- ताभिधानमेव प्राहकग्रहणापरपर्यायमपि नावकल्पेता, तः परमापूर्धा- नुवादशङ्काकुण्ठितशक्तितया लिङ्ङाद्भित्यर्यरुत्पस्यपूर्धाणां प्रथमतो Sनवगमादेतेषां न परमापूर्वसाधनतावगमः सम्भवेदिति भाषः,।</p>
+<p>कथं तर्हि प्रत्ययजनकत्वमाश्रीयत एति तप्राह—‘‘ आग्नेया- दीनाम् ’’ इति ‘अधिगतविषयरारणमायानाम ’ इति-प्रतील- जुबन्धितयावगतो विषयआवः, सिद्धानुबन्धितयावगतः करणभावो येषां ते तथा तेपामिति यायत, तानि चोत्पस्वपूर्वाणि खप्रत्ययैः पश्चादभिश्चीयन्त इति ग्रेपः,।</p>
+<p>सिद्धं इप्रान्तेन दार्षान्तिकस्य साम्यमुपसंहरति- “ तस्माद् ” इति,।</p>
+<p>290</p>
+<p>परमापूर्वसाधनभावस्तथास्मन्मतेष्यपूर्वावा- म०-राणां न्तरब्यापाराया एव कियायांः स्वर्गानुकूलतेति ।</p>
+<p>साध्यस्वर्गविशिष्टोपि शक्त एव कियाकर्त्तव्यता- मववोद्धम्, ।</p>
+<p>नच यो यत्कामः स तदुपायमेव कार्यमधिगच्छति नानुपायमित्यप्यैकान्तिकं, ग्रामादिकामानामपि भोज- नादावतत्साधने कार्यधीदर्शनाद, यदा हि ग्रामादिका- मेखनेकेषु द्वारप्रत्यासन्नेषु कश्चिद् भोजयिता विज्ञातेनैव विशेषणेन नियोज्यं विशिनष्ट्यन्येषां निवृत्तये ग्राम- काम भुङ्क्ष्वेति न तत्र भोजनं ग्रामसाधनम्,</p>
+<p>अथ न तत्र ग्रामकामनानिवन्धना प्रवृत्तिः किन्तु भोजनकामनानिमित्तेति, सत्त्यम्-इहापि न स्वर्गकाम- नानिमित्ता प्रवृत्तिः किन्तु नियोगनिमित्तेति। री०-तथापि प्रस्तुने किमायातमित्यत आह-“ साध्य ” इति । तथा च न फियानिरिककार्यसिद्धिरित भावः, । 'तदेव राक्ननुयाहों कु कार्य यत् काम्यसाधनम'इति यदुक्तं तहि- घरयति-“ नच ” इति, । कस्मादिखत आह-“ ग्राम ” रति, तदेव स्पष्टयति—‘‘ यदाहि ’’ रति, । वैषम्यमाशङ्ख्य साम्यापाद्नेन परिहरति-“ अथ ” इति, मू०- यदि मन्येत काम्येषु कामनिवन्धना प्रवृत्तिरिति. तदसत, परस्पराश्रयापातात्, कामनिमित्तप्रवृत्तिविषय- त्वात्तदुपायतासिद्धिः, तदुपायत्वे च सिद्धे तन्निवन्धना तत्र प्रवृत्तिरिति, ।</p>
+<p>यत्पुनरपूर्वस्य प्राधान्ये गर्भदासस्वामिनिदर्शनं तद्षि न शोभते, द्यौ हि तत्र प्रयत्नौ चेतनसमवांयिनौ, तत स्वामिनः प्रयतनः स्वार्थमुददिश्य गर्भदासोपकाराय प्रवर्तते, गर्भदासोपि स्वाभिलषितसिन्दय एव स्वाम्यथे प्रवर्त्तते, गर्भदासस्थानीयश्चायं नियोज्यः कामी नि- टी०-भवतु नित्यनैमित्तिकयोर्नियोगेनापि प्रवृत्तिःकाम्ये तु नैवामति शङ्कते- “ यदिमन्येत ” इति,। तदेव दर्शयति-“ काम- निमित्ता '' इति, नियोगस्य कार्मानमित्तप्रवृत्तिविषयत्वात्स्वर्गोपाः यतासिद्धिस्तद्यायत्वेन च नियागस्यः कामनिमित्तप्रवृत्तिविषयत्वाम- ति परस्पराश्रयः,नचेष्टसाधनत्वपश्चे तुल्योयं दोष इति वाच्यं कामना- निमित्तप्रवृत्तिविषयतया भावार्थस्पेष्टसाधनत्वानङ्गीकाराद् , लिङ्ङा- दिप्रत्ययेरेव तस्पेष्टसाधनत्वेवगत तत्कामस्य तत्र प्रवृत्त्यभ्युपगमाद्, नचैतत्परमतेपि समानं, लिङ्ङाद्प्रित्ययैरपूर्वस्य स्वर्गसाधनत्वप्र- तीतेरनभ्युपगमादिति भावः.।</p>
+<p>विघटयति-“ यत्पुनर् ” इति,</p>
+<p>गर्भदासस्वामिनिद्र्शनं तयोर्विषयं विभजते-“ तत्र स्वामिन ” इति,। ततः किमित्यत् आह-“ गर्भदासस्थानीय ’’ इति, ।</p>
+<p>प्रवर्तकत्वावधारणम् ।</p>
+<p>286 म ग्-योगं कृत्या व्याप्नुयात, तथा च काम्योद्देशेनास्य कतिः प्रवृत्ता गर्भदासस्येव स्वार्थोद्देशेन स्वाम्यर्थमिव नियोगं व्याप्नुयान्न पुनः प्राधान्येन, नच स्वामीव चेतना- न्तरमत्रास्ति यत्कृतिं, प्रति प्राधान्यं नियोगस्य भवेद्, ।</p>
+<p>अतिमन्दं चैतत स्वार्थमेव स्वर्गमाक्षिपति नियोग इति, नो खलु तादर्थ्यसम्भवः, स्वर्गस्य स्वभावविरोधेन तदनुपपत्तेः, चिकीर्षितार्थेन हि चेतनव्यापारेण तदित- रस्य तादर्थ्येन व्याप्यता, तथाच चिकीर्षितस्वर्गार्थः स्व- र्गकामिव्यापारश्चिकीर्षागोचरीभावविरहिणं</p>
+<p>नियोग- मेव तादर्थ्येन व्यम्नोति कुतो नियोगार्थता स्वर्गस्य भवेद्, री०-कृत्या=प्रयद्वन । तथापि किमित्यत आह-“ तथाच ” रति,। कार्याहेरोन प्रवृत्ता इतिनियांगं व्याप्नुयादित्यन्वयः, तिदर्शनमाह-“ गर्भ " इति, । यथा गर्भदासस्य स्वार्थोद्देशेन प्रवसा क्रतिः म्वाम्यर्थ सेव प्राप्तांति, तथा खर्गमधिकृत्य प्रवत्ता इतिः तदर्थंतया नियांगें प्राप्नुयादिति खगस्यैव प्रधानता न नि- यागखेलायः, । इष्टान्तश्च दार्ष्टान्तिकाननुकूल इत्याह—‘‘ नच ’’ इति,। पक्ष प्वायमनुषपन्न इत्याह-“ अतिमन्दम् ” इति, । स्व- भाषविरोधं दर्शयितुं लोकसिद्धन्यायमाह—“ चिकीर्षित ” इति, ततः किमित्यत आह-“ कुत ” इति, । अस्तु तर्हि नियोगसेव 220</p>
+<p>न्यायमकरन्दे म०-नच नियोग एव चिकीर्षागोचर इति युक्तम,असुखस्याऽ सुखसाधनस्य च तदभावासम्भवाद्,</p>
+<p>अतः</p>
+<p>स्वभाव- वैपरीत्यासभवान्न नियोगार्थता स्वर्गस्य सम्भविनी।</p>
+<p>न खलु प्रचण्डमास्करकराभिसन्तप्तशरीरस्योपक- र्तुमुपधीयमानो दहनस्तदनुकृऌतामाचरतीत्यऌं प्रसङ्गेन।</p>
+<p>किंचासत्यामप्याश्रुतरविनाशशीलायाः क्रियायाः फ- लानुकूलताऽसम्मवेन</p>
+<p>साध्यस्वर्गविशिष्टानियोज्यान्वय- योग्यतायां कथमनवसितसङ्गतिको लिङ्ङादिरपूर्वमेव- बोधयेंद्, । टी०-प्राधान्यं चिकीपागाचरत्वेनत्यत आह-“ नच ” इति, । नच नियोगस्यापि स्वर्गसाधनत्वेन चिकीषांगोचरत्वं तथासति प्राधा- न्यभङ्गापातात्</p>
+<p>निखनीमत्तिकानयांग</p>
+<p>चिकीर्पा Sभावप्रस- ङाचेति भावः,।</p>
+<p>खभावविरोधेन तादर्थ्यामावे निदर्शनमाह-“ नखलु ” इति, ेक्षणिकस्यापि संब्यापारद्वारेण स्वर्गसाधनन्वाद् भावार्थस्य ति- योज्यान्वययोग्यतास्तीत्युक्तम,अधुना माभूदन्वययोग्यता तथापि कथ- मग्रुहीतसंबन्धस्य लिङ्ङादेर्नियागाभिधायित्वमित्याह—‘‘ किं च” इति, नियोज्यान्वयाभावे फलानुकूलत्वासम्भवा हेतुस्तत्रहेतुर्-आ- शुतरविनाशशीलाया इति,।</p>
+<p>प्रवर्तकत्वनिर्धारणम् ।</p>
+<p>२२१ म॰--नन्ववसितैव सङ्गतिः कार्यमात्रे, सत्यं, न तन्मा- त्रमपूर्वपदार्थः, तन्मातत्वे च तस्य मानान्तरगोचरत्वा- द्,अतो मानान्तरापूर्वमपूर्वमभिधीयत इति प्रलापमात्र- मापद्येत, न च मानान्तरागोचरे सङ्ग्रत्यधिगतिः, सम्ब- न्धिग्रहणपूर्वकत्वात्तस्याः, ।</p>
+<p>नचान्तरेण प्रमाणं सम्बन्धिपरिच्छेदः, न च श- ब्दादेवाधिगम्य सम्बन्धिनं सम्बन्धावधारणमिति साम्प्र- तम्, इतरेतराश्रयापत्तेः, ।</p>
+<p>प्रतीते हि शब्देन सम्बन्धिनि सम्बन्धाधिगतिः, स- त्यां च सम्बन्धाधिगतौ शब्देन तस्य प्रतीत्युपपत्तिरिति,</p>
+<p>स्वर्गकामपदसमभिव्यवहारानुपपत्त्यैव सम्बन्धिप्र- टी०-अनवसिनासङ्गतिकस्वमसिद्धमिनि शङ्कते-“ ननु ” इति, यत्रसङ्गतिस्तदेव किमपूर्वमुत तदतिरिक्तामति विकल्पाद्यं दू षयति- “ सत्यम् ” इति, । तथैव किं न स्यादित्यत आह- “ तन्मात्रत्वेच ” इति,। द्वितीये दोषमाइ-“ नच ” इति,</p>
+<p>अस्तु तर्हिं सम्बन्धियहणमिति तत्नाइ-“ नचान्तरेण रति, । अस्तु तर्हि लिङ्ङादिशब्दादेव नियोगं प्रतिपद्य तत्र सम्व-न्धग्रहणमिति तत्राह—‘‘ नच ‘‘ इति, । तदेव स्पष्टयाति— “ प्रतीते हि ” इति, । प्रकारान्तरेण सम्बन्धमहणमाशङ्कते-“ स्वर्ग ” इति, । स्व- રરર</p>
+<p>ेन्यायमकरन्द्रे मू०-तीतिरिति चेत्, प्राप्तस्तर्हि प्रमाणान्तरगोचरीमावः।</p>
+<p>मैवमानुपपत्तिकविज्ञानस्याप्रमाणत्वादिति</p>
+<p>चेत तत्किमिदानींस्मरणमेव तद्, नो खलु स्मरणग्रहणाति- रेकिं विज्ञानमस्ति अवताम्, ।</p>
+<p>अद्धा स्मरणमेवैतत्तर्करूपत्वात, तर्कं हि स्मरणमाद्रि- यामहे, नच पूर्वानुभूतसंस्कारयोनिताऽभावादस्मृतिता, सापेक्षतामातस्य स्मृतिलक्षणत्वाद, अस्ति चात्रापि भाविन्यपूर्वगोचरे मानेऽपेक्षणमिति, टी०-गैकामपदेनाभिदितानियोज्यस्य क्षणिककियायां कार्यत्ववोधान- पपत्तेरतिरिक्तं कार्यमवगम्यतं तत्र लिङ्ङादेस्सङ्गतिग्रह इति भावः। परिइरति—“ प्राप्त ” इति, । अर्थापत्तिगोचरभावादिति भावः ।</p>
+<p>मानान्तरगोचरत्वपरिहारमाशङ्कते,—‘‘ मैवम् ” इति, । ग्रहणस्मरणभेदेन द्वैविध्यं</p>
+<p>वद्तः प्रकृतविज्ञानस्य</p>
+<p>प्रमाण- त्वाभावे स्मरणरूपत्वमेव स्यात,तथाचाऽनजुभूते स्मरणाभावात्वमा- णान्तरगोचरत्वमेव सादिति परिहरति-“ तरिकमिदानीम् ” इति। तथात्वे किं नियामकामित्यत आह- “ नोखलु ” इति,</p>
+<p>स्मरणत्वेप्यस्य न प्रसाणान्तरत्वमिति शङ्कते-“अन्दा” इति, स्मरणलक्षणाभावादस्मरणत्वमित्याशद्धा पारहरति पूर्ववादी- “ नच ” इति, । सापेक्षतैव कथमिति तत्राह—“ अस्तिच ”</p>
+<p>प्रवर्तकत्वावधारणम् ।</p>
+<p>223 म॰-सोयं वृश्चिकभिया पलायमानो विषमाशीविषमुखे प- तितो यदुतायमुत्तरान्वेषणकातरतया शालिकामपि ना- लोचयति, ।</p>
+<p>सा खल्वेवं ‘प्रमाणमनुभूतिः सा समृतेरन्या स्मृतिः पनः, पूर्वविज्ञानसंस्कारमात्रजं ज्ञानमुष्यते’ इति, नच भाविन्यपेक्षापि निरूपणपद्धति मध्यास्ते ।</p>
+<p>नच वाच्यमस्तु तर्हि लिङ्ङादेः सामर्थ्यातिशयो वै- री०-रति, । तर्केण खानुत्राह्यशब्दप्रमाणसैवापेक्षणान्न मानान्तरगो- चरत्वामति भावः.।</p>
+<p>पत्रं परिहरते। ऽपसिद्धान्तः स्याद्दिति सोपहासमाइ</p>
+<p>सिद्धा- न्ता- “ सोयम् ” इति,।</p>
+<p>तामेव दर्शयात-“ साखलु ’’ इति, । अनुभूतिलक्षण- माह- ‘‘सास्मृतेरन्या’’ इति, स्मृतित्वानधिकरणमिति यावत्। अन्यथा स्मृतावतिष्याप्तिः, स्मृतेरपि स्मृत्यन्तरादन्यत्वात्,।</p>
+<p>स्मृतिलक्षणमाह-“ स्मृतिर् ” इति, । प्रत्यभिज्ञानव्य- षच्छेदार्थं मात्रब्रहणं, वेगविषयप्रत्यक्षव्यवच्छेदाय 'विज्ञानसंस्कारे- ति,पूर्वपदं स्पष्टार्थम, यदुक्तं भाविन्यपूर्वगोचर मानेऽपेक्षणमिति त- त्राह- ‘‘ नच ें इति, । कार्यस्य कारणापेक्षा भाविनश्च नियत- पूर्वत्वाभावेनाकारणत्वान्न तत्रापेक्षासम्भव इत्यर्थः, । स्रभावविशेषादगृहीतसङ्गतिको छिङ्ङादिरपूर्वमवगमयिष्य- तीखत आह-“ नचवाच्यम् ” इति, । कुतो न वाच्यामत्यत</p>
+<p>न्यायमकरन्द्रे 228 मू०-दिकस्य येनागृहीतसम्बन्धोपि जनयत्ययं विलक्षण- विषयमवबोधमिति, नोखल्वसति वलद्दाधकोपनिपात औत्सर्गिकं शब्दमातवर्त्ति सम्बन्धापेक्षाबाधनं सांप्रतं, ।</p>
+<p>वैदिकाद्दाक्यादपूर्वार्थाधिगतेरित्थं कल्प्यते इति चेद्, न, तस्या एवासम्प्रतिपन्नत्वात् , किं बहुना मानान्तर- गोचरतायामपूर्वताहानिस्तद्रोचरताभावे तु न तत्र पद- सङ्गतिः, नचापदार्थस्य प्राधान्येन गुणभावेन वा वा- क्यार्थेन्वयसन्भव इति, ।</p>
+<p>यववराहादिपददृष्टान्ताभिधानमप्यसुन्दरमेव, युक्तो रीः-आइ-" नोखलुः " इति, । उत्सर्गन्यायसिदस्य वलवद्राध- काभावेपि परित्यक्तुमयुक्तत्वान्मैर्वामत्यर्थः, ।</p>
+<p>बाधकमाशङ्कते पूर्ववादी-“ वैदिकाद ” इति, । परिहर- ति-“ नतस्या एव ै इति, । न्यायवाधे सति वैदिकशब्दादपू- र्चाधिगतिः, सत्यां च तस्यां तद्पवाध इति परस्पराश्चयइत्यर्थः, ।</p>
+<p>मानान्तरगोचरत्वे तदभावे च नाऽपूर्वसिद्धिरिति संक्षिष्याह—<sup id="fnref:p227-1"><a class="footnote-ref" href="#fn:p227-1">13</a></sup></p>
+<p>प्रवर्तकत्वावघारणम् ।</p>
+<p>226 मू०-हि लोकसिन्दे दीवश्कादौ यवादिपदानां वाक्यशेषाद- र्श्वनिर्णयः, प्रऋते तु स्थले शक्तिगोचरतयाभिमतस्या- पूर्वस्य मानान्तरतोनधिगमान्न लिङ्ङादेस्तदर्थतानिर्ण- यसम्भवः ।</p>
+<p>तदधिगमे वा मांनान्तरतस्तत्रानुवादक एव वेद इत्यापद्येत, ।</p>
+<p>तस्मान्न स्वर्गकामादिसम्बन्धान्मानान्तरागोचरापू- र्वाभिधानसिद्धिर्लिङ्ङादीनामिति, । रीज्यूपाऽऽहवनीयादिशब्दप्रतिषन्दीप्रहः, यूपन्तक्षति' आहवनीये जुहोति दत्यवगततक्षणक्रियासंस्कार्यत्वहोमाधिकरणतानुपपत्त्यात्र सम्बन्धग्रहोपपत्तः, ।</p>
+<p>अस्तु तर्हि मानाम्तरतोऽधिगातीरीत तत्राह-“तद्धिगम ” इति, । नच तर्हि ब्रह्मणः प्रमाणान्तरसिद्धौ वेदान्तानामनुवादक- त्वमसति प्रसिद्धत्वे च सम्बन्धाग्रहणादागमप्रमाणकत्वं ब्रह्मणो न सादिति बाच्यम, आत्मत्वेन प्रसिद्धस ब्रह्मणो निर्मृष्ठनिखिलप्रप- अतया प्रतिपाद्यत्वेन देदान्तवाक्यानामपि तत्र प्रमाणत्वात, तथा- चाहुरत्रभवन्तो मण्डनसिश्राः ‘सर्वप्रत्ययवेद्ये वा प्रहारूपे व्यव- खिते, प्रपञ्चस्य प्रविलयः शब्देन प्रतिपाद्यते, प्रविलीनप्रपञ्चेन तद्द- पेण नगोचरः, मानाम्तरस्येति मतमाम्नायैकनिवन्धनम् इति, नच कार्यत्वेन प्रसिद्धरूपस्य क्रियातिरिकरूपता वाक्यप्रतिपाद्येति सां- प्रतं, क्रियातिरिक्तकार्यस्यैव लिङ्ङादिप्रत्ययमात्रगोचरत्वाभ्युपगमाद् 'अतो मानान्तरापूर्वमपूर्वमिति गीयत' इति वचनादिति भावः, । ર્९ २२६</p>
+<p>न्यायमकरन्दे मू०-तत सिन्दमेतदिवादाध्यासिता लिङ्ङादयो न माना- न्तरापूर्वकार्याभिधायिनः तताग्टहीतसङ्गतित्वाद् यद- क्तसाधनं तदुक्तसाध्यं यथोभयवाद्यविवादास्पदपदान्तरं तथा चेमे तस्मादुक्तसाध्या इति, ।</p>
+<p>न चायमासिद्धो हेतुः, सङ्गतिग्रहणासम्भवस्यानन्त- रमेव निपुणतरं निरूपणादिति, ।</p>
+<p>यदपि जरतां प्राभाकराणां मतं लोके लिङ्झादीनां प्रवृत्त्यभावविरोधे सम्बन्धग्रहणाद् निरधिष्टानस्य तस्या- सम्भवाद् अपौरुषेये वेदे पुरुषाश्रयाणां प्रेषणाध्येषणा- टी०-उक्तमर्थं प्रयोगारूढंकरोति-“ तरिसन्द्रम् ” इति । वि- वादाः यासिता इति=वैदिका विधायकत्वन सम्मता इति यावत, अत्रापि चिरन्तनरीत्या परप्रसिद्धिमात्रेण साध्यविशेषप्रसिद्धिरज्य- हनीया, मानान्तरापूर्वकार्यस्य स्वताऽप्रसिद्धित्वात, ।</p>
+<p>अथ वा लिङ्ङादिशब्द एतत्राक्रयातिरक्तकार्यााभधायकत्वान धिकरणेमतदन्यलिङ्शव्दान्यत्वाद्धरादिशब्दवदिति ।</p>
+<p>भाष्ट्रैकदेशिप्राभाकरमतमुत्थापयति—‘‘ यद्पि ’’ इति. । प्रवृत्त्यभावविरोधे=प्रवत्तेनासामान्ये, तथापि नियोगसिद्धिः क- थमिति तत्राह-“ निराधिष्ठानस्य ” इति, । सन्तु प्रैषादय एव तदाश्रया इत्यत आह- " अपौरुषेये " इति, । न केवल- माश्रयाभावनापौरुषये वेदे तेषामसम्भवा विराधादपीलाह-</p>
+<p>प्रवर्तकत्वावधारणम् ।</p>
+<p>२२७ म्॰-दीनां चासम्भवात् विरोधाचार्थवसानेनान्य एवा- श्रयः कल्प्यते सच नियोगः, । नन्वाज्ञायाच्ञादिषु लोके लिङ्ङादीनां सम्बन्धग्रह-</p>
+<p>‘ विधिनिमन्त्रणामन्त्रणाधीष्ट ’ इत्यादिस्मर णाद. णाच, आज्ञादय एव लिङ्वाच्या न प्रवृत्यभावविरोधः, अतः कथं लिङ्ङादिप्रतिपादितप्रवृत्त्यभावविरोधपर्यवसा- नेन वेदे प्रवर्त्तकान्तरपरिकल्पना, ।</p>
+<p>उच्यते विशेषेणाज्ञादीनां व्यभिचारात्, प्रवृ- त्त्यभावविरोधस्य सर्वत्रानुवृत्तत्वाद्, एकस्मिश्च वाच्ये सम्भवत्यनेकाभिधानशक्तिकल्पनाया अयुक्तत्वात् प्र- री०-“ विरोधाच ” इति, । अपर्यंत्रमानेन-निर्विदोषमामा- न्याबुपपत्त्या।</p>
+<p>प्रवर्त्तनासामान्ये लिङ्ङादेः सङ्गतिग्रहणस्य सिद्धत्वादपर्यः बसातेन न नियोगसिद्धिरिति शङ्कते—‘‘ ननु ’’ इति,। न केवल तत्र सङ्गतिग्रहणात् पाणिनिस्मरणाः द्पीत्याह---- “ विधि ’’ इति, । आनन्त्यकाळव्यभिचाराभ्यामनकेषु शब्द- शक्तिकल्पनस्यायोगादेकस्मिन्नेव प्रवर्त्तनासामान्ये तद्रभ्युपगन्त- व्यमित्यभिष्रेत्य परिहरति-“ उच्यत ” इति, । भवत्वनुवृत्ति- सथापि कथं तत्रैव शक्तिकल्पनमिति तत्राह-“एकरिंमश्च” इति । नच सूत्रविरोधः, विधिःप्रेरगामितिसूत्रं व्याचक्षाणेन प्रेरणस्य प्रवर्त्तनापर्यायस्याभ्युपगमाद्, अनेकदाक्तिकव्पनाभयेन चास्यैव नि- 275</p>
+<p>न्यायमकरन्द्रे मू०-वृत्त्यभावविरोधः शब्दार्थः, तदुक्तं ‘प्रवर्त्तकत्वं त शब्दार्थः सर्वताव्यभिचारात्’।</p>
+<p>नचास्य शब्दस्तदव्यापारोप्यधिष्ठानं, तयोरकार्यपरत- न्तत्वात्, कार्यपरतन्त्रस्य च लोके विरोधाधिष्ठानतया- क्लप्तत्वाद, लिङ्ङादेश्च न कार्यपारतन्त्र्यं, तदप्रतीता- वपि प्रतीतेः, यस्य हि परापेक्षं स्वरूपं न तत्पराऽप्रतीतौ प्रतीयते यथा दीर्धत्वादि प्रतीयन्ते च लिङ्ङादयः कार्य्याऽ प्रतीतावपि तस्मान्न तत्तन्त्रा इति न प्रवृत्त्यभावविरो- धमाजः ।</p>
+<p>एवं लिङ्ङादिभ्यः प्रतिपन्नः प्रवृत्त्यभावविरोधः टी०-मन्त्रणादिष्वनुवर्त्तमानस्य प्रवर्त्तनहेतुताया वक्तव्यत्वादिति भावः राव्दतद्यापारावव प्रवर्त्तनाश्रयो किं न स्यातामित्यत आह-<sup id="fnref:p231-1"><a class="footnote-ref" href="#fn:p231-1">14</a></sup><sup id="fnref:p231-2"><a class="footnote-ref" href="#fn:p231-2">15</a></sup><sup id="fnref:p231-3"><a class="footnote-ref" href="#fn:p231-3">16</a></sup><sup id="fnref:p231-4"><a class="footnote-ref" href="#fn:p231-4">17</a></sup></p>
+<p>प्रवर्तकत्वनिर्धारगम्।</p>
+<ol>
+<li>मू०-कश्चित् प्रवर्त्तकः, न चैवं सत्यलौकिकः प्रवर्त्तककल्प- नाप्रसङ्गः, लोकेपि रागादौ प्रवृत्त्यभावविरोधस्य प्रवर्त्त- कत्वप्रयोजकत्वेन क्लूप्तत्वाद, रागादेरपि हि प्रवृत्त्य- भावविरोधेनैव प्रवर्त्तकत्वान्न स्वरूपेण केवलस्य व्यभि- चारात्, सत्स्वपि तेषु विषयस्यान्यथासिद्धौ विरोधाभावे प्रवृत्त्यदर्शनात् ।</li>
+</ol>
+<p>स च प्रवृत्त्यभावविरोधितया ज्ञातः प्रवर्त्तको न सत्तया, मृतेपि पितरि पित्राज्ञाया अनुसन्धीयमाना- या प्रवर्त्तकत्वदर्शनाद, यातु सलपि कचित्प्रवर्त्तकरा- दी०-म्भेनालौकिककटपनमित्याशङ्खाह—‘‘नचैवम्’’ इति, । नतु<sup id="fnref:p232-1"><a class="footnote-ref" href="#fn:p232-1">18</a></sup><sup id="fnref:p232-2"><a class="footnote-ref" href="#fn:p232-2">19</a></sup> 230</p>
+<p>न्यायमकरन्द्रे मू०—गाद्यनुस्मरणेप्यप्रवृत्तिः सा द्वेषालस्यादिप्रतिबन्धक- वशादुपपन्नेति नात्र दुर्घटं किंचित् , ।</p>
+<p>तस्मान्नियोग एव प्रवर्त्तकः, स च कालत्रयविविक्तः शब्दैकसमधिगम्यः कार्यरूपोर्थविशेष इति।</p>
+<p>तदपि न विचार्यमाणं चतुरचेतसां चेतासे चातुरीं धत्ते, तथाहि-प्रवृत्त्यभावविरोधापरपर्यायं प्रवर्त्तनामात्रं प्रमा- णान्तरसिद्धं सङ्गतिग्रहणसमय इति तत्रानुवादका लि- ङ्ङादयः, यस्तु विशेषः स लौकिकविशेषान्तरासम्भवा- हेदे परिशेषानुमानगोचरः, ।</p>
+<p>‘ प्रसक्तप्रतिषेधे सत्यन्यताप्रसङ्गाच्छिष्यमाणे सं- टी०-मान्याश्रयाद्विशेषमाह-“सच” इति, ! तनु काळोपि तथेत्यत आह—‘‘ कार्यरूप ’’ इति, । लोकोपि कार्यरूपोर्थस्तथेखत आह-“ शब्दैकसमधिगम्य ” इति, ।</p>
+<p>प्रवर्त्तनासामान्यस्य सङ्गत्यधिगतिममयं ऽवगतन्वाद् विशेषस्य परिशेषानुमानगोचरत्वान्न शब्दैकगोचरत्वासिद्धिरिति दूषयति-<sup id="fnref:p233-1"><a class="footnote-ref" href="#fn:p233-1">20</a></sup></p>
+<p>238 मू०-प्रत्ययः परिशेष ' इति च तद्दिदः ।</p>
+<p>तथा च कथं शब्दैकगोचरो नियोगः स्याद, नच निदानतो निरूपणे पारशेषोऽपि, श्रेयः साधनत्वस्य लौ- किकस्य कत्त्विव्यतैकार्थसमवायिनः स्तनपानादिस्वप्र- वृत्तिसन्तताववसितप्रवृत्तिहेतुआवस्य सम्भवादलौकि- कविशेषकल्पनानुपपत्तेः ।</p>
+<p>उपपादितं च ताहृश्याः श्रेयःसाधनतायाः प्रवृ- त्तिहेतुत्वं, तथा च न पारिशेषोपपात्तिः ।</p>
+<p>तदुक्तं ‘न स कल्पयितुं शक्यस्तत्सिद्धेलौंकिकादपि’ इति, नचान्तरेण परिशेष साक्षाऌलिङ्ङादिरेवामुं प्रातेपा- टी०-गुगात्वाद्रूपवदिति यत्केवलव्यतिरेक्यनुमानं स परिशेष इत्यर्थः ।</p>
+<p>ततः किमित्यत आह-“ तथा च ” इति । अङ्गीकत्याभि- हितः परिशेषोपि नास्तीत्याइ-" न च " इति । तस्य कथं प्र- इत्तिहेतुत्वमित्यत आह—‘‘. स्तनपानादि ’’ इति, ।<sup id="fnref:p234-1"><a class="footnote-ref" href="#fn:p234-1">21</a></sup></p>
+<p>न्यायमकरन्दे 535. म् ०--दयेत, स खल्वता नवसितसङ्गतिः, सर्वत हि परि- छिद्य प्रमाणान्तरेण वाच्यवाचकयोः स्वरूपं सङ्गति- रध्यवसीयते,</p>
+<p>नच नियोगस्य प्रमाणान्तरपरिच्छेद्यता, शब्दैकगो- चरताश्रयणात, नच लिङ्ङादिभ्यः परिछिद्य नियोगं तत्र तेषां सङ्गतिग्रहणं, परस्पराश्रयप्रसङ्गादित्युक्तं.</p>
+<p>नच लिङ्ङादेरयं महिमा यदयमगृहीतसङ्गतिरपि जनयत्यलौकिकार्थगोचरमवबोधं, सम्बन्धसापेक्षतालक्ष- णपदधर्मन्युत्कमप्रसंगात, तन्निरपेक्षतालक्षणवाक्यधर्मा- री०-बोधयिष्यतीत्यत आह- “न च ” इति, कुत इत्यत आह- “स खलु” इति, तदेव कथमित्यत आह—“सर्वत्र हि” इति।</p>
+<p>सोपि तर्हि प्रमाणान्तरगम्यः स्वादित्यत आह- “ नच इति । तर्हि लिङ्ङादिभिरेव नियोगे प्रतिपन्ने तत्र सङ्घतिरिखत आह—“ नच लिङ्ङादिभ्य ” इति । उक्तं हि पूर्ववादे प्र- तीते हि सम्बन्धिनि सम्बन्धाधिगतिरित्यत्र ।</p>
+<p>स्वभावविशेषाद गृहीतसङ्गतिर्हिङ्ङादिरेवैनमवगमायिष्यतीखत आह—‘‘नचलिङ्ङादेर् दिति । कस्मादित्यत आह-‘‘सम्बन्ध” इति । दूषणान्तरमाह—“ तन्निरपेक्षता ” इति, ।</p>
+<p>सम्बन्धग्रहणनिरपे कथंवाक्यधर्म इखत आह- ‘‘वाक्यधर्मो-</p>
+<p>233 मू०-पत्तेश्च, वाक्यधर्मोह्ययमनवसितसङ्गतेरपि स्वार्था- वसायहेतुता नाम, प्रतिवाक्यं वाक्यार्थानामानन्सेन वा- क्यानां संगतिग्रहणायोगाद्, अतएव समीहितसाधनता- विधिपक्षे वेदस्य प्रतिपदं पदार्थेष्वनुवादकस्याप्यलौकिक- वाक्यार्थगोचरप्रमितिसाधनता ।</p>
+<p>नच नियोगोऽपि वाक्यप्रमेय एव येनायमन्तरेणापि सङ्गतिग्रहणं मीयेत, पदार्थमात्रसंसगों हि वाक्यार्थः, री०-सम्बन्ध(१)ग्रहणनिरपेक्षता कथं वाक्यधर्म इत्यत आह- “ वाक्यधर्मो ह्ययम् ” इति, । तत्रापि सम्बन्धग्रहणं किं न सादिखत आह-“ प्रतिवाक्यम् ” इति। नन्विष्टसाधनस्य प्रमाणान्तरगोचरत्वे तत्रानुवाद्कत्वात्, तद्गो- बरत्वे च सम्बन्धग्रहणायोगाद्भवन्मतेपि वेद्स्य प्रामाण्यं न स्यादि- सत आह-“ अतएव ” इति, । यत एव वाक्यार्थे वाक्यस्य सम्बन्धग्रहणानपेक्षा अतएवेति यावत.। इष्टसाधनमात्रेनुवादकानामपि वैदिकपदानां यागादिपदार्था- न्तरसंख्ष्टमिष्टसाधनत्वमनवगतं वोधयतां प्रमाणता न व्याहन्यते, नच तत्र सम्बन्धग्रहणापेक्षा, वाक्यस्य वाक्यार्थे तद्नपेक्षत्वादि- तिभावः । नियोगोपि तर्हि वाक्यगम्य इत्यत आह-“ नच ” इति । वाक्यायैत्वाभावं द्र्शयितुं वाक्यार्थस्वरूपमाह—‘‘ पदार्थमात्र ” (१) अचरदयविराइतेतल् व पङ् ज्ञिट्रेया, । રરૂષ્ઠ मू०-पदार्था एव वा संसुष्टा वाक्यार्थ इति, नच नियोगः पदार्थसंसर्गः, लिङ्ङादि पदंमात्रार्थताभ्युपगमाद, नचात्र मानान्तरागोचरे लिङ्ङादिपदसङ्गतिरपि संज्ञातेति नायं पदार्थोपि, नाप्यत एव पदान्तरार्थसंस्टष्टतया वाक्यार्थ इति, न मानान्तरगोचरो नापि वेदगोचर इति हा ह- तोयं तपस्वी नियोगात्मा ।</p>
+<p>यदि कथं चित्पदधर्मव्युत्रकमपरिहाराय सङ्गतिरास्थी- येत प्राप्ता मानान्तरगोचरता, तदाहुरत्रभवन्तो मण्डन- मिश्राः-‘पदं स्वधर्म व्युक्रामेदन्यासिद्धार्थतान्यथा’ इति। टी०-हति, । मात्रग्रहणेनान्त्रिताभधानं व्यावत्त्रयति, अथवा पदार्थ- विशेषसंसर्गेळक्षणेभिहिते विशेषसंसर्गस्य विद्योपान्तरसंसर्गेनतुङ्ते- रन्यापिलक्षणं स्यादनउक्त 'मात्र'र्रात ।</p>
+<p>संसर्गत्वं प्रथमतो निराकराति—‘‘ नच ’’ इति, । अस्तु तर्हि पदार्थस्तथाच पदार्थान्तरसंख्यतया</p>
+<p>वाक्यार्थरूपता भवि- ष्यतीत्यत आह-“</p>
+<p>नचात्र</p>
+<p>रति, । फलितमाह-<sup id="fnref:p237-1"><a class="footnote-ref" href="#fn:p237-1">22</a></sup></p>
+<p>प्रवर्तकत्वावधारणम् ।</p>
+<p>234 मन्नच प्रवर्त्तनामात्रे समवसितसङ्गतिरेव लिङ्ङादि- रनाकलितविशेषायास्तस्या बोद्रुमशक्यत्वात् तां बो- ध्यन्नेव तत्रापर्यवसितप्रमाणव्यापारः तदाधारमपि वि- शेषं नियोगमवच्छिन्नत्यपर्यवसानवृत्त्येति साभ्यतं, वि- कल्पासहत्वात,</p>
+<p>स हि प्रवर्त्तनामात्रबोधव्यापृतः प्रथमं तद्पर्यवसा- नादनन्तरं नियोगं गोचरयेत् किं वा ऽपर्य्यायमेवान्तर्भा- वितनियोगां प्रवर्त्तनां, न तावदाद्यः कल्पः, पदबुद्धचो- विंरम्य व्यापारानुपपत्तेः, अथोत्तरः तत्रापि वक्तव्यं किं प्रवर्त्तनांशवन्नियोगांशेष्यस्ति पदसामर्थ्यं नो वेति, य- बस्ति नाऽगृहीतं तत्कार्याय पर्याप्तम्, अपरथा पद्धर्म- धे०-प्रवर्त्तनाया चोधकोपि लिङ्ङादिशब्दः सविशेषामेव तामव- षेधयति निर्धिशेषाया वार्ध्रायतुमशक्यत्वादित्याशङ्घ विकल्पा- सहत्वान्नेवमित्याह- “ नच ” इति, । विकल्पमेव दर्दायति—“ सहि ” इति, । द्वितीयं विकल्प- मपि विकल्पयति—“ तत्रापि ” इति । अगृहीतस्य कार्यानुप- षांगित्वात् पद्धर्मव्युत्कमपरिहाराय चावइयवक्तव्ये तद्ग्रहगो मा- मर्थप्रतियोगितया नियागस्यापि मानान्तरगाचरतापत्तेर्नाद्य इत्याह- “ यद्यस्ति ’’ इति, । व्याघातप्रसङ्गेन द्वितीयं दूषयति-</p>
+<p>न्यायमकरन्दे ३३६ म् ० -व्युक्रमप्रसङ्गादित्युक्तं, यदि नास्ति व्याहतं तर्हि-तत्रा- समर्थ तदपि बोधयतीति, नो चेत तद्वोधमन्तरेण प्रव- र्त्तनाबोधो मैवामूं वबुधत किं नश्छिन्नं नैय्यायिकानाम्,।</p>
+<p>अप्रामाण्यप्रसङ्गो वैदिकस्य पदसन्दर्भस्येति चेत्. त- तत्किमिदानीं वेदप्रामाण्यकातरतया</p>
+<p>न्यायाऽपरिश- द्धमर्थमङ्गीकुर्मः, नहि प्रयोजनानुवर्ति प्रमाणं, प्रमा- णानुवत्त्येंव तत, तत्र यदि सहस्रेणाप्यनुसरणप्रकां- रेण विधान्तरेणापि वेदप्रामाण्यमुपपादयितुं न दाक्ष्यामः परिसक्याम एव तद्, यदि शक्ष्यामस्तदा परितोष्यामः, प्रामाण्यं च न परित्यक्ष्यामः, टी०-“यदिनास्ति” इति,। विशेषस्यानवयोधे प्रवर्त्तनावोध एव न भवेदित्याराद्भ सोपि तर्हि माभूदित्याह-“ नोचेंद् ” इति, । नैयांयिकानां=प्रामाणिकानामिति यावत.।</p>
+<p>वेदप्रामाण्यमेव छिन्नमितिशङ्कते—‘‘ अप्रामाण्य ’’ इति, । गूढाभिसंधिरुत्तरमाह-“ तत्किमिदानीम् ” इति,।</p>
+<p>तथैव कस्मान्नभवेदित्यत आह-“ नहि ” इति, । प्रयो- जनवरादप्रामाणिकार्थस्त्रीकारेतिप्रसङ्गादसौ न स्त्रीकार्य इतिभावः। कथं तर्हि स्वीकार इत्यत आह-“ प्रमाण ” इति,। खसता- प्राहकप्रमाणानुसायेव प्रयोजनमिति यावत. मकते फलितमाइ-“ तत्र ” इति, ।</p>
+<p>प्रवर्तकत्वनिर्धारगाम ।</p>
+<p>2315 मू॰-शक्यते च लोकावसितश्रेयःसाधनतामेवार्थान्तर- संसृष्टानवसिताकारेणाकलयतः प्रमाणतोपपादयितम्, ।</p>
+<p>अथापि स्याचोग्येनान्विताभिधानं, क्रिया च स्वर- सभङ्गुरा न कालान्तरभाविस्वर्गादिसाधनयोग्या कथं तदन्विताभिधीयेत, नचापूर्वव्यवधानेन योग्यता, पूर्व- मपूर्वस्यैवाकल्पितत्वाद, अनभिहिते हि चिरभाविफल- साधनभावे किमुपपादयितुं पूर्वमपूर्वकल्पना स्यात, । ही०-स्वाभिसन्धिमुद्धाटयति-“ शक्यतेच ” इति, । इष्टसाध- नता लोकावसिता चेदनुवादकत्वं वेदस्य प्रसज्येतेत्यतआह— " अर्थान्तर " इति, यागादिविशेषिता श्रेयःसाधनता न मा- नान्तराधिगतेति भावः ।</p>
+<p>न यागादेरभिमतस्वर्गादिसाधनता वेदेन बोधयितुं शक्यते क्ष- णिकत्वेनायोग्यत्वादित्यभिष्रेत्य राङ्कते—‘‘ अथापि ’’ इति,। कि- यापि योग्या कस्मान्न भवेदित्यत आह-“ कियाच ” इति,। अपूर्वद्वारा सापि फलसाधनयोग्या कस्मान्नभवेदित्यत आह— “ नच ’’ इति, । पूर्वे फलसाधनतावगमाद् इति शेषः, तदेव कथमित्यतआइ-- “ अनभिहित ’’ इति, । साधनस्य प्रतीता-<sup id="fnref:p240-1"><a class="footnote-ref" href="#fn:p240-1">23</a></sup></p>
+<p>न्यायमकरन्दे २३८ म् ०-आमेयादयः पुनरापाततः परमापूर्वसाधनभावयो- ग्यतावैधुर्य्यप्रतिपत्तिशून्याः तेन तत्साधनतया क्यन्ते निश्चेतुं, पश्चात्तु क्रमभाविनां साहित्यसिद्धवर्थ कल्पितेष्वपूर्वेषु व्यवधानमङ्गीकृतं, पूर्व तु योग्यताव- सायादन्वयः, कारणान्तरात्तु व्यवधानमिति ।</p>
+<p>तदेतत परामर्शकौशलविरहविजुम्भितं, न्यायसम्पाद- दी०-आग्नेयादिष्वपि समानमेतदित्यत आह—‘‘ आन्नेयाद्य ’’ इति, । इष्टफले प्यवघातादिकर्माण नियमाइष्टजनने कर्मणोऽपि योग्यतावधारितैव, तेनाग्नेयादीनामप्यपूर्वजनने योग्यताप्रतीतेः प- रमापूर्वसाधनत्वमवगम्यते, खर्गस तु कालान्तरभावितया कर्म- णसज्जननयोग्यत्वाभावनिश्चयान्न तत्साधनतावगम्यत इति वैव- ∓र्यामत्यर्थः.।</p>
+<p>साधनताऽवगता चेद्लमपूर्वकल्पनयेत्यत आह—‘‘ पश्चाद् ’’ इति, । अवगनसाधनत्वसिद्धर्थमेवापूर्वध्यवधानमङ्गीकृतमित्यर्थः, ।</p>
+<p>प्रागपूर्वकल्पनात् साधनत्वमेव तर्हि न प्रतीयत इत्यत आह-<sup id="fnref:p241-1"><a class="footnote-ref" href="#fn:p241-1">24</a></sup></p>
+<p>प्रवर्तकत्वावधारणम् ।</p>
+<p>238 म्॰-दनोत्तरकालं ह्यन्विताभिधानं, नचामेयाद्यनुण्ठानान- न्तरमेव प्रधानापूर्वस्योत्पादयोग्यता नैय्यायिकी,</p>
+<p>तथा- ष्यापाततो विरोधरफूर्सभावमात्रेणान्विताभिधाने पक्षा- न्तरेपि तत्समानमिति सन्तोष्टव्यम्, ।</p>
+<p>यत्तु लिङ्ङादीनां प्रवृत्यभावविरोधे प्रवर्तनापर- पर्याये सङ्गतिग्रहणमिति, तदनाकलितसङ्गतिग्रहणवृ- त्तान्तस्य भाषितम्,।</p>
+<p>वालो हि स्वप्रवृत्तिसन्तसनुगतपवर्तकभावायां कर्तव्यतै टी०-न्तरभावितया सुखविशेषखर्गोपाधावयोग्यता सा च परमापूर्वे समानत्यर्थः ।</p>
+<p>प्रधानापूर्वस्याप्युत्पादयोग्यता स्यांदित्यत आह— ‘‘ नच ” रति, । व्यवहितत्वादिति भावः, ।</p>
+<p>नैय्यायिकत्वाभावेपि आपाततो विरोधस्फूर्त्यभावेन तेषां सा- धनताभिधानमित्याशद्य</p>
+<p>तदितरत्रापि</p>
+<p>समानमिलाह---<sup id="fnref:p242-1"><a class="footnote-ref" href="#fn:p242-1">25</a></sup><sup id="fnref:p242-2"><a class="footnote-ref" href="#fn:p242-2">26</a></sup> 280</p>
+<p>न्यायमकरन्दे म् ० – कार्थसमवाायिन्यां समीहितसाधनतायामेव दृष्टानुसा- रतः परप्रवृत्तावपि कल्पितकारणभावायां सङ्गतिमधिग- न्तुमुत्सहते, कुतस्तु प्रवर्तनामाते तदधिगतिः, ।</p>
+<p>यत्तु वहुविधत्वात प्रवृत्तिहेतूनामाज्ञादिविशेषाणां तेषां च परस्परव्यभिचारात्, प्रवृत्यभावविरोधस्य च स- र्वतानुवृत्तत्वात्तावन्मात्रे च वाच्ये सम्भवत्यनेकाभिधा- नशक्तिकल्पनाया अयुक्तत्वात्, प्रवृत्यभावविरोधः श- ब्दार्थ इति, तदप्यनेकप्रवर्तकाभावादेवायुक्तम्, ।</p>
+<p>प्रैषादिविशोषो हि समीहितोपायभावानुरोधेनैव प्रवृ- तिगोचरोऽननुविधेयप्रैषादिषु प्रवृत्त्यभावात् , ।</p>
+<p>तथा च समीहितसाधनताया एव सर्वत्र प्रवर्तिका- टी०-खप्रवृत्तिसन्ततावनुगतः प्रवर्त्तकभावो यस्याः सा तथा, सङ्ग- तिग्रहगां च भूयोद्दोंनेन व्याप्तिसिद्ध्यर्थ, भवतु खप्रवृत्तावेवं तथापि ग्रव्दप्रवृत्तौ किमायातमित्यत आइ-‘‘दृष्टानुसारत’’ इति,।</p>
+<p>प्रवर्तनासामान्ये लिङ्ङादिसङ्गतिप्रहणसाधकहेतूननूद्य द्रूप- यति—‘‘ यत्तु ’’ इति, । · तदप्ययुक्तमित्यन्वयः, तत्रहेतुः—<sup id="fnref:p243-1"><a class="footnote-ref" href="#fn:p243-1">27</a></sup></p>
+<p>288 मू॰-या एकरूपत्वात्कथं प्रवर्त्तकवहुत्वं कथन्तरां च प- .रस्परव्यभिचार्थ्यनेकप्रवर्त्तकाभिधानशक्तिकल्पनागरीय- स्तापरिहरणायानुवृत्तप्रयोजकान्वेषणा कथन्तमां च प्र- वृत्त्यभावविरोधे सङ्गतिस्वीकारः, ।</p>
+<p>एतेनैतदपोढं-यदाहुरेके-प्रेषादीनां विशेषाणां व्य- भिचारादनेकशक्तिकल्पनाप्रसङ्गात् प्रेरणायाश्च सर्वत्राऽ- नुवृत्तत्वात् कल्पनाप्रसङ्गात् लाधवात् प्रेरणामात्र एव लिङ्ङादिसङ्गतिरवसीयते, तथा चावसितप्रवर्त्तनाभिधा- नसामर्थ्यास्ते वेदेपि श्रूयमाणास्तामेव बोधयन्ति, । री०-एकस्पैव प्रवर्त्तकत्वादनेकशक्तिकल्पनापि नास्तीत्याह- “ कथन्तराम् ” इति, । अत पतत्परिहाराय प्रवत्तंनायां स- ङ्गतंत्रहोपि न स्वीकरणीय इत्याह—“ कथन्तमाम् ” इति ।</p>
+<p>जरत्वभाकरमतद्वणं भाइमतेष्यतिदिशति- “ एतेन ” इति, । प्रवर्त्तनासामान्याश्रयनियोगनिराकरणेन लिङ्ङादिग्रब्द- व्यापारः प्रवर्त्तनाश्रयः प्रवर्त्तक इति पक्षापि निरस्त इत्यर्थः ।</p>
+<p>निराकार्यस्वरूपं दर्शयति-“ यदाहुर् ” इति, । तदाश्र- यतया ग्रद्ध्यापारस्य प्रवत्तकत्वं दर्शयितुं प्रेरणायां लिङ्ङादिस- ङ्गतिमुपपादयति—“ प्रैषादीनाम् ” इति, । भवतु तथा लोके वेदे कथं तदवबोध इत्यतआह—“ तथाच ” इति, । लोकाव- गतसामर्थ्यः श्रव्दा वेदेपि बोधक इति न्यायादिलर्थः । ર્ષર</p>
+<p>न्यायमकरन्दे म्०--नचासौ निर्विशेषा बोर्डुं शक्या, निर्विशेषस्य सामा- न्यस्यासम्भवाद्, अपौरुषेये च वेदे पुरुषाश्रयाणां प्रैषा- दीनां विशेषाणामसम्भवादन्य एव कश्चित्प्रवर्त्तनाधर्म- कः प्रतीयते, ।</p>
+<p>नचासौ नियोगः, तस्य कालत्रयविविक्तस्य खपु- ष्पकल्पस्य प्रेरणाश्रयत्त्वासम्भवात, नचान्योपि कश्चि- त्स्वतन्त्र एव, स्वतन्त्रस्य प्रवृत्तिहेतोरलोकानुसारि- त्वात, सर्वों हि प्रेषणादिः पराश्रय एव लोके प्रवृत्ति- हेतुर्दृश्यते न स्वतन्त्रः, ततो वेदेपि लिङ्ङादिभ्यः प्रवृ- त्तिहेतुः कस्य चिँद्धर्म एवावगम्यते, । टी०-तथापि कथं शब्दव्यापारस्य प्रवर्त्तकत्वमित्यत आह- “ नच ” इति। भवतु तर्हि प्रैषादिरेव विरोष इति, तत्राह- “ अपौरुषेय ” इति, ।</p>
+<p>नियोग एव किं न स्यादित्यत आह-“ नचासौ ” इति, । कालान्यत्वे सति कालासंखष्टस्य गगतकुसुमघदसत्त्वादिति या- वत्, अन्ययातिव्यापकन्वप्रसङ्गाद्,।</p>
+<p>तथापि न राव्दव्यापारस्य सिद्धिरन्यस्यैव स्वतन्त्रस्य प्रवर्त्तन कत्वादित्यत आह—‘‘ नच ’’ इति, । अळेकानुसारित्वमेव दर्णयति-“ सर्वोहि ... इति, । तथापि शब्दधर्मत्वं कथमिलत-</p>
+<p>प्रवर्तकत्वावधारणम् ।</p>
+<p>583 मू०-कस्य चायं धर्म इति विशये शब्दस्य सन्निहितत्वा- च्छब्दधर्मत्वनिश्चयो. यद्यपि चार्थस्य धात्वर्थार्थभावना- देरानन्तर्यसुपळभ्यते तथापि तस्य विषयत्वेनाश्रयताऽयो- ग्लवाझ तद्धर्मतावगन्तुं शक्या, नहि कश्चित्प्रवर्तको विषयधर्मो लोके हृइयते सर्वेषां रागादीनां विषयव्यति- रिक्तधर्मिधर्मतयाऽवगमाद्, व्यापारता चास्य लाघवादाश्र- यणीया, व्यापारव्यतिरेके हि व्यापारान्तरमस्य कल्प्ये- त, निर्व्यापारतादृशकारणाऽदर्शनाद्, व्यापारत्वे च ब्या- री०-आइ-" कस्य च " इति.।</p>
+<p>नन् प्रकृत्या यागस्य प्रत्ययेनार्थभावनायाः संनिहितत्वादेतद्ध- र्मता किमिति न भवेदित्यत आह-“ यद्यपि ” इति. । अर्थ- स=यजतिशब्दप्रतिपाद्यस, अर्थभावना=पुरुषप्रवृतिरिति, आदिश- देन तद्तिरिक्तः प्रवृत्तिविषयो द्रव्यगुणादिः, विषयत्वेपि तद्धर्म- ता किं न स्यादित्यत आह- " नहि " इति, । 'विषय' इति=श- द्ववृत्तिविषयः, प्रवृत्तिविषयो वा,।</p>
+<p>भवत राव्दनिग्रत्वं तथापि तस्य व्यापारता कथमित्यत आह- “व्यापारताच” इति। इतरत्र गौरवमाह-“व्यापारान्तरम्” इति ।</p>
+<p>चरमव्यापारचन्निव्यापारस्यैव कारणत्वं किं न स्यादित्यतआह-<sup id="fnref:p246-1"><a class="footnote-ref" href="#fn:p246-1">28</a></sup><sup id="fnref:p246-2"><a class="footnote-ref" href="#fn:p246-2">29</a></sup></p>
+<p>न्यायमकरन्दे 588 म्०-पारान्तरनैरपेक्ष्यान्नापरं किं चित्कल्पनीयमिति कल्प- नालाघवाद्यापारत्वमेव लिङ्ङाद्यभिधेयस्य प्रवृतिहे- तोर्निश्चीयते, ।</p>
+<p>सामान्यदारेण चाभिधाशब्दवद्यापाराभिधानं तद्- त्पादनं च नानुपपन्नं, यथा खल्वभिधाशब्दः सामान्येना- भिधामभिधत्ते विशेषं चोत्पादयति एवं लिङ्ङादयोषि प्रवर्त्तनासामान्यमभिद्धति विशेषं चोत्पादयन्तीति कि- मत्रावद्यम् ।</p>
+<p>ननु न प्रवर्त्तयत्यपि शब्दव्यापारे प्रेक्षापूर्वकारिणः प्रवर्त्तन्ते तस्याननुविधेयत्वाद, नचाकामा अपि सलि- लादिनोदनेनेव व्यापारेणामुना प्रवर्त्तन्ते, लिङ्ङाश्रा- टी०-पारवत्वात्कथमस्य व्यापारनैरपेक्ष्यमितिवाच्यम्, अस्यैव प्रवृत्ति प्रतिचरमव्यापारत्वेन तद्तिरिक्तकल्पनाभावादिति विशेषः ।</p>
+<p>नन ब्यापारस्य शब्देन प्रतिपादने उत्पाद्यता न स्यात्पटवदि- लाराद्धाभिधानव्यापारंऽनैकान्तिकत्वान्मैवमितिपरिहरति-“सा- मान्यद्वारेण ” इति।</p>
+<p>इष्टान्तं प्रपञ्चयति-“ यथाखलु ” इति । अभिधाश्रदः अभिधानकियावाचकः शब्द इति यावत्, सामान्येनाभिधामभि- धत्ते सर्वाभिधावाचकतया खाभिधामपि प्रतिपाद्यतीत्यर्थः ।</p>
+<p>समीहितसाधनत्वाभावेन राबद्व्यापारस्य न प्रवर्त्तकत्वमिति- शङ्कते—‘‘ ननु ’’ इति, । अननुविधेयत्वेपि सलिलादिवत्यवृ- त्तिहेतुता किं न स्यादित्यत आह—“ नच् ” इति,।</p>
+<p>प्रवर्तकत्वनिर्धारणम्।</p>
+<p>286 म॰-विणां सर्वेषामपि प्रवृत्तिप्रसङ्गादिति ।</p>
+<p>नैतत्सारं लौकिकाप्तोपदेशवद्विषयसमवायिसन्निहि- तसाधनताबोधकत्वेन तस्यानुविधेयत्वाद, अधिकारि- भेदापेक्षया च तद्वोधकत्वान्नातिप्रसङ्गाप्रसङ्गो, तेन श- ब्दानन्तर्यात्प्रवृत्तेः ।</p>
+<p>उक्तेन च प्रकारेणान्यस्य प्रवृत्तिहेतोरसम्भवादिसद्धं शब्दभावनायाः प्रवर्त्तकत्वमिति ।</p>
+<p>एतस्मिन्नपि हि पक्षे प्रेषणादिपरस्येव व्यभिचारिप्र- री०-लिङः राव्दव्यापारस्य प्रवर्त्तंकत्वसिद्धये प्रवृत्तिविषयगतसमी- हितसाधनताबोधकतयाऽनुविधेयत्वान्नैवमिति परिहरति-“ नैत- त्सारम् ” इति, । अनुविधेयत्वादेव सर्वेषां प्रवृत्तिर्प्तातर्वा स्यादित्यत आह-“ अधिकारिमेद् ” इति, । अतो न सर्वेषां प्रवृत्त्यप्रवृत्ता स्यातामिति भावः ।</p>
+<p>ततः किमित्यत आह—“ तेन ” इति.।</p>
+<p>पश्चान्तरेपि राव्दानन्तर्यात्प्रवर्त्तकत्वं सम्भवतीत्यत आह-<sup id="fnref:p248-1"><a class="footnote-ref" href="#fn:p248-1">30</a></sup><sup id="fnref:p248-2"><a class="footnote-ref" href="#fn:p248-2">31</a></sup> 388</p>
+<p>न्यायमकरन्दे मू०-वर्त्तकभेदे सिद्धे शक्तिककल्पनगौरवपरिहायानुवृत्त- प्रेरणामात्र एव लिङ्ङादिसङ्गतिराश्रयणीया, नचारित प्रवर्त्तकमेदः, समीहितसाधनतैव तु सर्वत्र प्रवर्त्तिके- त्युपपादितं, तथा च कुतः प्रेरणामात्रे सङ्गतिग्रहप्रसङ्गः कुतो वा लौकिकविशेषासम्भवान्निर्विशेषसामान्यास- म्भवाच प्रागुक्तपरिपाठ्या शब्दव्यापारस्य विशेषता- श्रयणता.</p>
+<p>नच कोपि व्यापारः शब्दस्य निरूप्यत इत्यधस्ता- द्पपादितम्,।</p>
+<p>अभिधाशब्ददृष्टान्तश्चैवं प्रत्यूढः ।</p>
+<p>समीहितसाधनताबोधकत्त्वेनैव चान्ततः प्रवत्त्र्य- टी०-हेतुतया ऽनेकराक्तिकल्पनाप्रसङ्गभावात् प्रेरणामात्रे सङ्गल्यभा- चेन तदाश्रयतया न राव्दव्यापारस्य प्रवर्त्तकत्वमङ्गीकरणीयमित्यर्थः।</p>
+<p>अमूर्त्तत्वादचेतनत्वात्परिसन्दप्रयत्नयोरसम्भवादन्यस्य चानि- रूपणाद्यापार एव शब्दे न सम्भवतीत्यपि कार्यवादे निरूपितमि- खाह-“न च कोपि” इति. । व्यापाराभावादेवाभिधाराब्ददृष्टान्तो नावतरतीत्याह-“ अ- भिधा '' इति,।</p>
+<p>प्रदृत्तिविषयस्य समीहितसाधनताबोधकत्वेन राब्दव्यापारस्या- नुविधेयत्वे समीहितसाधनत्वमेव प्रवर्त्तकप्रयोजकमुक्तं स्यादित्याह - “ समीहित ” इति,।</p>
+<p>280 मू०-पुरूषानुविधेयतया प्रवर्तकत्वे प्राप्ताप्राप्तविवेकेन स- माहितसाधनतैव प्रवृत्तिहेतुरिति प्रकारभेदेन प्रतिपादितं स्यात् ,तस्मान्नायमपि समझसपक्षनिक्षेपक्षमः पक्ष इति क्षमन्ते परीक्षकास्तदलमनया स्थूलदर्शिनां कथया नि- बद्धमानया प्रस्तुतमनुसरामः ।</p>
+<p>यः प्रवृत्त्यभावविरोधः सा प्रवर्त्तनेत्ययुक्तं, प्रवु- त्तावपि तत्प्रसङ्गात्, सापि हि प्रवृत्यभावविरोधिनी, नचास्याः प्रवर्त्तनाप्रासिद्धिः, ।</p>
+<p>न प्रवृत्त्यभावविरोधः प्रवर्तना किन्तु प्रवर्त्तनायाः टी०-प्रवृत्त्यभावेन विरोधः प्रवृत्त्यभावविरोधः, किं वा प्रवृत्त्यभा- वेन विरोधा यस्य स तथेति विकल्प्याद्ये दोषमाह—–<sup id="fnref:p250-1"><a class="footnote-ref" href="#fn:p250-1">32</a></sup></p>
+<p>न्यायमकरन्दे 285 म्०-प्रवृत्त्यभावविरोध इति चेत् , कस्तर्ह्यस्याः प्रवृत्त्यभा- वेन विरोधः, स खल्वस्याः सत्तायां प्रतीतौ वा स्याद्, न तावत्सत्तायां, प्रवृत्त्यभाव एव तत्सत्ताभ्युपगमात्, स- सां प्रवृतौ तदयोगात् न खलु प्रवृत एव प्रवर्त्त्यते, नापि ज्ञप्तौ, प्रवृत्त्यभाव एव प्रवृत्तिहेतुज्ञापनाच्छब्देन,।</p>
+<p>प्रवृत्त्युत्पादेन प्रवृत्सभावं विरुणद्धीति प्रवर्त्तनायाः टी०-प्रवृत्यमावेन विरोधस्य सत्वात्तधापि दूषणान्तरं वक्तुं गूढाभिः सन्धिराह-“ कस्तर्हि ” इति,।</p>
+<p>विरोधं विकल्पयति—“ सखलु ” इति, । प्रवृत्त्यभाव एव=प्रवृत्त्यभावं सतीति यावत, एवकारस्य व्यावर्त्यमाह-<sup id="fnref:p251-1"><a class="footnote-ref" href="#fn:p251-1">33</a></sup><sup id="fnref:p251-2"><a class="footnote-ref" href="#fn:p251-2">34</a></sup></p>
+<p>280 मू०-प्रवृत्त्यभावविरोध इति चेत्, तथापि परस्परव्यभि- चारिप्रवर्त्तकविशेषगोचरशक्तिकल्पनानुपपत्तेः प्रवर्तना- त्मनि सामान्ये तत्कल्पनं स्यात् कुतः पुनः प्रवर्तना- धर्मतया वाहेरङ्गे प्रवृत्त्यभावविरोधे तत्कल्पनावकाशः । प्रवृत्त्यभावविरोधोपि प्रवर्त्तकरागादिसमवायिप्रवर्त्तना- प्रयोजकः, सत्स्वपि रागादिषु विषयस्यान्यथासिद्धौ विरोधाभावे प्रवृत्त्यदर्शनाद, नाऽतो बहिरङ्ग इति चेत, तथापि विशेषव्यभिचारे सामान्यात्मनि प्रवर्त्तनायामे- वास्तु शक्तिने तत्प्रयोजके विरोधे, नचान्यथासिद्धे वि- षये विरोधाभावाद् रागादौ प्रवृत्त्यभावः, किंतु सिद्धवि- री०-त्त्यभावविरोध इति परिहरति-" तथापि " इति, । ब- हिरङ्गत्वमसिद्धमिति शङ्कते— “ प्रवृत्त्यभाव ” इति, । प्र- वर्त्तनायाः प्रयोजकः≕प्रवर्त्तनायाः प्रवृत्तिद्देतुत्वप्रयोजक इति यावत, केवलब्यतिरेकप्रदर्शनेन प्रयोजकत्वमेव दर्शयति—“सरसु”इति,।</p>
+<p>भवतु केवलव्यतिरेकस्तथाप्यननुवृत्तत्वान्न शब्दशक्तिगोचरत्व- मिति परिहरति-“ तथापि ” इति, । केवलब्यतिरेकोपि ना- सीत्याह-“ नच ” इति, । अप्राप्तस्य प्रार्थनमेव रागः स च प्राप्ते विषये नावतरति तेन तत्र रागाभावांदेव प्रवृत्त्यभावो न पुन- विरोधाभावादित्यर्थः,।</p>
+<p>न्यायमकरन्टे 240 म् ० - षये रागस्यैवाभावः, स खलु सत्तया प्रवर्त्तक इत्युक्तम्।</p>
+<p>प्रवृत्त्यभावविरोधस्य प्रवर्त्तनाप्रयोजकतायां प्रवृ- त्तौ व्यभिचारः, नच प्रवर्त्तनैव प्रवृत्त्यभावविरोधः, प्र- वृत्तौ प्रवृत्त्यभावविरोधेपि प्रवर्त्तनायामभावादित्युक्तम् ,।</p>
+<p>ननु प्रवृत्त्युत्पादनेन प्रवृत्त्यभावविरोधः प्रवर्त्तना तस्मात्प्रवृत्त्यभावविरोधे पदसामर्थ्यमिति प्रवर्त्तनागो- चरमेव तदुक्तं, मैवं, प्रवृत्त्युत्पादनाया एव प्रवर्त्तना- त्वादिरोधविशेषणायोगात, तस्मात्प्रवर्त्तनाया लिङ्ङा- दिपदगोचरभावेपि न प्रवृत्त्यभाबविरोधस्य तद्भावः । टी०-रागस्याभावादप्रदृत्तिरिति किं नियामकमित्यत श्राह-“स- खलु " इति, । असति विरोधिरागादिप्रतिबन्धे सत्त्रयैव रागः प्रवर्त्तको न पुनर्काततयेत्युक्तमित्यर्थः ।</p>
+<p>विरोधस्य व्यभिचारित्त्वाच न प्रवर्त्तनाप्रयोजकत्वमित्याह-<sup id="fnref:p253-1"><a class="footnote-ref" href="#fn:p253-1">35</a></sup></p>
+<p>प्रवतकत्वावधारणम् ।</p>
+<p>248 म॰-प्रवृत्त्यभावविरोधी लिङ्ङथों न विरोध इति चेत, तर्हि रागस्यैव तद्र्थता स्याद, अद्धा, नान्यथासिद्ध- तया प्रतिषिद्धत्वात्.।</p>
+<p>यागीयं विषयान्यथाभावविरोधी प्रवर्त्तक इति प- रिभाषा, तत्रापि विषयान्यथाभावविरोधीति प्रवृत्त्य- भावविरोध्येव चेदभिधीयेत प्रागुक्तन्यायः व्रत्युद्धियेत, ।</p>
+<p>विषयस्यान्यथाभावमन्तरेण विरुध्यत इति विषया- टा०-विराकरोति-“तर्हि”दति, प्रवृत्सुत्पादनेनः प्रवृत्त्यभावविरो- धस्य रागेपि सत्त्वाद्यमपि तदर्थः ।</p>
+<p>अस्तु तर्हि तथैवेति शङ्कते- "अद्धा " इति, । मनोवेच- तगा साक्षिनिर्भाखतया वा तस्यान्यत एव मिद्धत्वाझ शब्दार्थते- त्युक्तमिति परिइरति-“ नान्यथा ” इति ।</p>
+<p>विषयकारी यादेरन्यत एव सिद्धे मत्यपि समे प्रवृत्त्यभावविरा- धाभावेन प्रवर्त्तकत्वाभावादिति, त्वयैव रागप्रवर्त्तकत्वस्य निराक्त- तत्त्वादिति वा परिंहरति-“ नान्यथा ” इति, ।</p>
+<p>दूषपितुं नदीयपरिभाषामनुवदति-“ यापि ” इति, । विषयराब्देनोदेश्यतया प्रवृत्तिरभिधीयते, अन्यथाभावश्च तदभावः, तथा च तद्विरोधी प्रवृत्त्यभावविरोधीर्ति विवक्षितं कि वा वि- षयशब्दवाच्यां धात्वर्थः तस्यान्यथाभावमन्तरेण विरोधीति, आद्य द्पणमाह- “ तत्रापि ” इति, । प्रागुक्तमेव दूषगां स्पादित्यर्थः ।</p>
+<p>द्वितीयपक्षमुत्थापयति- “ विषयस्य ” इति, । अन्तरेणे-</p>
+<p>न्यायमकरन्दे 242 मू०-न्यथाभावविरोधीति चेत, अपूर्वमिदमायुष्मतां व्याक- रणकौशलं, कश्चायं विषयः को वा तस्यान्यथाभावः कथं वा तमन्तरेण विरोधः कस्य चासौ ।</p>
+<p>धात्वर्थो विषयस्तस्य चानिष्पन्नस्य निष्पत्तिरन्य- थाभावः, तन्नान्तरीयकतया च विरोधः, स च रागादे- रिति चेत्, को भावः-किं रागः सत्तायां तमन्तरेण विरुध्यते, किं वा ज्ञप्तौ, न तावदाद्यः, कदलीफलभ- क्षणादिपरिनिष्पत्तेः प्रागेव रागसम्भवाद्, निष्पन्न एव तदयोगाद्, नाप्युत्तरस्तान्नेष्पत्तेः प्रागेव रागावगमाद्,।</p>
+<p>अथ विषयनिष्पादकत्वमेव तमन्तरेण विरोधस्त- टी०-खर्थस्य पदादप्रतीतेरपदार्थस्याऽवाक्यार्थत्त्वादित्थं परिभाषाक- र्णनमयुक्तमिति सोपहासमाह-“ अपूर्वमिदम् ” इति।</p>
+<p>ननु शाकप्रधानः पार्थिवः शाकपार्थिव इति वन्मध्यमपदलो- पिसमासेनापि तस्यार्थस्य प्रतीतेरविरोध इत्याशङ्ख्य तस्याप्यानव- चनादयुक्तमिति साक्षेपमाह—“ कश्चायम् ” इति, ।</p>
+<p>ष्ट्रष्टं मस्वोत्तरमाह-“ धात्वर्थ ” इति, । तन्नान्तरीकतया= तद्विनाभावेन, धूमस्य धूमध्वजेनाविनाभूततया तमन्तरेण विरो- धवदित्यर्थः,।</p>
+<p>तदेतदिकल्प दूषयति-“ कोमाव ” इति,।</p>
+<p>न सहानवस्थानविरोधः, किन्तु तज्जन्यजनकत्वेन वध्यघातकः भाव इति शङ्कते—“ अथविषय ” इति, । अस्तु को दोष इ-</p>
+<p>प्रवर्तकत्वानधरियाम् ।</p>
+<p>243 म०-हिं प्रवर्त्तकत्वं विरोध इति स्यात्, तथा च यावतोक्तं</p>
+<p>विषयान्यथाभावविरोधी राग इति, तावतोक्तं प्रवर्त्तको</p>
+<p>राग इति, स्यादेवं चेत्, प्रसिद्धयैव भाषयाभिधीयतां किमप्रसिद्धाभिः कणाटलाटभाषाभिर्भाषते भवान् ।</p>
+<p>विषयान्यथामावविरोधी प्रवर्त्तक इति चोक्तौ पौनरुक्त्यापातः ।</p>
+<p>यापीयं परिभाषा संविदभिन्नो विषयान्यथाभाववि- रोधी राग इति, तत्रापि संविदभिन्न इति संविदेवेति चेदर्थः संविद्राग इत्युक्तं स्यात्, नचैवं सम्भवति. । टी०-त्यत आह-“तथाच” इति, । कर्णाटलाटभाषाभिर् इत्यप्र- सिद्धभाषोपऌक्षणं प्रस्तुने तयोरभावाद्, त्रृज्जवर्णनासम्भवे वकोक्ति- रयुक्तेत्वर्थः ।</p>
+<p>दूषणान्तरमाह—‘‘विषय’’ इति,।अन्यथाभावविरोधीति प्रषट त्तिजनकत्वस्यैवोक्तत्वात्पुनःप्रवर्त्तक इत्युक्तौ पौनरूक्त्यापात इत्यर्थः।</p>
+<p>परिभाषान्तरं दूर्षयितुमनुवद्ति—“ यापि ” इति,।</p>
+<p>विषयान्यथाभावस्य पूर्वमेव दूषितत्त्वादवशिष्टं संविद्भिन्नत्त्वं दूर्षायतुमुपकमते—“ तत्रापि ’’ इति, ।</p>
+<p>संविद्भिन्न इति केवलामेदो विवक्षितो, मेद्संसृष्टोऽमेदो वेति विकल्पाद्यं दूषयति-“ संविद्भिन्न ” इति, । अस्तु तथेख- त आह-“ नचैवम् ” इति, । जन्यजनकत्वेन भेदादित्यर्थ,:। 248</p>
+<p>न्यायमकरन्दे मू०-यदि मतं न संविद्भेदो नाम संविन्मात्रता, तत्क- मिदानीं कथं चिद् भेदोऽपि, सत्त्यं, मैवम् , एकोपाधौवि- रोधात् भेदाभेदयार्,अपराद्धान्तापाताच, तदलमतिचाप- लेन वाचाम्.।</p>
+<p>यत्यनर्मृते पितरि पित्राज्ञायाश्चानुसन्धीयमानायाः प्रवर्त्तकत्त्वमिति, तदप्याज्ञादिष्वपि समीहितसाधनताया एव रागावच्छिन्नायाः प्रवृत्ति हेतुताप्रतिपादनेन पराकृतं।</p>
+<p>यत्तु कालत्रयविविक्तो नियोग इति, तत्रेदं भवा- टी०-द्वितीयमाशङ्कते-“ यदिमतम् '' इति, । तन्मात्रत्वाभावे भेदोभ्युपगतः स्यादिति गूढाभिसन्धिराह—‘‘तत्किमिदानीम् ’’ इति, । अस्तु तथैवेति राङ्कते पूर्ववादी—“ सत्त्यम् ’’ इति, । दूपयति-“ मैवम् ” इति,। एकस्यैकत्रैकेन रूपेण भेदतद्भाव- योर्चिरोधादित्यर्थः।</p>
+<p>दूषणान्तरमाह-“ अपराद्धान्त ” इति, । भेदाभेदयोः प्राभाकरेणानङ्कीकारादित्यर्थः।</p>
+<p>प्रवृत्त्यभावविरोधित्त्वेनानुसन्धीयमानतया आज्ञायाः प्रवर्त्तक स्वमुक्तमनूच दूषयति—“ यत्पुनर् ” इति, ।</p>
+<p>बद्धैकगोचरत्त्वं निराकृत्य कालत्रयविविकत्वं निराकर्तुमनुव- दति-“ यत्तु ’ इति, । किं काळत्रयेणासंस्रष्टः उत ग्रव्देन त- था प्रतीयते इति विकल्पार्थः।</p>
+<p>રેલેલ્ म्०-न्ब्याचष्टां किमर्थतः कालविवेकः, किं वा शब्दत इति, यद्याधः कल्पः, खरांवेषाणसाम्यापातः ।</p>
+<p>कालातिरेकिणो हि सत्ता कालसम्बन्धव्याप्ता, स- चाकालात्मनो नियोगाद्यापको व्यावर्त्तमानः स्वव्या- प्यामपि सत्तां व्यावत्त्रेयेद् दहन इव धूमम्, उत्तरसमिस्तु न घटादिभ्यो विशेषः कश्चित्, ।</p>
+<p>अयमत्रार्थसंग्रहः—प्रमाणान्तरप्रसिद्धयोरलौकिक- नियोगार्थताऽयोगाछिङ्ङादीनां लोकावसितामेव समी- र्ध०-अमस्वापातमेवानुमानेन दर्शयति—‘‘कालातिरेकिणोपि’’ इति । काल्ठे व्यभिचारवारणार्थे कालातिरेकिण इति विशेषयाम,अत्र जडस्येति विशेषणमनुसन्धेयम, अन्यथा ब्रह्मण्यनैकान्तिकत्वाद्, ।<sup id="fnref:p258-1"><a class="footnote-ref" href="#fn:p258-1">36</a></sup></p>
+<p>न्यायमकरन्दे 345 म् ० –हितसाधनतां वैदिकवाक्यसन्दर्भेषु प्रयुक्ताः पदार्था- न्तरसंसृष्टालौकिकाकारेणाभिदधतीत्य पेक्षितोपायतैव विध्यर्थ: ।</p>
+<p>तदभिहितमाचार्यवर्येर् “अपेक्षितोपायतैव</p>
+<p>विधि- रिष्टो मनीषिभिर् ” इति, !</p>
+<p>तदेवं विधिवाक्यानामपि समीहितसाधनार्थतया सिद्धार्थपर्यवसानान्न किञ्चिद्पि वैदिकं वचः पराभिमत- कार्यपर्यवसायीति सिद्धं. ।</p>
+<p>तदेवं प्रयोगमधिरोहति-वेदः सिद्ध एवार्थे प्र- माणं प्रमाणत्वात्प्रसक्षवत् , पराभिमतकार्यवैपरीसं च डी०-अनुवादकतां परिहरति-‘‘पदार्था=तर” इति, । आचार्यव- र्थ्यः=मण्डनमिश्रेरिति यावत,।</p>
+<p>‘नतु परमतकार्ये वेद्लंशोऽपि मात्वं लभत’ इति य- दुक्तं तत्साधनमुपसंहरति- “ तदेवम् ” इति, । सिद्धसाध- नतापरिहारार्थ सिद्ध पवेति विशेषणं, कार्यसंसुष्टतया सिद्धेपि परेण प्रामाण्यङ्गीकाराद्, अनुमानस्य च भविष्यदर्थेपि प्रमाणतयानेकाः न्तिकत्त्वमाशङ्ख सिद्धराब्दार्थनिर्वचनेन परिहरति-“पराभिमत” हति, । आदिशब्देन वर्त्तमाननिखप्रसिद्धसत्त्वानि गृह्यन्ते, ।</p>
+<p>सिद्धे सङ्गतिग्रहसत्त्वंसापनोपसंहारः।</p>
+<p>2419 मू॰-सिद्धशब्दार्थो न पुनर्निष्पन्नतादिः, एवं च वहुलका- लमेघोन्नत्तिदर्शनाद् भविष्यत्प्रवर्षणानुमानेनानैकान्तिक- तेति कुचोद्यमेव, तस्मादिशद्मशेषम् ।</p>
+<p>‘‘इति गलितकलङ्कः सिद्धतत्त्वे प्रसिद्धेः, सविधिक- पदराशेर्मानभावः प्रमाणात्, प्रतिहतपरयुक्तिवातनीति- प्रपञ्चात, किमू विगलित मेदे पुंसि वेदान्तवाचः” ।</p>
+<p>“नन्वानन्दादिशब्दानामैकार्थ्यानुपपत्तितः, ।</p>
+<p>अद्वैतानन्दनिष्ठत्वं वेदान्तानामप्ययुक्तिमद्” ॥</p>
+<p>इह खलु विज्ञानमानन्दं ब्रह्मेत्यादिपदसन्दर्भेषु न तावदिज्ञानानन्दादिपदानामैकार्थ्यं तथासति पर्यायतया ଣ॰-वादार्थमुपसंहरन्तुत्तरवादार्थमुपक्षिपति—“ इतिगलित ” इति, । प्रमाणमेव विशिनष्टि—“ प्रतिहत ” इति, । प्रतिहतः प्रयुक्तिवातो≕न्यायप्रपञ्चो यस्मात्तत्प्रमार्ग्त तथा तस्मादिति यावत,।</p>
+<p>‘किमु विगलितभेदे पुंसि’ इत्यनन्तरवादार्थकथनं, तदेतद्मृष्य- न्नाह—‘‘ ननु ’’ इति, । अद्वैतानन्दनिष्ठत्वं=सजातीयविजातीय- खगतनानत्वग्रन्यानन्द्विषयत्वं वेदान्तानां नोपपद्यत इति यावत, तत्र हेतुर्—‘‘ आनन्दादिशब्दानाम् ’’ इति । अभेदवस्तुप- रत्वे विज्ञानानन्द्राद्धानामेकार्थत्वेन पर्यायतया सहप्रयोगानुपप- चेरित्यर्थः, । विज्ञानानन्दराद्धानामेकार्थत्वं भिन्नार्थत्वं विकल्प्याद्यपश्चोत्त- त्त्वेन पूर्वाई व्याचप्टे—“ इह ” इति, । भिन्नार्थत्वे तु संख्या-</p>
+<p>न्यायमकरन्हे 246 मू०-सहप्रयोगो न स्याद, नो खलु पर्यायाणां सह प्र- योगो युक्तिमान् ।</p>
+<p>यथोक्तं-‘‘पर्यायाणां प्रयोगो हि यौगपद्येन ने- ष्यते, पर्यायेणेव ते यस्माद्ददन्सर्थं न संहिताः, पर्यायत्वं ततः सर्वपर्यायाणां प्रतिष्ठितम्'' इति, ।</p>
+<p>यदपि मतं-विज्ञानानन्दसच्छब्दाः परापरसामान्य- वाचित्वात्सामानाधिकरण्याच स्वसामान्यविधानमुखे- टी०-यंतया नाऽखण्डार्थत्वसिद्धिरिति द्वितीये दूषगां बहिरेव द्रष्टव्यं,</p>
+<p>सहप्रयोगः कस्मात्रभवतीत्यत आह- “ नोखलु रति. । एकेनैव तद्र्थप्रतीतिसिद्धेरितरस्य वैय्यर्थ्यादिति भावः ।</p>
+<p>तत्रैव वृद्धसंमतिमाह-“ यथोक्तम् ” इति, । किमिति नेष्यते इत्याराङ्मा पर्यायराब्दनिरुक्तिरेव नियामिक्तेत्याह-“ पर्या- येणीव '' इति,।</p>
+<p>विज्ञानानन्दादिशब्दानां भिन्नार्थत्वेपि ब्रह्मणो लक्ष्यस्यैकत्वाद- खण्डार्थन्वं न ब्याइतमिति विवरणाचार्यमतमुत्थापयति--‘‘यदपि” इति, । सत्ता=परं सामान्यं, तदपेक्षया विज्ञानत्वमपरम, एतदपेक्षया चानन्दत्वमिति भावः।</p>
+<p>भवत् परापरसामान्यवाचित्वं तथाप्येकव्यक्तिलक्षकत्वं कथ- मित्यत आह-“ सामानाधिकरण्याद ” इति।</p>
+<p>नतु विज्ञानानन्दादिशब्दानां खार्थस्य परित्यागे तीरस्य गङ्गाह- पता ( भाववद्रहाणोपि विज्ञानादिरूपता न स्यात्तद्परित्यागे च पृ- थिवी घट इति वद्विशिष्टार्थावबोधनेन सखण्डार्थता स्यादिलत आह-‘‘ स्बस्तामान्यः ?’ इति, ।</p>
+<p><em>Scan pages 184–261 of the <a href="https://archive.org/details/dli.ernet.496145">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p185-1">
+<p>किञ्च ” इति, । सम्बन्धप्रहणसापेक्षः शब्दः प्रवर्त्तको न खरूपेणातो नाति प्रसङ्ग इत्यत आह-“ सम्बन्ध ’’ इति, । अ- र्थवोधजनने राव्दस्य सङ्गत्यपेक्षा तस्यानङ्गीकरणो कुतः सम्बन्ध- ज्ञानापेक्षेत्यर्थः.।</p>
+<p>उक्तं दूषणं राद्रव्यापारेप्यति दिशति-“तद्यापारस्य ” इति,।</p>
+<p>शब्दब्यापार: ग्रब्धाभिधेयतया प्रवर्क्तक इति पक्षं निराकरो-&#160;<a class="footnote-backref" href="#fnref:p185-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-1">
+<p>एतेन ” इति, । क्रितीयं पक्षं दूषयति-“ नापि ” इति,। कर्मकरणविरोधादित्यर्थः, ।</p>
+<p>अर्थापत्तिसम्भवात्कयमप्रामाणिकत्वमिति राङ्कते-“ ननु ” रति, । भवत्वन्यलभ्यत्वं तथापि द्राब्दार्थता किं न भवेदित्यत आ-&#160;<a class="footnote-backref" href="#fnref:p186-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-1">
+<p>नतावद् ” इति, । मूर्त्ते प्वेव कर्मणोऽवस्थाननियमात्सर्वगद्दव्य- रवेन गुणत्वेन च मूर्त्तत्वाभावेन परिस्पन्दः न सम्भवतीत्यर्थः, शद्यः सर्वगद्दव्यमितिभाटाः, गुण इति प्रभाकरा वैशेषिकाद्यश्च, मू- र्श्यभाव एव कथमिल्यत आह-“ असर्वगत ” इति,। द्वितीयं पक्षं दूषयति-“ नापि ’’ इति, । व्यापारान्तरमेव&#160;<a class="footnote-backref" href="#fnref:p187-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-1">
+<p>तच ’’ इति, । ‘ षष्ठाद्यराद्धान्तानुसारेग्रा’=स्वर्गकामपर्द न कत्तुं फलस्य वा समर्पणपरं किन्तु नियोज्यस्येति प्रतिपाद्तितराद्धांतानुसा रेणंति यावत, ।&#160;<a class="footnote-backref" href="#fnref:p193-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-1">
+<p>र्यन्तं प्रसता, तदुक्तं ‘ व्युत्पत्तिरपि कार्येथें व्यवहारानु- सारिणी, किन्तु निर्द्धारणामात्रं वेदवाक्यविमर्शजम्, इति,। टी०-ननु वेदेऽपूर्व प्रवर्तकमितिप्रभाकरास्तत्कथं नियोग इत्यत्र आह-&#160;<a class="footnote-backref" href="#fnref:p195-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-2">
+<p>तदेवच ” इति, निष्णातैः=प्रवीणेरिति यावत, तथापि स- र्गशेषतया ऽपूर्वस्य प्राधान्यं हीयेतेत्यत आह-“नच ”</p>
+<p>इति. तदुक्तं-‘खात्मसिद्धगुकूलस्य नियोज्यस्य प्रसिद्धये, कुर्चत्स्वर्गादिक- मपिप्रधानं कार्यमेव न” इति,।</p>
+<p>स्वामिवदित्युक्तमुदाहरणं प्रपञ्चयति—“ यथा ”</p>
+<p>इति, ।</p>
+<p>नतु लोके नियोगस्य मानान्तरागोचरत्वेन सम्बन्धाग्रहो, माना- न्तरगोचरत्वेऽपूर्वत्वव्यापाघात इत्याशङ्ख्य लोकसिद्धकार्यव्युतपत्ति- रेव नियोगे पर्यवस्पतीतिपरिहति—‘‘ एवं च ” इति, । एवं= निर्घारणमात्नं≕लोकसिद्धकार्य्यमात्रस्य क्रियातिरिकाविशेषानिर्धारण- मात्रं वेदवाक्यविमर्शनेन जायत इत्यर्थः, । (१) संविदधानः - योगचेसं कुर्वांग इत्यर्थः ।&#160;<a class="footnote-backref" href="#fnref:p195-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p197-1">
+<p>इति । कथं तर्हि तदभावेपि प्रैषादिषु प्रदृत्तिरित्यत आह-“ प्रैषाद- योपि " इति । तदेव कथमित्यतआह- "अननुविधेय" इति।</p>
+<p>व्यभिचारित्वेन नेष्टसाधनस्य प्रवर्क्तकत्वमित्युक्तमनुवदति-&#160;<a class="footnote-backref" href="#fnref:p197-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p197-2">
+<p>यत्तु ” इति,।</p>
+<p>याइरोष्टसाधनस्य कार्यवोधजनकत्वं ताइरास्याव्यभिचारात्र- वर्त्तकत्वमुपपन्नमिति परिहरति—“ येनापि ” इति,।&#160;<a class="footnote-backref" href="#fnref:p197-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-1">
+<p>तत्साधन ” इति, । ब्यभिचारेण दूपयति—“ नतत्र ” इति, । परिहरति—“ तर्हि इति, । प्राप्तः फलरागा अप्राप्तमिष्ट- साधनज्ञानं तयोः कारणत्वविवेकेन क्रियमाणेनेति यावत्, ।</p>
+<p>फलरागे सत्यपीष्टसाधनज्ञानन्यावगमाभावात्प्रवृत्त्यनुपलम्भात्त- स्पैव प्रवर्त्तकत्वमित्यर्थः, द्वितीयंविकल्पमाशङ्कत-“ इति, । विशिष्टस्य प्रवृत्तिहेतुत्वे विशेषणांगस्यापि तद्हंतुत्वमनि- वार्यमित्यर्थः,। रष्टसाधनातामात्रं न प्रवर्त्तकं रागाभावे प्रष्टत्यनुपलम्मादिति&#160;<a class="footnote-backref" href="#fnref:p201-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-1">
+<p>अस्तुवा ”रति। साधने प्रवृत्तिहेतुत्वाद्वव्यभिचार रत्याराङ्गाह- “नच” इति।&#160;<a class="footnote-backref" href="#fnref:p213-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p216-1">
+<p>स्यान्मतम् ” इति, ।</p>
+<p>अस्मन्मतेषि तर्हि प्रकृत्यर्थानुरकलिङ्ङादिप्रत्ययैः खर्गकाम- षदसमभिव्याहर्तयांगक्रियायाः खर्गसाधनत्वेऽवगते खरसभङ्ग- रागासदनुपत्तेरपूर्वाण्यवान्तरब्यापारा इति तुल्य मिति परि हर्रात-&#160;<a class="footnote-backref" href="#fnref:p216-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p216-2">
+<p>हन्ते ’’ इति, । तथा भावनावाक्यार्थपक्षे समानपदोपादानलः क्षणया श्रुत्या यागं भावंयदिति प्रथमतः प्रतीतौ यागस्यापुरुवार्थ- लेन तद्तुपपत्तेः पदान्तरोपात्तस्वर्गस्य भाव्यत्वे साति 'यागेन स्वर्ग&#160;<a class="footnote-backref" href="#fnref:p216-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p227-1">
+<p>किंबहुना ” इति, । सङ्गतिष्रहणाभावे माभूत्पदार्थौ वाक्या- र्थस्तु कि न स्यादित्यत आह- ‘‘ नच ’’ इति, । सर्वलक्षणा- तिरिक्तवाक्यार्थ इति शेषः, विषंभुङ्क्ष्वेत्यादावपदार्थस्यैव वाक्या- र्थत्वात्,। यवषराहादिइष्टान्तं विघटयति-“ यववराह ” इति, । नच&#160;<a class="footnote-backref" href="#fnref:p227-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-1">
+<p>नच ” इति । तथापि तदाश्रयता किं न स्यादित्यत आह-&#160;<a class="footnote-backref" href="#fnref:p231-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-2">
+<p>कार्ये ” इति, । तर्हि पारतन्त्र्यमपि स्यादित्यत आह-&#160;<a class="footnote-backref" href="#fnref:p231-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-3">
+<p>लिङ्ङादेर् ” इति, । अस्तु तद्रप्रतीतावपि प्रतीतिस्तथापि पा- रतन्त्र्याभावः कथमित्याराङ्खा तथानियमादित्याह—‘‘ यस्यहि” र्रात, । दीर्घत्वं-ह्रखत्वाद्यप्रतीतावितिरोषः । ततः किमित्यत आह-&#160;<a class="footnote-backref" href="#fnref:p231-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-4">
+<p>एवम् ’’ इति, । सौकिकैताडगप्रवर्त्तकस्य स्वप्रवृत्तावनुपल- रागादिः स्वरूपेण प्रवर्त्तको न पुनरुदीरितधर्मत्वेनेत्यत आह-&#160;<a class="footnote-backref" href="#fnref:p231-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p232-1">
+<p>रागादेर्” इति, । स्वरूपणैव किं न स्यादित्यत आह-&#160;<a class="footnote-backref" href="#fnref:p232-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p232-2">
+<p>केवलस्य ’’ इति, । ज्यभिचारमेव दर्शयति—‘‘ सत्सु ’’ रति. । ब्रष्टौ ब्रष्टिसाधने च सत्यपि रागे यजमानसमापितकारीयांम- षप्रहविशेषितसस्यानामपि क्रषीवलानां प्रवृत्त्यदर्शनादिति भावः, ।</p>
+<p>तथापि तस्य सत्तामात्रेण प्रवर्त्तकत्वान्न राज्दप्रतिपाद्यत्वमित्यत भाह-“ सच ” इति, । नतु तथाविधस्यापि कचित्पवर्त्तकत्व- व्यभिचार इत्यत आह—‘‘ यातु ’’ इति,। लौकिकप्रवर्त्तनासा-&#160;<a class="footnote-backref" href="#fnref:p232-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-1">
+<p>तदपि ” इति, ।</p>
+<p>परिशेषलक्षण परं न्यायभाष्यं दर्शयति-“ प्रसक्त ” इति,। ग्रब्दःसमवायिकारणजन्यो गुणत्वादूपवदित्यत्र सामान्येन समवायि- कारणेवगते शब्दाश्रयत्वेन प्रसक्तानां पृथिव्यादीनां दिक्कालात्ममः नसां च तदाश्रयत्वप्रतिषेधेन्यत्र गुणादावप्रसङ्गाञ्छिष्यमाणं न भसियः प्रखयः शब्दोष्टद्रव्यव्यतिरिक्तद्रव्याश्चितोष्टद्रव्यागुणत्वे सति नतु तत्रापि वादिविप्रतिपत्तिसस्भवात्कथं निर्णय इत्यत आह-&#160;<a class="footnote-backref" href="#fnref:p233-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-1">
+<p>उपपादितम् ” इति ।</p>
+<p>उक्तेर्थे ब्रह्मसिद्धिकारवचनमुदाहरति-“तदुक्तम् ” इति। 'प्रवृत्तिद्देतुमात्रं च दाब्दार्थः स्यादलोकिक' इति पूर्वार्द्धः, तेनालौकि- को न स कर्ल्यायतुं दाक्य इत्यन्वयः । तत्र हेतुमाह— ‘’तरिस- देलैंकिकाद्पि '' इति, । तस्याः=प्रवृत्तेः लौकिकादपि श्रेयः साधनत्वात्सिद्धेरित्यर्थः । माभूत् परिग्रेषः साक्षालिङ्ङादिरेवापूर्व&#160;<a class="footnote-backref" href="#fnref:p234-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p237-1">
+<p>नमानान्तर ” इति, ।</p>
+<p>तर्हि नियोगे सम्बन्धग्रहणं तथा चन पद्धमेञ्युत्कम इत्यत आह—‘‘ यदि ’’ ‘अब्युत्पन्नप्रवृत्तिः स्यात्सम्बन्धग्रहनिह्नवे इति प्रवाद्धः, तेन सम्बन्धश्राननिह्नवे पदं स्वधर्ममुग्कामदित्यन्वयः, अन्य- था=सम्बन्धज्ञानस्वीकारं, अन्यसिद्धार्थता=प्रमाणान्तरगांचरता, सम्बन्धिप्रहणपूर्वकत्वात्सम्बन्धप्रहणस्रसंथः, ।&#160;<a class="footnote-backref" href="#fnref:p237-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p240-1">
+<p>षपूर्वस्य कव्पनं तद्न्तर्भावेनेष्टसाधनत्वप्रतीतिरिति परस्परा- अय इत्यर्थः, ।&#160;<a class="footnote-backref" href="#fnref:p240-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p241-1">
+<p>पर्वम् ” इति, । अन्वयः-साधनत्वेनेति यावद्, ।</p>
+<p>तर्हि किमर्थे व्यवधानमित्यत आह- ‘‘ कारणान्तराद् इति, साहित्यसिद्ध्यर्थीमत्यर्थः ।</p>
+<p>दूषयात-“ तदेतद् ” इति, ।</p>
+<p>सास्यमेव दर्शयति-“ न्याय ” इति, । अद्दष्टजननोपाधाः षाप्रेयादीनां यदि याग्यता कर्मणः सुखजनने सा तुल्यैव, काला-&#160;<a class="footnote-backref" href="#fnref:p241-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-1">
+<p>तथापि ” इति, । प्रवर्तनामात्रे लिङ्ङादीनां सङ्गतिरित्युक्तमनूच दू्षयति—&#160;<a class="footnote-backref" href="#fnref:p242-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-2">
+<p>यत्तु ” इति,। कस्मादित्यत आइ-“ वालो हि ” इति, । अयःसाधनतायाः प्रदृत्तिनिमितत्वे हेतुमाह-‘‘ स्वप्रवृत्ति ’’इति,।&#160;<a class="footnote-backref" href="#fnref:p242-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p243-1">
+<p>अनेक ” इति । कथमनेकप्रवर्त्तकाभावः प्रैषादीनां तद्देतु- त्वादित्यत आह—‘‘ प्रैषादि ’’ [इति । उक्तप्रयोजकपुरस्कारे णैव तेषां हेतुत्वमन्यथा व्यभिचारादितिभावः ।</p>
+<p>ततः किमित्यत आइ—“ तथा च ” इति, ।&#160;<a class="footnote-backref" href="#fnref:p243-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p246-1">
+<p>निर्व्यापार ” इति, । अव्यापाररूपस्य निर्व्यापारस्य लोकका- रणत्वादर्शनादितिभावः।</p>
+<p>सञ्यापारस्य कारणत्वाद्भवतोपि गौरवं तुल्यमित्यतआह-&#160;<a class="footnote-backref" href="#fnref:p246-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p246-2">
+<p>व्यापारत्वेच ” इति, । नच कर्त्वयापारस्यैव यागस्यापूर्वव्या-&#160;<a class="footnote-backref" href="#fnref:p246-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p248-1">
+<p>उक्तेन च ” रति, ।</p>
+<p>‘सिद्धं शब्दमावनायाः प्रवर्त्तकत्वमिति-’ यदाहुरेके तद- पोढमित्यधन्तनेनान्वयः, पतेन इत्यतिदिष्टं हेतुं दर्शयति-&#160;<a class="footnote-backref" href="#fnref:p248-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p248-2">
+<p>एतस्मिन्नपि ” इति, । श्रेयःसाधनत्वस्यैवानुवृत्तस्य प्रवृत्ति-&#160;<a class="footnote-backref" href="#fnref:p248-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p250-1">
+<p>यः प्रवृत्त्यभवि ” इति, । प्रवृत्तिनिष्टतया प्रवर्त्तनाप्रस- ङ्गादित्यर्थः, ।</p>
+<p>तदेव कथमित्यतआह-“ सापिहि ” इति, । येन प्रवृत्त्य- भावेन विरोधवती प्रवृत्तिस्तेन तन्निष्ठो विरोधोपि प्रवर्त्तना स्याहित्यर्थः. ।</p>
+<p>अस्तु प्रवृत्तावपि प्रवर्त्तना को दोष इत्यत आह-“ नच ” इति, । प्रवात्तहेतुभूतोर्थः प्रवर्त्तना न तत्प्रसिद्धिरिति यावत्, प्र- वर्त्तनाश्रयत्वे प्रैषादिवत्प्रवृत्तेरपि प्रवर्त्तकता स्यादित्यर्थः ।</p>
+<p>द्वितीयं कल्पमुत्थापयति-“ नप्रवृत्युत्पादेन ” इति, ।</p>
+<p>अत्रापि प्रवृत्तावपि तत्प्रसङ्गादिति दोषतादवस्थ्यं, प्रवृत्तेरपि-&#160;<a class="footnote-backref" href="#fnref:p250-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-1">
+<p>सत्याम् ” इति, । सत्यां प्रवृत्तौ प्रवृत्तिहेतुभूतव्यापारस्य- वैयर्थ्येना ऽसम्भवादिति भावः ।</p>
+<p>तदेव स्फुटयति—“ नखलु ”इति, । द्वितीयं दूषयति&#160;<a class="footnote-backref" href="#fnref:p251-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-2">
+<p>नापि ” इति, । प्रवृत्त्यभावप्रतीतौ सत्यामेव प्रवृत्तिसिद्धार्थ इाव्देन प्रवर्त्तनायाः प्रतिपादनादित्यर्थः, ।</p>
+<p>न सहानवस्थानविरोधः किन्तु प्रवृत्तिजननेन वध्यघातकभाव इति गङ्कते—“ प्रवृत्त्युत्पादेन ” इति, ।</p>
+<p>भवतु विराधवती प्रवर्तना तथापि प्रवृत्तिनदभावयोरने. कतया तद्विरोधस्यापि तथात्वेनाननुवृत्तत्वादनुवृत्तस्यान्वयव्य तिरेकवत्तयात्र प्रवृत्तिकारणकोटिनिक्षिप्तत्वेनान्तरङ्गत्वाचानुवृत्त प्रवर्षनामात्रे राद्धशक्तिकृत्पनं युक्तं न पुनस्तद्वति प्रवृ-&#160;<a class="footnote-backref" href="#fnref:p251-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p253-1">
+<p>प्रवृत्त्यभाव ’’ इति, । माभूद्विरोधस्य प्रवर्त्तनां प्रति प्रयोज- कत्वं तत्खरूपमेव तर्हि स्यादित्यत आह-“ नच ” इति, । त- द्यभिचारित्वान्न तत्स्वरूपमिति भावः।</p>
+<p>ननु प्रवृत्त्यभावविरोधमात्रं न प्रवर्त्तना किन्तु, तद्विरोष इति श- ङ्कते— “ ननु प्रवृत्ति ” इति, । प्रवृत्त्युत्पादनस्यैव प्रवर्त्तनारू पत्वात्तस्य चाब्यभिचारात्तेनविरोधस्य विशेषणं न युक्तमिति प- रिहरति-“ मैवम् ” इति, । प्रवृत्त्युत्पादनेन प्रवृत्त्यभाववि- रोध इति प्रवृत्त्युत्पादनस्य विरोधं प्रति विशेषणत्वायोगादित्यर्थः । उक्तविरोधवानेव लिङ्ग्रद्यवाच्य इति निराकृतमेव पक्षं पुनः ग्रङ्कते दूषणान्तरं वक्तुम-“ प्रवृत्त्यभावविरोधी ” इति, ।&#160;<a class="footnote-backref" href="#fnref:p253-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p258-1">
+<p>न घटादिभ्ये विशेष ” इति, । घटशब्देन यदा घटः प्रती- यते तदा कालत्रयासंबन्धित्त्वमेव प्रतीयतेऽन्यथाघटोभूदस्ति भधि- ष्यतीति प्रयागपौनरूक्त्वापाताद्, घटशब्देनैव कालत्रयसत्त्वप्रतीते- र्नियमेन चान्यतरकालसंबन्धित्वे तदितरकालसंबन्धप्रतिपादका- भूदस्तीत्यादिराद्धानां विरोधाचेत्यर्थः ।</p>
+<p>अथ वा घटादयोपि यदा घटादिशब्दैः इतिसाध्यतयाधिग- म्यन्ते तदा कालत्रयासंस्पृष्टतयैव गम्यन्तेऽनद्यतनवर्त्तमानादिद्य- तिरिक्तार्थे लिङ्ङादिविधानात्, ततोनियोगस्य घटाद्विग्रेष इत्यर्थः ।</p>
+<p>सुखावबाधाय नियोगदूषणं संक्षिप्य छिङ्ङादीनां समीहित- साधनताप्रतिपादकत्वमुक्तमजुस्मारयति—‘‘ अयमत्र ’’ इति,।&#160;<a class="footnote-backref" href="#fnref:p258-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-14.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 13. सिद्धे सङ्गतिग्रहसत्त्वस्थापनात्थापनम्">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+13. सिद्धे सङ्गतिग्रहसत्त्वस्थापनात्थापनम्
+</div>
+</div>
+</a>
+<a href="chapter-16.html" class="md-footer__link md-footer__link--next" aria-label="Next: 15. अखण्डार्थत्वसमर्थनम्">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+15. अखण्डार्थत्वसमर्थनम्
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

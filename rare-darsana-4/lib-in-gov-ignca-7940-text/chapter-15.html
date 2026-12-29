@@ -1,0 +1,926 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-4/rare-darsana-4/lib-in-gov-ignca-7940-text/chapter-15.html">
+<link rel="prev" href="chapter-14.html">
+<link rel="next" href="chapter-16.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b35f9611d5"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>12. रामतापिन्युपनिषत् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#121" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+12. रामतापिन्युपनिषत्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vaishnava-Upanishads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="government-of-india-department-of-archaeology.html" class="md-nav__link">
+<span class="md-ellipsis">
+GOVERNMENT OF INDIA / DEPARTMENT OF ARCHAEOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+वैष्णव–उपनिषदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-editor-s-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE EDITOR'S NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+अस्मिन् सम्पुटे अन्तर्गतानामुपनिषदां सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषयसूचिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अव्यक्तोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. कलिसंतरणोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. कृष्णोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. गरुडोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. गोपालतापिन्युपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. गोपालोत्तरतापिनी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. तारसारोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. त्रिपाद्विभूतिमहानारायणोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. दत्तात्रेयोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नारायणोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. नृसिंहतापिन्युपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+12. रामतापिन्युपनिषत्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-15.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+12. रामतापिन्युपनिषत्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 रामतापिन्युपनिषत्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. रामरहस्योपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. वासुदेवोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. हयग्रीवोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+नामधेयपदसूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+विशेषपदसूची
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 रामतापिन्युपनिषत्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-12">Chapter 12: रामतापिन्युपनिषत्<a class="headerlink" href="#chapter-12" title="Permanent link">&para;</a></h1>
+<h2 id="121">12.1 रामतापिन्युपनिषत्<a class="headerlink" href="#121" title="Permanent link">&para;</a></h2>
+<p>रामतापिन्युपनिषत्</p>
+<p>पूर्वतापिनी</p>
+<p>भद्रं कर्णेभिः---इति शान्तिः</p>
+<p>प्रथमोपनिषत्</p>
+<p>रामनामार्थप्रकाशनम् चिन्मयेऽस्मिन् महाविष्णौ जाते दशरथे हरौ । रघोः कुलेऽखिलं राति राजते यो महीस्थितः ॥ १ ॥ स राम इति लोकेषु विद्वद्भिः प्रकटीकृतः । राक्षमा येन मरणं यान्ति स्वोद्रेकतोऽथवा ॥ २ ॥ रामनाम भुवि ख्यातमभिरामेण वा पुनः । राक्षसान् मर्त्यरूपेण राहुर्मनसिजं यथा ॥ २ ॥ प्रभाहीनांस्तथा कृत्वा राज्यार्हाणां महीभृताम् । धर्ममार्गं चरित्रेण ज्ञानमार्गं च नामतः ॥ ४ ॥ तथा ध्यानेन वैराग्यमैश्वर्य स्वस्य पूजनात् । तथा रात्यस्य रामाख्या भुवि स्यादथ तत्त्वतः ॥ ५ ॥</p>
+<p>रामतापिन्युपनिषत् 306</p>
+<p>रमन्ते योगिनोऽनन्ते नित्यानन्दे चिदात्मनि ।</p>
+<p>इति रामपदेनासौ परं ब्रह्माभिधीयते ॥ ६ ॥</p>
+<p>श्रीरामतापनीयार्थं भक्तध्येयकळेवरम् ।</p>
+<p>विकळेबरकैवल्यं श्रीरामब्रह्म मे गतिः ॥</p>
+<p>इह खल्ल अथर्वणवेदप्रविभक्तेयं श्रीरामतापिनीयोपनिषत् पूर्वोत्तरतापिनीभ्यां सोपायसविशेषनिर्विशेषत्रहास्वरूपप्रकटनपूर्वकं ब्रह्ममात्रपर्यवसना</p>
+<p>विजयते । अस्याः स्वल्पप्रन्थतो विवरणमारभ्यते । मुमुक्षुनुपलभ्य अवान्तररूपेण प्रवृत्तेयं पूर्वतापिनीश्रुतिरिति यत्तत् सविशेषब्रह्मविद्यास्तुयर्थं आदौ स्वाज्ञस्वज्ञदृष्टि- माश्रित्य रामनामार्थं प्रकाशयति--चिन्मय इत्यादिना । चिन्मये चिन्मात्रे हरौ स्वाज्ञानतत्कार्यहारिणि विष्णौ सर्वव्यापके</p>
+<p>परित्राणाय साधूनां विनाशाय च दुष्कृताम् ।</p>
+<p>धर्मसंस्थापनार्थाय संभवामि युगे युगे ॥ इति स्वप्रतिज्ञापरिपालनार्थं अस्मिन् दशरथे कश्यपप्रजापत्यवतारे निष्ठाद्वय- परिपालनाय जाते आविभूते सत्यथ बाललीलया रघोः कुले अखिलं स्वजनवर्ग यो राति आनन्दयति यो महीस्थितः सन् स्वतेजसा स्वविभूत्या च राजते ॥ १ ॥ एवं भूरादिसर्वछोकेषु स एव रामः इति विद्वद्भिः तद्याथात्म्यज्ञैः प्रकटीकृतो भवति । भङ्ग्यन्तरेण रामनामार्थं निर्दिशति--- राक्षसा इति । विराधादिराश्चसा येन मरणं यान्ति स्वोद्रेकतः स्वपापकुल्पतो वा ॥ २ ॥ पुनः अभिरामेण सर्वलोकमनोरमणरूपेण वा रामनाम भुवि ख्यातं स्यादित्यर्थः। राक्षसा इत्यत्र रेफार्णो गृह्यते, मरणं यान्ति इत्यत्र मकारः, वर्णद्वययोगे रामो भवति । पुनः प्रकारान्तरेण रामनामोद्धरति---राक्षसानिति । यथा राहः चन्द्रं निष्प्रमं करोति ॥ ३ ॥ तथा अयं मर्त्यरूपेण राक्षसान् प्रभाहीनान् कुत्वा अथ राज्यार्हाणां महीभृतां सतां स्वचरित्रेण सर्वप्राणिस्वाश्रमोचित- ध ममार्ग उपदिशन् स्वातिरिक्ताश्रयासंभवप्रबोधसिद्धनिष्प्रतियोगिकब्रह्ममात्ररूपे</p>
+<p>पूर्वतापिन्यां प्रथमोपनिषत</p>
+<p>300 यो राजते यः स्वे महिम्नि महीयते स राम इति स्वनाम्ना ज्ञानमार्ग प्रकाशयन् ॥ ४॥ स्वमूर्तिध्यानेन स्वातिरिक्तपदार्धवैराग्यं जनयन्, स्वपूजनतो ब्रह्माचेश्वर्य दिशन् योऽवतिष्ठते तस्य रामाख्या सर्वत्र रातीति भुवि स्यात् । अस्य रामाख्या कथमित्यत्र राक्षसान् मर्त्यरूपेण राहुः मनसिजं राज्यार्हाणां महीभृतामिति रेफमकारयोजनतो रामाख्या स्यादिखर्थः । लोकदृष्ट्या एवं नाम प्रकाशयित्वा वस्तुदृष्ट्या अस्य नामार्थं निर्दिशति—अथेति ॥ ५ ॥ सर्वापह्रव- सिद्धनिष्प्रतियोगिकब्रह्ममात्रपर्यवसानतया मनो युअन्त इति योगिनः सम्यज्ज्ञानि- नोऽनन्ते परिच्छेदत्रयापह्रवसिद्धे नित्यभूमानन्दे चिदात्मनि चिन्मात्रे तन्मात्रावरोषतया रमन्त इति रामपदेन असौ भगवान् परं ब्रह्माभिधीयते, ‘‘राम एव परं ब्रह्म ’’ इति श्रुतेः ॥ ६ ॥</p>
+<p>उपासकार्थे निर्विशेषस्य रूपकल्पना</p>
+<p>चिन्मयस्याद्वितीयस्य निष्कऌस्याशरीरिणः ।</p>
+<p>उपासकानां कार्यार्थं ब्रह्मणो रूपकल्पना ॥ ७ ॥</p>
+<p>रूपस्थानां देवतानां 1पुंस्त्र्यङ्गास्त्रादिकल्पना ।</p>
+<p>द्विचत्वारिषडष्टानां दश द्वादश षोडश ॥ ८ ॥</p>
+<p>अष्टादशामी कथिता हस्ताः शङ्खादिभिर्युताः ।</p>
+<p>सहस्रान्तास्तथा तासां वर्णवाहनकल्पना ॥ ९ ॥</p>
+<p>शक्तिसेनाकल्पना च ब्रह्मण्येव हि पश्चधा ।</p>
+<p>कल्पितस्य शरीरस्य तस्य सेनाऽऽदिकल्पना ॥ १० ॥</p>
+<p>अनेन मन्त्रेण रामस्य निर्विशेषत्वमवगम्यते, तथाविधस्य सविशेषत्वं कुतः ? इत्यत आह—चिन्मयस्येति । चिन्मयस्येत्यादिविशेषणविशिष्टन्रहाणो<sup id="fnref:p342-1"><a class="footnote-ref" href="#fn:p342-1">1</a></sup> 202</p>
+<p>रामतापिल्यपनिषत निर्विशेषत्वेन विकल्पासहत्वेऽपि भक्तपटलस्वपदास्युपायार्थ रूपादिविशेष- कल्पनाः न स्वत इत्पर्थः ॥ ७ ॥ उपासकस्वपदाप्तिनिमित्तकल्पनां प्रपञ्चयति—-- रूपेति । निर्विशेषब्रह्ममात्रस्वरूपे रामे स्वाज्ञादिदृष्ट्या भेदाभेदरूपेण तिष्ठम्तीति रूपस्थाः तासां देवतानां सीतारामतदंशभेदेन द्विचत्वारिषडष्टानां संशक्तिकानां पुरन्त्रयङ्गस्तादिकल्पना तदधिकरणरामोपासनार्थैव । सीतया सह दित्वं. लक्ष्मणादिभिः चतुस्सङ्ख्याविशिष्टत्वं, सुग्रीवविभीषणादिभिः षटसंख्याप्रसत्वं, धृष्टयादिसचिवैः अष्टसंख्यापूरकत्वम् । तासां सीतारामांशविकल्पितानां गरवानरराक्षसमेदेन सेनासङ्ख्या निगदते । एकैकस्यामिह सेनाऽधिपा दश द्वादश षोडरा अष्टादरा हस्ता वर्तन्ते इति कथिताः, "महापद्मरातं हस्तं" इति गणितशास्त्रप्रसिद्धेः ॥ ८ ॥ कस्याश्चित् देवतायाः शङ्कादिसङ्ख्याभिः युताः सहस्रान्ताः परिवाराः सन्ति ॥ ९ ॥ आदौ रामे बहुदेवताकल्पना ततस्तासां वर्णकल्पना वाहनकल्पना एकैककार्यनिर्वाहकशक्तिकल्पना अगण्यसेनाकल्पने- त्येवं ब्रह्मण्येवं हि रामे पश्चधा कल्पना विकल्पिता । एवं पञ्चधाकल्पना निर्विशेषब्रह्मणो रामस्येखत आह-कल्पितस्येति । भक्तपटलस्वपदास्यपाय- तया कल्पितस्य शरीरस्यैव सेनाऽऽदिकल्पना, स्वस्य निरुपाधिकत्वेन निर्विकल्पत्वात् ॥ १० ॥</p>
+<p>मन्त्रजपयन्त्रपूजयोः रामप्रसादकरत्वम्</p>
+<p>ब्रह्मादीनां वाचकोऽयं मन्त्रोऽन्वर्थाटिसंज्ञितः ।</p>
+<p>जप्तव्यो मन्त्रिणा नैवं विना देवः प्रसीदति ॥ ११ ॥</p>
+<p>क्रियाकर्मेज्याकर्तृणामर्थं मन्त्रो वदत्यथ ।</p>
+<p>मननात् लाणना[तारणा]न्मन्त्रः सर्ववाच्यस्य वाचकः ॥ १२ ॥</p>
+<p>सोऽभयस्यास्य देवस्य विग्रहो यन्त्रकल्पना ।</p>
+<p>विना यन्त्रेण चेत् पूजा देवता न प्रसीदति ॥ १३ ॥</p>
+<p>पूर्वतापिन्मां द्वितीयोपनिषत</p>
+<p>365</p>
+<p>इत्थंभूतरामप्रसादहेतुः कः? इत्याशङ्कय तद्वाचको मन्त्रः षडक्षरादिः तत्पूजापीठं चेत्याह----- न्नद्मादीनामिति । रामस्य सर्वदेवात्मकत्वेन रामान्वर्थ- संक्रितो मन्त्रो ब्रह्मादीनामपि वाचक एव । यतो मन्त्रानुष्ठानं विना देवो न प्रसीदति अतो मन्त्रिणा मन्त्रैकशरणेन अयं मनुः जप्तव्यो भवति॥ ११॥ मन्तार्थ व्युत्पादयति--कियेति । किया व्यापारः, द्वितीयान्तोपात्तं कर्म, इज्या यज्ञः, कर्ता यजमानः, तेषां महातात्पर्यं यत्र पर्यवस्यति तमेतमर्थ अयं मन्त्रो वदति मन्त्रार्थस्य प्रत्यगमिन्नवहाणि पर्यवसितत्वात् । अथ सर्ववाच्यवस्तुनो रामचन्द्रस्य यों बाचको भवति खमननमात्रतो मन्तारं खातिरिक्तास्तित्वभ्रमधारिधेः तारणात् मन्त्र इति व्युत्पत्तिः युज्यत इत्यर्थः ॥ १२ ॥ इतश्व देवताप्रसादहेतुः देवपूजा इत्याह—स इति । शुद्धाद्वैततया अभयस्यास्य देवस्य यो विम्रहः सोऽयं यन्नकल्पनारूपो भवति । यथा यन्त्नपूजया देवता प्रसीदति तथा षिष्रहपुजया न प्रसीदतीत्यर्थः ॥ १३ ॥</p>
+<p>इति प्रथमोपनिषत्</p>
+<p>द्वितीयोपनिषत</p>
+<p>रामबीजस्य सर्वात्मकृत्वम</p>
+<p>खभूज्योतिर्मयोऽनन्तरूपी स्वेनैव भासते ।</p>
+<p>जीवत्वेन समो यस्य सृष्टिस्थितिल्यस्य च ॥ १ ॥</p>
+<p>कारणत्वेन चिच्छक्त्या रजःसत्त्वतमोगुणैः ।</p>
+<p>ययैव वटबीजस्थः प्राकृतश्च महान् द्रुमः ॥ २ ॥</p>
+<p>रामतापिन्युपनिषत् 390</p>
+<p>तथैव रामबीजस्थं जगदेतचराचरम् ।</p>
+<p>रेफारूपा मूर्तयः स्युः शक्तयस्तिस्न एव चेति ॥ २ ॥</p>
+<p>खत्य खबीजात्मना सर्वकारणत्वमाह----स्वभूरिति । हेत्वन्तरं विना खयमेव भवतीति स्वभूः ज्योतिर्मयः प्रकाशमात्रत्वात् ‘‘प्रकाशः पर्यवस्यति ’’ इति श्रुतेः । अनन्तरूपी खाज्ञदृष्ट्या अनेकरूपी सर्वात्मकत्वात् । एवं स्वेनैव भासते खयंप्रकाशत्वात् । यस्य सृष्टिस्थितिप्रळयवतः खातिरिक्तप्रपञ्चस्य जीवत्वेन कार्योपाधिना ईश्वरोपाधिकारणत्वेन चिच्छक्त्या प्रतीचा तद्वास्य- रजस्सत्वतमोगुणैर्वा सम इत्यत्र मानं ओमिति । ओङ्कारस्य अभिधानाभिधेय- रूपेण सर्वसमत्वात् “सम एभिः सर्वैः” इति श्रुतेः । रामरहस्ये वटबीज- दृष्टान्तश्चतिः व्याख्याता । रां इति रामबीजे रेति व्यजनतो ब्रह्मेत्युच्यते, तदुपरि श्रुयमाणाकारतो विष्णुः, मकारतः शिवः इति रेफारूपाः त्रिमूर्तैयः स्युः। तत्र खदीर्घः छान्दसः । सरस्वतीलक्ष्मीगौरीभेदेन क्रियाज्ञानेच्छाभेदेन वा शक्तयः तिस्न एव चेति । द्वितीयोपनिषत्समात्यर्थश्च चर्डाब्दः ॥ १--३ ॥</p>
+<p>इति द्वितीयोपनिषत्</p>
+<p>तृतीयोपनिषत्</p>
+<p>सीतारामयोः मन्त्रयन्त्रादिपूज्यत्वम्</p>
+<p>सीतारामौ तन्मयावत्र पूज्यौ जातान्याभ्यां मुवनानि द्विसप्त ।</p>
+<p>स्थितानि च प्रहितान्येव तेषु ततो रामो मानवो माययाऽधात् ॥ १॥</p>
+<p>जगत्प्राणायात्मनेऽस्मै नमः स्यान्नमस्त्वैक्यं प्रवदेत् प्राग्गुणेनेति॥</p>
+<p>पूर्वतापिन्यां चतुर्थोपनिषत्</p>
+<p>399</p>
+<p>भगवत्प्रसादहेतुतया मन्त्रादिरुक्तः, तत्र पूज्यौ कौ ? इयत आह— सीतारामाविति । आभ्यां सीतारामाभ्यां चतुर्दशभुवनोपल्रक्षितानन्तकोटि- ब्रह्माण्डानि जलाशयबुद्धुदानीव मुहुर्मुहुः जन्मस्थितिभङ्गकलनामनुभवन्ति । अत्र यन्त्रे तावेव तन्मयौ यन्त्ररूपिणौ सीतारामौ पूज्यावित्यर्थः । ततो यो रामो मायया मानवो भूत्वा समस्तं जगत् अधात् अपोषयत् अस्मै जगत्प्राणाय जगदात्मने नमः स्यात् नमोऽस्तु, आवयोः ऐक्यमस्त्वित्यर्थः । कुतो नमः- शब्दस्त्वैक्यवाचीखत आह—‘‘ नमस्तु जीवपरयोर्वाच्यार्थत्यागपूर्वकम् ’’ लक्ष्ययोः शुद्धत्वेन ऐक्यमेव वदेत् । केन हेतुनेखत्र जीवपरयोः प्राग्गुणेन सचिदानन्द- रूपेणेत्यर्थः । इतिज्ञब्दस्तृतीयोपनिषत्समाम्यर्थः ॥</p>
+<p>इति तृतीयोपनिषत्</p>
+<p>चतर्थोपनिषत</p>
+<p>रामषडक्षरार्थः</p>
+<p>जीववाची नमो नाम चात्मा रामेति गीयते ।</p>
+<p>तदात्मिका या चतुर्थी तथा चायेति गीयते ॥ १ ॥</p>
+<p>मन्त्रोऽयं वाचको रामो वाच्यः स्याद्योग एतयोः ।</p>
+<p>फल्टद्खीव सर्वेषां साधकानां न संशयः ॥ २ ॥</p>
+<p>यथा नामी वाचकेन नाम्नो योऽभिमुखो भवेत् ।</p>
+<p>तथा बीजात्मको मन्त्रो मन्त्रिणोऽभिमुखो भवेत् ॥ ३ ॥</p>
+<p>रामतापिन्युपनिषत् 292 1बीजशक्ति न्यसेहक्षवामयोः स्तनयोरपि । कीलो मध्ये विना भाव्यः स्ववाञ्न्लाविनियोगवान् ॥ ४ ॥ सर्वेषामेव मन्त्राणामेष साधारणः ऋमः । अत्र रामोऽनन्तरूपस्तेजसा वद्विना समः ॥ ५ ॥ 2स त्वनुष्णगुविश्वश्वेदन्नीषोमात्मकं जगत । उत्पन्नः सीतया भाति चन्द्रश्चन्द्रिकया यथा ॥ ६ ॥ प्रकृत्या सहितः श्यामः पीतवासा जटाधरः । द्विमुजः क्रण्डली रत्नमाली धीरो धनुर्धरः ॥ ७ ॥ प्रसन्नवदनो जेता धृष्टचष्टकविभूषितः । प्रकृत्या परमेश्वर्या जगद्योन्याऽङ्किताङ्कभृत् ॥ ८ ॥ हेमाभया द्विमुजया सर्वालंकृतया चिता । श्ठिष्टः कमलधारिण्या प्रष्टः कोसलजाऽऽत्मजः ॥ ९ ॥ दक्षिणे लक्ष्मणेनाथ संधनुष्पाणिना पुनः । हेमाभेनानुजेनैव तथा कोणत्रयं भवेत् ॥ १० ॥ तयैव तस्य मन्तस्य यश्चाणुश्च खङेन्तया । एवं त्रिकोणरूपं स्यात्तं देवा ये समाययुः ॥ ११ ॥<sup id="fnref:p347-1"><a class="footnote-ref" href="#fn:p347-1">2</a></sup><sup id="fnref:p347-2"><a class="footnote-ref" href="#fn:p347-2">3</a></sup><sup id="fnref:p347-3"><a class="footnote-ref" href="#fn:p347-3">4</a></sup></p>
+<p>पूर्वतापिन्यां चतुर्थोपनिषत्</p>
+<p>393 इति ॥ २ ॥ मन्त्रो मन्त्र्यभिमुखो भवेत् इति सदृष्टान्तमाह—यथेति ॥ ३ ॥ मन्त्रानुष्ठानस्य देवताऽऽभिमुख्यहेतुतया बीजादितन्यासस्थलं च सर्वमन्त्र- साधारणतयाऽऽह-वीजेति ॥ ४ ॥ रामस्य मन्त्रासनत्वं तत्राविर्भवं चाह--- अत्रेति । अत्र मन्त्रे तेजसा वह्निना समः ॥ ५ ॥ स तु स एव अनुष्णगुः चन्द्रसमः खाभक्तभक्तापेक्षया उष्णानुष्णचुतित्वे अनुष्ण-</p>
+<p>वक्तव्ये विसगलेोपश्छान्दसः । ‘‘हरिरेव जगत् जगदेव हरिः गुरिति हरितो जगतो न हि भिन्नतनुः’’ इति स्मृत्यनुरोधेन विराङ्भावमेत्य विश्वरूपश्चेत् इदं जगत् अग्नीषोमात्मकं भवति । तत्र प्राण्यदृष्टवशात् जगति सीतया सह उत्पन्नवत् भातीत्याह— उत्पन्न इति ॥ ६–७॥ धृष्टयष्टकविभूषितः धृष्टवाद्यष्टमन्त्रिभिः परिवृत इत्यर्थः । पार्श्वद्वयस्थितसीतालक्ष्मणाभ्यां स्थितं त्रिकोणवत् भान्तं देवाः स्तुवन्तीत्याह—प्रकृत्येति ॥ ८–१० ॥ यथा रामलक्ष्मणसीतास्त्रिकोणवत् स्थिताः तथैव तस्य राममन्त्रस्य पार्श्वद्वये खापेक्षया लक्ष्मणस्य कनीयस्त्वेन अणुत्वं ‘‘एषोऽणुरात्मा ’’ इति श्रुतेः । यश्च राममनुः अणुश्च लक्ष्मणमनुः स्वं खकीयसीतामनुः सर्वे डेन्तया चतुर्थ्यन्तेन युताः एवं मन्त्ररूपेणापि ॥ ११-१४ ॥</p>
+<p>देवकृतरामस्तुतिः</p>
+<p>स्तुतिं चकुश्च जगतः पतिं कल्पतरौ स्थितम् ।</p>
+<p>कामरूपाय रामाय नमो मायामयाय च ॥ १२ ॥</p>
+<p>नमो वेदादिरूपाय ओङ्काराय नमो नमः ।</p>
+<p>रमाधराय रामाय श्रीरामा1यात्ममूर्तये ॥ १३ ॥</p>
+<p>जानकीदेहभूषाय रक्षोघाय शुभाङ्गिने ।</p>
+<p>भद्राय रघुवीराय दशास्यान्तकरूपिणे ॥ १४ ॥ 👙</p>
+<p>1 यार्त—उ.</p>
+<p>1.1.1.</p>
+<p>रामतापिन्युपनिषत् 394 रामभद्र महेष्वास रघुवीर नृपोत्तम । भो दशास्यान्तकास्माकं रक्षां देहि श्रियं च ते ॥ १५ ॥ त्वमीश्वर्या दापयाथ संप्रत्याश्वरिमारणम् । क्रविति स्तूत्य देवाद्याः तेन सार्धं सुखं स्थिताः ॥ १६ ॥ रक्षां देहि श्रियं च ते उमे अपि देही खर्थः ॥ १५ ॥ त्वं ईश्वर्या सीतया श्रियं दापय । आशु इटिति नः शत्रुमारणं कुरु ॥ १६ ॥</p>
+<p>ऋषिकृतरामस्तुतिः स्तूबन्त्येवं हि ऋषयस्तदा रावण आसुरः । रामपत्नीं वनस्थां यः स्वनिर्वृत्यर्थमाददे ॥ १७ ॥ स रावण इति ख्यातो यद्वा रावाच रावणः । तद्वचाजेनेक्षितुं सीतां रामो लक्ष्मण एव च ॥ १८ ॥ विचेरतुस्तदा भूमौ देवीं संदृश्य चासुरम् । हत्वा कबन्धं शबरीं गत्वा तस्याज्ञया तया ॥ १९ ॥ पूजितो वायुपुत्रेण भक्तेन च कपीश्वरम् । आहूय शंसतां सर्वमाद्यन्तं रामलक्ष्मणौ ॥ २० ॥ स तु रामे शङ्कितः सन् प्रत्ययार्थं च दुन्दुमेः । विग्रहं दर्शयामास यो रामस्तमचिक्षिपत् ॥ २१ ॥ सप्तसालान् विभिद्याञ्च मोदते राघवस्तदा । तेन हृष्टः कपीन्द्रोऽसौ सरामस्तस्य पत्तनम् ॥ २२ ॥ जगामागर्जदनुजो वालिनो वेगतो गृहात् । तदा वाली निर्जगाम तं वालिनमथाहवे ॥ २३ ॥</p>
+<p>पूर्वतापिन्यां चतुर्थोपनिषत्</p>
+<p>394</p>
+<p>निहत्य राघवो राज्ये सुग्रीवं स्थापयेत्ततः ।</p>
+<p>हरीनाहूय सुग्रीवस्त्वाह चाशाविदोऽधुना ॥ २४ ॥</p>
+<p>आदाय मैथिलीमद्य द्दताश्वाञ्च गच्छत ।</p>
+<p>ततस्ततार हनुमानर्विध लङ्कां समाययौ ॥ २५ ॥</p>
+<p>सीतां दृष्ट्वाऽसुरान् हत्वा पुरं दग्ध्वा तथा स्वयम् ।</p>
+<p>आगत्य रामेण सह न्यवेदयत तत्त्वतः ॥ २६ ॥</p>
+<p>तदा रामः कोधरूपी तानाहूयाथ वानरान् ।</p>
+<p>तैः सार्धमादायास्त्राणि पुरीं लङ्कां समाययौ ॥ २७ ॥</p>
+<p>तां दृष्ट्वा तदधीशेन सार्ध युद्धमकारयत् ।</p>
+<p>घटश्रोत्रसहस्राक्षजिद्भचां युक्तं तमाहवे ॥ २८ ॥</p>
+<p>हत्वा विभीषणं तत्र स्थाप्याथ जनकात्मजाम् ।</p>
+<p>आदायाङ्कस्थितां कृत्वा खप्ररं तैर्जगाम सः ॥ २९ ॥</p>
+<p>यथा देवाः स्तुत्वा तत्प्रसादतः स्वाराज्यं ययुः तथा ऋषयोऽपि तत्प्रसादल्ब्धदिव्यज्ञानेन भाविचर्या भूतरूपां वा प्रपश्चयन्तः स्तुवन्तीत्याह— स्तुवन्तीति । निर्वृतिः सुखं वैकुण्ठपार्षदत्वप्रभवं तदर्थमाददे इत्यर्थः ॥ १७ ॥ लोकान् रावयति पीडयति कैलासपर्वताकान्तो महारवं करोतीति वा रावणः। मत्पार्षदप्रवरस्य बाह्मणञापप्रभवराक्षसत्वमोचनं कृत्वा अयं खपदे स्थापयितव्य इति तद्वयाजेन ॥ १८ ॥ देवीं संदृश्य अन्विष्य ॥ १९–२९ ॥</p>
+<p>पद्यभिषिक्तरामचन्द्रविभूतिः</p>
+<p>ततः सिंहासनस्थः सन् द्विमुजो रघुनन्दनः ।</p>
+<p>धनुर्धरः प्रसन्नात्मा सर्वाभरणमूषितः ॥ ३० ॥</p>
+<p>. रामतापिन्युपनिषत् 396 मद्रां ज्ञानमयीं याम्ये वामे तेजःप्रकाशिनीम् । धत्वा व्याख्याननिरतश्चिन्मयः परमेश्वरः ॥ ३१ ॥ उदग्दक्षिणयोः स्वस्य शत्रुघ्नभरतौ ततः । हनूमन्तं च श्रोतारमग्रतः स्यात्त्रिकोणगम् ॥ ३२ ॥ भरताधस्तु सुग्रीवं शत्रुघ्नाधो विभीषणम् । पश्चिमे लक्ष्मणं तस्य धृतच्छत्रं सचामरम् ॥ ३३ ॥ तदधस्तौ तालवृन्तकरौ त्र्यश्रं पुनर्भवेत् । एवं षट्कोणमादौ स्वदीर्घाङ्गेरेष संयुतः ॥ ३४ ॥ द्वितीयं वासुदेवाधैरान्नेयादिषु संयुतः । तृतीयं वायुसूचुं च सुग्रीवं भरतं तथा ॥ ३५ ॥ विभीषणं ऌक्ष्मणं च अङ्गदं चारिमर्दनम् । जाम्बवन्तं च तैर्युक्तस्ततो धृष्टिर्जयन्तकः ॥ ३६ ॥ विजयश्च सुराष्ट्रश्च राष्ट्रवर्धन एव च । अशोको धर्मपालश्च सुमन्तश्चैभिरावृतः ॥ ३७ ॥ ततः सहस्रदृग्वह्विर्धर्मर्सो वरुणोऽनिलः । इन्द्वीशधात्रनन्ताश्च दशभिश्चैभिरावृतः ॥ ३८ ॥ बहिस्तदायुधैः पूज्यो नीलादिभिरलंकृतः । वसिष्ठवामदेवादिमुनिभिः समुपासितः ॥ ३९ ॥ पट्टाभिषिक्तरामचन्द्रविभूति वक्ष्यमाणयन्त्रदशावरणरूपिणीं प्रपञ्चयति--- तत इति ॥ ३०-३३ ॥ शत्रुघ्नभरतपवनजा आद्यत्रिकोणरूपाः सुम्रीवविभीषण-</p>
+<p>पूर्वतापिन्यां चतुर्थोपनिषत</p>
+<p>390 लक्ष्मणास्तु द्वितीयत्रिकोणरूपाः । शत्रुन्नभरतपवनजसुप्रीवविभीषणलक्ष्मणालंकृत- राज्याभिषिक्तश्रीरामयन्त्रषट्कोणमध्ये साङ्गं सावरणं</p>
+<p>सपरिवारं ससीतं रामचन्द्रं भावयेत् । कथमसौ भावनीय इत्यत्र खयं षट्कोणमध्यासनो भूत्वा सीताभरतशत्रुन्नहनूमत्सुग्रीवविभीषणलक्ष्मणैः परिवृतो विजयत इति ध्येयो</p>
+<p>षट्कोणेषु दीर्घाङ्गैरेष संयुतः इत्यत्र हृदयाद्यङ्गदेवताभिरावृतो भवति । ध्येयः ॥ ३४ ॥ द्वितीयं वासुदेवाद्यैः इसत्र वासुदेवसंकर्षणप्रदुम्नानिरुद्धैः आवृतो भवति । नृतीयं वायुसूनुं च इत्यत्र वायुसून्वादिजाम्बवदन्तैः परिवृतो भवति ॥ ३९ ॥ चतुर्थावरणे धृष्टयादिसुमन्त्रान्तैः आवृतो भवति ॥ ३६–३७॥ पञ्चमषष्ठयोः इन्द्रादिभिः तदायुधैश्व आवृतो भवति ॥ ३८–३९ ॥</p>
+<p>यन्त्रलेखनप्रकारः</p>
+<p>एवमुद्देशतः धोक्तं निर्देशस्तस्य चाधुना ।</p>
+<p>त्रिरेखापुटमालिल्य मध्ये तारद्वयं लिखेत् ॥ ४० ॥</p>
+<p>तन्मध्ये बीजमालिख्य तदधः साध्यमालिखेत ।</p>
+<p>द्वितीयान्तं च तस्योध्वं षष्ठचन्तं साधकं तथा ॥ ४१ ॥</p>
+<p>कुरु द्वयं च तत्पार्श्वे लिखेद्वीजान्तरे रमाम् ।</p>
+<p>तत् सर्वं प्रणवाभ्यां च वेष्टयेच्छुद्धबुद्धिमान् ॥ ४२ ॥</p>
+<p>दीर्घभाजी षडश्रेषु लिखेद्वीजं हृदादिभिः ।</p>
+<p>कोणपार्श्वे रमामाये तदग्रेऽनङ्गमालिखेत् ॥ ४३ ॥</p>
+<p>कोधं कोणाग्रान्तरेषु लिख्य मन्त्र्यभितो गिरम् ।</p>
+<p>वृत्तत्रयं साष्टपत्रं सरोजे विलिखेत् खरान् ॥ ४४ ॥</p>
+<p>केसरे चाष्टपत्रे च वर्गाष्टक1मथालिखेत् ।</p>
+<p>तेषु मालामनोर्वर्णान् विलिखेदूर्मिसंख्यया ॥ ४५ ॥ 390</p>
+<p>रामतापिन्युपनिषत् अन्ते पञ्चाक्षराण्येवं पुनरष्टदलं लिखेत । तेषु नारायणाष्टार्णान् लिख्य तत्केसरे रमाम् ॥ ४६ ॥ तह्रहिद्वीदशदलं विलिखेद्वादशाक्षरम् । अर्थोनमो भगवते वासुदेवाय इत्ययम् ॥ ४७ ॥ आदिक्षान्तान् केसरेषु वृत्ताकारेण संलिखेत् । तद्बहिः षोडशदलं लिख्य तत्केसरे हियम् ॥ ४८ ॥ वर्मास्त्रनतिसंयुक्तं दलेषु द्वादशाक्षरम् । तत्सन्धिष्विरजादीनां मन्त्रान् मन्त्री समालिखेत् ॥ ४९ ॥ हूं स्नं भ्रं नं लूं अं श्रं ज़ं (च) लिखेत् सम्यक्ततो बहिः। द्वात्रिंशारं महापद्मं नादबिन्दुसमायुतम् ॥ ५० ॥ विलिखेन्मन्तराजार्णान् तेषु पत्रेषु यत्नतः । ध्यायेदृष्टवसूनेकादशरुदांश्च तत्र वै ॥ ५१ ॥ द्वादरोनांश्च धातारं वषट्कारं च तद्बहिः । भूगृहं वज्रशूलाढचं रेखात्रयसमन्वितम् ॥ ५२ ॥ द्वारोपेतं च राश्यादिभूषितं फणिसंयुतम् । अनन्तो वासुकिश्चैव तक्षः कार्कोटपद्मकः [कौ] ॥ ५३ ॥ महापद्मश्च राङ्खश्च गुलिकोऽष्टौ प्रकीर्तिताः । एवं मण्डलमालिल्य तस्य दिक्षु विदिक्षु च ॥ ५४ ॥ नारसिंहं च वाराहं लिखेन्मन्बद्वयं तथा । कूटो रेफानुग्रहेन्दुनादशक्त्यादिभिर्युतः ॥ ५५ ॥</p>
+<p>पूर्वतापिन्यां चतुर्थोपनिषत्</p>
+<p>395</p>
+<p>यो नृसिंहः समाख्यातो अहमारणकर्मणि ।</p>
+<p>अन्त्याधींशवियद्विन्दुनादैर्बीजं च सौकरम् ॥ ५६ ॥</p>
+<p>हुंकारं चात्र रामस्य</p>
+<p>अनुक्तात्माद्यावरणचतुष्टयमंत्रैवान्तर्भूयते । एवमहरहः खावरणदेवता- तत्परिवारैः उपास्यमानो विजयत इत्यादावुद्देशतः प्रोक्तम् । अधुना तु यन्त्रस्वरूपं निर्दिशति—-निर्देशस्तस्य चाधुनेति । यन्त्रलेखनप्रकारमाह—-त्रिरेखेति ॥ ४०-४१ ॥ तत्सर्व प्रणवाभ्यां च वेष्टयेच्छुद्रबुद्धिमान् इसत्र न हि प्रणवचतुष्टयं लेखनीयं, मध्ये सम्मुखोन्मुखाम्यां तारद्वयं लिखेदिति यदुक्तं तदेव अत्र परामृश्यते ॥ ४२ ॥ लिखेद्वीजं हृदादिभिः रां नमः इत्यादि ॥ ४३ ॥ गिरं ऐं इति ॥ ४४ ॥ न हि “वृत्तत्रयं साष्टपत्रं” “पुनरष्टदळं लिखेत्” इत्यत्र अष्टदळत्रयं भवति, अष्टदळद्वयस्यैव विनियुक्तत्वात् । द्वितीयाष्टदळेषु तेषु ॥ ४५-४८ ॥ इरजादीनां हनूमदादीनाम् ॥ ४९ ॥ नादबिन्दुसमायुतं इत्यत्र मन्त्रराज: प्रतिवर्ण ऊं ग्रां इति दीर्घविन्दुसमायुतो यथा भवति तथा द्वात्रिंशदळेषु मन्त्रराजार्णान् विलिखेदित्यर्थः ॥ ५० ॥ तत्केसरेषु लिखित्वा ध्यायेत् ॥ ९१ ॥ द्वादशेनांश्च द्वादशादित्यान् । वसुरुद्रादित्यनामान्यावरणपूजा- प्रकरणे प्रकाश्यन्ते । वञ्रशूलाढयं वञ्रादिशूलान्ताष्टदिक्पालकायुधाढ्यम् । यद्वा—प्रतिद्वारं वज्रशूलाभ्यां आव्यमिति ॥ ५२–५४ ॥ कूटः क्षकारः रेफश्च</p>
+<p>औङ्कारश्व इन्दुः मकारश्व नादशक्तिः यकारश्व, आदिशब्देन अनुप्रहः बिन्दुर्गृह्यते, एतद्विशिष्टं क्ष्म्यौं इति निष्पन्नम् ॥ ५५ ॥ अन्त्यार्घीशो वराहः तस्य वाचको वियत् हकारः बिन्दुनादाभ्यां बिन्दूकाराभ्यां युक्तश्चेत् हुमिति सौकरबीजं भवति । वराहस्य अन्त्याधींशत्वं कथमित्यत्र गुरुभारतोऽन्त्यविक्रिया- मापन्नाऽर्घिणी वसुमती वराहरूपेण तामुद्धृत्योद्वाहं कृतवान् इत्यन्त्यार्घीशो भूवराह इत्यर्थः । तस्य बीजं हुं इति । झिष्टं रामरहस्योपनिषत्प्रोक्तदशा- वरणयन्त्रव्याख्यानेन व्याख्यातं स्यात् । अनयोरेकरूपत्वात् न विशेषो- ऽस्तीखर्थः ॥९६॥</p>
+<p>रामतापिन्युपनिषत् 320</p>
+<p>मालामन्त्रोद्धारः</p>
+<p>मालामन्त्रोऽधुनेरितः ।</p>
+<p>तारो नतिश्च निद्रायाः स्मृतिर्मेदश्च कामिका ॥ ५७ ॥</p>
+<p>रुद्रेण संयुता वह्निर्मेधामरविभूषिता ।</p>
+<p>1दीर्घा क्रूरयुता ह्लादिन्यतो दीर्घसमायुता ॥ ५८ ॥</p>
+<p>क्षधा कोधिन्यमोघा च विश्वमप्यथ मेधया।</p>
+<p>युक्ता दीर्घाञ्चालिनी च सुसूक्ष्मा मृत्युरूपिणी ॥ ५९ ॥</p>
+<p>सप्रतिष्ठा ह्लादिनी त्वक्क्ष्वेलप्रीतिश्च सामरा ।</p>
+<p>ज्योतिस्तीक्ष्णाभ्रिसंयुक्ता श्वेतानुस्वारसंयुता ॥ ६० ॥</p>
+<p>कामिकापञ्चमोलान्तस्तान्तान्तो थान्त इत्यथ ।</p>
+<p>स सानन्तो दीर्घयुतो वायुः सूक्ष्मयुतो विषः ॥ ६१ ॥</p>
+<p>कामिका कामका रुद्रयुक्ताथोऽथ स्थिरातपा ।</p>
+<p>तपिनी दीर्घयुक्ता भूरनलोऽनन्तगोऽनिल्ल: ॥ ६२ ॥</p>
+<p>नारायणात्मकः काल्रः प्राणोम्भो विद्यया युतः ।</p>
+<p>पीतारातिस्तथा लान्तो योन्या युक्तस्ततो नतिः ॥ ६३ ॥</p>
+<p>सप्तचत्वारिंशद्वर्णगुणान्तः स्नङ्मनुः स्वयम् ।</p>
+<p>राज्याभिषिक्तस्य तस्य रामस्योक्तकमाछिखेत् ॥ ६४ ॥ अथ मालामन्त्रमुद्ररति—मालामन्त्र इति । चतुष्षष्टिकलासु सप्तचत्वारि- शत्कलात्मकोऽयं मालामन्त्रः कलाशास्त्रे प्रसिद्धः । एकैकस्याः कलायाः ओमित्याद्येकैको वर्णः संजातः ऋमादेवमृह्यमिति मत्वा उपरतम् । एवं तारादि- ‘दीर्घ----अ, अ, १, क,</p>
+<p>पूर्वतापिन्यां पश्चमोपनिषत</p>
+<p>329 नत्यन्तकलाकार्यपूर्गा मालामनुर्भवति । स च रामरहस्योक्तः । एवं ॐ नमो भगवते रघुनन्दनाय इत्यादि प्रथमाष्टदऌेषु क्रमालिखित्वा पूजयेदित्यर्थः ॥९७–६४॥</p>
+<p>यन्त्रस्तुतिः</p>
+<p>इदं सर्वात्मकं यन्त्रं प्रांगुक्तमृषिसेवितम् ।</p>
+<p>सेवकानां मोक्षकरमायुरारोग्यवर्धनम् ॥ ६५ ॥</p>
+<p>अपुत्राणां पुत्रदं च बहुना किमनेन वै ।</p>
+<p>प्राप्नुवन्ति क्षणात् सम्यगत्र धर्मादिकानपि ॥ ६६ ॥</p>
+<p>इदं रहस्यं परममीश्चरेणापि दुर्गमम् ।</p>
+<p>इदं यर्न्त्रं समाख्यातं न देयं प्राकृते जने ॥ इति ॥ ६७ ॥</p>
+<p>उक्तविशेषणविशिष्टं यन्त्रं स्तौति---इदमिति</p>
+<p>भजनानुरूपफल्ल- दमेतदित्याह—सेवकानामिति । चतुर्विधपुरुषार्थसाधकमेतदेवेत्यर्थः ॥६९–६६॥ एतस्य कैवल्यप्रापकज्ञानसाधनत्वेन यथोक्तसाधनविकल्षेषु गोपनीयत्वमाह— इदमिति । ईश्वरेण सर्वतन्त्रखतन्त्रेण पण्डितेनापि कामनाधिया मुख्यफलमातुं दुःशकमित्यर्थः । इतिशब्दस्तुरीयोपनिषत्समात्यर्थः ॥ ६७ ॥</p>
+<p>इति चतुर्थोपनिषत</p>
+<p>पञ्चमोपनिषत</p>
+<p>भूतग्रुद्धचादिपीठार्चनान्तपूजा</p>
+<p>भूतादिकं शोधयेद्वारपूजां कृत्वा पद्माद्यासनस्थः प्रसन्नः ।</p>
+<p>अर्चाविधावस्य पीठाधरोर्ध्वपार्श्वार्चनं मध्यपद्मार्चनं च ॥१॥ 322</p>
+<p>रामतापिन्युपनिषत्</p>
+<p>कृत्वा मृदु-रुक्ष्णसुतूलिकायां रत्नासने देशिकमर्चयित्वा ।</p>
+<p>शक्तिं चाधाराख्यकां कूर्मनागौ पृथिव्यञ्जे खासनाधः प्रकल्प्य ॥</p>
+<p>विघ्नेशं दुर्गो क्षेत्रपालं च वाणीं बीजादिकांश्चाग्निदेशादिकांश्च ।</p>
+<p>पीठस्याङ्घिष्वेष धर्मादिकांश्च नञ्पूर्वोस्तांस्तत्तद्दिक्ष्वर्चयेच ।। ३ ॥</p>
+<p>मध्ये क्रमादर्कविध्वझितेजांस्युपर्युपर्यादिमैरर्चितानि ।</p>
+<p>रजः सत्त्वं तम एतानि वृत्तत्रयं वीजाढचं कमाद्भावयेच ॥ ४ ॥</p>
+<p>आशाव्याशास्वप्यथात्मानमन्तरात्मानं वा परमात्मानमन्तः ।</p>
+<p>ज्ञानात्मानं चार्चयेत्तस्य दिक्ष मायाविद्ये ये कला[एकल ?]</p>
+<p>पारतत्त्वे ॥ ५ ॥</p>
+<p>संपूजयेद्विमलादीश्च शक्तीः</p>
+<p>राज्याभिषिक्तश्रीरामचन्द्रपूजायन्त्रं प्रकटयित्वा तत्पीठावरणपूजां तत्फलं च प्रपञ्चयितुं पञ्चमोपनिषदारभ्यते-भूतादिकमिति । भूतादिकं शोधयेत् इत्यत्र बाह्ने मुहूर्ते मुमुक्षुरुत्थाय दन्तधावनस्नानादिस्वाश्रमोचितकर्म निर्वर्त्याथ यथासंभवं पूजाद्रव्याणि संपाद्य देवगृहं गत्वा प्रदक्षिणनमस्कारान् विधाय देवोद्बोधनार्ध आदौ घण्टानादं कृत्वा पृथ्वी त्वयेति भूशुद्धि अपसप्नित्वति भूतज्ञुद्धि पृथिव्यादिपञ्चभूतभौतिकानां कारणमात्रावरोषचिन्तनमेव वा भूतज्जुद्धि कृत्वा । आदिशब्देन कल्लशशङ्खपूजाऽऽदिकं गृह्यते । आसनमन्त्रस्येत्यादिना कुशाद्यासनमभिमन्त्र्य सोऽहमर्क इति मन्त्रेण देवोभयपार्श्वयोः दीपं संस्थाप्य ख्यं उत्तराभिमुखः पद्माद्यासनमास्थाय प्राणायामादिकं कृत्वा खवामभागे कल्ल्शां दक्षिगभागे शंखं यथोक्तविधिना अभ्यच्यं शङ्कोदकेन देवात्मानौ पूजोपकरणानि संप्रोक्ष्य कल्ल्शे किंचित् निक्षिप्य तच्छेषं परित्यजेत् । स्वपुरोभागे पाद्यादिपञ्च- पात्राणि चासाद्य गन्धोदकेन पूरयित्वा तत्र सावरणं देवं आवाहनादिभिः अभ्यर्च्य द्वारपूजां कृत्वेत्यादिना-अधरभागाय नमः ऊर्ध्वभागाय नमः पार्श्वाय नमः । दक्षिणपार्श्वाय नमः । पश्चिमपार्श्वाय नमः । उत्तरपार्श्वाय नमः ।</p>
+<p>पूर्वतापिन्यां पश्चमोपनिषत्</p>
+<p>323 पीठमध्यगतकमलाय नमः ॥ १ ॥ पीठदक्षिणभागे देशिकाय नमः । आदिकूर्माय नमः । होषाय नमः । प्रथिव्ये नमः । कमलाय नमः ॥ २ ॥ विघ्नेशं दुर्गा इत्यादिना---गं गणपतये नमः । दुं दुर्गायै नमः । क्षं क्षेत्रपाळकाय नमः । सं सरखत्यै नमः । मूळप्रकत्यै नमः । क्षीरसमुद्राय नमः । रत्नद्वीपाय नमः । रत्नसिंहासनाय नमः । श्वेतच्छत्राय नमः । रत्नमण्टपाय नमः । कल्पकवृक्षाय नमः । धर्मादिकांश्चेत्यादिना---धर्माय नमः । ज्ञानाय नमः । वैराग्याय नमः । ऐश्वर्याय नमः । अधर्माय नमः । अज्ञानाय नमः । अवैराग्याय नमः । अनैश्वर्याय नमः ॥ ३ ॥ अर्काय नमः । सोमाय नमः । अग्नये नमः । रजस्सत्त्वमित्यादिना--- रजसे नमः । सत्वाय नमः । तमसे नमः ॥ ४ ॥ आत्मने नमः । अन्तरात्मने नमः । परमात्मने नमः । ज्ञानात्मने नमः । मायाविद्या इत्यादिना--मायातत्त्वाय, नमः । विद्यातत्त्वाय नमः । एकल्ल[कला ?]तत्वाय नमः । परशिवतत्त्वाय नमः । मायाये नमः । विद्याये नमः । अनन्ताये नमः । पद्माये नमः । ज्ञानात्मने नमः ॥ ९ ॥ विमलादीश्च शक्तीः इत्यादिना-विमलायै नमः । उत्कर्षण्यै नमः । ज्ञानाये नमः । कियाये नमः । योगाये नमः । प्रह्वये नमः । सत्याये नमः । ईशानायै नमः । मध्ये अनुप्रहायै नमः । ॐ नमो भगवते विष्णवे वासुदेवाय सर्वात्मसंयोगयोगपीठाय नमः इति पीठार्चनं कुर्यात् ॥</p>
+<p>भगवद्धधानपुरस्सरमावरणपूजा</p>
+<p>अभ्यर्चयेद्वेवमावाहयेच ।</p>
+<p>अङ्गव्यूहानिलजाद्यैश्च पूज्य धृष्टचादिकैर्लोकपालैस्तदस्त्रैः ॥ ६ ॥</p>
+<p>वसिष्ठाद्यैर्मुनिभिर्नीलमुख्यैराराधयेद्राघवं चन्दनाद्यैः ।</p>
+<p>मुख्योपहारैर्विविधैश्च पून्यैस्तस्मै जपादींश्च सम्यक् प्रकल्प्य ॥७॥</p>
+<p>अथ भगवद्भयानपुरस्सरं आवरणपूजां कुर्यादित्याह---देवमिति देवमावाहरोच इत्यत्र षट्कोणमध्ये सिंहासनस्थाय द्रिमुजाय पार्श्वद्वयस्थित- 328</p>
+<p>रामतापिन्युपनिषत् धनुर्बाणाय दक्षिगकरधतज्ञानमुद्राय हनूमदादिव्याख्याननिरताय खवामाङ्कालङ्कार- सीताय राज्याभिषिक्तश्रीरामचन्द्राय नमः, षट्कोणमध्ये सीताभरतशत्रुन्न- हनूमत्सुग्रीवविभीषणञ्ञक्ष्मणावृताय श्रीरामाय नमः इति पूजयेत् । षट्कोणेषु रां हृदयाय नमः इत्यादि रः अस्त्राय फट् इत्यन्ताङ्गाद्यञ्चिताय श्रीरामाय नमः इति पूजयेत् । प्रथमाष्टदळनूलेषु आग्नेयादिकमेण आत्मान्तरात्मपरमात्मज्ञानात्मभिः पूर्वादिकमेण निवृत्तिप्रतिष्ठाविद्याश्रीभिश्वावृताय श्रीरामाय नमः । प्रथमाष्टदळाग्रे- .ष्वाग्नेयादिकमेण वासुदेवसंकर्षणप्रयुम्नानिरुद्वैः पूर्वादिकमेण श्रीकीर्तिपुष्टिरति- भिश्वावृताय श्रीरामाय नमः । द्वितीयाष्टदळनूलेषु पूर्वादिकमेण वायुसूनुसुग्रीव- भरतविभीषणलक्ष्मणाङ्गदशत्रुव्नजाम्बवद्भिः आवृताय श्रीरामाय दितीयाष्टदळाग्रेषु पूर्वादिक्रमेण धृष्टिजयन्तविजयसुराष्ट्रराष्ट्रवर्धनाशोकधर्मपालसु- मन्त्रैरावृताय श्रीरामाय नमः । धृष्टयादिकैरित्यादिशब्देन वसिष्ठनीलाद्यावरणानि गुद्धन्ते । तद्यथा—मूळे तावदिन्द्रवञ्राद्यावरणानन्तरं वसिष्ठनीलाद्यावरणयोः उक्तत्वेऽपि तदपेक्षया अर्थक्रमस्य बलीयस्त्वात् रामरहस्येऽपि अर्थक्रमानुसारेणैव प्रपश्चितत्वात् अत्रापि तथैव युज्यत इति ॥ ६ ॥ द्वादशदळेषु पूर्वादिक्रमेण वसिष्ठाय नमः । वामदेवाय नमः । इत्यादिवसिष्ठवामदेवजाबाल्रिगौतमभरद्वाज- विश्वामित्रवाल्मीकिनारदसनकसनन्दनसनत्कुमारैः आवृताय श्रीरामाय नमः । षोडशदलेषु नीलनळमुषेगमैन्दद्विविदशरभगन्धमादनगवाक्षकिरीटकुण्डलश्री- वत्सकौस्तुभशङ्खचक्रगदापग्नैरावृताय श्रीरामाय नमः । द्वात्रिंशदलेषु ध्रुवाय नमः इत्यादि ध्रुवसोमापाह्ययानिलानलप्रत्यूषप्रभासैरष्टवसुभिः वीरभद्रशंभुगिरीशाजैक- पदाहिर्बुध्न्यपिनाकिमुवनेशकपालिदिक्पतिस्थाणुभर्गैः एकादशरुद्रैः—प्रातिस्वि- कार्चनायां अजायैकपदे नमः, अहये बुध्न्याय नम इति । वरुणसूर्यवेदाङ्ग- भान्विन्द्रकविगभस्तिमयहिरण्यरेतोदिवाकरमित्रविष्णुभिः धात्रा चाव्रताय श्रीरामाय नमः । भूपुरान्तः इन्द्राग्नियमनिर्ऋतिवरुणवायुकुबेरेशानैः अष्टदिक्पाल्कैः ऊर्ध्वाधोभागे धात्रनन्ताभ्यां चावृताय श्रीरामाय नमः । भूपुराद्वहिः वज्रशक्ति- दण्डखद्भपाशाङ्कुशगदाशूळपद्मचकैरावृताय श्रीरामाय नमः । एवं साङ्गावरणं देवं व्यष्टिसमष्टिभेदेन षोडशोपचारैरभ्यच्यं तत्सनिधौ षद्सहस्रसङ्ख्यया</p>
+<p>पूर्वतापिन्यां पश्चमोपनिषत्</p>
+<p>324 रामतारकमन्त्रं जपित्वा गायत्रीमाळाळक्ष्मणादिमन्त्रांश्व जपित्वा जपादिकं भगवति समर्प्य ततो देवं हृदय उद्राख तनिवेदितानं ब्राह्मणभुक्तावशिष्टं खयमपि भुक्त्वा शिष्टकालं भगवन्नामस्मृतितः कालं नयेत् ॥ ७ ॥</p>
+<p>भगवत्प्रसादद्वारा मोक्षप्राप्तिः</p>
+<p>एवंभूतं जगदाधारभूतं रामं वन्दे सच्चिदानन्दरूपम् ।</p>
+<p>गदाऽरिशङ्खाब्जधरं भवारिं स यो ध्यायेन्मोक्षमाप्नोति सर्वः ॥ ८ ॥</p>
+<p>विश्वव्यापी राघवो यस्तदानीमन्तर्दधे राङ्खचके गदाब्जे ।</p>
+<p>भृत्वा रमासहितः सानुजश्च सपत्तनः सानुगः सर्वछोकी ॥ ९ ॥</p>
+<p>तद्भक्ता ये लब्धकामांश्च भुक्त्वा तथा पदं परमं यान्ति ते च ।</p>
+<p>इमा ऋचः सर्वकामार्थदाश्च ये ते पठन्त्यमला यान्ति मोक्षम् ॥ १०॥</p>
+<p>कृते झटिति भगवत्प्रसादो भवति, ततः चित्तशुद्धिः, ततो</p>
+<p>एवं निर्विशेषब्रह्मज्ञानं, तत्समकालं कृतकृत्यो भवतीत्याह—एवमिति । स्वोपासक- दृष्ट्यपेक्षया एवंभूतं यन्त्ररूपेण मूर्तिरूपेण सर्वारोपाधाररूपेण च सिद्धत्वात् जगदाधारभूतं वस्तुतः स्वेन रूपेण राजते महीयते इति रामं वन्दे सचिदानन्दरूपं गदाऽरिशङ्खाब्जधरं भवारिं वा रामं यो ध्यायेत् सोऽयं तत्प्रसादलब्धज्ञानद्वारा मोक्षमाप्नोति ॥ ८ ॥ स्वोपासकमोक्षदशायां तदुपास्यो रामः केन रूपेण अवशिष्यत इत्यत आह-विश्वेति । स्वप्रसादतः स्वोपासक- स्वाज्ञाननिवृत्तिसमकालमेव रामचन्द्रो भगवान् स्वकरकलितशङ्खचके गदाऽञ्जे च उपसंहृत्य सानुजः सपत्तनोऽयं निर्विशेषभावं घृत्वा अन्तर्दघे ततो त्र्याप्यविश्वसत्त्वे विश्वव्यापी भवति तदभावे तन्मोक्षरूपेण अवशिष्यत इलर्थः ॥ ९ ॥ एकस्य मोक्षतो भगवदभावे तद्भक्तानां का गतिरित्याशङ्कय स्वदृष्ट्र्या भगवानस्तीत्युपास्य तत्प्रसादतः कृतकृत्याः भवन्तीत्याह-----तद्भक्ता इति । सर्वार्थसाधकमन्त्रपारायणफल्ल्माह---इमा इति ॥ १० ॥</p>
+<p>इति पञ्चमोपनिषत् 1116</p>
+<p>रामतापिन्युपनिषत्</p>
+<p>उत्तरतापिनी</p>
+<p>प्रथम: खण्ड:</p>
+<p>अविमुक्तोपासनम</p>
+<p>बृहस्पतिरुवाच याज्ञवल्क्यम्—यदनु कुरुक्षेत्रं देवानां देवयजनं</p>
+<p>सर्वेषां भूतानां ब्रह्मसदनम् ॥ १ ॥</p>
+<p>अविमुक्तं वै कुरुक्षेत्रं देवानां देवयजनं सर्वेषां भूतानां</p>
+<p>ब्रह्मसदनम् । तसाद्यत्र कचन गच्छति तदेव मन्येतेतीदं वै कुरुक्षेत्रं</p>
+<p>देवानां देवयजनं सर्वेषां भूतानां ब्रह्मसदनम् । अत्र हि जन्तोः</p>
+<p>प्राणेषूत्कममाणेषु रुद्रस्तारकं ब्रह्म व्याचष्टे येनासावमृती भूत्वा मोक्षी</p>
+<p>भवति । तसादविमुक्तमेव निषेवेत । अविमुक्तं न विमुझ्वेत् ॥ २ ॥</p>
+<p>एवमेवैतद्याज्ञवल्क्य ॥ ३ ॥</p>
+<p>पूर्वतापिनीरीत्योपासकानां निर्विशेषब्रह्यावगतये उत्तरतापिन्युपनिषदा- रम्यते । बृहस्पतिभरद्वाजात्रियाज्ञवल्क्यप्रश्नप्रतिवचनरूपेयमाख्यायिका निविशेष- ब्रह्मविद्यास्तुत्यर्था । तत्राविमुक्तयाथातम्यबुभुत्सया याज्ञवल्क्यं प्रति बृहस्पति- रुवाचेसाह- बृहस्पतिरिति ॥ १ ॥ ब्रह्ममात्रज्ञानोत्पत्तेः प्राक् अविमुक्तं भूमध्यविलसिततारकलक्ष्यमेव निषेवेत सदा अनुसन्धानं कुर्याटिति । शिष्टं जोबालोपनिषद्रतप्रथमखण्डव्याख्यानेनैव व्याख्यातं स्यात् 1 ॥ २-३ ॥</p>
+<p>इति प्रथमः खण्डः<sup id="fnref:p361-1"><a class="footnote-ref" href="#fn:p361-1">5</a></sup></p>
+<p>उत्तरतापिन्यां द्वितीयः खण्डः</p>
+<p>320</p>
+<p>द्वितीय: खण्ड:</p>
+<p>रामषडक्षरस्य तारकत्वम्</p>
+<p>अथ हैनं भरद्वाजः पप्रच्छ याज्ञवल्क्यं—-किं तारकं किं तारयतीति ॥ १ ॥</p>
+<p>स होवाच याज्ञवल्क्यः—तारकं दीर्घानलं बिन्दुपूर्वकं</p>
+<p>दीर्घानलं पुनर्माय नमश्चन्द्राय नमो भद्राय नम इत्येतद्वह्यात्मकाः</p>
+<p>सच्चिदानन्दाख्या इत्युपासितव्यम् ॥ २ ॥</p>
+<p>अकारः प्रथमाक्षरो भवति । उकारो द्वितीयाक्षरो भवति ।</p>
+<p>मकारस्तृतीयाक्षरो भवति । अर्धमात्रश्चतुर्याक्षरो भवति । बिन्दुः</p>
+<p>पञ्चमाक्षरो भवति । नादः षष्ठाक्षरो भवति । तारकत्वात्तारको</p>
+<p>भवति । तदेव तारकं ब्रह्म त्वं विद्धि । तदेवोपासितव्यमिति ज्ञेयम् ।</p>
+<p>गर्भजन्मजरामरणसंसारमहद्भयात् संतारयतीति । तसादुच्थते</p>
+<p>षडक्षरं तारकमिति ॥ ३ ॥</p>
+<p>प्रथमखण्डे रुद्रस्तारकं ब्रह्म व्याचष्टे, अविमुक्तमेव प्रत्यश्चमात्मानमेव निषेवेत, तत् ब्रह्ममात्रज्ञानं न मुखेदिति याज्ञवल्क्योक्ति बृहस्पतिना साकं भरद्वाजोऽपि निशम्य अविमुक्तशब्दवाच्यतारकेयत्तापरिज्ञानाय भरद्वाजो याज्ञवल्क्यं पृच्छतीत्याह—अथेति । किमिति ? किं तारकं किं तारयतीति ॥ १ ॥ भरद्वाजप्रश्नोत्तरं याज्ञवल्क्यः एवमाह—तारकमिति । आदौ बिन्दुपूर्वकं दीर्घानलं रामिति ततो दीर्घानलं रेति पुनर्माय नम इति सर्व मिळित्वा रां रामाय नमः इति रामषडक्षर उद्धृतो भवति । रां रामेति त्र्यक्षरेण सह चन्द्राय नमः इलादिपञ्चाक्षरयोजनात् रां रामचन्द्राय नमः रां रामभद्राय नमः इत्यष्टाक्षरो</p>
+<p>रामताप्रिन्युपनिषत् 👘 326 भवति । इत्येतत् एते ब्रह्मात्मकाः सचिदानुन्दाख्याः इत्युपासितव्यम् ॥ २ ॥ प्रणवत्य तारकत्वप्रसिद्धेः षडक्षरस्य तारकत्वं कथं ? इत्यतं आह—-अकार इति यस्मादेवं तस्मात् ॥ ३ ॥</p>
+<p>तारंकजपफलम</p>
+<p>य एतत्तारकं ब्रह्म ब्राह्मणो नित्यमधीते स पाप्मानं तरति</p>
+<p>स मृत्युं तरति स ब्रह्महत्यां तरति स अूणहत्यां तरति स वीरहत्यां</p>
+<p>तरति स सर्वहत्यां तरति स संसारं तरति स सर्वं तरति सोऽविमुक्त-</p>
+<p>माश्रितो भवति स महान् भवति सोऽमृतत्वं च गच्छति ॥ ४ ॥</p>
+<p>रामस्य प्रणवार्थत्वम्</p>
+<p>अत्रैते श्ठोका भवन्ति----</p>
+<p>अकाराक्षरसंभूतः सौमित्रिर्विश्वभावनः ।</p>
+<p>उकाराक्षरसंभूतः शत्रुघ्नस्तैजसात्मकः ॥ ५ ॥</p>
+<p>प्राज्ञात्मकस्तु भरतो मकाराक्षरसंभवः ।</p>
+<p>अर्धमात्रात्मको रामो ब्रह्मानन्दैकविग्रहः ॥ ६ ॥</p>
+<p>श्रीरामसांनिध्यवशाज्जगदाधारकारिणी ।</p>
+<p>उत्पत्तिस्थितिसंहारकारिणी सर्वदेहिनाम् ॥ ७ ॥</p>
+<p>सा सीता भवति ज्ञेया मूलप्रकृतिसंज्ञिका ।</p>
+<p>प्रणवत्वात् प्रकृतिरिति वदन्ति ब्रह्मवादिनः 11 इति 11 ८ ॥</p>
+<p>उत्तरतापिन्यां द्वितीयः खण्डः</p>
+<p>३२९</p>
+<p>रामतारकस्य प्रणवत्वे श्रीरामस्य प्रणवार्थत्वं कुतः ? इत्यत्र अस्मिन्नर्थे एते श्लोकाः मन्त्राः भवन्तीत्याह---अत्रैते श्लोका भवन्तीति। सौमित्र्यादेः अकारादार्ध- मात्राऽन्तकलनाऽऽरोपापवादाधिकरणतया विश्वविराडोत्रादिद्वि(?)तुर्याविकल्प- रूपत्वात् श्रीरामस्य प्रणवार्थत्वमुपपद्यते ॥ ९-६ ॥ तस्य प्रणवार्थत्वमस्तु, प्रणवस्वरूपं किं १ इत्यत आह----श्रीरामेति । खाधिष्ठेयचित्सामान्यरूपायाः</p>
+<p>स्वाधिष्ठानसत्तासामान्यश्रीरामाविनाभाविमूळप्रकृतित्वेन प्रकृतत्वात् सीतायाः सीतायाः प्रणवत्वं सिद्धमित्यर्थः ॥ ७–८ ॥</p>
+<p>प्रणवतदर्थयाथात्म्यम्</p>
+<p>ओमित्येतदक्षरमिदं सर्वं तस्योपव्याख्यानं भूतं भव्यं</p>
+<p>भविष्यदिति सर्वमोंकार एव । यचान्यत्त्विकालातीतं तद्प्योंकार</p>
+<p>एव । सर्वं ह्येतद्वह्य । अयमात्मा ब्रह्म । सोऽयमात्मा चतुष्पात् ॥ ९ ॥</p>
+<p>जागरितस्थानो वहिःप्रज्ञः सप्ताङ्ग एकोनविंशतिमुखः स्थूल-</p>
+<p>भुग्वैश्वानरः प्रथमः पादः ॥ १० ॥</p>
+<p>स्वप्तस्थानोऽन्तः प्रज्ञः सप्ताङ्ग एकोनविंशतिमुखः प्रविविक्तमुक्</p>
+<p>तैजसो द्वितीयः पादः ॥ ११ ॥</p>
+<p>यत्र सप्तो न कंचन काम कामयते न कंचन खप्न पश्यति</p>
+<p>तत् सुषुप्तम् । सुषुप्तस्थान एकीभूतः प्रज्ञानघन एवानन्दमयो</p>
+<p>ह्यानन्दमुक् चेतोमुखः प्राज्ञस्तृतीयः पादः ॥ १२ ॥</p>
+<p>एष सर्वेश्वर एष सर्वज्ञ एषोऽन्तर्याम्येष योनिः सर्वस्य</p>
+<p>प्रभवाष्ययौ हि भूतानाम् ॥ १३ ॥</p>
+<p>नान्तःप्रज्ञं न बहिःप्रज्ञं नोभयतःप्रज्ञं न प्रज्ञं नाप्रज्ञं न</p>
+<p>प्रज्ञानघनमदृरयमव्यवहार्यमु ्राह्यमलक्षणमचिन्त्यमव्यपदेरयमेकात्म-</p>
+<p>रामतापिन्युपनिषत् 330</p>
+<p>प्रत्ययसारं प्रपश्चोपशमं शान्तं शिवमद्वैतं चतुर्थं मन्यन्ते स आत्मा</p>
+<p>स विज्ञेयः ॥ १४ ॥</p>
+<p>को वा प्रणवः, को वा प्रणवार्थः, इत्याकाङक्षायां अभिधानप्रणवाभिधेय- तदर्थैकत्वावगतये प्रणवतदर्थयाथात्म्यं प्रकटयति---ओमिति । स आत्मा स विज्ञेयः इत्येतत् सर्वं माण्डुक्योपनिषद्धाख्यानेनैव पदशो व्याख्यातं स्यात् इति मन्तव्यम् ॥ ९-१४ ॥</p>
+<p>प्रत्यग्ब्रह्मणोरेकीकरणम्</p>
+<p>सदोञ्ज्वलोऽविद्यातत्कार्यहीनः खात्मबन्धहरः सर्वदा द्वैतरहित</p>
+<p>आनन्दरूपः सर्वाधिष्ठानसन्मात्रो निरस्ताविद्यातमोमोहोऽहमेवेति</p>
+<p>संभाव्योऽहम् ॥ १५ ॥</p>
+<p>ओं तत् सद्यत् परं ब्रह्म रामचन्द्रश्चिदात्मकः ।</p>
+<p>सोऽहमोन्तद्रामभद्रपरंज्योती रसोऽहमोम् ॥ १६ ॥</p>
+<p>इत्यात्मानमादाय मनसा ब्रह्मणैकीकुर्यात् ॥ १७ ॥</p>
+<p>किमित्ययं विज्ञेयः इत्याकाङ्क्षायां अपरोक्षतया ज्ञातव्यः इत्याह---- सदेति । प्रत्यप्रूपेण सदोज्ज्वलतीति सदोज्ज्वलः । खाविद्यातत्कार्यखात्मबन्धवतः सदोज्ज्वलत्वं कुत इत्यत आह-अविद्येति । वस्तुदृष्ट्या या अविद्यमाना सा अविद्या, तत्कार्यं अनन्तकोटिब्रह्माण्डजातं, तत्कल्लनाविरळः तद्वीनः, आविद्यकं स्वात्मबन्धं हरतीति तथोक्तः, तस्य सदोज्ज्वलत्प्रत्यक्त्वं उपपद्यते । द्वैतदुःखे सति कथं बन्धप्रासप्रसक्त्वमिसत्र सर्वदा द्वैतरहित आनन्दरूपः इति। असत्प्रपञ्चे सति कथमानन्दरूपता इत्यत्र तदपवादाधिष्ठानस्य नित्यानन्दत्वेन सन्भात्रता स्यादिलाह----सर्वाधिष्ठानसन्मात्र इति । सन्मात्रस्य इतरव्यवच्छेदक- तया स्वाविद्यातमोग्रस्तत्वात् इत्यत्र सन्मात्रस्य निष्प्रतियोगिकत्वेन इतरव्य-</p>
+<p>उत्तरतापिन्यां तृतीयः खण्डः</p>
+<p>339 वच्छेदासंभवात् निरस्ताविद्यातमोमोहोऽहमेवेति संभाव्योऽहम् ॥ १९ ॥ ओं तत्सग्रत्परंत्रह्मतया राजमानो महीयमानः स्वभक्तपटलाहलादनकरो भवामि चिदात्मकः चिन्मात्रः सोऽहमित्यर्थः । यदोङ्कारार्थविश्वविराडोत्रादिभावमापत्रं यत् स्वगतहेयांशापायसिद्धं तद्रामभद्रपरंज्योतीरसोऽहम् ॥ १६ ॥ एवं प्रसंबमात्मानमादाय मनसा परब्रह्मणा एकीकुर्यात प्रत्यगभिन्नं ब्रह्मास्मीति भावयेदित्पर्थः ॥ १७ ॥</p>
+<p>रामज्ञानान्मुक्तिः</p>
+<p>🐘 सदा रामोऽहमस्मीति तत्त्वतः प्रवदन्ति ये ।</p>
+<p>न ते संसारिणो नूनं राम एव न संशयः ॥ १८ ॥</p>
+<p>इत्युपनिषत् । य एवं वेद् स मुक्तो भवतीति याज्ञवल्क्यः ॥१९॥</p>
+<p>सदा रामोऽहमस्मीति मन्त्रो रामरहस्योपनिषदि व्याख्यातः रामज्ञानसमकालं रामो भवति ॥ १८ ॥ इत्युपनिषत्---ब्रह्ममात्रपर्यवसानं यो वेद स मुक्तो भवतीत्यर्थः ॥ १९ ॥</p>
+<p>इति द्वितीयः खण्डः</p>
+<p>तृतीयः खण्डः</p>
+<p>बाह्यान्तराविमुक्तयाथात्म्यम्</p>
+<p>अथ हैनमत्रिः पप्रच्छ याज्ञवल्क्यं-य एषोऽनन्तोऽ-</p>
+<p>व्यक्तपरिपूर्णानन्दैकचिदात्मा तं कथमहं विजानीयामिति ॥ १ ॥</p>
+<p>रामतापिन्युपनिषत् 332</p>
+<p>स. होवाच याज्ञवल्क्यः---सोऽविमुक्त उपास्यो य एषोऽ-</p>
+<p>नन्तोऽव्यक्त आत्मा सोऽविमुक्ते प्रतिष्ठित इति ॥ २ ॥</p>
+<p>सोऽविमुक्तः कस्मिन् प्रतिष्ठित इति ॥ ३ ॥</p>
+<p>वरणायां नास्यां च मध्ये प्रतिष्ठित इति ॥ ४ ॥</p>
+<p>का वै वरणा का च नासीति ॥ ५ ॥</p>
+<p>जन्मान्तरक्कतान् सर्वान् दोषान् वारयतीति तेन वरणा भवतीति ।</p>
+<p>सर्वानिन्द्रियकृतान् पापान् नारायतीति तेन नासी भवतीति ॥ ६ ॥.</p>
+<p>कतमं चास्य स्थानं भवतीति ॥ ७ ॥</p>
+<p>भ्रुवोर्घाणस्य च यः सन्धिः स एष द्यौर्लोकस्य परस्य च</p>
+<p>सन्धिर्भवतीति । एतद्वै सन्धि सन्ध्यां ब्रह्मविद उपासत इति ।</p>
+<p>सोऽविमुक्त उपास्य इति । सोऽविमुक्तं ज्ञानमाचष्टे यो वा एतदेवं</p>
+<p>वेद ॥ ८ ॥</p>
+<p>बाह्यान्तराविमुक्तयाथात्म्यमवगन्तुं याज्ञवल्क्यमत्रिः पृच्छतीत्याह---- अथेति । एतदपि जाबालोपनिषदि व्याख्यातम् ॥ १–८ ॥</p>
+<p>तिच व्याख्यानं झटिति प्रत्यायनार्थं अत्र उदाहियते--अथ ह बृहस्पति[भारद्वाज]प्रश्ननिर्णयानन्तरं किल एनं याज्ञवल्क्यं ब्रह्मपुत्रः अत्रिः पप्रच्छ । किमिति ? यः तारकब्रह्मेत्युक्तः एषोऽनन्तः परिच्छेदत्रयविरळोऽव्यक्त आत्मा तं उक्तलक्षणमात्मानं कथमहं विजानीयां अवगच्छेयं इति ॥ १ ॥ अत्रिप्रश्नोत्तरं स होवाच याज्ञवल्क्यः बृहस्पतिं प्रति । तारकत्वेन य उक्तः सोऽविमुक्तः प्रत्यगभेदेन उपास्यः । तत्र हेतुः---भवता पृष्टो य एषोऽनन्तोऽ- व्यक्त आत्मा---व्याख्यातं---सोऽविमुक्ते सोपाधिकेश्वरे प्रतिष्ठित इति । तस्य निराष्ट्रतत्वात् तस्मिन् अव्यक्तोऽनन्तात्मा उपल्रभ्यते ॥ २ ॥ तदुपलब्धिस्थानं</p>
+<p>उत्तरतापिन्यां तृतीयः खण्डः</p>
+<p>111 पृच्छति—सोऽविमुक्तः कस्मिन् प्रतिष्ठित इति॥ ३॥ सोऽयमीश्वरः</p>
+<p>ক্রস सनिहितः इति प्रष्टः उत्तरमाह---वरणायां नास्यां च मध्ये प्रतिष्ठित इति । वरणानास्योर्मध्ये प्रतिष्ठित इत्यर्थः । वरणानासीप्रदेशौ श्रुतिर्व्याकरिष्यतीति न व्याख्यातम् ॥ ४ ॥ वरणानासीस्वरूपं पृच्छति---का वै वरणा का च नासीति ॥ ५ ॥ तत्र वरणाशब्दार्थमाह---सर्वानिति । सर्वान् ज्ञानकर्मेन्द्रिय- कृतान् दोषान् वारयति निवारयतीति तेन वरणा भवतीति । सर्वानिन्द्रिय- क्रतान् पापान् पापानि नाशयतीतिं तेन नासी नाशी भवति । सकारः शकारार्थः ॥ ६ ॥ वरणाया नास्याश्च मध्ये प्रतिष्ठित इत्युक्ला नासा भूसन्धिः प्रतीयते, तथाऽपि तत्प्रदेशं पृच्छति—कतमं चास्य स्थानं भवतीति । अस्य अविमुक्तस्येत्यर्थः । सर्वत्रेतिशब्दः प्रश्नपरिसमात्यर्थः ॥ ७ ॥ भ्रुवोः व्राणस्य</p>
+<p>प्रसिद्धः सन्धिः स एष प्रसिद्धः ब्रह्मकपालस्थानीयद्युलोकस्य च यः चुबुकावसानस्थानीयस्य च परस्य च भूलोकस्यापि सन्धिः भवति लोकद्वय- समुचयार्थः चकारः । एतद्वै एतमेव सन्धीयतेऽस्मिनविमुक्तमिति सन्धिः स्वात्मा तं सन्धि स्वात्मानं सन्ध्यां भूवाणसन्धौ वदाविद उपासते तत्रत्यज्योतिर्लिङ्ग- ध्यानपरा भवन्ति । सोऽविमुक्त उपास्यः इति व्याख्यातम् । तज्ज्ञ।नफल्माह— यो वा इति । यो वै विद्वानविमुक्तयाथात्म्यं वेद तद्गतहेयांशमपोद्ध निविशेषात्मानं जानाति स विद्वान् सोऽविमुक्तं तत्साक्षात्कारहेतुज्ञानमाचष्टे स्वयमीश्वरभावमेत्य</p>
+<p>तारकज्ञानोपदेशं करोति</p>
+<p>निर्विशेषब्रह्मैव स्वभक्तपटलचरमदशायां</p>
+<p>स्वयं भवतीत्पर्थः ॥ ८ ॥ ไ</p>
+<p>मुमुर्धुणां शिवकृतरामतारकोपदेशः</p>
+<p>अथ तं प्रत्युवाच—</p>
+<p>श्रीरामस्य मनुं काश्यां जजाप वृषभध्वजः ।</p>
+<p>मन्वन्तरसहस्नेस्तु जपहोमार्चनादिभिः ॥ ९ ॥</p>
+<p>ततः प्रसन्नो भगवान् श्रीरामः प्राह शंकरम् ।</p>
+<p>वृणीष्व यदभीष्टं तद्दास्यामि परमेश्वर ॥ इति ॥ १० ॥</p>
+<p>रामतापिन्युपनिषत 118 🔆 अथ सचिदानन्दात्मानं श्रीराममीश्वरः पप्रच्छ---- मणिकर्ण्या मम क्षेत्रे गङ्गायां वा तटे पुनः ।</p>
+<p>म्रियते देहि तज्जन्तोर्मुक्ति नातो वरान्तरम् ॥ इति ॥ ११ ॥</p>
+<p>अथ स होवाच श्रीरामः----</p>
+<p>क्षेत्रेऽस्मिस्तव देवेश यत्र कुत्रापि वा मृताः ।</p>
+<p>क्रमिकीटादयोऽप्याशु मुक्ताः सन्तु न चान्यथा ॥ १२ ॥ अविमुक्ते तव क्षेत्रे सर्वेषां मुक्तिसिद्धये । अहं संनिहितस्तत्र पाषाणप्रतिमाऽऽदिषु ॥ १३ ॥</p>
+<p>क्षेत्रेऽस्मिन् योऽर्चयेद्भकत्या मन्त्रेणानेन मां शिव ।</p>
+<p>ब्रह्महत्याऽऽदिपापेभ्यो मोक्षयिष्यामि मा शुचः ॥ १४ ॥</p>
+<p>त्वत्तो वा ब्रह्मणो वाऽपि ये लभन्ते षडक्षरम् ।</p>
+<p>जीवन्तो मन्त्रसिद्धाः स्युर्मुक्ता मां प्राप्नुवन्ति ते ॥ १५ ॥</p>
+<p>मुमूर्षोर्दक्षिणे कर्णे यस्य कल्यापि वा खयम् । उपदेस्यसि मनमन्त्रं स मुक्तो भविता शिव ॥ १६ ॥</p>
+<p>इति श्रीरामचन्द्रेणोक्तम् ॥</p>
+<p>उत्तमाधिकारिणां—‘‘ ज्योतिर्लिङ्गं भुवोर्मव्ये नित्यं ध्यायेत् सदा यतिः ’’ इति श्रुतिसिद्धज्योतिर्छिङ्गं प्रत्यग्धातुं अविमुक्तशब्दवाच्यतया प्रतिपाद्य मध्यमाधिकारिणां काशीक्षेत्रमेव अविमुक्तमिति प्रकटयित्वा तत्र ये कळेबरं सजन्ति ते परमेश्वरोपदिष्टरामतारकज्ञानतः कृतकृत्या भवन्तीत्येतदर्थं अत्रि प्रति याइवल्क्य आह—अथेति ॥ ९--१० ॥ पप्रच्छ—किमिति ! मणिकण्यामिति ।<sup id="fnref:p369-1"><a class="footnote-ref" href="#fn:p369-1">6</a></sup></p>
+<p>उत्तरतापिन्यां चतुर्थ: खण्ड:</p>
+<p>334 परमेश्वरस्य निरावृतक्रियाज्ञानेच्छाशक्तिमत्त्वेन अवाप्तसमस्तकामत्वात् स्वाज्ञदृष्ट्या शिवरामयोः भेदेऽपि तदृष्ट्यैकत्वात् खांशजभक्तपटलखाज्ञानमोचनस्य खज्ञाना- यत्तत्वात् स्वज्ञानप्रदानस्य स्वायत्तत्वादित्यर्थः ॥ ११-१६ ॥</p>
+<p>इति तृतीयः खण्डः</p>
+<p>चतुर्थ: खण्ड:</p>
+<p>रामसाक्षात्कारप्रदाः मन्ताः</p>
+<p>अथ हैन भरद्वाजो याज्ञवल्क्यमुवाच-अथ कैर्मन्त्रैः स्तुतः</p>
+<p>श्रीरामचन्द्रः प्रीतो भवति खात्मानं दर्शयति तान्नो ब्रुहि भगवन्निति ॥</p>
+<p>स होवाच याज्ञवल्क्यः---पूर्वं सत्यलोके श्रीरामचन्द्रेणेवं</p>
+<p>शिक्षितो ब्रह्मा पुनरेतया गायया नमस्करोति-</p>
+<p>विश्वरूपधरं विष्णुं नारायणमनामयम् ।</p>
+<p>पूर्णानन्दैकविज्ञानं परंब्रह्मस्वरूपिणम् ॥</p>
+<p>मनसा संसरन् ब्रह्मा तुष्टाव परमेश्वरम् ॥</p>
+<p>ॐ यो ह वै श्रीरामचन्द्रः स भगवानद्वैतपरमानन्द आत्मा</p>
+<p>यत् परं ब्रह्म भूर्मुवः सुवस्तस्मै वै नमो नमः ॥ १ ॥ [ज्ञातव्यो यथा</p>
+<p>प्रथममन्त्रोक्तावाद्यन्तौ तथा सर्वमन्त्रेषु] . . . यश्चाखण्डैकर-</p>
+<p>सातमा . . ॥ २ ॥ . . . यच्च ब्रह्मानन्दामृतम् . . . ॥ ३ ॥</p>
+<p>रामतापिन्युपनिषत् 336 . . . यत्तारकं ब्रह्म . . . ॥ ४ ॥ . . . यो ब्रह्मा विष्णुर्महेश्वरो यः सर्वदेवात्मा . . . ॥ ५ ॥ . . . ये सर्वे वेदाः साङ्गाः सशाखाः सेतिहासपुराणाः ... ॥ ६ ॥ ... यो जीवान्तरात्मा ... ॥ ७ ॥ ... यः सर्वभूतान्तरात्मा ... ॥ ८ ॥ ... ये देवासुरमनुष्यादि- भावाः ... ॥ ९ ॥ ... ये मत्स्यकुर्माद्यवताराः ... ॥ १० ॥ ... योऽन्तःकरणचत्रष्टयात्मा ...॥ ११ ॥ ... यश्च प्राणः ... ॥ १२ ॥ ... यश्च यमः ... ॥ १२ ॥ ... यश्चान्तकः ... ॥ १४ ॥ ... यश्च मृत्युः ... ॥ १५ ॥ ... यचामृतम् ... ॥ १६ ॥ ... यानि च पञ्च महा- भूतानि ... ॥ १७ ॥ ... यः स्थावरजङ्गमात्मा ... ॥ १८ ॥ ... ये पश्चान्नयः ... ॥ १९ ॥ ... याः सप्त महाव्या- हृतयः . . . ॥ २० ॥ . . . या विद्या . . . ॥ २१ ॥ . . . या सरस्वती ... ॥ २२ ॥ ... या लक्ष्मीः ... ॥ २३ ॥ ... या गौरी . . . ॥ २४ ॥ . . . या जानकी ॥ २५ ॥ . . . यच त्रैलोक्यम् ... ॥ २६ ॥ ... यः सूर्यः ... ॥ २७ ॥ ... यः सोमः ... ॥ २८ ॥ ... यानि च नक्षत्राणि ... ॥ २९ ॥ ... ये च नव ग्रहाः ... ॥ ३० ॥ ... ये चाष्टौ लोकपालाः ... ॥ ३१ ॥ ... ये चाष्टौ वसवः ... ॥ २२ ॥ ... ये चैकाट्श रुद्राः ... ॥ २२ ॥ . . . ये च द्वादशादित्याः . . . ॥ ३४ ॥ . . . यच्च भूतं भव्यं भविष्यत् ... ॥३५॥ ... यद्वद्धाण्डस्य बहिर्व्याप्तम् ... ॥३६॥</p>
+<p>उत्तरतापिन्यां चतुर्थः खण्डः</p>
+<p>330</p>
+<p>.....यो हिरण्यगर्भः .... ॥ ३७॥.... या प्रकृतिः -</p>
+<p>· · · ॥ ३८ ॥ · · · यश्चोंकारः · · · ॥ ३९ ॥ · · ·</p>
+<p>याश्चतस्रोऽर्धमात्राः . . . ॥ ४० ॥ . . . यः परमुरुषः . ..</p>
+<p>॥ ४१ ॥ . . . यश्च महेश्वरः . . . ॥ ४२ ॥ . . . यश्च महा-</p>
+<p>देवः . . . ॥ ४३ ॥ . . . य ॐ नमो भगवते वासुटेवाय . ..</p>
+<p>॥ ४४ ॥ . . . यो महाविष्णुः . . . ॥ ४५ ॥ . . . यः पर-</p>
+<p>मात्मा . . . ॥ ४६ ॥ . . . यो विज्ञानात्मा . . . ॥ ४७ ॥</p>
+<p>ॐ यो ह वै श्रीरामचन्द्रः स भगवानद्वैतपरमानन्द</p>
+<p>आत्मा यः सच्चिदानन्दाद्वैतैकचिदात्मा भूर्भुवः सुवस्तस्मै वै</p>
+<p>नमो नमः ॥ इति ॥</p>
+<p>तान् ब्रह्माऽव्रवीत्—सप्तचत्वारिंशन्मन्त्रैर्नित्यं देवं स्तुध्वम् ।</p>
+<p>ततो देवः प्रीतो भवति । स्वात्मानं दर्शयति । तसाद्य एतैर्मन्त्रैर्नित्यं</p>
+<p>देवं स्तौति स देवं पश्यति सोऽमृतत्वं च गच्छतीति महोपनिषत् ॥</p>
+<p>श्रीरामसाक्षात्कारोपायबुभुत्सया भरद्वाजो याज्ञवल्क्यं पृच्छतीत्याह---- अथेति । उवाच---किमिति ? अथेति । अत्र इतिहासमवतारयति---पूर्वमिति । कथं ब्रह्म श्रीरामचन्द्रं तुष्टावेत्यत्र श्रीरामसार्वातम्यप्रकटनमन्त्रान् प्रकाशयति— ओमिति। हवा इति वृत्तानुस्मरणार्थीं निपातौ। यः परमार्थदृष्टया कैवल्य- श्रीखरूपेण राजमानो महीयमानो भक्तपटलाहलादकरश्च भवति सोऽयं षडुणैश्वर्यस्वरूपो भगवान् द्वेतदुःखप्रासाद्वेतपरमानन्दात्मतया अवशिष्यते यदायातम्यं परं ब्रह्मति विख्यातं यस्तु पुनः स्वाज्ञदृष्ट्यां भूर्भुवःसुवरिति त्रैलोक्यवपुर्विराट् भवति तस्मै सविशेषनिर्विशेषात्मने नमो नमः । वैशब्द:</p>
+<p>रामतापिन्युपनिषत् 330 सेव्यसेवकयोः उपाधिकृतभेदासंभवैकत्वद्योतकः । इति तान् ब्रह्माऽव्रवीत्- हे देवाः यूयं सप्तचत्वारिंशदिति । यस्मादेवं तस्मात् ॥</p>
+<p>इति चतुर्थः खण्डः</p>
+<p>पञ्चम: खण्ड:</p>
+<p>रामषडक्षरमाहात्म्यम्</p>
+<p>अथ हैनं भरद्वाजो याज्ञवल्क्यमुपसमेत्योवाच---श्रीराम-</p>
+<p>मन्तराजस्य माहात्म्यमनुब्रहीति ॥ १ ॥</p>
+<p>स होवाच याज्ञवल्क्यः—</p>
+<p>स्वप्रकाशः परंज्योतिः स्वानुभूत्येकचिन्मयः ।</p>
+<p>तदेव रामचन्द्रस्य मनोराद्यक्षरः स्मृतः ॥ २ ॥</p>
+<p>अखण्डेकरसानन्दस्तारकब्रह्मवाचकः ।</p>
+<p>रामायेति सुविज्ञेयः सत्यानन्दचिदात्मकः ॥ ३ ॥</p>
+<p>नमःपदं सुविज्ञेयं पूर्णानन्दैकविग्रहम् ।</p>
+<p>सदा नमन्ति हृद्ये सर्वे देवा मुमुक्षवः ॥ ४ ॥ इति ॥</p>
+<p>य एतं मन्तराजं श्रीरामचन्द्रषडक्षरं नित्यमधीते सोऽभ्रिपूतो</p>
+<p>भवति स वायुपूतो भवति स आदित्यपूतो भवति स सोमपूतो भवति</p>
+<p>स ब्रह्मपूतो भवति स विष्णुपूतो भवति स रुद्रपूतो भवति स संवैदे-</p>
+<p>उत्तरतापिन्यां पश्चमः खण्डः</p>
+<p>225</p>
+<p>वैर्ज्ञातो भवति स सर्वक्रतुभिरिष्टवान् भवति तेनेतिहासपुराणानां</p>
+<p>रुद्राणां शतसहस्राणि जप्तानि फलानि भवन्ति । श्रीरामचन्द्र-</p>
+<p>मनुस्तरणेन गायत्र्याः शतसहस्राणि जप्तानि फलानि भवन्ति ।</p>
+<p>प्रणवानामग्रुतकोटिजप्ता भवति । दश पूर्वान् दशोत्तरान् पुनाति । स</p>
+<p>पङ्किपावनो भवति । स महान् भवति । सोऽम्हतत्वं च गच्छति ॥ ५ ॥</p>
+<p>मन्त्रराजार्थं तन्माहात्म्यं तज्ज्ञानफलं च ज्ञातुमिच्छन् भरद्वाजो याज्ञवल्क्यं बीजार्थमाह--- स्वप्रकाश इति ॥ २ ॥ रामायेति त्र्यक्षरार्थं निगमयति---- अखण्डेति ॥ ३ ॥ नमःशब्दार्थमाचष्टे—नमःपदमिति । विशिष्टार्थस्तु, रां रामायेत्यक्षरचतुष्टयं तत्पदलक्ष्यबोधकं, नमः इत्यक्षरद्वयं त्वंपदलक्ष्यबोधकं, लक्षणासापेक्षलक्ष्यद्वयगतविशेषांशापह्नवसिद्धं निष्प्रतियोगिकब्रह्ममात्रमित्यर्थ: । सर्वे देवा मुमुक्षवश्च एवमेव सदा हृदये नमन्ति ब्रह्ममात्रं खावरोषधिया चिन्तयन्ति ॥ ४ ॥ षडक्षरजपान्तराळिकफल्माह—य इति । स संवैंदेवैः बसविदिति ज्ञातो भवति । चशब्दात् तारकार्थज्ञानतो मुख्यामृतत्वं विदेहकैवल्यं गच्छतीति द्योखते ॥ ५ ॥</p>
+<p>मन्लराजमाहात्म्यप्रतिपादकश्ठोकाः</p>
+<p>अत्रैते श्लोका भवन्ति----</p>
+<p>गाणपत्येषु शैवेषु शाक्तसौरेष्वभीष्टदः ।</p>
+<p>वैष्णवेष्वपि सर्वेषु राममन्त्रः फलाधिकः ॥ ६ ॥</p>
+<p>गाणपत्यादिमन्त्रेषु कोटिकोटिगुणाधिकः ।</p>
+<p>मन्त्रस्तेष्वप्यनायासफल्ट्रोऽयं षडक्षरः ॥ ७ ॥</p>
+<p>रामतापिन्युपनिषत् 380 षडक्षरोऽयं मन्त्रः स्यात् सर्वाधौधनिवारणः । मन्त्रराज इति प्रोक्तः सर्वेषामुत्तमोत्तमः ॥ ८ ॥ कृतं दिने यदुरितं पक्षमासर्तुवर्षजम् । सर्वे दहति निःशेषं तूलाचलमिवानलः ॥ ९ ॥ ब्रह्महत्यासहस्राणि ज्ञानाज्ञानकृतानि च । स्वर्णस्तेयसुरापानगुरुतल्पायुतानि च ॥ १० ॥ कोटिकोटिसहस्राणि उपपातकजान्यपि । सर्वाण्यपि प्रणश्यन्ति राममन्त्वानुकीर्तनात् ॥ ११ ॥ भूतप्रेतपिशाचाद्याः कूश्माण्डब्रह्मराक्षसाः । द्रादेव प्रधावन्ति राममन्त्रप्रभावतः ॥ १२ ॥ ऐहलौकिकमैश्वर्य खर्गाद्य पारलैकिकम् । कैवल्यं भगवत्त्वं च मन्त्रोऽयं साधयिष्यति ॥ १३ ॥ ग्राम्यारण्यपशुघ्नत्वं संचितं दुरितं च यत् । मद्यपानेन यत् पापं तद्प्याशु विनाशयेत् ॥ १४ ॥ अभक्ष्यभक्षणोत्पन्नं मिथ्याज्ञानसमुद्भवम् । सर्वे विलीयते राममन्त्रस्यास्यैव कीर्तनात् ॥ १५ ॥ श्रोत्रियस्वर्णहरणाद्यच पापमुपस्थितम् । रत्नादेश्चापहारेण तद्प्याञ्च विनाशयेत् ॥ १६ ॥ बाह्यणं क्षत्रियं वैश्यं शूद्रं हत्वा च किल्निषम् । संचिनोति नरो मोहाद्यद्यत्तदपि नाशयेत ॥ १७ ॥</p>
+<p>उत्तरतापिन्धां प्रथमः खण्डः</p>
+<p>३४१ गत्वाऽपि मातरं मोहादगम्याश्चेव योषितः । उपास्यानेन मन्त्रेण रामस्तद्पि नाशयेत् ॥ १८ ॥ महापातकपापिष्ठसङ्गत्या संचितं च यत् । नाज्ञयेत्तत्कथाऽऽलापज्ञयनासनभोजनैः ॥ १९ ॥ पितृमातृवधोत्पन्नं बुद्धिपूर्वमघं च यत् । तदनुष्ठानमात्रेण सर्वमेतद्विलीयते ॥ २० ॥ यत् प्रयागादितीर्थोक्तप्रायश्वित्तशतैरपि । नैवापनोद्यते पापं तद्प्याशु विनाशयेत् ॥ २१ ॥ पुण्यक्षेत्रेषु सर्वेषु कुरुक्षेत्रादिषु खयम् । बुद्धिपूर्वमघं ऋत्वा तद्प्याञ्च विनाशयेत् ॥ २२ ॥ कृच्छैस्तप्तपराकाद्यैर्नानाचान्द्रायणैरपि । पापं च नापनोद्यं यत् तदप्याञ्च विनाशवेत् ॥ २३ ॥ आत्मतुल्यसुवर्णादिदानैर्बहुविधैरपि । किंचिदप्यपरिक्षीणं तदृप्याञ्च विनाशयेत् ॥ २४ ॥ अवस्थात्रितयेष्वेवं बुद्धिपूर्वमघं च यत् । तन्मन्त्रसारणेनैव निःशेषं प्रविलीयते ॥ २५ ॥ अवस्थात्रितयेष्वेवं मूलबन्धमघं च यत् । तत्तन्मन्त्रोपदेशेन सर्वमेतत् प्रणश्यति ॥ २६ ॥ आब्रह्मबीजदोषाश्च नियमातिकमोद्भवाः । स्त्रीणां च पुरुषाणां च मन्त्रेणानेन नाशिताः ॥ २७ ॥</p>
+<p>रामतापिन्युप निषत् 382</p>
+<p>येषु येष्वपि देशेषु रामभद्र उपास्यते ।</p>
+<p>दुर्भिक्षादिभयं तेषु न भवेत्तु कदाचन ॥ २८ ॥</p>
+<p>शान्तः प्रसन्नवदनो नकोधो भक्तवत्सलः ।</p>
+<p>अनेन सहजो मन्त्रो जगत्स्वपि न विद्यते ॥ २९ ॥</p>
+<p>सम्यगाराधितो रामः प्रसीदत्येव सत्वरम् ।</p>
+<p>ददात्याग्रुष्यमैश्वर्यमन्ते विष्णुपदं च यत् ॥ ३० ॥</p>
+<p>तदेतदचाऽभ्यक्तम्----</p>
+<p>ऋचो अक्षरे परमे व्योमन् यस्मिन् देवा अघि विश्वे निषेदुः ।</p>
+<p>यस्तन्न वेद किम्टचा करिष्यति य इत्तद्विदस्त इमे समासते ॥ ६१ ॥</p>
+<p>तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः ।</p>
+<p>दिवीव चक्षराततम् ॥ ३२ ॥</p>
+<p>तद्विप्रासो विषन्यवो जागृवांसः समिन्धते ।</p>
+<p>विष्णोर्यत् परमं पदम् ॥ ३३ ॥</p>
+<p>ॐ सत्यमित्युपनिषत् ॥ ३४ ॥</p>
+<p>एवमुक्तार्थे एते श्लोकाः मन्त्राः मन्त्रराजमाहात्म्यप्रतिपादका भवन्तीत्याह -अन्नैते श्लोका भवन्तीति । मन्त्रराजस्य सकलदेवतामन्त्रताऽपि वैशिष्टयमाह ---गाणपत्येष्विति । तत्तद्वावानुरोधेन पुरुषार्थचतुष्टयप्रापको मन्त्रराज इत्यर्थ: ॥ ६–२९ ॥ शान्त इत्यादिविशेषणविशिष्टो भगवान् तारकानुस्मरणेन आराधितः सन् प्रसीदति, तेन किं स्यादित्यत्र-दुदातीति । मन्त्रार्थज्ञानपूर्वकं यो जपति तस्यैव विष्णुपदाप्तिः ॥ ३० ॥ विष्णुपदार्थतृष्णया अस्य मन्त्रानादरो भवतीति यत् तदेतदृचाऽभ्युक्तम् । ऋच . . . इत्ययं मन्त्रः श्वेताश्वतरोपनिषदि</p>
+<p>उत्तरतापिन्यां पश्चमः खण्डः</p>
+<p>383 व्याख्यातः ॥ ३१ ॥ तद्विष्णोः इति मन्त्रस्तु आरुणिकोपनिषदि व्याख्यातः ॥ ३२–३३ ॥ किं तद्विष्णुपदं ? इसत्र—-ओमिति । ओङ्कारार्थ- तुर्यतुरीयमेव ब्रह्म सत्यं, स्वेतरग्राससत्तासामान्यरूपत्वात् , तदेव विष्णुपदं खमात्रधियैव पद्यमानत्वात् । इत्युपनिषच्छन्दो रामोत्तरतापिन्युपनिष- त्समास्यर्थः ॥ ३४ ॥</p>
+<p>इति पश्चमः खण्डः</p>
+<p>श्रीवासुदेवेन्द्रशिष्योपनिषद्रह्मयोगिना ।</p>
+<p>रामतापिन्युपनिषद्व्याख्यानं लिखितं लघु ।</p>
+<p>श्रीरामतापिनीव्याख्याग्रन्थजातं चतुरुशतम् ॥</p>
+<p>इति श्रीमदीशायष्टोत्तरशतोपनिषच्छास्रविवरणे पश्चपश्चाशत्सक्रयापुरकं</p>
+<p>श्रीरामतापिन्युपनिषद्विवरणं सम्पूर्णम् ॥</p>
+<p><em>Scan pages 340–378 of the <a href="https://archive.org/details/in.gov.ignca.7940">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p342-1">
+<p>पुंस्त्वं गात्रादि—अ, १.&#160;<a class="footnote-backref" href="#fnref:p342-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p347-1">
+<p>नमस्त्वैक्यं प्रवदेत् ’’ इत्यत्र तत्त्वंपदलक्ष्ययोः ऐक्यं सूत्रितं, सोपायं तत्प्रपञ्चनाय चतुर्थोपनिषदारभ्यते । तत्रादौ श्रीरामषडक्षरार्थकथनेन प्रत्यक्परैक्यं प्रकटयति—जीवेति । अस्यार्थः रामरहस्ये प्रपश्चितः ॥ १ ॥ एवं प्रत्यक्परैक्य-</p>
+<p>मन्त्रार्थयोः एकत्वानुसन्धानं</p>
+<p>प्रत्यग्ब्रह्मावगत्युपाय इत्याह—-मन्त्र मुक्त्वा&#160;<a class="footnote-backref" href="#fnref:p347-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p347-2">
+<p>बीजशकी-----क.&#160;<a class="footnote-backref" href="#fnref:p347-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p347-3">
+<p>सत्वनुष्णु-----क. ंसत्वनुष्टु----अ, २.&#160;<a class="footnote-backref" href="#fnref:p347-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-1">
+<p>तच्च व्याख्यानं तारसारोपनिषदः प्रथमखण्डव्याख्याने अस्मिन्नेव संपुटे ७९ पुटे दृश्यताम्.&#160;<a class="footnote-backref" href="#fnref:p361-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p369-1">
+<p>श्रीरामस्य मनुं काश्या ’’ मित्यादि यदुक्तं तत् सर्वं काशीषडक्षरस्तुत्यर्थं, अन्यथा&#160;<a class="footnote-backref" href="#fnref:p369-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-14.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. नृसिंहतापिन्युपनिषत्">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+11. नृसिंहतापिन्युपनिषत्
+</div>
+</div>
+</a>
+<a href="chapter-16.html" class="md-footer__link md-footer__link--next" aria-label="Next: 13. रामरहस्योपनिषत्">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+13. रामरहस्योपनिषत्
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

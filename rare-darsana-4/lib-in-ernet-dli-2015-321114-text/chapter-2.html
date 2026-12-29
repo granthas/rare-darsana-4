@@ -1,0 +1,415 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-4/rare-darsana-4/lib-in-ernet-dli-2015-321114-text/chapter-2.html">
+<link rel="prev" href="chapter.html">
+<link rel="next" href="chapter-3.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b35f9611d5"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>प्रथमसंस्करणस्य प्रस्तावः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+प्रथमसंस्करणस्य प्रस्तावः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Yoga Vasistha Of Valmiki Vol 1 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-yogavasistha.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE YOGAVĀSISTHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+योगवासिष्ठः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+प्रथमसंस्करणस्य प्रस्तावः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+प्रथमसंस्करणस्य प्रस्तावः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+प्रथमसंस्करणस्य प्रस्तावः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+ततीयसंस्करणस्य प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+अथ योगवासिष्ठस्थाद्यप्रकरणपञ्चकस्य विषयानुकमः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषयानुक्रमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. वैराग्यप्रकरणं प्रथमम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. मुमुक्षुव्यवहारप्रकरणं द्वितीयम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. उत्पत्तिप्रकरणं तृतीयम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+प्रथमसंस्करणस्य प्रस्तावः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">प्रथमसंस्करणस्य प्रस्तावः<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">प्रथमसंस्करणस्य प्रस्तावः<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>प्रथमसंस्करणस्य प्रस्तावः । सत्यं बानमनन्तमेकमजरं नित्यं विमुं शाश्वतं प्रत्यग्वहारसायनं सुखघनं पूर्णं परं पावनम् ।स्वात्मज्योतिरनादिकध्यनिधनं मायाधिकासैर्मुहुर्विश्वाकारमपास्तमायमभयं वन्दे विद्युद्धं पदम् ॥</p>
+<p>अध जगदिवमनादिमहामोहनिशासप्रमनवरतदुःस्वप्रभ्रमपरम्पराकल्पिते जन्मजरामयमरणह- र्षामर्षञ्चोकाचनर्थसंकटसहस्रसंकुले प्रहातिप्रहव्याघमीषणे तापत्रितयदावानलज्वालमालाकुले पद्धर्मिजा- लेऽरिषड्रगेव्याधवध्यमानप्राणिनिकाये संसारमहारण्ये मोमुद्यमानं विवेकान्धं प्रबोधोपायदौर्ळभ्यात्स- मुद्रीक्ष्य शास्त्रभानूदयेन तत्प्रबोधनाय भगवतः पद्मजन्मनः शासनात्स्वतम्र प्रवर्तमानः परमकारु- णिको भगवान्वात्मीकिः श्रीरामचन्द्रमहोदयविविधचित्रपवित्रचरित्रपूर्णं पूर्वरामायणं, आत्मानात्म- विवेचनपूर्वकतासाक्षात्कारगर्भग्रुत्तररामायणमिति निबन्धद्रयरूपं महानिबन्धमाविश्वकार ।</p>
+<p>नन् क्षीणरागादिदोषस्वैवर्णिकश्चेत्स संन्यासपूर्वकवेदान्तश्रवण एवाधिकारी। पूर्वकाण्डानुष्ठानस्य वित्तशुद्धिद्वारोत्तरकाण्डाधिकारप्रापकत्वस्य ‘तमेतं वेदानुवचनेन’ इत्यादिश्चतिसिद्धत्वात् । नचात्रात्रैवर्णि- कस्याधिकारः । तस्य ‘नावेदविन्मनुते तं बृहन्तम्’ इत्यधिकारनिषेधात् तस्मान्नात्राधिकारी सुलभ इति चेत् । न स्मार्तकर्मबद्रपपत्तेः । यथा त्रैवर्णिकस्य त्रेताग्निसाध्ये कर्मण्यधिकारेऽप्यनाहिताग्निसाधारणः स्मार्त- कर्माधिकारोऽस्त्येव तथा श्रौतज्ञानाधिकारिणोऽप्यसंन्यासिमुमुक्षुसाधारणोऽस्मिन्नपि प्रन्थेऽस्त्यधिकारः अज्ञानावधिकआ । अस्यापि स्मृतिवद्वेदोपहंहणत्वात् । तथा चोक्तम्---- विद्वेद्ये परे पुंसि जाते द्शरथा- त्मजे । वेदः प्राचेतसादासीत्साक्षाद्रामायणात्मना ॥’ इति । तत्र पूर्वकाण्डस्य श्रीरामचरितकथाव्याजे- नोपबृंहणं षट्काण्डं सोत्तरं पूर्वरामायणम् । उत्तरकाण्डस्य पद्मकरणमिदं सोत्तरमिति । यथा केषुचि- त्सार्तकर्मस स्नीशद्रसाधारणोऽधिकारस्तथास्यापि अवणे पुराणवत् 'श्रावयेचत्रो वर्णान्कृत्वा ब्राह्मण- मगतः', 'जनश्च शुद्रोऽपि महत्त्वमीयात्' इत्यादिवचनलिङ्गात् । 'नावेदविन्मनुते तं वृहन्तम्', 'तं त्वौप- निषदं पुरुषं प्रच्छामि' इत्यादिवचनं त्ववेदविदः श्रौतज्ञानानधिकारपरमिति केचित् । अपरोक्षज्ञानापरप- र्यायमित्यन्ये। वेदपूर्वकत्वप्राशस्त्यपरमित्यपरे। सर्वथाप्यस्त्येवान्येषामपि पौराणिकसाधारणे झानेऽधिकारः 'स हि सर्वैविंजिज्ञास आत्मा वर्णेस्तथाऽऽश्रमैः' इत्यादिवचनेभ्यः । तत्र श्रौतज्ञाने पूर्वकाण्डोक्तधर्मानु- ष्ठानजन्या चित्तशुद्धिरिवेद्यापि पूर्वरामायणोपदर्शितस्वस्ववर्णाश्रमोचितनिष्कामधर्मानुष्ठानजा चित्तशुद्धि- जिंग्रासोत्पादनद्वारा हेतुरिति पूर्वोत्तररामायणयोर्हेतुहेतुमद्भावसंगतिः । तथाचेद्युत्तररामायणापरपर्याय- मसिलवेदान्तसिद्धान्तगर्भं श्रीमद्वसिष्ठमहर्षिश्रीरामचन्द्रसंवादरूपेण जगति योगवासिष्ठसंज्ञया वरीवर्ति।</p>
+<p>विषयप्रतिपादनसरणिरित्थम---अनादिरनिर्वाच्या</p>
+<p>भतप्रकृतिश्चिन्मात्रसंबन्धिनी</p>
+<p>इदमीया माया । तस्यां चित्प्रतिबिम्ब ईश्वरः । तस्या एवावरणविश्लेपशक्तिमद्विद्याभिधानेषु परिच्छिन्नानन्तप्रदेशेषु चित्प्रतिबिम्बो जीव इति केचित् । 'जीवेशाबाभासेन करोति', 'माया चाविद्या च स्वयमेव</p>
+<p>भवति' इति श्रुतिसिद्धौ मूलप्रकृतेसिगुणात्मिकायाः द्वौ रूपभेदौ । रजस्तमोनभिभृतग्रद्धसत्त्वप्रधाना माया, तद्- भिभूतमलिनसत्त्वप्रधानाऽविधेति मायाविद्याभेदं परिकल्पयित्वा मायाप्रतिविम्ब ईश्वरोऽविद्याप्रतिविम्बो औव इति केचिद्वर्णयन्नि । एकैव मूलप्रकृतिर्विश्लेपप्राधान्येन मायाज्ञब्दितेश्वरोपाधिः । आवरणप्राधा- न्येनाविद्याऽकानझब्दिता जीवोपाधिरिति केचित्। 'कार्योपाधिरयं जीवः कारणोपाधिरीश्वरः' इति श्रुति- मनुसृत्याविद्यायां चित्प्रतिविम्ब ईश्वरः अन्तःकरणे चित्प्रतिबिम्बो जीव इति केचित् । एवमुक्तेष्वेतेषु जीवेश्वरयोः अतिविम्बविशेषत्वपक्षेषु यद्विम्बस्थानीयं ब्रह्म तन्मुक्तप्राप्यम् । अन्ये तु जीव ईश्वरः शुद्धा चिदिति त्रैबिध्यप्रक्रियां विहाय वस्तुत एकस्पैवाकाशस्य घटाकाश-जलाकाश-महाकाश-मेघाकाशभेदा- बातुर्विध्यमियैकस्पैव चैतन्यस्य कूटस्य-जीव-ब्रह्म-ईश्वरभेदेन चातुर्विध्यं परिकल्प्य धीवासनोपरक्ता- होनोपाधिरीखरः, अन्तःकरणोपाधिर्जीव इति दर्शयन्ति । अन्ये तु 'विभेदजनकेऽहाने नाशमात्यन्तिकं गते । आस्मनो त्रझणो भेदमसन्तं कः करिष्यति ॥' इति स्मृत्या एकत्येवाज्ञानस्य जीवेश्वरविभागोपाधि- स्वमतिवादनाहिस्वमतिविन्वभावेत जीवेश्वरयोर्विभागो तोभयोरपि, प्रतिविस्वभावेतोपाधिद्वयसन्तरेणो- भयोः प्रतिबिम्बत्वायोगात् । तत्रापि प्रतिधिम्बो जीवः बिम्बस्थानीय ईश्वर इति । स च प्रतिबिम्बभूतो जीव एवाविद्योपाधिक एकमेव तदझानं तदझानकल्पितं च सर्वं जगत्तस्य स्वप्रदर्शनवद्याबदविद्यं सर्वो व्यवहारः बद्धमुक्तव्यवस्थापि नास्ति जीवस्यैकत्वात् । शुक्रमुक्तयादिकमपि स्वाप्तपुरुषान्तरमुक्तयादिक- मिव कल्पितमिति वर्णयन्ति । परे तु रूपानुपहितप्रतिविम्बो न युक्तः । सुतरां नीरूपे ।</p>
+<p>ननु नीरूपस्य गगनस्य जलादौ प्रतिबिम्बानुभवाझीरूपस्य न प्रतिबिम्ब इति नांस्ति नियम इति चेन्न । आलोकप्रतिबिम्बे गगमप्रतिबिम्बत्वव्यवहारस्य अममात्रमूलकत्वात् । ध्वनिधर्माणामुदात्तादि- स्वराणां संनिधिमात्रेण व्यञ्चकृतया वर्णेष्वारोपोपपस्या वर्णप्रतिबिम्बोपाधिकत्वकरूपनाया निष्प्रमाण- कत्वेन ध्वनौ वर्णप्रतिबिम्बत्ववादोऽप्ययुक्तः। तस्माबाक्षुषस्यैव चाक्षुष एव प्रतिबिम्ब इति नियमस्य न कापि भङ्गोऽस्ति। चन्दनखण्डादिप्रतिविम्वे चाक्षुषगुणानामेवानुभवात्, तदाघाणेऽपि सौरभाननुभवाव मुखादिप्रतिबिम्बेऽपि चाक्षुषगुणानामेवोपलम्भो न तु मुखोबारितञ्ञब्दस्य । ननु गुहादिषु प्रतिध्वनिरूपस्य ध्वनिप्रतिविम्बस्योपलम्भ इति चेन्न । पञ्चीकरणप्रक्रियायां दुन्दुभिसमुद्रदादानलझंझामारुतादिध्वनीनां ष्ट्रशिव्यादिशब्दत्वेन प्रतिध्वनेरेवाकाशगुणत्वात्तस्यान्यशब्दप्रतिबिम्वत्वानुपपत्तेः । नच वर्णात्मकप्रति- शब्दस्य पूर्ववर्णप्रतिबिम्बत्वमिति वाच्यम् । मूलध्वनिषदेव प्रतिध्वनेरपि वर्णाभिव्यञ्जकत्वोपपत्तेः । तस्माद् घटाकाशवदन्तःकरणाधवच्छिन्नं चैतन्यं जीवः, तत्नवच्छिन्न ईश्वर इति। नचैवं 'यो विज्ञाने तिष्ठन्विज्ञानमन्तरो यमयति' इत्यादिश्चत्या ईश्वरस्यान्तर्यामिभावेन विकारान्तरावस्थानवोधकया विरोधः, त्रह्माण्डान्तर्वतिंतत्तदन्तःकरणोपाधिभिस्तदन्तर्वतिंचैतन्यस्य सर्वात्मना जीवभावेनावच्छेदात् तदवच्छेद- रहितचैतन्यात्मकस्येश्वरस्य ब्रह्माण्डान्तःसत्त्वानापत्तेः । प्रतिबिम्बपक्षे तु जलगतस्वाभाविकाकाशे सत्येव प्रतिबिम्बाकाशद्र्शनादेकत्र द्विगुणीकृत्य वृत्तिरुपपद्यतः इति बाच्यम् । अविद्याश्रयत्वान्तः करणसंवलि- तत्वाद्यपाधिकाजीवादविद्याविषयत्वान्तः करणासंवलितत्वाद्यपाधिकस्यान्तर्यामिणो भेदेनावस्थानस्थोप- पत्त्या श्रुतिविरोधाभावात् । प्रतिबिम्बपक्षे तु अन्तर्यामिन्नाह्मणस्यासामझस्यं बहिस्थपाषाणादिवज्जला- न्तर्वतिंपाषाणादेः जले प्रतिविम्बाद्र्शनादुपाध्यनन्तर्गतस्यैव चैतन्यस्य प्रतिबिम्ब इत्यवृत्र्याङ्गीकर्त्तच्यत्वेन विम्बभूतस्य विकारान्तरावस्थानायोगात्। एकत्र द्विगुणीकृत्य वृत्तिरित्यपि न । 'षडस्माकमनाद्यः' इति सिद्धान्ते जीवेश्वरभिन्नत्वेनाभ्युपगतस्य जीवादिसर्वप्रपञ्चविवर्ताधिष्ठानत्वेन सर्वगतस्य शुद्धचैतन्यस्मा- प्यन्तःकरणे सत्त्वस्यावर्जनीयत्वेन जीवोऽन्तर्यामी शुद्धचैतन्यं चेति एकत्र त्रिगुणीक्रुत्य वृत्तेरुपपादनी- यत्वापत्तेः । नचावच्छेदपक्षे 'यथा स्वयंज्योतिरात्मा विवस्तानपो भिन्ना बहुधेकोऽनुगच्छन् । उपाधिना कियते भेदरूपो देवः क्षेत्रेष्वेवमजोऽयमात्मा' 'अतएव चोपमा सूर्यकादिवत्' इति श्रुतिसूत्रविरोध इति वाच्यम् । भाष्यकारैरेव 'अतएव' इति सूत्रं व्याख्याय, सूर्यादिवदात्मनः प्रतिविम्बो न युज्यते इति तदाक्षेपकत्वेन 'अम्बुबदमहणातु न तथात्वम्' इति सूत्रं व्याख्याय, 'ततो वृद्धिहासभाक्त्वमन्तर्भा- वादुभयसामझस्यादेवम्' इति सूत्रेण उक्तानुपपत्त्या आत्मनः प्रतिबिम्बनमनुपपम्ममित्यक्रीकृत्यैव श्रुतिषु सूर्यादिप्रतिबिम्बोपादानस्य तात्पर्यान्तरवर्णनपरताया उक्तत्वात् । तथाच भाष्यम्-‘यत एव चायमात्मा चैतन्यस्वरूपो निर्विशेषो वाद्यनसातीतः परप्रतिषेधोपदेइबोऽत एव चास्योपाधिनिमित्तामपारमार्थिकीं विशेषवत्तामभिन्नेत्य जलसूर्यकादिवदित्युपमा दीयते शास्त्रेषु 'यथा स्वयं ज्योतिः' इत्यादि । 'एक स्व तु भूतात्मा भूते भूते व्यवस्थितः । एकधा बहुधा चैव हइयते जलचन्द्रवत् ॥' इति चैवमाविषु । अत्र प्रसबस्थीयते --- न जलसूर्यकादितुल्यत्वमिहोपपद्यते तद्वदग्रहणात् सूर्यादभ्यो मूर्तेभ्यः द्रथग्भूतं विम्नुहं देशम् । मूर्तं च जलं गृहाते । तत्र युक्तः सूर्यादिप्रतिविम्बोदयो न त्वात्मा मूर्तो न चासात्प्रवन्मूता वित्रकृष्टदेशाश्चोपाधयः सर्वगतत्वात्सर्वानन्यत्वाच । तस्मादयुक्त उक्तोऽयं दृष्टान्त इति । अत्र अतिवि- धीयते---युक्त एव त्वयं दृष्टान्तो विवक्षितां ससंमवात् । नहि दृष्टान्तदार्ष्टान्तिकयोः कंनित्कवि- दिवद्यितमंशं सुक्त्या सर्वसारूप्यं केनचिइर्शसितुं शक्यते । सर्वसारूप्ये हि इडान्तदार्डन्तिकवावोच्छेद एव स्वात् । नचेदं स्वमनीपया जलसूर्यकादिदृष्टान्तप्रणयनम् । साखप्रणीतस्व स्वस्त वयोजक्तात्र- जपन्यसते कि मुनरत्र विवधितं सारूप्यमिति । वहुण्यते वृद्धिहासभाकत्वमिति । जलगतं हि सर्वप्रतिविग्वं जल्हादें बर्धते जलहासे इसति जल्ल्यलने चलति जलभेदे भिषते इत्येवं जलधर्मानुविधायि भवति, नत परमार्थतः सूर्यस तथात्वमसि । एवं परमार्थतोऽविकृतमेकरूपमपि सद्भन्न देहानुपाध्यन्तर्भा- बाद्रजत इबोपाधिवर्मान्वुदिहासादीनेवमुभयोर्देष्टान्तदार्ष्टान्तिकयोः सामखस्यादविरोध' इति ।</p>
+<p>बहुद्धारण्यसभाष्येऽपि 'स एष इद्यानलाप्रेभ्यः' इति वाक्यव्याख्यानावसरे सर्वगतस्या- त्मनः कः प्रवेशो नामेली बिस्टरय प्रतिबिस्वनं प्रवेश इति पक्षं विप्रकृष्टदेशाद्यमावेनैव द्षयित्वा देहादावात्मन डपडभ्यमानत्वं प्रवेशः । नहि पाषाणादाविव देहादावात्मनोऽनुपलच्धिरस्तीति प्रवे- शपदार्थस्यान्यथोपपावनेन प्रतिबिम्बपश्चदूषणं स्थिरीकृतम् । तेत्तिरीयकभाष्येऽपि 'तत्सद्वा तदे- वानुप्राविशन्' इति वाक्ये प्रवेशविचारावसरे जलसूर्यकादिप्रतिविम्बवत्प्रवेशः स्यादिति चेन्न । अप- रिच्छिन्नत्वादमूर्तत्वाच परिच्छिनस्य मूर्तस्यान्यस्यान्यत्र प्रसादः स्वाभाविके जलादौ सूर्यकादिप्रति- बिम्बोद्यः स्यात् । नत्वात्मनोऽमूर्वत्वादाकाशादिकारणस्यात्मनो व्यापकत्वात्तद्विप्रकृष्टदेशप्रतिविम्वा- धारवस्त्वभावाच प्रतिविन्ववत्प्रवेशों न युक्त इति प्रतिबिम्बभावेन प्रवेशनिराकरणं भाष्यक्रद्भिः कृतम् । एवंच प्रतिबिम्बपक्षे श्रुतिसूत्रभाष्यविरोधोऽवच्छेदपक्षे तु तदमाव इति । अस्मिन्पक्षे श्रुति- सत्रभाष्यानुमहोऽप्यस्ति । तयाहि 'घटसंवतमाकाझं नीयमाने यथा घटे । घटो नीयेत नाकाशं तद्वजीवो नभोपमः ॥' इति जीवस्य नभोपमशब्देन घटसंवृताकाश्वतुल्यमभिघायिन्या श्रुत्याऽव- च्छिन्नचैतन्यस्यैव जीवरूपत्वमुक्तम् । 'अंशो नानाव्यपदेशात्' इति सूत्रेण जीव ईश्वरस्यांशो भवि- तुमईति यथाप्रेर्विस्कुलिङ्गोंश इवांशः । नहि निरवयवस्य मुख्योंशः संभवति कस्मात्पुनर्निरवयवत्वात्स एव न भवति 'नानाव्यपदेशात्'। 'य आत्मनि तिष्ठन्नात्मानमन्तरो यमयति' इति चैवमादिको भेदनिर्देशो नासति भेदे संभवतीति भाष्येण च जीवचैतन्यस्य घटाकाशवदन्तः करणावच्छिन्नत्वरूपमंशत्वं विव- श्चितम्। यद्यपि 'आभास एव च' इति सूत्रेण 'आभास एवैष जीवः परस्यात्मनो जलसूर्यकादिवत्प्रति- पत्तव्यः' इति तद्भाष्वेण च प्रतिबिम्बपक्षे उक्त इति प्रतिभाति. तथापि परमाप्तयोः सत्रकारभाष्यकार- योरेकत्र जीवस्य प्रतिबिम्बत्वस्वीकारोऽन्यत्र तन्निराकरणं च. न संभवतीति किंचिदनुरोधेन कस्मिश्च- ब्याख्यातव्ये प्रतिबिम्बत्वनिराकरणस्य युक्तियुक्तत्वेन 'आभास' इति सत्रे भाष्यकृद्भिरपि श्रुत्योपपत्त्या प्रतिबिम्बत्वस्यासमर्थितत्वान्, तदेव सूत्रं तद्भाष्यं च वृद्धिह्वासभाक्त्वमिति सूत्रोक्तन्यायात् । अतश्च यथा नैकसिखलसूर्यके कम्पमाने जलसूर्यकान्तरं कम्पते एवं नैकसिखीवे कर्मफलसंबन्धिनि जीवान्त- रस्य तत्संबन्ध इति तद्धिकरणभाष्ये प्रतिबिम्बस्य दृष्टान्तत्वेनोक्तत्वाच प्रतिबिम्बसादृत्र्यप्रतिपादनपरं व्याख्येयम् । तस्मात्प्रतिविम्बासंभवादवच्छेदपक्षे विरोधाभावात्साधकस्य सत्त्वाच अवच्छेद्यचैतन्वस्य प्रतिबिम्बपक्षेऽपि संमतत्वेनोभयसंप्रतिपन्नत्वेन छाधवात्तस्यैव जीवत्वकल्पनौचित्यात् । सर्वगतस्य चैतन्य- स्पान्तःकरणादिनावच्छेदोऽवत्रयंभावीत्यावत्रयकत्वादवच्छेदो जीव इति । स चानेकः अन्तःकरणादीनां नानाभूतानां जीवोपाधित्वाभ्यूपगमात्। 'तद्यो यो देवानां प्रत्यबुष्यत स एव तद्भवत्'। 'यथाप्रेः क्षुद्रा विस्कुलिङ्गा व्युवरन्त्येवमेवास्मादात्मनः सर्व एत आत्मानो व्युवरन्ति' इत्यादिश्चतेः प्रतिषेधादिति चेन्न। 'शारीरादि' सधिकरणे बद्धमुक्तत्वप्रतिपादकभाष्यस्य नैकस्मिझीचे कर्मफल्लसंबन्धिनि जीवान्तरस्य तत्त्तं- बन्ध इति 'आभास' इति सूत्रस्थस्य सच स्वात्मभूतानिव घटाकाशस्थानीयानविद्योपस्थापितनामरूपकृत- कार्यकरणसंघातानुरोधिनो जीवाल्यान्बिज्ञानात्मनः प्रतीष्ठे इति 'तदनन्यत्वमि'त्यधिकरणस्थस्य जीवा- त्मापि पुण्यायुण्यकर्मा सुखदुःखसुक् प्रतिझरीरं प्रविभक्त इति जीवात्मनामुत्पत्तिप्रलयावुच्येते इति नात्मे- लभिकरणस्थस भ भाष्यस्य 'मामेव ये प्रपद्यम्ते मायामेतां तरन्ति ते' इत्यादिस्मृतेः । 'एवं जीवाश्चितो भावा भवभावनयोदिताः । त्रह्मणः कछिताकाराहश्वशोऽप्यथ कोटिशः ॥ असंस्थाताः पुरा जाता जायन्ते चापि चाद्य भो। उत्पत्तिष्यन्ति चैवान्बुकणौघा इव निर्झरात् ।। स्ववासनावज्ञावेशादाशाविवशतां गताः । दशास्वतिविचित्रास स्वयं निगडिताशयाः ॥ भविष्यजातयः केचित्केचिद्धतभवोद्भवाः । वर्तमान- भवाः केचित्केचित्त्वभवतां गताः ॥ जीवन्युक्ता अमन्तीह केचित्कल्याणभाजनाः । चिरमुक्ताः स्थिताः केचिन्नूनं परिणताः परे ॥ केचित्रिरेण कालेन भविष्यन्मुक्तयः शिवाः । केचिद्विशन्ति चिद्रावाः केवली- भावमात्मनः॥' केवलीभावं कैवल्यमित्यादि इतिहासस्य चास्मिन्पक्ष प्रवाखस्यं नत्वेकजीववादे । नच नानाजीचवादेऽपि त्रद्भेव स्वाविद्यया संसरति स्वविद्यया मुच्यते इत्यर्थेन बृहदारण्यकभाष्यप्रतिपादितेन विरोध इति शङ्ख्यम् । तद्भाष्यप्रतिपादितस्य ब्रह्मैव स्वाविद्यया नानान्तःकरणभावेन परिणतया नानाजी- वभावं प्राप्य संसरति स्वविद्यया मुच्यत इत्यभिप्रायकत्वोपपत्तेः । नच जीवत्वोपाधिभूताया अविद्याया एकत्वाजीवैक्यसिद्धिरिति वाच्यम्। 'रूपं रूपं प्रतिरूपो बभुव तदस्य रूपं प्रतिचक्षणाय । इन्द्रो मायाभिः पुरुहत्प ईयते' इत्यादिश्वत्या अविद्याया नानात्वाभ्युपगमात्। तदेकत्वश्वत्यादीनां जात्यभिप्रायकत्वोपपत्तेः। अविद्याया एकत्वेऽपि ‘कार्योपाधिरयं जीवः’ इति श्रुत्यनुसारेणान्तःकरणानामेव जीवत्वोपाधित्वोप- गमसंभवाच । अविद्याया नानात्वपक्षे विनिगमकाभावादनेकतन्त्वारब्धपटतुल्यः सर्वाविद्याकृतः प्रपद्ध इत्येके । तत्तदज्ञानकृतप्रातिभासिकरजतवत्तत्तदविद्याकृतो वियदादिप्रपद्धः प्रतिपुरुषं भिन्न ऐक्यप्रत्यस्त शुक्तिरूप्येक्यप्रत्ययवदित्यन्ये । जीवाश्रितादविद्यानिचयाद्भिन्ना परमेश्वराश्रिता मायैव प्रपद्धकारणं जीवा- नामविद्यास्तु आवरणमात्रे प्रातिभासिकसृष्टौ चोपयुज्यन्ते । 'नाहं प्रकाशः सर्वस्य योगमायासमावृतः' इत्यादिवचने मायापदं जीवचैतन्ये संसारघटिकाऽविद्यापरमित्यपरे । इत्यादयः सर्वे सिद्धान्ता ब्रह्म- ज्ञानपरा एव । तत्सिद्धं न होतादृशतत्त्वज्ञानमन्तरा प्राणिनो निरतिशयसुखभाक्त्वेन सुक्ता भूयासुरिति सिद्धं च सर्वथा सर्वदा सर्वैर्योगवासिष्ठसदृशं अद्वैतवेदान्तशास्त्रमाद्रणीयं परिशीलनीयं चाहर्दिवमिति।</p>
+<p>नच मुक्तानामपि वसिष्ठभीष्मप्रभूतीनामपरोक्षज्ञानिनां पुनर्देहान्तरश्रवणात्केवल्ज्ञानोत्पत्ति- समय एवाल्पज्ञानां मुक्तिर्भवतीति कथमुपपदाते । अतो ज्ञानव्यतिरिक्तमुपायान्तरं किंचित्कर्तव्यमिति वाच्यम् । शास्त्रप्रामाण्यादेव तदुपपत्तेः । 'ब्रह्य वेद ब्रह्येव भवति', 'तरति शोकमात्मवित्' इत्यादि- श्रुतिभिर्ज्ञानोत्पत्तिसमकालमेव मुक्तिप्रतिपादनात् । तदुक्तं शेषेण---तीथें श्वपचगृहे वा नष्टस्मृतिरपि परित्यजन्देहम् । ज्ञानसमकालमुक्तः कैवल्यं याति हतशोकः ॥' इति । वसिष्ठादीनां त्वाधिकारिकपुरु- षत्वेन यावदधिकारं प्रारच्धवेगप्रयुक्तशापादिना स्वीकृतावान्तरदेहपातेऽपि तहेहभाविभोग्यस्य निवार- यितुमशक्यत्वात् प्रारव्धस्य विनाभोगेन क्ष्यानुपपत्तेः । 'यावदधिकारमवस्थितिराधिकारिकाणां' इति भगवद्यासैविशेषितत्वात् । अस्मदादीनां च प्रारब्धकर्मणोऽनेकदेहारम्भकत्वसंभवेऽपि चरमदेहं विना परोक्षनानोत्पत्तेरसंभवात् । वामदेवे तथा दृष्टत्वात् । अन्यथा गर्भस्यस्य अवणाद्यभावेन ज्ञानोत्पत्त्यनु- पपत्तेः । ननु ज्ञानिनामपि स्वप्नावस्थायां देहान्तरस्वीकारान्मुक्तानामपि पुनर्देहान्तरस्वीकारः किं न स्यादिति चेत्र । 'कण्ठे स्वप्नं समाविशन्' इत्यादिवाक्येषु कण्ठानिर्गमनाभावश्रवणात् देहान्तरप्राप्तेस्त तदनादरप्रतिपत्तावित्यत्र देहान्निर्गमनश्रवणाद्वैषम्यम् । तदुक्तं स्कान्दे----</p>
+<p>'यस्मिन्देहे दृढं ज्ञानमपरोक्षं विजायते । तद्देहपातपर्यन्तमेव संसारदर्शनम् ॥पुरापि नास्ति संसारदर्शन परमार्थतः । कथं तद्दर्शनं देहविनाज्ञादूर्ध्वमुख्यते ॥तस्माद्रह्यात्मविज्ञानं दृढं चरमविग्रहे । जायते मुक्तिदं ज्ञानं प</p>
+<p>इत्यादयः सर्वे वेदान्तसिद्धान्ताः योगवासिष्ठाख्येऽस्मिन्महानिबन्घे नैकशो विलसन्त्येवेत्यासां पिष्टपेषणायितेन अशस्तप्रशंसनचापलेन।</p>
+<p>एतच्छोधनावसरे प्राचीनहस्ताक्षरविरुसितं पाङ्कं प्रायः शुद्धं पुस्तकं पण्डित-ज्येष्ठाराम-मुकुन्द- जीनां प्रन्थसंग्रहालयान्महता प्रयनेन तेभ्यः संपादितमेकम्, अपरं च ग. इ. मुद्रणालया कितमेकमि- त्युभयोः संयोजनेन यावन्मनीषमकार्यस्य संस्करणम् । अथाप्यत्र मानुषरोमुषीसुलभमवशिष्टं स्खलितं “शैवलं किल विहाय केवलं निर्मल किमु नु पीयते जलम्” इति न्यायेन परमकारूणिका विद्वांसः शोधयित्वादत्यामुगृह्वन्त्वित्याशास्ते---</p>
+<p>विद्वदेकान्तवशंबदः पणशीकरोपाहो</p>
+<p>वासदेवदामां।</p>
+<p><em>Scan pages 6–9 of the <a href="https://archive.org/details/in.ernet.dli.2015.321114">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: योगवासिष्ठः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+योगवासिष्ठः
+</div>
+</div>
+</a>
+<a href="chapter-3.html" class="md-footer__link md-footer__link--next" aria-label="Next: ततीयसंस्करणस्य प्रस्तावना">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+ततीयसंस्करणस्य प्रस्तावना
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

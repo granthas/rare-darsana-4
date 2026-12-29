@@ -1,0 +1,731 @@
+
+<!doctype html>
+<html lang="ta" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-4/rare-darsana-4/lib-gc-sh1-0139-text/chapter-9.html">
+<link rel="prev" href="chapter-8.html">
+<link rel="next" href="chapter-10.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b35f9611d5"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. விவேகன்சேனே கரந்துறை சருக்கம் - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. விவேகன்சேனே கரந்துறை சருக்கம்
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Pirapōta cantirōtaya vacanam (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+முகவுரை
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+சருக்க அட்டவவண
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. உற்பத்திச் சஞ்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. மோகன் அரசாட்சீச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. அவித்தியாபுரச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. விவேகன் வனம்புத சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. வீவேல் மந்திரச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. விவேகன் ஒற்றுக்கேள் விச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. விவேகன்சேனே கரந்துறை சருக்கம்
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-9.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. விவேகன்சேனே கரந்துறை சருக்கம்
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 விவேகன்சேனே கரந்துறை சருக்கம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. சத்தவச்சிரத்தை தூதுச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. மோகஞற்றுக் கேள் பிச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. இடம்பனுக்கு ஒலேவிடு சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. இடம்பாக்காரச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. மோகன் காசிபுகு சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. சாருவாகச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. கலிச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. மித்தியா திடடிச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. சொத்தை போக்கிடையூற்றச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. சாந்தச்சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. சமணதையர் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. வைரவிவதைச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. சிரத்தை மீட்சிச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. விவேகன் போசகமை வரவழைத்த சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. உபரிடதை வேள்விச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. சக்கரதீர்த்தச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. காமனுதியர் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. கீயாயன் தாதுச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. காமனுதியர் வீராலாபச் சஞ்க்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. நீரூபகா தியர் வீராலாபச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. விவேகன் காசிபுத சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. படையெழுச்சிச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. காமனை தியர்வதைச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. உலகாயதன் வதைச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. புத்தரவதைச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. சமணர்வதைச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. மோகன்வதைச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. மானதன் புலம்புற சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. கூலமகள் தேற்றச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. விவேகன் முடி ஆடு சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. மாயைச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. மீமாஞ்சச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. ப்கக்றுக் சிக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. சமுச்சயன் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-44.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. சாங்கியமதச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-45.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. தார்க்கிகன் மதச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-46.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. வேதாந்தி மறத்தற் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-47.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. யோகம்தச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-48.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. பாஞ்சராத்திரச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-49.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. சைவசித்தாந்தச் சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-50.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. வேதாந்த சி. சருக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-51.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. பிரபோதன் முடி குடு சருக்கம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 விவேகன்சேனே கரந்துறை சருக்கம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7">Chapter 7: விவேகன்சேனே கரந்துறை சருக்கம்<a class="headerlink" href="#chapter-7" title="Permanent link">&para;</a></h1>
+<h2 id="71">7.1 விவேகன்சேனே கரந்துறை சருக்கம்<a class="headerlink" href="#71" title="Permanent link">&para;</a></h2>
+<p>and the second of the</p>
+<p>‘ இப்போது நீங்கள் சொல்லிய சூழ்ச்சிப்படியே நமது சேனேகளப் பற்பல இடங்களுக்குப் போக்கி ஆங்காங்கு தம் மை வெளிப்படுத்தாதுகாந்து உறையும்படி அமைக்கப்போகி றேன்; ஆதலால் யாவரும் சிறிது பொழுது அமை தியாயிருங் கள்’ என்றுன். அவ்வுறைப்படி யாவரும் அமை தியாயிருக்க, ்திருபகனும் அவன் சேரைபரிவாரங்களும் காஞ்சிக்கும், அவன் மைந்தன் நிச்சயனும் அவன் படைவீரரும் கோகர்ண தலத் துக்கும், அமிர்க சிலனும் அவன் குழாமும் காசி நகாத்துக் கும், விராகனும் அவன் தினேவரும் அருந்த சயனத்துக்கும், அடக்சனும் அவன் சேனவீரரும் பத்திரகிர்க்கும், சத்திய னும் அவன் அணிகளும் பகீரதிக் கடைக்கும், பொறையனும் துணேவரும் சிர்து மதிக்கரைக்கும், அவிபோதனும் படைவிர ரும் காளத்தி கிி சேட கிி முதலிய மலேப்புறங்களுக்கும், தமனும் தனோவரும் நாத முதலாகவுள்ள எத்தலங்களுக்கும், நிர்விகற்பனும் அவன் படைஞரும் நாகிகைக்கும், சந்தோஷ னும் அவன் தான்யும் கோதாவரி நதிப் புறத்துக்கும், புலி தை நாயகனு பே சத்துவனும் படைவீரரும் சிற்சிலராகத் தென்றுட்டிலேயுள்ள காவேரி வைகை முதலியாதி நிரங் களுக்கும், தருமன் சேண்கள் கூறு கூறுகப் பிரிக்து சேது வேதாரணியம் நாசை முதலிய சமுத்திர தீரங்களுக்கும், சமன் தானேகள் சிற்சிலராகக் கங்கா சங்கம முதலிய சங்கமங் களுக்கும், ஏவேயரும் இவ்வாறே ஏனேய இடங்களுக்குள் செ ைய கரந்து உறைவீர்களாக' என்று விவேகன் அற்நாபித் தான். டின்னரும் நிரூபகீன கோக்கி, ‘உனது படைவிசர் சிற் சல்ரை துதுவராக நமது படைஞர் நிற்கின்ற இடங்கள் தோ அம் ஒரொருவர் சென்று ஆங்கு வசிக்குப்படி ஏவுவாயாக' என் மரைக்க, அவனும் அவ்வாறே செலுச்தினை. அப்பால்<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">1</a></sup></p>
+<p>இங்ஙனம் பாவருக்கும் கட்டளேயிட்ட பின்னர், படை விரர்கள் விவேகின வனங்கி, உனது ஏவலேத் தலேமேற்கொ ண்டு கமது பகைவருடைய வலியை ஒருவாறடக்கி வருவோ கௌ விடைபெற்றின், நிரூபசுன் முதலிய சேனுதபதிகள் தத்தம் படை எதரை மோக்கி, ரங்கள் யாவரும் உங்கள் உங் கள் வீபோதிகள இருக்குமிடங்களுக்குச் சென்று வேற்றாருக் கொண்டு ஒருவர் கண்ணுக்கும் புலப்படாமல் மறைக்குறை யுங்கள் என்று கிபடிக்க, அவ்வாறே அப் படைஞர் யாவரும் தத்தம் வீரேத்கள் இருக்குமிடங்களிற் சென்ற மறைந்து உறைந்தார்கள். தருமபுத்திரன் முதலானேர் அஞ்ஞாதவாச ந செய்ததுபோல, விவேகன் படைஞர் மறைந்து உறைந்து தத் தம் பகைவருடைய செயலுக்கேற்ற வேடர்தாங்கி அவ்வப் பதிகளி துறைந்து, தமது குணமும் தொழிலும் வெளிப் படாவண்ணம் எவ்வகைத் தீய வொழுக்க முடையவர்களுட னும்கூடி அவரோ டுறவாடுவார், ஆடுடவரோடும் விளயாடு வார், மடக்கையர் அனேகருடனே கூடுமவரோடு உறவு கூடு வார், திருவிழாவென்றும் கோயிலென்றும் குளமென்றும் ஒரு கன்றவர்களோடும் அயலோடுவர், ககைப்பவருடனே கூடி களை யாடுகர், பாடுமவரோடும் யாழினேடு எழிசையும் பாடு வர்; இவ்வாறு விவேகன் சேசனகள், ஆரியப்பாவை ஆடிஞ லும் காரியத்தின்மேற் சண் என்றுற்போல, எத் திறக்தின ரோடனும் கூடி ஒழுகுவாராயினர்.</p>
+<p>இங்ஙனம் நீ அபூத்த கெருப்புப்போலவும், மாசுகொண்ட மானிக்கம் போலவும் உண்மை வெளிப்படா தொழுகிவரும் காளில், காஞ்சியிற் பிடவேசித்துக் காமம் பயிற்றுங் குரவர் போல வேடம் பூண்டு அமேகளுடன் சுனேகஞ் செய்துவந்த திரூபகன் படைஞர், பருவமும் பக்குவமும் பார்த்துக் காமப் பயினப் போதிக்கவர்த குரலாபோலாகி, அர் நட்பினரைத் தனியிடத்துக்குக் கொண்டேகி, ‘கண்பர்காள்! நாம் சொல் வதைச் சற்றே சிரக்கை வைத்துக் கேளுங்கள். இந்தப் பூமி யில் இடுக்கண்மே லிடுக்க ணடைந்து ஓர் இமைப்பொழுதிலே மடிர்து வருர்தும் இம்மானிடப் பிறப்பில், பெண்களுடன் கூடிச் சுகிக்கும் இன்பமானது கருடனுற் பற்றப்பட்ட பாம் பின் வாய்ப்பட்ட தேரையொன்று வாய் திறந்து கூவும் போது ஒரு துளித்தேன் அந்தத் தேரையின் வாயில் வீழ அதனே அது நகர்ந்து இன்பமடைவதை யொத்திருத்தலால் சிற்றின்ப மெனலாயிற்று. இனி இதனினும் சிறர்த இன்பம் யாதெனின், அது சுவர்க்க இன்பமாம். அர்தச் சுவர்க்கம் புகுந்தால், நமை திரை மூப்பு அகன்று எந்நாளும் யௌவன முடையவராகி, பஞ்ச தருவி வீழலிலே மந்தமாரு தம் வீச, காந்தருவர் கின்னார் இசைபாட, இந்தா பீடத்திலமர்ந்து, தேவகன்னியருடைய செவ்விதழ்த் தேனே எந்நாளுமுண்டு, துன்பமென்ப தறியாமல் வாழ்தல் கூடும். அதல்லாமல் பிறர் மணவியருடன் கடி அனுபவிக்கும் தீய இன்பத்தைத் தவிர் த்து, தாய வேள்வி விரதாதிகளேப் புரிவீர்களாயின் அர்தச் சுவர்க்கத்தைப் பெறக் கூடும்’ என்ற கூறிஞர்கள்.</p>
+<p>भुमा கேட்ட நண்பினர்கள் மெய்யுணர்வடைந்து, அன்ற முதலா கச் சுத்தாதி படிர்து விரத சீலங்கள் பூண்டு சற்கன்மிகளாய் நடக்கத் தலேப்பட்டார்கள். அது கண்டு சிலர் பாவணே செய் வாரு மாயிஞர்கள்.</p>
+<p>சிர்தாதி தோத்துக்குச் சென்றபொறையனது துணவர் அதற்கப்பாலுள்ள யவன தேசத்துச் சனங்களுடன் கிரேகஞ் செய்து அவர்கள் சந்தோஷிக்க நடந்து வருநாளில், அவரிற் சலரைத் தனியிடத்துக்குக் கொண்டுபோய், பரிபாகமும் காலமும் இடமுமறிர்து, ‘என்பர்களே! கோபனடைய போ தனக் குட்பட்டு கீங்கள் நடப்பது தகுதியன்று. வலியவர்மே லெழுகின்ற கோபமானது அவரிடத்துச் செல்லப்பெறது கோபஞ் செய்தவரிடத்தே திரும்பி அவர்க்கே கேடி செய்வ தாகும். மெலியவர் மேல் எழுங் கோபமானது இகத்தில் வெவ்விய பழியும், பாத்தில் நாகமும் விளேப்பதாகும். கோப மானது அற்பர்கள் பார்த்து அகங்களித்தற்கும் நகைத்தற் கும் ஏதுவாய்க் கேட்டி இனயே தருவதாகும். இனிய நட்</p>
+<p>விவேகன் சே?ன கரந்துறை சருக்கம். பையும் ஒர் நொடியிலே வோறுக்கும். கொடிய புலியானது பசுவினத்தைப் போல விர்த்தி யடையாமைக்குக் காரணம் அதன் கோபமே யன்றே? ஒருவர் குற்றஞ்செய்தவிடத்துத் தங் குற்றத்திற்காக அடியைத் தாங்கும்பொருட்டுக் கையேற் பாசேனும், தங்களுமம் பழதுபடா வண்ணங் கோலே யுயா வோங்கி மெல்லைனப் பூப்போல அடித்து ஆளும் குணமுடை யவர்களுக்கு எக்காலும் செல்வங் குறையமாட்டாது. ஆத லால், இதன் யாங்கூறுவது உம்பிடத்து வைத்த கேயத்தா லென்பதை உணரக்கடவீர்கள்’ என்று இவ்வாறு போதித்தார் கள். இதாக் கேட்டமாத்தாத்தில் நீங்கள் சொன்னது ஒக் கும் ஒக்கும். எம்மைக் கெடுத்தது பண்டு எழுந்த கோபமே, இன்றமுதலாக அக்கோபன் உறவை விட்டொழித்தோமெ ன்று கூறி நல்லவ பாயினர். அது கண்ட வேறு பலரும் அங் ஙனம் பரவண செய் த_ க்குவாராயினர்.</p>
+<p>அப்பால் கேரளதேசத்திற் சென்று அங்குள்ளார் சிற சிலாக்குப் பிரிய நண்பராய் நடந்துவந்த விராகன் படைவீரர், காலமும் இடமும் வாய்க்க அத் தோழமோடு ஒருசோலேயி னிடமாகச் சார்ந்து, அவர்களே நோக்கி, ‘அன்பர்காள்! நீர் இங்குச் செய்கின்ற பொருள் வியாபாரம் ஒன்ற பத்தா கப் பலிக்கினும் அதனுற் பயன் யாது? நல்ல தருமங்களே ஆராய்க்கு செய்வீராயின், ஒரு பொருள் அனக்ககோடியாய்ப் பலிக்குமே, அதுவன்றே வாணிகம். வாணுள் ஒரு கணப் பொழுதும் நிலேயிலதென்ப தறிந்தும் மலேவனங்கள்தோறும் வீதைக அலேர்தலேர்து பிரு தனம் சப்பாதிப்பதே விரதமாக் கிக் கொண்டீர். நீங்களும் நன்றுக வுண்ணுமல் பிறர்க்குங் கொடாமல் தாவியத்தைச் சேமித்து வைக்கின்றீர். நீர் உடுக் கன்ற வஸ்தாமோ ஒரு முழத்துண்டாயிற்று, உண்பதுவோ காய்கனி தானியாத அற்பவஸ் தக்களாயின. அவ்வளவிலே உலக வாழ்வுக்கும் கஷ்டம் பிறப்பிக்கின்றீர். சுவர்க்க லோக வாழ்வையுஞ் சிதைத்துவிடுகின்றீர். இது உமக்கு அழகன் அ. சம்பாதித்த உங்கள் திரவியத்தைப் பொன்காத்த பூதம்போ லிருந்து காக்குப்படி மூடிய சிந்தினயை விட்டொழிவிர்க 'னாக. தவம் தானம் தருமத்தை முடிவுறுமற் காட்டி அமுது ண்டு உருத்துக் கலி நீரக் கடவிர். உங்கள் பொருட்டு முன்பு பூட்டிய சுவர்க்கத்துக் கதவைத் திறர்து அதனுட் புகுந்து வாழும்படி தேடக்கடவிர்’ என்ற இதுபோன்ற பிறவுங் கூறி ரைகள். அதுகேட்ட அக்கோளர், இனி து இனிது, இது போல நாம் என்றங்கேட்டதல்லே. எம்முன்னேர்கள் தேடிய பொருளும் அவர்கள் போன போக்கும் எங்கே! என,க் தேறி உள்ளுணர்வு தோன்ற நகைத்து, இனி யாம் தான தருமமே செய்வோமென்று துணிந்து அங்நனஞ் செய்யத் தலப்பட் டார்கள். அதுக்ண்டு, பின் ஹஞ் செற்சிலர் அவ்வாற செய்வா பாயினர்.</p>
+<p>அப்பால் கள்கா சங்கமத்தை யடைந்த படையீரர் கவுட தேசத்தாறை யடுத்து, அவர் கொள்கையைக் நைக்கொண்டு அவர்போலவே நடித்து, அதனைல் அவர் கெரோடு நட்புச் செய்து, சமயம் பார்த்து அவர்களுக்குப் புத்தி சொல்ல நின த்து, சமயம் வாய்த்தவுடனே அவர்களே நோக்கி, ‘கண்பர்களே! அகங்காரமானது தருமத்தை வோறுக்கு மிபல்பினது, கல்வி யறிவை விணைக்கவல்லது, உள்ளம் புகையதொடுப்புக் கனலே மிகப் புழுங்குவிக்குக் தன்மையது, பிறர் பார்த்திகழும்படி செய்யும், சிறிது தலஞ்செய்யத் தொடங்கினல் அத?னக் கெடுக்கு மியல் இனது, சுவர்க்க சுகத்தைத் தடுக்குர் தன்மை யது, சுகத்தை யழிக்கும், இது தியில் நாகத்துச் செலுத்துப்; ஆதலால், நம்மவராகிய உங்களுக்கு இது அழகல்லவே. தக் கன் யாகஞ் செய்த காலத்தில் அகங்காரம் கொண்டு தனக்கு மேலோஞையி சிவபெருமாணி யிகழ்ந்ததனுல் அவன் தலே யிழர்ததேயன்றி, அவனே யடுக்திருர்கவர்களிற் சிலர் மூக் கழர்தவர்களும், உடல் குழம்பப் பெற்றவர்களும், கண்ணிழ ந்தவர்களும், பல்லிழந்தவர்களுமாகி அதோ கதியை யடைர்த செய்தி யாவர்க்குர் தெரிர்த விஷயமே யன்றே? ஆசலால், அந்த அகங்கார குணத்தை விடுவதே தாய மாதவமாம், அது வே பெருர் தனமாம், அதவே வன்மையாம், அதவே தின் பையாம், அதுவே அறிவாம், அதுவே வாழ்வாம், அதுவே அழகாம், அதுவே சுவர்க்கமாம், அதுவே மற்றெல்லாச் செல் வமுமாம்' என்றிவ்வாற போதித்தனர். அது கேட்டமாத்தி ாத்தில் அந்தக் கௌடகேயத்தாரும், இட்டி! என்ன காரியம் செய்துவிட்டோம் என்று கல்லறிவு பெற்றப் பாம சாதுக்க னாரைகள். அவர்களேக் கண்டு வேற சிலரும் அப்வாறே யானாகள்.</p>
+<p>அதன் பிறகு காசி நகரையடைந்த அமிர்த சிலனுடைய படைவீரர் அந்த நகரவாசி கீனப்போலச் சிறிது காலம் இடம் பாசாரம் பூண்டு அவர் கலரோ டுறவு கொண்டு, இறு தயில் காலமும் இடமும் வாய்க்க அவர்கின் நோக்கி, கண்பர்களே! பொருள் சுவர் தலும் பிறவும் விரும்பிர்செய்தே இந்த இடம் பாசாரம் மேலுலகினுஞ் செல்லுமோவென்ற பஞ்சபூரம் கள் உள்ளே யிருக்து நதைக்கும். யட தூதர், இந்த இடம்ப ருடைய உயிரைக் கவர்த்து போய் நாகத்திலிட்டு வருக்து தற்கு எமது கைகள் விரைகின்றனவே, இப்போது எம் மிறைவன் கட்டீசாயிட்டால் ஒரு நொடியிலே அத் திபா ரைக் கொண்டு வக்து விடுவோமே பென்ஸ சுக்திப்பார் கள். அகத்திலே பதுங்கி யிருப்பதாகிய கபடத்தை, அடுத் திருப்பவருக்குத் தெளிவாக அவர் முகமே காட்டிலிம்; அது காட்டாதாயின், அவர் மொழியாயினுள் காட்டிலிடும். அக் கபடம் பிறர் ககைத்தற் கேதுவாகும்; முதலில் சுகங் காட்டுவ,துபோலத் தோன்றி இறதிபில் மிகுந்த துக்கத்தைக் காட்டும். அதுமட்டோ, அனவற்ற அளத்தங்களேயு முண்டா க்குமல்லவா? காதலாமலகம்போல அகக்திபலும் புறத்திய லும் ஒன் முகக் காட்டி. ஒழுகுவோர்க்கு விரதம் மாகவம் வே றான்னடைகள் ஒன்றம் வேண்டுவதில்லே, அவர் அடையாத மோக்ஷம் முண்டோ? ஆகலால், இடம்பாசாசத்தை விந்து ஈடேறுங்கள் என்று சொல்லினர். அதுகேட்ட அக்காகுந்து த் தார், இவர்சொல்வது உண்டையேயா குமென்ற மகாண்டாடி,</p>
+<p>ப்ரகு பக்கிரோதய வசகம் அன் அமுதலாகப் பரிசுத்தரானர்கள். அது கண்டு வேறு சில 'ரும் அவ்வாறுயினர்.</p>
+<p>அது நிற்க, கோதாவரி தீரத்திலுள்ள பத்திர கிரிப் பக்கத்தை யடைந்த அடக்கன் படைவீரர் அங்குள்ளார் போல வேடம்பூண்டு, அவர்களோடு உறவாடி, இறுதியில் பக்குவமறிர்து அவர்களிற் சிலரை ரோக்கி, ‘ரண்புர்களே! அடக்கமில்லாமல் மத குணத்தைப் பூணுமிடத்தில், கற்ற கல்வி, கூல மேன்மை, கருணே, பெரும் புகழ், செல்வம், கைம்மாற ரோக்காத உதவி, ஈகை, நல்லொழுக்கம், அரிய தவம், நியமம், உறவின் கேண்மை, திண்மை, வாய்மை, அழகு என்றற் 'ரெடக்கத்தனவெல்லாம் பெற்றிடினும் அவ ற்றையெல்லாம் அப்பெருமித குணமானது நாசஞ்செய்து விடும். அடக்கமானது தன்?னயடைந்தவர் இழிதலத்தாரோ யாயினும் அவரை உயர்குலத்தா ராக்கிலிம்; தீப பழியை நீங் குவிக்கும், புகழைப் பெருக்கும், பண்போடு நன்,பை வளர்க் கும், முடிவீல் சுவர்க்க சுகத்தையுங் கொடுக்கும். ஆதலால், பொமிக குணம் தகாது’ என்ற கூறிரைகள். அது கேட்ட வர் டலரும் மருர்தாண்டு பித்தமயக்கம் தெளிர்தவர் போலத் தெளிக்து அடக்க முடைவர்க ளாஞர்கள்.</p>
+<p>இப்படியே சோம நாதத்திற் பிரவேசித்த தமன் படை ஞர் தமது உரு மாறி, அந்த நாட்டார்க்கு உறவினர்போல நடித்து, அவர்களேத் தம் வசமாக்கி, அடக்கனுக்கியன்றபடி சொல்லி, மானத்தை விரும்பாத மெய்வணக்கமானது அங் குள்ளார்க்கு வரும்படி கற்பித்தார்கள்.</p>
+<p>அதன்பிறகு மராடதேயத்திற் பிரவேசித்த சர்தோ ஷன் உறவினர் அந்நாட்டார்க்கு உறவினர்போல உடன்பழகி, அவர் தமது சொல்லேக் கேட்பதற்குரிய சமயம்பார்த்து, நம் தவம் எவ்வளவோ அவ்வளவே யன்றி என்ன முயற்சி செய்தாலும் அதற்கு மேற்பட்ட இன்பத்தைத் தருவதொன் றில்லே பென்று சுற்சிலருக்கு மச்சானல் உண்டாயிருந்த கெடுதியை விலக்கினர்கள்.</p>
+<p>நிர்விகற்பன், அவீரோதன், நிச்சபன், சத்துவன், சத் தியன் என்பவர்கள் தமக்குத் தகுந்த தலங்களில் தங்கி, சங் கற்பன், வயிான், அசத்தியன், சந்தேகன், இராசத தாமதர் என்பவர் கண்ணுக்குப் புலப்படாமல் சமயம்பார்த்து, அவர வர்க்குண்டா யிருந்த குணசுபாவங்கள் மாறுப்படி போதித் தார்கள். விவேகன் சேண் வீரராகிய மற்றவரும் அவரவர்க் கயன்ற முயற்சியைச்செய்து அவ்வத் தேபத்தாரைத் தீரை றியி னீக்கி நன்னெறியிற் செலுத்திரைகள். இவர்கள் இப் படிச் செய்தது, சந்தன மாங்கள் பலவும் ஒரு காட்டில் முளே த்து அக் காட்டி லுள்ள . வேறு மாங்களேயும் தம்மைப் போ லவே மணம் விசும்படி செய்தல்போ லிருந்தது.</p>
+<p>அப்பொழுது உலகத்தில் எவ்விடத்தும் தவம், பொறை அருள், ஆசாரம், விரத முதலிய யாவும், காடு, மலே, ாதி, புண் ணியஸ் தலங்கள் முதலிய இடங்களிலெல்லாம் இருட்டறையி லேற்றிய தீபங்களேப் போலப் பிரகாகித்தன. மாதர் கற்புத் தலேயெடுத்தது, வேதியர் கருமங்களாகிய யாகாதிகளும், வர் ணுசிரம தர்மங்களும், ராஜரீதியிலடங்கில்றன. அர்தச்சம யத்தில் விவேக பாஜன் நியாயண நோக்கி, நீ போய் நம் படை ஞர் செயலெல்லாமறிந்து வாக்கடவை பென்றேவ, அந்த நியாயனும் அவ்வாறே சென்ற உலகமுழு தும் நோக்கி, மீண்டு வந்து விவேகணே வணங்கி நின்று சொல்லு வானு பினுன்:</p>
+<p>் ஆரி அர பக்தியுள்ள நம்மவர்கள் யாவரும் போகிகளு டைய அருட்டுணேகொண்டு சென்று கார்துறைதலின், என் கண்ணுக்கே புலப்படவில்லே, பிறர் யார் கண்ணுக்குப் புலப் படுவார்? அப்படி அவர் கண்ணுக்குப் புலப்படாதிருந்தா லும், சிலர் வீடுகளில் காமம் நல்வழியிற்சேல்லா நின்றது, கோபமும் குற்றங்கண்ட பொழுதே யன்றி எப்பொழுதும் நிகழ்வதில்லே, உலோபமும் அறமல்லாத வழியில் நடப்பதி ல்லே, தவம் உலக முழுதும் வியாபித்தது, மானமும் அடங் கிற்று, அகங்காரம் கீர்பெய்த நெருப்புப் போல ஆவிக்து போயிற்று, மச்சரமும் மேம்படாமல் தாழ்ந்துபோயிற்று,</p>
+<p>பிரபோத சந்திரோதய வசகம் இடம்ப குணமும் அவ்வவரை விட்டு விலகிப் போயிற்று, ஊர்கள்தோறும் தருமம் நடநம் செய்கின்றது, அதருமம் வெட்கமடையா கின்றது. தேற்றுங்கொட்டையால் தெவி வித்த நீர்போல அகேகளுடைய மனம் தெளிவடைர்தது. பொய் பென்பது ஒருபுறத தொதுங்கிற்ற, இசாசத தாமத குணங்கள் தாழ்த்து சத்துவதனம் தலேயெடுத்தது, சங்கற் பங் குறைக்து டீர்விகற் ப மிகுக்கது, அசர்க்கமும் துக்கமும் அகேகர் மனத்தை கீங்கின, மோங்கள் மழைபெய்தன, வஞ் சகராகிய நமது பகைவர் இவிச் சில நாளில் நகுத்துப்போவார் கள் என்பதற் கிவையே குறிகளாம், உன் மூயற்சி பழுதுபடு மோ, பாவம் தோற்கும் புண்ணியம் வெல்லும் என்பது பொய்யோ'. இவ்வா ய சொன்ன நிபாயின விவேகன் கன் னிரு கைளாலும் கழுவிக்கொண்டு, இன்னமும் ஒரு தரம் போய் அவ்வவ் விடங்களில் நீசுமுந் செய்தியை அறிக்து வர்து சொல்லக்கடவையென்று கட்டனோயிட்டான்.</p>
+<p>விவேகள் சே?ன க நீதுறை சருக்க முற்றிற்று.</p>
+<p>8. சத்துவச்சிரத்தை தூதுச்சருக்கம்</p>
+<p>- Statister</p>
+<p>அதன் 19 றகு, அங்குள்ள அமைச்ச செல்லாரும் வே ோர் உபாபம் கிகாந்து, விவேக மாஜின கோக்கி, ஐ.கே, காது பகைவரை கெல்வதற்கு இன் னுமொரு சூழ்ச்சியுண்டு, அதினக் கேட்டருளும்படி பார்த்திக்கின்றே மென்றாகள். அதுகேட்ட விவேகன் அவர்களே கோக்கி, அது யாதென்ன, அவர்கள் சொல் ஆவார யினர்: போகன் துன்மதியையே யல் லாமல் பாஷைண்டவிஞ்சை என்னும் ஒரு கன்னிகையையும் மணக்து, அவன் வழிற்றில் அந்நன் என்னும் ஒரு புத்திரன் பிறக்க அதனல் இறமாக்திருக்கிலன். அந்தக் கொடிய பகை பை பெல்லாம் உடிது அற்றல் வெல்லுமாயினும், இர்தான் முகலான தேவர்களுடைய இடனாக் கெடுத்து அசுபர்களது வலிமை முழுதும் கெடுத்த தசாதன் இராமனென்று சொல்</p>
+<p><em>Scan pages 66–74 of the <a href="https://archive.org/details/gc-sh1-0139">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p66-1">
+<p>தன புக்கத்தில் நீன்ற மற்ற விரர்களே நோக்கி, நீங்கள் யாவ ரும் எம்மிடத்தி லிருங்க ளென்றுன்.&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-8.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. விவேகன் ஒற்றுக்கேள் விச் சருக்கம்">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. விவேகன் ஒற்றுக்கேள் விச் சருக்கம்
+</div>
+</div>
+</a>
+<a href="chapter-10.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. சத்தவச்சிரத்தை தூதுச் சருக்கம்">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. சத்தவச்சிரத்தை தூதுச் சருக்கம்
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
